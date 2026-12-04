@@ -21,7 +21,7 @@ def make_adapter(d, hidden, prototype_dim):
             return self.project(nn.functional.normalize(self.encode(features),dim=-1).mean(0))
         def inject(self,h,z):
             dtype=h.dtype
-            h=h.to(z.dtype)
+            h=h.to(device=z.device,dtype=z.dtype)
             gate=self.gate(torch.cat([h,z.expand_as(h)],dim=-1)).sigmoid()
             return nn.functional.layer_norm(h+gate*z,(h.shape[-1],)).to(dtype)
     return Adapter()
@@ -44,12 +44,24 @@ def train(args):
     indices=[i for i,r in enumerate(rows) if r["split"]=="train" and r["correct"]==1]
     if not indices:
         raise ValueError("need positively adjudicated training fixes")
-    model=AutoModelForCausalLM.from_pretrained(args.model,revision=args.revision,torch_dtype="auto").to(args.device)
+    memory = getattr(args, "max_memory_gib", None)
+    placement = {}
+    if memory:
+        if not args.device.startswith("cuda") or torch.cuda.device_count() != 2:
+            raise ValueError("adapter training with sharding requires two designated CUDA devices")
+        placement = dict(device_map="balanced", max_memory={index: f"{memory}GiB" for index in range(2)})
+    model=AutoModelForCausalLM.from_pretrained(args.model,revision=args.revision,dtype="auto",**placement)
+    if not memory:
+        model.to(args.device)
+    elif set(model.hf_device_map.values()) - {0, 1}:
+        raise ValueError("decoder did not fit on the designated GPUs")
     model.requires_grad_(False).eval()
     tokenizer=AutoTokenizer.from_pretrained(args.model,revision=args.revision)
-    features=torch.as_tensor(cache["diff"][indices],device=args.device,dtype=torch.float32)
+    input_device = model.get_input_embeddings().weight.device
+    out_device = model.get_output_embeddings().weight.device
+    features=torch.as_tensor(cache["diff"][indices],device=out_device,dtype=torch.float32)
     torch.manual_seed(args.seed)
-    adapter=make_adapter(features.shape[1],model.config.hidden_size,args.prototype_dim).to(args.device)
+    adapter=make_adapter(features.shape[1],model.config.hidden_size,args.prototype_dim).to(out_device)
     opt=torch.optim.AdamW(adapter.parameters(),lr=args.lr)
     rng=np.random.default_rng(args.seed)
     for _ in range(args.epochs):
@@ -58,15 +70,15 @@ def train(args):
             prompt=tokenizer.apply_chat_template([{"role":"user","content":repair_prompt(row)}],
                                                 tokenize=False,add_generation_prompt=True)
             prompt_ids=tokenizer.encode(prompt,add_special_tokens=False)
-            target=tokenizer.encode(row["patch"],add_special_tokens=False)+[tokenizer.eos_token_id]
-            ids=torch.tensor([prompt_ids+target],device=args.device)
+            target=tokenizer.encode(row.get("generation_target",row["patch"]),add_special_tokens=False)+[tokenizer.eos_token_id]
+            ids=torch.tensor([prompt_ids+target],device=input_device)
             if not prompt_ids:
                 raise ValueError("empty prompt")
             with torch.no_grad():
-                states=model.base_model(input_ids=ids,use_cache=False).last_hidden_state[:,len(prompt_ids)-1:-1]
+                states=model.base_model(input_ids=ids,use_cache=False).last_hidden_state[:,len(prompt_ids)-1:-1].to(out_device)
             z=adapter.prototype(features)
             logits=model.get_output_embeddings()(adapter.inject(states,z)).float()
-            loss=torch.nn.functional.cross_entropy(logits[0],torch.tensor(target,device=args.device))
+            loss=torch.nn.functional.cross_entropy(logits[0],torch.tensor(target,device=logits.device))
             opt.zero_grad();loss.backward();opt.step()
     with Path(args.out).open("xb") as f:
         torch.save(dict(state=adapter.state_dict(),z=adapter.prototype(features).detach().cpu(),
@@ -76,10 +88,11 @@ def train(args):
 
 def attach(model,args):
     import torch
-    ckpt=torch.load(args.adapter,map_location=args.device,weights_only=True)
-    if (args.model,args.revision)!=(ckpt["model"],ckpt["revision"]):
+    device = model.get_output_embeddings().weight.device
+    ckpt=torch.load(args.adapter,map_location=device,weights_only=True)
+    if (str(args.model),args.revision)!=(str(ckpt["model"]),ckpt["revision"]):
         raise ValueError("adapter and decoder revisions differ")
-    adapter=make_adapter(*ckpt["dims"]).to(args.device).eval()
+    adapter=make_adapter(*ckpt["dims"]).to(device).eval()
     adapter.load_state_dict(ckpt["state"])
     return install(model,adapter,ckpt["z"])
 
@@ -118,6 +131,7 @@ if __name__=="__main__":
     t.add_argument("--device",default="cuda");t.add_argument("--epochs",type=int,default=1)
     t.add_argument("--lr",type=float,default=.001);t.add_argument("--prototype-dim",type=int,default=128)
     t.add_argument("--seed",type=int,default=11)
+    t.add_argument("--max-memory-gib",type=int)
     e=sub.add_parser("compare");e.add_argument("baseline");e.add_argument("injected");e.add_argument("roster")
     e.add_argument("out");e.add_argument("--draws",type=int,required=True);e.add_argument("--ks",nargs="+",type=int,default=[1,10])
     a=ap.parse_args()

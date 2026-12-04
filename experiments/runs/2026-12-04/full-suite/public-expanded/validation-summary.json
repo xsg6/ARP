@@ -1,0 +1,45 @@
+{
+  "candidates": 218,
+  "defects": 44,
+  "defects_by_split": {
+    "cal": 1,
+    "test": 31,
+    "train": 12
+  },
+  "eligibility_by_split": {
+    "cal": {
+      "passed=0,correct=0": 2,
+      "passed=1,correct=1": 1
+    },
+    "test": {
+      "passed=0,correct=0": 3,
+      "passed=1,correct=0": 79,
+      "passed=1,correct=1": 65
+    },
+    "train": {
+      "passed=0,correct=0": 6,
+      "passed=1,correct=0": 20,
+      "passed=1,correct=1": 16
+    }
+  },
+  "eligible": 192,
+  "eligible_test_passed": 181,
+  "input_hashes": {
+    "candidates.jsonl": "d0664c6bf14b192d731424ef871199148314fbd154fa757b45755ee8eba5bdc2",
+    "evaluation_manifest.jsonl": "30ab518f0b7b2c0e122d24ce12356590a1dd466f985365aa9027a4ad89f82cc0",
+    "evaluation_roster.jsonl": "8a64389d5d910f537c77f4cbf56abf52151abfea52c097688c6c7c0947d4dc04",
+    "validation.jsonl": "1c9655ae6454aab1864c73337d7fac7c85ad1017b9a972e071af3fea2b640440"
+  },
+  "observed": 218,
+  "selection_exclusion": {
+    "patch_unavailable": 33,
+    "unsupported_diff": 25
+  },
+  "status": {
+    "checkout_failed": 4,
+    "compile_failed": 2,
+    "passed": 181,
+    "source_span_mismatch": 20,
+    "tests_failed": 11
+  }
+}

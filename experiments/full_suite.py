@@ -16,7 +16,6 @@ import time
 from public_pilot import FAILURES, HUNK, digest, read_rows, save_rows, timed
 
 
-TERMINAL = {"passed", "tests_failed", "compile_failed", "source_span_mismatch"}
 TRANSIENT = {"checkout_timeout", "checkout_failed", "compile_timeout", "test_timeout", "test_harness_error"}
 ENV = dict(os.environ, TZ="America/Los_Angeles", JAVA_TOOL_OPTIONS="-Djava.awt.headless=true")
 
@@ -89,11 +88,15 @@ def source_file(repo, relative):
     path = (repo / relative).resolve()
     if not path.is_relative_to(repo.resolve()) or not path.is_file():
         raise ValueError("invalid_source_file")
-    raw = path.read_bytes()
+    content, encoding = decode_source(path.read_bytes())
+    return path, encoding, content.splitlines(keepends=True)
+
+
+def decode_source(raw):
     try:
-        return path, "utf-8", raw.decode("utf-8").splitlines(keepends=True)
+        return raw.decode("utf-8"), "utf-8"
     except UnicodeDecodeError:
-        return path, "latin-1", raw.decode("latin-1").splitlines(keepends=True)
+        return raw.decode("latin-1"), "latin-1"
 
 
 def resolve_edit(repo, index, hunk):
@@ -114,10 +117,10 @@ def resolve_edit(repo, index, hunk):
         before_end -= 1
         after_end -= 1
     start, stop = advertised + prefix, advertised + before_end
-    return dict(id=str(index), file=relative, encoding=encoding, start=start, stop=stop,
-                original="\n".join(before[prefix:before_end]),
-                context="".join(lines[max(0, start - 16):min(len(lines), stop + 16)])), \
-        "\n".join(after[prefix:after_end])
+    region = dict(id=str(index), file=relative, encoding=encoding, start=start, stop=stop,
+                  original="\n".join(before[prefix:before_end]),
+                  context="".join(lines[max(0, start - 16):min(len(lines), stop + 16)]))
+    return region, "\n".join(after[prefix:after_end])
 
 
 def inventory(base):
@@ -153,7 +156,8 @@ def build_one(item, run, timeout):
     log = run / "roster-logs" / (item["id"] + ".log")
     result = dict(item)
     try:
-        patch = (metadata / "patches" / f"{item['bug']}.src.patch").read_text(encoding="utf-8", errors="surrogateescape")
+        raw_patch = (metadata / "patches" / f"{item['bug']}.src.patch").read_bytes()
+        patch, patch_encoding = decode_source(raw_patch)
         hunks = list(reverse_hunks(patch))
         if not hunks:
             raise ValueError("no_official_source_hunk")
@@ -170,7 +174,7 @@ def build_one(item, run, timeout):
         result.update(status="ready", regions=[region for region, _ in edits],
                       failure=trigger.read_text(errors="replace")[:3000] if trigger.exists() else "",
                       n_tests=len(relevant.read_text(errors="replace").splitlines()) if relevant.exists() else 0,
-                      official_patch_sha256=hashlib.sha256(patch.encode("utf-8", "surrogateescape")).hexdigest())
+                      patch_encoding=patch_encoding, official_patch_sha256=hashlib.sha256(raw_patch).hexdigest())
         json_file(run / "references" / (item["id"] + ".json"),
                   dict(id=item["id"], replacements=[reference for _, reference in edits]))
     except (ValueError, FileNotFoundError) as exc:
@@ -240,6 +244,7 @@ def model_settings(args):
                 roster_sha256=hashlib.sha256((args.run / "roster.jsonl").read_bytes()).hexdigest(),
                 implementation_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
                 model_manifest_sha256=hashlib.sha256((args.model / "download-manifest.json").read_bytes()).hexdigest(),
+                adapter_sha256=hashlib.sha256(args.adapter.read_bytes()).hexdigest() if args.adapter else None,
                 gpu_visible=os.environ.get("CUDA_VISIBLE_DEVICES"), max_memory_gib=args.max_memory_gib,
                 libraries={name: version(name) for name in ("torch", "transformers", "accelerate")})
 
@@ -286,76 +291,76 @@ def generate(args):
     import torch
     from transformers import AutoModelForCausalLM, AutoTokenizer
 
-    try:
-        if min(args.draws, args.batch_size, args.max_tokens) < 1:
-            raise ValueError("positive generation limits required")
-        settings = model_settings(args)
-        path = args.run / "generation-settings.json"
-        if path.exists() and read_one(path) != settings:
-            raise ValueError("generation resume configuration changed")
-        if not path.exists():
-            json_file(path, settings)
-        items = read_rows(args.run / "roster.jsonl")
-        for folder in ("draws", "candidate-spool", "generation-audit"):
-            (args.run / folder).mkdir(exist_ok=True)
-        tokenizer = AutoTokenizer.from_pretrained(args.model, local_files_only=True)
-        if torch.cuda.device_count() != 2:
-            raise ValueError("generation requires the two designated GPUs")
-        model = AutoModelForCausalLM.from_pretrained(
-            args.model, local_files_only=True, dtype="auto", device_map="balanced",
-            max_memory={index: f"{args.max_memory_gib}GiB" for index in range(2)},
-        ).eval()
-        if set(model.hf_device_map.values()) - {0, 1}:
-            raise ValueError("decoder did not fit on the two designated GPUs")
-        device = model.get_input_embeddings().weight.device
-        ready = [item for item in items if item["status"] == "ready"]
-        # Reach the development pool first so calibration and injection can start earlier.
-        ready.sort(key=lambda item: (item["split"] == "test", digest(f"{args.seed}:{item['id']}")))
-        for item in ready:
-            finish = args.run / "generation-audit" / (item["id"] + ".json")
-            if finish.exists():
+    if min(args.draws, args.batch_size, args.max_tokens) < 1:
+        raise ValueError("positive generation limits required")
+    settings = model_settings(args)
+    path = args.run / "generation-settings.json"
+    if path.exists() and read_one(path) != settings:
+        raise ValueError("generation resume configuration changed")
+    if not path.exists():
+        json_file(path, settings)
+    items = read_rows(args.run / "roster.jsonl")
+    for folder in ("draws", "candidate-spool", "generation-audit"):
+        (args.run / folder).mkdir(exist_ok=True)
+    tokenizer = AutoTokenizer.from_pretrained(args.model, local_files_only=True)
+    if torch.cuda.device_count() != 2:
+        raise ValueError("generation requires the two designated GPUs")
+    model = AutoModelForCausalLM.from_pretrained(
+        args.model, local_files_only=True, dtype="auto", device_map="balanced",
+        max_memory={index: f"{args.max_memory_gib}GiB" for index in range(2)},
+    ).eval()
+    if set(model.hf_device_map.values()) - {0, 1}:
+        raise ValueError("decoder did not fit on the two designated GPUs")
+    if args.adapter:
+        from injection import attach
+        from types import SimpleNamespace
+        attach(model, SimpleNamespace(adapter=args.adapter, model=args.model, revision="local"))
+    device = model.get_input_embeddings().weight.device
+    ready = [item for item in items if item["status"] == "ready"]
+    # Reach the development pool first so calibration and injection can start earlier.
+    ready.sort(key=lambda item: (item["split"] == "test", digest(f"{args.seed}:{item['id']}")))
+    for item in ready:
+        finish = args.run / "generation-audit" / (item["id"] + ".json")
+        if finish.exists():
+            continue
+        prompt = repair_prompt(item)
+        prompt_hash = digest(prompt)
+        inputs = tokenizer.apply_chat_template([{"role": "user", "content": prompt}], tokenize=True,
+                                               add_generation_prompt=True, return_tensors="pt", return_dict=True)
+        size = inputs.input_ids.shape[1]
+        if size > args.max_input_tokens:
+            json_file(finish, dict(id=item["id"], status="prompt_too_long", prompt_tokens=size, prompt_sha256=prompt_hash))
+            continue
+        inputs = inputs.to(device)
+        spool = args.run / "draws" / item["id"]
+        spool.mkdir(exist_ok=True)
+        draws = []
+        for index in range(0, args.draws, args.batch_size):
+            checkpoint = spool / f"{index:03}.jsonl"
+            if checkpoint.exists():
+                draws.extend(read_rows(checkpoint))
                 continue
-            prompt = repair_prompt(item)
-            prompt_hash = digest(prompt)
-            inputs = tokenizer.apply_chat_template([{"role": "user", "content": prompt}], tokenize=True,
-                                                   add_generation_prompt=True, return_tensors="pt", return_dict=True)
-            size = inputs.input_ids.shape[1]
-            if size > args.max_input_tokens:
-                json_file(finish, dict(id=item["id"], status="prompt_too_long", prompt_tokens=size, prompt_sha256=prompt_hash))
-                continue
-            inputs = inputs.to(device)
-            spool = args.run / "draws" / item["id"]
-            spool.mkdir(exist_ok=True)
-            draws = []
-            for index in range(0, args.draws, args.batch_size):
-                checkpoint = spool / f"{index:03}.jsonl"
-                if checkpoint.exists():
-                    draws.extend(read_rows(checkpoint))
-                    continue
-                seed = int(digest(f"{args.seed}:{item['id']}:{index}")[:12], 16)
-                count = min(args.batch_size, args.draws - index)
-                batch = generate_batch(model, tokenizer, inputs, count, seed, args.max_tokens)
-                for offset, row in enumerate(batch):
-                    replacements, status = parse_output(row["raw"], item)
-                    row.update(defect=item["id"], draw=index + offset, batch_index=index, batch_seed=seed,
-                               prompt_sha256=prompt_hash, replacements=replacements, parse_status=status,
-                               prompt_tokens=size, token_limit_hit=not row["stopped_on_eos"])
-                save_rows(checkpoint, batch)
-                draws.extend(batch)
-                # Publish accumulated unique candidates after each batch so validation can overlap inference.
-                for candidate in defect_candidates(item, draws):
-                    candidate_path = args.run / "candidate-spool" / (candidate["id"] + ".json")
-                    json_file(candidate_path, candidate)
-                print(item["id"], len(draws), "/", args.draws, flush=True)
-            candidates = defect_candidates(item, draws)
-            for candidate in candidates:
-                json_file(args.run / "candidate-spool" / (candidate["id"] + ".json"), candidate)
-            json_file(finish, dict(id=item["id"], status="complete", draws=len(draws), unique=len(candidates),
-                                   parse=dict(Counter(row["parse_status"] for row in draws))))
-        json_file(args.run / "generation-complete.json", dict(ready=len(ready), draws_per_defect=args.draws))
-    except BaseException:
-        # The orchestrator decides whether interruption or resource pressure merits retry.
-        raise
+            seed = int(digest(f"{args.seed}:{item['id']}:{index}")[:12], 16)
+            count = min(args.batch_size, args.draws - index)
+            batch = generate_batch(model, tokenizer, inputs, count, seed, args.max_tokens)
+            for offset, row in enumerate(batch):
+                replacements, status = parse_output(row["raw"], item)
+                row.update(defect=item["id"], draw=index + offset, batch_index=index, batch_seed=seed,
+                           prompt_sha256=prompt_hash, replacements=replacements, parse_status=status,
+                           prompt_tokens=size, token_limit_hit=not row["stopped_on_eos"])
+            save_rows(checkpoint, batch)
+            draws.extend(batch)
+            # Publish accumulated unique candidates after each batch so validation can overlap inference.
+            for candidate in defect_candidates(item, draws):
+                candidate_path = args.run / "candidate-spool" / (candidate["id"] + ".json")
+                json_file(candidate_path, candidate)
+            print(item["id"], len(draws), "/", args.draws, flush=True)
+        candidates = defect_candidates(item, draws)
+        for candidate in candidates:
+            json_file(args.run / "candidate-spool" / (candidate["id"] + ".json"), candidate)
+        json_file(finish, dict(id=item["id"], status="complete", draws=len(draws), unique=len(candidates),
+                               parse=dict(Counter(row["parse_status"] for row in draws))))
+    json_file(args.run / "generation-complete.json", dict(ready=len(ready), draws_per_defect=args.draws))
 
 
 def apply_edits(repo, item):
@@ -505,6 +510,7 @@ def main():
     generation.add_argument("--max-memory-gib", type=int, default=9)
     generation.add_argument("--batch-size", type=int, default=5)
     generation.add_argument("--seed", type=int, default=11)
+    generation.add_argument("--adapter", type=Path)
     validation = stages.add_parser("validate")
     validation.add_argument("--workers", type=int, default=12)
     validation.add_argument("--timeout", type=int, default=600)

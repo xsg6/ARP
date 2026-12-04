@@ -1,0 +1,5 @@
+model,bin,count,confidence,observed
+raw,6,2,0.6757052,0.5
+raw,7,21,0.7711095,0.38095238095238093
+raw,8,1,0.8007928,0.0
+calibrated,5,24,0.5018222,0.375

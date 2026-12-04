@@ -1,0 +1,62 @@
+{
+  "manifest": "/home/keyan/TYY/thesis-experiments/ods-pilot-01/ods-scores.jsonl",
+  "cache": "/home/keyan/TYY/thesis-experiments/public-pilot-02/features.npz",
+  "out": "/home/keyan/TYY/thesis-experiments/ods-pilot-01/results",
+  "roster": "/home/keyan/TYY/thesis-experiments/public-pilot-02/evaluation_roster.jsonl",
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "budgets": [
+    30.0,
+    60.0,
+    120.0,
+    240.0,
+    480.0
+  ],
+  "train_on": "all",
+  "select_fixed": false,
+  "skip_auc_ci": false,
+  "extended_studies": true,
+  "backend": "paper",
+  "device": "cpu",
+  "order_baseline": "source_order",
+  "manuscript_schedule": true,
+  "epochs": 100,
+  "reward": 0.25,
+  "threshold": 0.5,
+  "k": 10,
+  "attention_width": 64,
+  "hidden_width": 512,
+  "batch_size": 64,
+  "patience": 10,
+  "dropout": 0.2,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "rank_margin": 0.2,
+  "rank_weight": 0.5,
+  "calibration_temperatures": {
+    "diff": 403.4262392255216,
+    "probe": 403.42625328540834,
+    "last": 403.42705183578033,
+    "mean": 403.4262028349202,
+    "fusion": 403.4269873543618,
+    "no_rank": 403.42728789374814,
+    "prefix_3": 0.014147139818119875,
+    "prefix_5": 0.014075409859860858,
+    "small": 403.42724533183656,
+    "large": 403.426742695939,
+    "edit_small": 403.4265427451972,
+    "tiny": 403.4266760775668
+  },
+  "sha256": {
+    "manifest": "c233b0f0ac0e036b5119a01a0110e2cc70bcec9e1ad5eff9a7c4189b47d3da34",
+    "cache": "7b29ec37c268581a6e6b58fa0062173dd5f93e01e8930aa39d1c5dc054f6a872",
+    "roster": "fc119ae823ea9e7fedac5d5cefc181133ce3bdfb91eb660cf1ee496369061ba4"
+  },
+  "fit_and_score_seconds": 42.28914616210386,
+  "cost_mae_seconds": 61.66841784435584
+}

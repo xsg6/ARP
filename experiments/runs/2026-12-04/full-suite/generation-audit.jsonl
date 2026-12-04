@@ -1,0 +1,17 @@
+{"draws": 50, "id": "Closure-114", "parse": {"no_change": 3, "parsed": 47}, "status": "complete", "unique": 14}
+{"draws": 50, "id": "Closure-118", "parse": {"invalid_json": 2, "no_change": 13, "parsed": 35}, "status": "complete", "unique": 33}
+{"draws": 50, "id": "Closure-122", "parse": {"parsed": 50}, "status": "complete", "unique": 29}
+{"draws": 50, "id": "Closure-124", "parse": {"parsed": 50}, "status": "complete", "unique": 20}
+{"draws": 50, "id": "Closure-130", "parse": {"no_change": 36, "parsed": 14}, "status": "complete", "unique": 4}
+{"draws": 50, "id": "Closure-17", "parse": {"expected_complete_java_fence": 1, "parsed": 49}, "status": "complete", "unique": 15}
+{"draws": 50, "id": "Closure-36", "parse": {"invalid_json": 1, "no_change": 13, "parsed": 36}, "status": "complete", "unique": 34}
+{"draws": 50, "id": "Closure-65", "parse": {"no_change": 6, "parsed": 44}, "status": "complete", "unique": 12}
+{"draws": 50, "id": "Closure-78", "parse": {"expected_complete_java_fence": 1, "parsed": 49}, "status": "complete", "unique": 26}
+{"draws": 50, "id": "Closure-8", "parse": {"parsed": 50}, "status": "complete", "unique": 19}
+{"draws": 50, "id": "Closure-91", "parse": {"invalid_json": 2, "invalid_region_map": 1, "no_change": 2, "parsed": 45}, "status": "complete", "unique": 41}
+{"draws": 50, "id": "Mockito-1", "parse": {"expected_complete_java_fence": 2, "no_change": 12, "parsed": 36}, "status": "complete", "unique": 14}
+{"draws": 50, "id": "Mockito-22", "parse": {"parsed": 50}, "status": "complete", "unique": 13}
+{"draws": 50, "id": "Mockito-32", "parse": {"invalid_json": 11, "invalid_region_map": 1, "no_change": 2, "parsed": 36}, "status": "complete", "unique": 28}
+{"draws": 50, "id": "Mockito-34", "parse": {"parsed": 50}, "status": "complete", "unique": 11}
+{"draws": 50, "id": "Mockito-36", "parse": {"invalid_json": 2, "no_change": 2, "parsed": 46}, "status": "complete", "unique": 38}
+{"draws": 50, "id": "Time-10", "parse": {"invalid_json": 1, "no_change": 1, "parsed": 48}, "status": "complete", "unique": 34}

@@ -1,0 +1,53 @@
+{
+  "controls": [
+    {
+      "apply_seconds": 9.560026228427887e-07,
+      "attempt": 1,
+      "bug": "25",
+      "checkout_seconds": 4.233740847092122,
+      "compile_seconds": 11.770892997737974,
+      "completed": 1,
+      "defect": "Lang-25",
+      "failures": 1,
+      "harness": "2.0.1/java8",
+      "id": "Lang-25-b",
+      "passed": 0,
+      "project": "Lang",
+      "seconds": 30.466943088918924,
+      "status": "tests_failed",
+      "test_seconds": 14.462308288086206,
+      "variant": "b"
+    },
+    {
+      "apply_seconds": 9.336508810520172e-07,
+      "attempt": 1,
+      "bug": "25",
+      "checkout_seconds": 4.233441783115268,
+      "compile_seconds": 11.173985541798174,
+      "completed": 1,
+      "defect": "Lang-25",
+      "failures": 0,
+      "harness": "2.0.1/java8",
+      "id": "Lang-25-f",
+      "passed": 1,
+      "project": "Lang",
+      "seconds": 29.958834054879844,
+      "status": "passed",
+      "test_seconds": 14.551405796315521,
+      "variant": "f"
+    }
+  ],
+  "coordinates": [
+    {
+      "encoding": "latin-1",
+      "file": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java",
+      "start": 73,
+      "stop": 100
+    }
+  ],
+  "generation_complete": false,
+  "harness": "2.0.1/java8",
+  "id": "Lang-25",
+  "official_patch_sha256": "c521ed1040346ea72f211a15bdb16f845578729d1c9b833714aae55809fafce0",
+  "patch_encoding": "latin-1"
+}
