@@ -1,27 +1,30 @@
 {
   "candidate_draws": {
-    "compile_failed": 1165,
-    "control_unverified_or_failed": 1346,
+    "compile_failed": 1519,
+    "control_unverified_or_failed": 1216,
     "independent_review": 18,
-    "local_test_failure_with_matching_controls": 490,
-    "passing_but_correctness_unresolved": 1,
-    "same_reference_text_after_common_indent_and_green_tests": 2,
-    "validation_pending": 1264
+    "local_test_failure_with_matching_controls": 590,
+    "passing_but_correctness_unresolved": 24,
+    "same_reference_text_after_common_indent_and_green_tests": 16,
+    "validation_pending": 1235
   },
   "candidate_status": {
-    "compile_failed": 1236,
-    "passed": 31,
-    "pending": 705,
-    "tests_failed": 363
+    "compile_failed": 1413,
+    "passed": 33,
+    "pending": 697,
+    "tests_failed": 383
   },
   "coverage": {
     "cal": {
       "all_labels": {
-        "0": 34
+        "0": 52,
+        "1": 2
       },
       "defects": 40,
-      "defects_with_labels": 6,
-      "plausible_labels": {}
+      "defects_with_labels": 8,
+      "plausible_labels": {
+        "1": 2
+      }
     },
     "test": {
       "all_labels": {},
@@ -31,11 +34,11 @@
     },
     "train": {
       "all_labels": {
-        "0": 185,
+        "0": 217,
         "1": 5
       },
       "defects": 158,
-      "defects_with_labels": 30,
+      "defects_with_labels": 33,
       "plausible_labels": {
         "0": 2,
         "1": 5
@@ -43,13 +46,13 @@
     }
   },
   "label_basis": {
-    "compile_failed": 683,
-    "control_unverified_or_failed": 722,
+    "compile_failed": 896,
+    "control_unverified_or_failed": 645,
     "independent_review": 5,
-    "local_test_failure_with_matching_controls": 217,
-    "passing_but_correctness_unresolved": 1,
-    "same_reference_text_after_common_indent_and_green_tests": 2,
-    "validation_pending": 705
+    "local_test_failure_with_matching_controls": 267,
+    "passing_but_correctness_unresolved": 12,
+    "same_reference_text_after_common_indent_and_green_tests": 4,
+    "validation_pending": 697
   },
   "seed": 57
 }

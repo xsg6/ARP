@@ -1,0 +1,10 @@
+253-          todir="${classes.dir}/rhino_ast/java/com/google/javascript/rhino/" />
+254-
+255:    <!-- Move ParserConfig.properties where ParserRunner.java expects it. -->
+256:    <copy file="${src.dir}/com/google/javascript/jscomp/parsing/ParserConfig.properties"
+257-          todir="${classes.dir}/com/google/javascript/jscomp/parsing" />
+258-
+259-    <propertyfile
+260:        file="${classes.dir}/com/google/javascript/jscomp/parsing/ParserConfig.properties"
+261-        comment="Parser properties">
+262-      <entry key="compiler.date" type="date" value="now"/>

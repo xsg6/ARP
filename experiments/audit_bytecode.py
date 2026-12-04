@@ -12,13 +12,28 @@ from full_suite import ENV, apply_edits, checkout_command, read_one
 from public_pilot import read_rows, save_rows, timed
 
 
-JAVA = """import java.nio.file.*;
+JAVA = """import java.io.*;
+import java.nio.file.*;
 import java.security.MessageDigest;
 import java.util.*;
 import java.util.stream.*;
 import org.objectweb.asm.*;
 
 class BytecodeAudit {
+  static byte[] normalizeParserConfig(byte[] bytes) throws IOException {
+    Properties config = new Properties();
+    config.load(new ByteArrayInputStream(bytes));
+    config.remove("compiler.date");
+    ByteArrayOutputStream result = new ByteArrayOutputStream();
+    try (DataOutputStream out = new DataOutputStream(result)) {
+      for (String key : new TreeSet<String>(config.stringPropertyNames())) {
+        out.writeUTF(key);
+        out.writeUTF(config.getProperty(key));
+      }
+    }
+    return result.toByteArray();
+  }
+
   public static void main(String[] arguments) throws Exception {
     Path root = Paths.get(arguments[0]);
     try (Stream<Path> paths = Files.walk(root)) {
@@ -40,6 +55,8 @@ class BytecodeAudit {
           };
           new ClassReader(bytes).accept(visitor, 0);
           bytes = writer.toByteArray();
+        } else if (root.relativize(path).toString().equals("com/google/javascript/jscomp/parsing/ParserConfig.properties")) {
+          bytes = normalizeParserConfig(bytes);
         }
         byte[] hash = MessageDigest.getInstance("SHA-256").digest(bytes);
         StringBuilder entry = new StringBuilder();
@@ -62,11 +79,13 @@ def run_checked(args, cwd, limit, log):
 def inventory(item, role, args):
     key = item["id"] if role == "candidate" else item["defect"]
     checkpoint = args.output / role / (key + ".json")
-    if checkpoint.exists() and read_one(checkpoint)["status"] == "complete":
-        return read_one(checkpoint)
+    if checkpoint.exists():
+        existing = read_one(checkpoint)
+        if existing["status"] == "complete" and existing.get("normalizer_sha256") == args.normalizer_sha256:
+            return existing
     log = args.output / role / key
     log.mkdir(exist_ok=True)
-    row = dict(id=key, role=role, status="failed")
+    row = dict(id=key, role=role, status="failed", normalizer_sha256=args.normalizer_sha256)
     with tempfile.TemporaryDirectory(dir=args.output / "work") as directory:
         cwd = Path(directory)
         repo = cwd / "project"
@@ -128,7 +147,7 @@ def audit_bug(items, args):
         results.append(dict(id=item["id"], defect=item["defect"], correct=1 if same else None,
                             reviewer="compiled output audit", fixed_manifest=reference, candidate_manifest=candidate,
                             matched_compiled_output=same,
-                            evidence="The candidate and localized official edit match across compiled application classes and resources in the same buggy checkout, after dropping source and local debug table attributes." if same else None))
+                            evidence="Compiled classes and resources match the localized official edit in the same buggy checkout after removing debug tables and the Closure build timestamp." if same else None))
     return results
 
 
@@ -145,6 +164,7 @@ def main():
     for name in ("work", "reference-localized", "candidate"):
         (args.output / name).mkdir(parents=True, exist_ok=True)
     java = args.output / "BytecodeAudit.java"
+    args.normalizer_sha256 = hashlib.sha256(JAVA.encode() + args.jar.read_bytes()).hexdigest()
     java.write_text(JAVA, encoding="utf-8")
     run_checked(["javac", "-cp", str(args.jar), str(java)], args.output, args.timeout, args.output / "normalizer-compile.log")
     by_bug = eligible_items(args)
