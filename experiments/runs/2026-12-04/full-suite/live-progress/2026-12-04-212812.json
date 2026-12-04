@@ -1,0 +1,48 @@
+{
+  "checked_at": "2026-12-04T21:28:12+08:00",
+  "status": {
+    "candidate_count": 2808,
+    "controls": {
+      "b:tests_failed": 170,
+      "f:passed": 170
+    },
+    "draw_count": 6065,
+    "draw_parse": {
+      "expected_complete_java_fence": 18,
+      "invalid_json": 132,
+      "invalid_region_map": 79,
+      "no_change": 670,
+      "parsed": 5166
+    },
+    "expected_roster": 395,
+    "generated_defects": 122,
+    "generation": {
+      "complete": 121,
+      "prompt_too_long": 3
+    },
+    "observed_roster": 395,
+    "ready_by_harness": {
+      "1.2.0/java7": 4,
+      "2.0.1/java8": 390
+    },
+    "ready_by_project": {
+      "Chart": 26,
+      "Closure": 133,
+      "Lang": 64,
+      "Math": 106,
+      "Mockito": 38,
+      "Time": 27
+    },
+    "roster": {
+      "official_hunk_does_not_match_buggy_checkout": 1,
+      "ready": 394
+    },
+    "token_limit_hits": 24,
+    "validated_defects": 111,
+    "validation": {
+      "compile_failed": 1567,
+      "passed": 37,
+      "tests_failed": 413
+    }
+  }
+}
