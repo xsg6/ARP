@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-base=$(cd -- "${1:?Usage: run_full_analysis.sh TYY_ROOT public|reconstruction|injection}" && pwd)
-stage=${2:?Specify public, reconstruction, or injection}
+base=$(cd -- "${1:?Usage: run_full_analysis.sh TYY_ROOT public|public-core|public-cached|overflow|reconstruction|injection}" && pwd)
+stage=${2:?Specify the experiment stage}
 code=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
 source "$base/env.sh"
 export HF_HUB_OFFLINE=1 PYTHONUNBUFFERED=1
@@ -11,6 +11,7 @@ export PYTHONPATH="$code${PYTHONPATH:+:$PYTHONPATH}"
 root="$base/thesis-experiments"
 main="$root/full-suite-01"
 lang="$root/full-suite-lang25"
+overflow="$root/full-suite-overflow"
 combined="$root/full-suite-combined"
 public="$root/public-expanded-01"
 models="$base/models"
@@ -30,16 +31,9 @@ await_file() {
 }
 
 extract_features() {
-    local manifest=$1 output=$2 temp
+    local manifest=$1 output=$2
     [[ ! -s "$output" || ! -s "$output.json" ]] || return 0
-    temp=$(mktemp -d "$(dirname "$output")/.encoding.XXXXXXXX")
-    python "$code/prepare.py" encode "$manifest" "$temp/features.npz" \
-        --encoder "$models/unixcoder-base" --encoder-revision local \
-        --decoders "$models/Qwen2.5-Coder-1.5B" "$models/Qwen2.5-Coder-7B" "$models/Qwen2.5-Coder-0.5B" \
-        --decoder-revisions local local local --context 1024 --device cpu
-    mv "$temp/features.npz" "$output"
-    mv "$temp/features.npz.json" "$output.json"
-    rmdir "$temp"
+    python "$code/encode_resumable.py" "$manifest" "$output" "$models" --context 1024 --shard-size 32
 }
 
 has_classes() {
@@ -110,9 +104,64 @@ public_analysis() {
     date --iso-8601=seconds >"$out/complete.txt"
 }
 
+public_core_analysis() {
+    local cache="$public/analysis/features.npz" out="$public/core-analysis" seed cohort
+    await_file "$cache" "$public/analysis-stage.pid"
+    await_file "$cache.json" "$public/analysis-stage.pid"
+    mkdir -p "$out"
+    exec 9>"$out/.lock"
+    flock -n 9
+    run_assessment "$public/evaluation_manifest.jsonl" "$cache" "$public/evaluation_roster.jsonl" \
+        "$out/original-all" source_order all
+    for seed in 57 731; do
+        cohort="$out/split-$seed"
+        if python "$code/full_analysis.py" "$public" "$cohort" alternate --seed "$seed"; then
+            run_assessment "$cohort/manifest.jsonl" "$cache" "$cohort/roster.jsonl" \
+                "$out/calibrated-plausible-$seed" source_order plausible
+        fi
+    done
+    date --iso-8601=seconds >"$out/complete.txt"
+}
+
+public_cached_analysis() {
+    local cache="$public/analysis/features.npz" out="$public/core-analysis" seed cohort
+    await_file "$out/complete.txt" "$public/core-stage.pid"
+    await_file "$public/ods-independent/complete.txt" "$public/ods-independent/resume-01.pid"
+    exec 9>"$out/.cached.lock"
+    flock -n 9
+    run_assessment "$public/evaluation_manifest.jsonl" "$cache" "$public/evaluation_roster.jsonl" \
+        "$out/original-all-cached" source_order all
+    for seed in 57 731; do
+        cohort="$out/split-$seed"
+        run_assessment "$cohort/manifest.jsonl" "$cache" "$cohort/roster.jsonl" \
+            "$out/calibrated-plausible-$seed-cached" source_order plausible
+    done
+    run_assessment "$public/ods-independent/ods-scores.jsonl" "$cache" "$public/evaluation_roster.jsonl" \
+        "$out/original-all-with-ods-cached" source_order all
+    date --iso-8601=seconds >"$out/cached-complete.txt"
+}
+
+overflow_analysis() {
+    await_file "$main/generation-complete.json" "$main/generation.pid"
+    await_file "$lang/generation-complete.json" "$lang/run.pid"
+    python "$code/full_analysis.py" "$main" "$overflow" overflow-inputs
+    if [[ -s "$overflow/roster.jsonl" ]]; then
+        export CUDA_VISIBLE_DEVICES="${TYY_RQ5_GPUS:-2,5}"
+        for attempt in 1 2 3; do
+            if python "$code/full_suite.py" "$overflow" generate "$generator" --max-input-tokens 8192 --batch-size 2; then break; fi
+            echo "Overflow generation failed on attempt $attempt" >&2
+            sleep 45
+        done
+        test -s "$overflow/generation-complete.json"
+        python "$code/full_suite.py" "$overflow" validate --follow --workers 6
+    fi
+    date --iso-8601=seconds >"$overflow/complete.txt"
+}
+
 reconstruction_analysis() {
     await_file "$main/generation-complete.json" "$main/generation.pid"
     await_file "$lang/generation-complete.json" "$lang/run.pid"
+    await_file "$overflow/complete.txt" "$root/full-suite-overflow.pid"
     for name in "$main" "$lang"; do
         for pid_file in "$name/validation.pid" "$name/controls.pid"; do
             while [[ -s "$pid_file" ]] && kill -0 "$(cat "$pid_file")" 2>/dev/null; do sleep 30; done
@@ -121,10 +170,16 @@ reconstruction_analysis() {
         python "$code/full_suite.py" "$name" validate --follow --workers 8
         python "$code/full_suite.py" "$name" validate --controls --workers 4
     done
-    python "$code/full_analysis.py" "$main" "$combined" assemble "$lang"
+    python "$code/full_analysis.py" "$main" "$combined" assemble "$lang" --overflow "$overflow"
     local out="$combined/analysis"
     local review=()
     if [[ -s "$combined/independent-verdicts.jsonl" ]]; then review+=(--verdicts "$combined/independent-verdicts.jsonl"); fi
+    local jar="$base/tools/asm/asm-9.7.1.jar"
+    if [[ -s "$jar" ]] && python "$code/audit_bytecode.py" "$combined" "$combined/bytecode-audit" "$jar" "${review[@]}"; then
+        if [[ -s "$combined/bytecode-audit/verdicts.jsonl" ]]; then review+=(--verdicts "$combined/bytecode-audit/verdicts.jsonl"); fi
+    else
+        printf '%s\n' 'Compiled output adjudication could not complete. See the experiment log.' >"$combined/bytecode-audit.blocked.txt"
+    fi
     python "$code/full_analysis.py" "$combined" "$out" manifest --split-seed 57 "${review[@]}"
     python "$code/full_analysis.py" "$combined" "$out/alternate-dataset" manifest --split-seed 731 "${review[@]}"
     if has_classes "$out/manifest.jsonl" all; then
@@ -157,7 +212,7 @@ injection_analysis() {
         path="$run/$arm"
         local adapter=()
         if [[ "$arm" == injected ]]; then adapter+=(--adapter "$run/adapter.pt"); fi
-        python "$code/full_suite.py" "$path" generate "$generator" --draws 50 --batch-size 5 --seed 11 "${adapter[@]}"
+        python "$code/full_suite.py" "$path" generate "$generator" --draws 50 --batch-size 5 --max-input-tokens 8192 --seed 11 "${adapter[@]}"
         python "$code/full_suite.py" "$path" validate --follow --workers 8
         python "$code/full_analysis.py" "$path" "$path/analysis" manifest --split-seed 57
     done
@@ -167,6 +222,9 @@ injection_analysis() {
 
 case "$stage" in
     public) public_analysis ;;
+    public-core) public_core_analysis ;;
+    public-cached) public_cached_analysis ;;
+    overflow) overflow_analysis ;;
     reconstruction) reconstruction_analysis ;;
     injection) injection_analysis ;;
     *) exit 2 ;;

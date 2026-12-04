@@ -239,7 +239,8 @@ def parse_output(text, item):
 def model_settings(args):
     from importlib.metadata import version
     return dict(model="Qwen/Qwen2.5-Coder-7B-Instruct", draws=args.draws, max_tokens=args.max_tokens,
-                batch_size=args.batch_size, temperature=.8, top_p=.95, top_k=0, seed=args.seed,
+                batch_size=args.batch_size, long_prompt_batch_size=args.long_prompt_batch_size,
+                temperature=.8, top_p=.95, top_k=0, seed=args.seed,
                 max_input_tokens=args.max_input_tokens, prompt_version="full_regions_v1", log_probability="raw_mean",
                 roster_sha256=hashlib.sha256((args.run / "roster.jsonl").read_bytes()).hexdigest(),
                 implementation_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
@@ -291,7 +292,7 @@ def generate(args):
     import torch
     from transformers import AutoModelForCausalLM, AutoTokenizer
 
-    if min(args.draws, args.batch_size, args.max_tokens) < 1:
+    if min(args.draws, args.batch_size, args.long_prompt_batch_size, args.max_tokens) < 1:
         raise ValueError("positive generation limits required")
     settings = model_settings(args)
     path = args.run / "generation-settings.json"
@@ -335,13 +336,14 @@ def generate(args):
         spool = args.run / "draws" / item["id"]
         spool.mkdir(exist_ok=True)
         draws = []
-        for index in range(0, args.draws, args.batch_size):
+        batch_size = min(args.batch_size, args.long_prompt_batch_size) if size > 3072 else args.batch_size
+        for index in range(0, args.draws, batch_size):
             checkpoint = spool / f"{index:03}.jsonl"
             if checkpoint.exists():
                 draws.extend(read_rows(checkpoint))
                 continue
             seed = int(digest(f"{args.seed}:{item['id']}:{index}")[:12], 16)
-            count = min(args.batch_size, args.draws - index)
+            count = min(batch_size, args.draws - index)
             batch = generate_batch(model, tokenizer, inputs, count, seed, args.max_tokens)
             for offset, row in enumerate(batch):
                 replacements, status = parse_output(row["raw"], item)
@@ -509,6 +511,7 @@ def main():
     generation.add_argument("--max-input-tokens", type=int, default=3072)
     generation.add_argument("--max-memory-gib", type=int, default=9)
     generation.add_argument("--batch-size", type=int, default=5)
+    generation.add_argument("--long-prompt-batch-size", type=int, default=2)
     generation.add_argument("--seed", type=int, default=11)
     generation.add_argument("--adapter", type=Path)
     validation = stages.add_parser("validate")

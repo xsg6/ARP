@@ -1,0 +1,47 @@
+{
+  "stage": "encode",
+  "input": "/home/keyan/TYY/thesis-experiments/public-expanded-01/evaluation_manifest.jsonl",
+  "out": "/home/keyan/TYY/thesis-experiments/public-expanded-01/analysis/.encoding.gWzZfo4H/features.npz",
+  "device": "cpu",
+  "encoder": "/home/keyan/TYY/models/unixcoder-base",
+  "encoder_revision": "local",
+  "decoders": [
+    "/home/keyan/TYY/models/Qwen2.5-Coder-1.5B",
+    "/home/keyan/TYY/models/Qwen2.5-Coder-7B",
+    "/home/keyan/TYY/models/Qwen2.5-Coder-0.5B"
+  ],
+  "decoder_revisions": [
+    "local",
+    "local",
+    "local"
+  ],
+  "encoder_limit": 512,
+  "context": 1024,
+  "max_memory_gib": null,
+  "profile": [
+    {
+      "model": "/home/keyan/TYY/models/unixcoder-base",
+      "extraction_seconds": 28.530706032644957,
+      "feature_bytes": 1769472,
+      "peak_cuda_bytes": null
+    },
+    {
+      "model": "/home/keyan/TYY/models/Qwen2.5-Coder-1.5B",
+      "extraction_seconds": 1016.24112016242,
+      "feature_bytes": 11796480,
+      "peak_cuda_bytes": null
+    },
+    {
+      "model": "/home/keyan/TYY/models/Qwen2.5-Coder-7B",
+      "extraction_seconds": 4348.72360287793,
+      "feature_bytes": 27525120,
+      "peak_cuda_bytes": null
+    },
+    {
+      "model": "/home/keyan/TYY/models/Qwen2.5-Coder-0.5B",
+      "extraction_seconds": 317.700917174574,
+      "feature_bytes": 6881280,
+      "peak_cuda_bytes": null
+    }
+  ]
+}

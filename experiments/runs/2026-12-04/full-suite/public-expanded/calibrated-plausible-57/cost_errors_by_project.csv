@@ -1,0 +1,7 @@
+project,timing,cost_model,candidates,mae_seconds,median_absolute_error_seconds,mean_underprediction_lower_bound_seconds
+Chart,completed,regression,33,123.92613031341688,131.27628485359747,
+Lang,completed,regression,52,142.35662984571115,139.97947061083994,
+Math,completed,regression,62,71.2647677320306,59.70209567102714,
+Chart,completed,training_median,33,88.75368994221824,89.45144732296467,
+Lang,completed,training_median,52,96.34525040334735,97.49476544721983,
+Math,completed,training_median,62,50.95922507870672,35.054973917780444,

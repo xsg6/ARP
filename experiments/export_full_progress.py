@@ -49,6 +49,19 @@ def export_public(run, output):
         shutil.copyfile(cache, output / "feature-profile.json")
     for name in ("labelled-plausible", "labelled-all", "alternate-calibration"):
         export_assessment(run / "analysis" / name, output / name)
+    for name in ("original-all", "calibrated-plausible-57", "calibrated-plausible-731", "original-all-with-ods"):
+        extended = run / "core-analysis" / (name + "-cached")
+        export_assessment(extended if (extended / "settings.json").is_file() else run / "core-analysis" / name, output / name)
+    for seed in (57, 731):
+        split = run / f"core-analysis/split-{seed}/split-settings.json"
+        if split.is_file():
+            shutil.copyfile(split, output / f"alternate-split-{seed}.json")
+    if (run / "ods-independent/complete.txt").is_file():
+        shutil.copyfile(run / "ods-independent/ods-scores.jsonl.settings.json", output / "ods-settings.json")
+        scores = read_rows(run / "ods-independent/ods-scores.jsonl")
+        save_rows(output / "ods-scores.jsonl", [
+            {key: row[key] for key in ("id", "project", "bug", "split", "correct", "passed", "ods_score")} for row in scores
+        ])
 
 
 def export_assessment(source, destination):
@@ -57,7 +70,8 @@ def export_assessment(source, destination):
     destination.mkdir(exist_ok=True)
     for name in ("settings.json", "quality.csv", "rank_all_bugs.csv", "rank_repairable.csv", "rank_by_bug.csv", "schedule.csv",
                  "paired.csv", "reliability.csv", "fixed_k_cost.csv", "fixed_k_cost_by_bug.csv", "random_repairable.csv",
-                 "cost_models.csv", "representation_schedule.csv", "schedule_by_bug.csv"):
+                 "auc_ci.csv", "validation_studies.csv", "validation_contrasts.csv", "cost_errors_by_project.csv",
+                 "schedule_by_project.csv", "ranking_by_project.csv", "cached_schedule.csv", "cached_schedule_paired.csv"):
         if (source / name).is_file():
             shutil.copyfile(source / name, destination / name)
 
@@ -81,6 +95,26 @@ def main():
         controls=[read_one(path) for path in sorted((lang / "controls").glob("*.json"))],
     ))
     export_public(args.root / "public-expanded-01", args.output / "public-expanded")
+    audit = args.root / "closure-semantic-audit-01"
+    if (audit / "complete.txt").is_file():
+        closure = args.output / "closure-audit"
+        closure.mkdir(exist_ok=True)
+        for source, name in (("verdicts.jsonl", "verdicts.jsonl"), ("expression-results.log", "expression-results.log"),
+                             ("candidate/probe-results.log", "candidate-probe.log"),
+                             ("official/probe-results.log", "official-probe.log")):
+            shutil.copyfile(audit / source, closure / name)
+    bytecode = args.root / "bytecode-audit-smoke"
+    if (bytecode / "complete.txt").is_file():
+        result = args.output / "bytecode-audit-smoke"
+        result.mkdir(exist_ok=True)
+        for name in ("evidence.jsonl", "verdicts.jsonl"):
+            shutil.copyfile(bytecode / name, result / name)
+    adapter = args.root / "rq5-adapter-smoke"
+    if (adapter / "attachment.json").is_file():
+        shutil.copyfile(adapter / "attachment.json", args.output / "rq5-adapter-attachment.json")
+    coverage = main / "progress-analysis/coverage.json"
+    if coverage.is_file():
+        shutil.copyfile(coverage, args.output / "adjudication-coverage.json")
     ods = args.root / "ods-pilot-01"
     if (ods / "complete.txt").is_file():
         export_assessment(ods / "results", args.output / "ods-pilot")

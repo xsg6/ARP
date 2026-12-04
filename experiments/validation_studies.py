@@ -7,7 +7,7 @@ def cost_errors(test, training_median):
     observed = test.seconds.to_numpy()
     status = test.get("status", pd.Series("", index=test.index)).fillna("").astype(str)
     timing = np.full(len(test), "unreported", dtype=object)
-    timing[status.isin(["passed", "failed", "compile_failed"])] = "completed"
+    timing[status.isin(["passed", "tests_failed", "failed", "compile_failed"])] = "completed"
     timing[status.isin(["test_timeout", "compile_timeout"])] = "timeout"
     records = []
     for name, prediction in [("regression", test.cost.to_numpy()),

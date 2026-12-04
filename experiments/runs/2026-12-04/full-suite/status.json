@@ -1,21 +1,22 @@
 {
-  "candidate_count": 386,
+  "candidate_count": 2337,
   "controls": {
-    "b:tests_failed": 34,
-    "f:passed": 34
+    "b:tests_failed": 145,
+    "f:passed": 145
   },
-  "draw_count": 855,
+  "draw_count": 5070,
   "draw_parse": {
-    "expected_complete_java_fence": 4,
-    "invalid_json": 21,
-    "invalid_region_map": 2,
-    "no_change": 92,
-    "parsed": 736
+    "expected_complete_java_fence": 15,
+    "invalid_json": 122,
+    "invalid_region_map": 53,
+    "no_change": 592,
+    "parsed": 4288
   },
   "expected_roster": 395,
-  "generated_defects": 18,
+  "generated_defects": 102,
   "generation": {
-    "complete": 17
+    "complete": 101,
+    "prompt_too_long": 3
   },
   "observed_roster": 395,
   "ready_by_harness": {
@@ -34,11 +35,11 @@
     "official_hunk_does_not_match_buggy_checkout": 1,
     "ready": 394
   },
-  "token_limit_hits": 1,
-  "validated_defects": 13,
+  "token_limit_hits": 24,
+  "validated_defects": 80,
   "validation": {
-    "compile_failed": 188,
-    "passed": 2,
-    "tests_failed": 43
+    "compile_failed": 1242,
+    "passed": 32,
+    "tests_failed": 364
   }
 }

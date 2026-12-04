@@ -1,0 +1,6 @@
+{
+  "model": "Qwen2.5-Coder-7B-Instruct",
+  "device": "cpu",
+  "max_abs_logit_difference": 9.5625,
+  "original_logits_restored": true
+}

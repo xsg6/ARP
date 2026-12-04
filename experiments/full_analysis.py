@@ -98,8 +98,8 @@ def full_manifest(args):
     references = {path.stem: read_one(path)["replacements"] for path in (run / "references").glob("*.json")}
     outcomes = {path.stem: read_one(path) for path in (run / "jobs").glob("*.json")}
     manual = {}
-    if args.verdicts:
-        for row in read_rows(args.verdicts):
+    for path in args.verdicts:
+        for row in read_rows(path):
             if row["id"] in manual or type(row["correct"]) is not int or row["correct"] not in (0, 1):
                 raise ValueError("independent reviews require unique IDs and binary labels")
             if not row.get("evidence") or not row.get("reviewer"):
@@ -201,19 +201,51 @@ def assemble(args):
         raise ValueError("supplement must represent only unavailable primary defects")
     output.mkdir(parents=True, exist_ok=True)
     rows = [recovered.get(row["id"], row) for row in primary]
+    overflow = args.overflow.resolve() if args.overflow else None
+    overflow_ids = set()
+    if overflow:
+        overflow_ids = {row["id"] for row in read_rows(overflow / "roster.jsonl")}
+        expected = {row["id"] for path in (main / "generation-audit").glob("*.json") for row in [read_one(path)]
+                    if row["status"] == "prompt_too_long"}
+        if overflow_ids != expected:
+            raise ValueError("overflow cohort differs from the skipped primary defects")
     save_rows(output / "roster.jsonl", rows)
     for name in ("candidate-spool", "jobs", "controls", "references", "generation-audit"):
         folder = output / name
         folder.mkdir(exist_ok=True)
-        for directory in (main, supplement):
+        sources = (main, supplement, overflow) if overflow else (main, supplement)
+        for directory in sources:
             for path in (directory / name).glob("*.json"):
+                if name == "generation-audit" and directory == main and path.stem in overflow_ids:
+                    continue
                 target = folder / path.name
                 if target.exists():
                     if not target.samefile(path) and target.read_bytes() != path.read_bytes():
                         raise ValueError(f"conflicting duplicate {name}/{path.name}")
                     continue
                 os.link(path, target)
-    save_rows(output / "source-runs.json", [dict(primary=str(main), supplement=str(supplement))])
+    save_rows(output / "source-runs.json", [dict(primary=str(main), supplement=str(supplement),
+                                                overflow=str(overflow) if overflow else None)])
+
+
+def overflow_inputs(args):
+    main, output = args.run, args.output
+    if not (main / "generation-complete.json").is_file():
+        raise ValueError("the primary generation must finish before selecting its overflow cases")
+    output.mkdir(parents=True, exist_ok=True)
+    skips = [read_one(path) for path in sorted((main / "generation-audit").glob("*.json"))]
+    skips = [row for row in skips if row["status"] == "prompt_too_long"]
+    ids = {row["id"] for row in skips}
+    roster = [row for row in read_rows(main / "roster.jsonl") if row["id"] in ids]
+    save_rows(output / "roster.jsonl", roster)
+    save_rows(output / "primary-prompt-audit.jsonl", skips)
+    for directory in ("work", "references"):
+        (output / directory).mkdir(exist_ok=True)
+    for item in roster:
+        filename = item["id"] + ".json"
+        target = output / "references" / filename
+        if not target.exists():
+            os.link(main / "references" / filename, target)
 
 
 def injection_inputs(args):
@@ -271,7 +303,7 @@ def injection_bounds(args):
         arms[name] = config, per_bug
     base, injected = arms.values()
     for key in ("roster_sha256", "model_manifest_sha256", "temperature", "top_p", "draws", "seed", "max_tokens",
-                "batch_size", "max_input_tokens", "prompt_version", "implementation_sha256", "libraries"):
+                "batch_size", "long_prompt_batch_size", "max_input_tokens", "prompt_version", "implementation_sha256", "libraries"):
         if base[0][key] != injected[0][key]:
             raise ValueError(f"RQ5 comparison changed {key}")
     eligible = ({row["id"] for row in base[1] if row["status"] == "complete"}
@@ -294,7 +326,7 @@ def main():
     sub = parser.add_subparsers(dest="stage", required=True)
     manifest = sub.add_parser("manifest")
     manifest.add_argument("--split-seed", type=int, default=57)
-    manifest.add_argument("--verdicts", type=Path)
+    manifest.add_argument("--verdicts", type=Path, action="append", default=[])
     ods = sub.add_parser("ods-sources")
     ods.add_argument("--workers", type=int, default=6)
     ods.add_argument("--timeout", type=int, default=240)
@@ -302,12 +334,14 @@ def main():
     secondary.add_argument("--seed", type=int, default=731)
     merge = sub.add_parser("assemble")
     merge.add_argument("supplement", type=Path)
+    merge.add_argument("--overflow", type=Path)
+    sub.add_parser("overflow-inputs")
     sub.add_parser("injection-inputs")
     comparison = sub.add_parser("injection-bounds")
     comparison.add_argument("injected", type=Path)
     args = parser.parse_args()
     {"manifest": full_manifest, "ods-sources": export_external,
-     "alternate": alternate, "assemble": assemble, "injection-inputs": injection_inputs,
+     "alternate": alternate, "assemble": assemble, "overflow-inputs": overflow_inputs, "injection-inputs": injection_inputs,
      "injection-bounds": injection_bounds}[args.stage](args)
 
 

@@ -1,17 +1,104 @@
+{"draws": 50, "id": "Closure-10", "parse": {"no_change": 14, "parsed": 36}, "status": "complete", "unique": 10}
+{"draws": 50, "id": "Closure-102", "parse": {"no_change": 23, "parsed": 27}, "status": "complete", "unique": 9}
+{"draws": 50, "id": "Closure-103", "parse": {"invalid_json": 1, "invalid_region_map": 1, "no_change": 15, "parsed": 33}, "status": "complete", "unique": 28}
+{"draws": 50, "id": "Closure-104", "parse": {"parsed": 50}, "status": "complete", "unique": 23}
+{"draws": 50, "id": "Closure-105", "parse": {"parsed": 50}, "status": "complete", "unique": 32}
+{"draws": 50, "id": "Closure-108", "parse": {"invalid_json": 1, "no_change": 27, "parsed": 22}, "status": "complete", "unique": 15}
+{"draws": 50, "id": "Closure-11", "parse": {"expected_complete_java_fence": 1, "no_change": 2, "parsed": 47}, "status": "complete", "unique": 11}
+{"draws": 50, "id": "Closure-110", "parse": {"invalid_json": 5, "invalid_region_map": 3, "parsed": 42}, "status": "complete", "unique": 38}
+{"draws": 50, "id": "Closure-111", "parse": {"no_change": 5, "parsed": 45}, "status": "complete", "unique": 14}
 {"draws": 50, "id": "Closure-114", "parse": {"no_change": 3, "parsed": 47}, "status": "complete", "unique": 14}
+{"draws": 50, "id": "Closure-117", "parse": {"invalid_json": 1, "invalid_region_map": 2, "parsed": 47}, "status": "complete", "unique": 18}
 {"draws": 50, "id": "Closure-118", "parse": {"invalid_json": 2, "no_change": 13, "parsed": 35}, "status": "complete", "unique": 33}
+{"draws": 50, "id": "Closure-119", "parse": {"invalid_json": 1, "no_change": 16, "parsed": 33}, "status": "complete", "unique": 29}
+{"draws": 50, "id": "Closure-121", "parse": {"parsed": 50}, "status": "complete", "unique": 20}
 {"draws": 50, "id": "Closure-122", "parse": {"parsed": 50}, "status": "complete", "unique": 29}
+{"draws": 50, "id": "Closure-123", "parse": {"no_change": 25, "parsed": 25}, "status": "complete", "unique": 12}
 {"draws": 50, "id": "Closure-124", "parse": {"parsed": 50}, "status": "complete", "unique": 20}
+{"draws": 50, "id": "Closure-125", "parse": {"parsed": 50}, "status": "complete", "unique": 25}
+{"draws": 50, "id": "Closure-126", "parse": {"no_change": 10, "parsed": 40}, "status": "complete", "unique": 22}
+{"draws": 50, "id": "Closure-128", "parse": {"no_change": 8, "parsed": 42}, "status": "complete", "unique": 10}
+{"draws": 50, "id": "Closure-13", "parse": {"no_change": 24, "parsed": 26}, "status": "complete", "unique": 3}
 {"draws": 50, "id": "Closure-130", "parse": {"no_change": 36, "parsed": 14}, "status": "complete", "unique": 4}
+{"draws": 50, "id": "Closure-131", "parse": {"parsed": 50}, "status": "complete", "unique": 33}
+{"draws": 50, "id": "Closure-132", "parse": {"no_change": 6, "parsed": 44}, "status": "complete", "unique": 21}
+{"draws": 50, "id": "Closure-133", "parse": {"invalid_json": 1, "no_change": 6, "parsed": 43}, "status": "complete", "unique": 35}
+{"draws": 50, "id": "Closure-14", "parse": {"no_change": 16, "parsed": 34}, "status": "complete", "unique": 23}
+{"draws": 50, "id": "Closure-15", "parse": {"invalid_json": 3, "no_change": 8, "parsed": 39}, "status": "complete", "unique": 21}
 {"draws": 50, "id": "Closure-17", "parse": {"expected_complete_java_fence": 1, "parsed": 49}, "status": "complete", "unique": 15}
+{"draws": 50, "id": "Closure-2", "parse": {"parsed": 50}, "status": "complete", "unique": 22}
+{"draws": 50, "id": "Closure-20", "parse": {"parsed": 50}, "status": "complete", "unique": 10}
+{"draws": 50, "id": "Closure-25", "parse": {"invalid_region_map": 1, "parsed": 49}, "status": "complete", "unique": 23}
+{"draws": 50, "id": "Closure-26", "parse": {"parsed": 50}, "status": "complete", "unique": 38}
+{"draws": 50, "id": "Closure-27", "parse": {"invalid_json": 1, "invalid_region_map": 1, "parsed": 48}, "status": "complete", "unique": 31}
+{"draws": 50, "id": "Closure-29", "parse": {"invalid_json": 5, "invalid_region_map": 1, "no_change": 21, "parsed": 23}, "status": "complete", "unique": 21}
+{"draws": 50, "id": "Closure-32", "parse": {"invalid_json": 2, "parsed": 48}, "status": "complete", "unique": 46}
+{"draws": 50, "id": "Closure-33", "parse": {"invalid_json": 2, "no_change": 5, "parsed": 43}, "status": "complete", "unique": 39}
+{"draws": 50, "id": "Closure-34", "parse": {"invalid_json": 1, "parsed": 49}, "status": "complete", "unique": 23}
+{"draws": 50, "id": "Closure-35", "parse": {"parsed": 50}, "status": "complete", "unique": 14}
 {"draws": 50, "id": "Closure-36", "parse": {"invalid_json": 1, "no_change": 13, "parsed": 36}, "status": "complete", "unique": 34}
+{"draws": 50, "id": "Closure-39", "parse": {"invalid_json": 6, "invalid_region_map": 2, "no_change": 3, "parsed": 39}, "status": "complete", "unique": 24}
+{"draws": 50, "id": "Closure-40", "parse": {"expected_complete_java_fence": 1, "parsed": 49}, "status": "complete", "unique": 16}
+{"draws": 50, "id": "Closure-43", "parse": {"invalid_json": 5, "parsed": 45}, "status": "complete", "unique": 35}
+{"draws": 50, "id": "Closure-50", "parse": {"invalid_json": 3, "parsed": 47}, "status": "complete", "unique": 26}
+{"draws": 50, "id": "Closure-51", "parse": {"invalid_json": 2, "invalid_region_map": 22, "parsed": 26}, "status": "complete", "unique": 18}
+{"draws": 50, "id": "Closure-52", "parse": {"parsed": 50}, "status": "complete", "unique": 11}
+{"draws": 50, "id": "Closure-53", "parse": {"no_change": 5, "parsed": 45}, "status": "complete", "unique": 38}
+{"draws": 50, "id": "Closure-57", "parse": {"parsed": 50}, "status": "complete", "unique": 17}
+{"draws": 50, "id": "Closure-58", "parse": {"expected_complete_java_fence": 1, "no_change": 18, "parsed": 31}, "status": "complete", "unique": 15}
+{"draws": 50, "id": "Closure-59", "parse": {"parsed": 50}, "status": "complete", "unique": 23}
+{"draws": 50, "id": "Closure-6", "parse": {"invalid_json": 1, "parsed": 49}, "status": "complete", "unique": 31}
+{"draws": 50, "id": "Closure-60", "parse": {"invalid_json": 1, "no_change": 8, "parsed": 41}, "status": "complete", "unique": 29}
+{"draws": 50, "id": "Closure-62", "parse": {"expected_complete_java_fence": 3, "no_change": 3, "parsed": 44}, "status": "complete", "unique": 27}
+{"draws": 50, "id": "Closure-64", "parse": {"invalid_json": 2, "invalid_region_map": 1, "parsed": 47}, "status": "complete", "unique": 39}
 {"draws": 50, "id": "Closure-65", "parse": {"no_change": 6, "parsed": 44}, "status": "complete", "unique": 12}
+{"draws": 50, "id": "Closure-66", "parse": {"no_change": 30, "parsed": 20}, "status": "complete", "unique": 15}
+{"draws": 50, "id": "Closure-67", "parse": {"no_change": 1, "parsed": 49}, "status": "complete", "unique": 12}
+{"draws": 50, "id": "Closure-69", "parse": {"invalid_json": 2, "no_change": 12, "parsed": 36}, "status": "complete", "unique": 30}
+{"draws": 50, "id": "Closure-7", "parse": {"parsed": 50}, "status": "complete", "unique": 16}
+{"draws": 50, "id": "Closure-71", "parse": {"expected_complete_java_fence": 1, "no_change": 22, "parsed": 27}, "status": "complete", "unique": 18}
+{"draws": 50, "id": "Closure-74", "parse": {"invalid_region_map": 1, "no_change": 29, "parsed": 20}, "status": "complete", "unique": 12}
+{"draws": 50, "id": "Closure-75", "parse": {"parsed": 50}, "status": "complete", "unique": 35}
+{"draws": 50, "id": "Closure-77", "parse": {"invalid_json": 12, "no_change": 5, "parsed": 33}, "status": "complete", "unique": 28}
 {"draws": 50, "id": "Closure-78", "parse": {"expected_complete_java_fence": 1, "parsed": 49}, "status": "complete", "unique": 26}
 {"draws": 50, "id": "Closure-8", "parse": {"parsed": 50}, "status": "complete", "unique": 19}
+{"draws": 50, "id": "Closure-81", "parse": {"invalid_json": 2, "no_change": 12, "parsed": 36}, "status": "complete", "unique": 33}
+{"draws": 50, "id": "Closure-82", "parse": {"no_change": 7, "parsed": 43}, "status": "complete", "unique": 15}
+{"draws": 50, "id": "Closure-84", "parse": {"invalid_json": 3, "no_change": 30, "parsed": 17}, "status": "complete", "unique": 17}
 {"draws": 50, "id": "Closure-91", "parse": {"invalid_json": 2, "invalid_region_map": 1, "no_change": 2, "parsed": 45}, "status": "complete", "unique": 41}
+{"draws": 50, "id": "Closure-93", "parse": {"no_change": 10, "parsed": 40}, "status": "complete", "unique": 20}
+{"draws": 50, "id": "Closure-95", "parse": {"expected_complete_java_fence": 1, "parsed": 49}, "status": "complete", "unique": 31}
+{"draws": 50, "id": "Closure-97", "parse": {"parsed": 50}, "status": "complete", "unique": 15}
 {"draws": 50, "id": "Mockito-1", "parse": {"expected_complete_java_fence": 2, "no_change": 12, "parsed": 36}, "status": "complete", "unique": 14}
+{"draws": 50, "id": "Mockito-12", "parse": {"parsed": 50}, "status": "complete", "unique": 28}
+{"draws": 50, "id": "Mockito-14", "parse": {"parsed": 50}, "status": "complete", "unique": 31}
+{"draws": 50, "id": "Mockito-16", "parse": {"parsed": 50}, "status": "complete", "unique": 16}
+{"draws": 50, "id": "Mockito-17", "parse": {"parsed": 50}, "status": "complete", "unique": 37}
 {"draws": 50, "id": "Mockito-22", "parse": {"parsed": 50}, "status": "complete", "unique": 13}
+{"draws": 50, "id": "Mockito-23", "parse": {"invalid_json": 3, "parsed": 47}, "status": "complete", "unique": 44}
+{"draws": 50, "id": "Mockito-25", "parse": {"invalid_json": 10, "invalid_region_map": 2, "parsed": 38}, "status": "complete", "unique": 36}
+{"draws": 50, "id": "Mockito-31", "parse": {"invalid_json": 13, "invalid_region_map": 3, "parsed": 34}, "status": "complete", "unique": 29}
 {"draws": 50, "id": "Mockito-32", "parse": {"invalid_json": 11, "invalid_region_map": 1, "no_change": 2, "parsed": 36}, "status": "complete", "unique": 28}
 {"draws": 50, "id": "Mockito-34", "parse": {"parsed": 50}, "status": "complete", "unique": 11}
+{"draws": 50, "id": "Mockito-35", "parse": {"no_change": 1, "parsed": 49}, "status": "complete", "unique": 24}
 {"draws": 50, "id": "Mockito-36", "parse": {"invalid_json": 2, "no_change": 2, "parsed": 46}, "status": "complete", "unique": 38}
+{"draws": 50, "id": "Mockito-37", "parse": {"parsed": 50}, "status": "complete", "unique": 8}
+{"draws": 50, "id": "Mockito-38", "parse": {"parsed": 50}, "status": "complete", "unique": 20}
+{"draws": 50, "id": "Mockito-5", "parse": {"parsed": 50}, "status": "complete", "unique": 22}
+{"id": "Mockito-6", "prompt_sha256": "fafaab7d745fe20fdd41cffb598ddab6e94e058b2db106533711774327c7c8c3", "prompt_tokens": 7834, "status": "prompt_too_long"}
+{"draws": 50, "id": "Mockito-8", "parse": {"expected_complete_java_fence": 1, "parsed": 49}, "status": "complete", "unique": 5}
+{"draws": 50, "id": "Mockito-9", "parse": {"no_change": 4, "parsed": 46}, "status": "complete", "unique": 43}
+{"draws": 50, "id": "Time-1", "parse": {"invalid_json": 1, "invalid_region_map": 1, "parsed": 48}, "status": "complete", "unique": 32}
 {"draws": 50, "id": "Time-10", "parse": {"invalid_json": 1, "no_change": 1, "parsed": 48}, "status": "complete", "unique": 34}
+{"draws": 50, "id": "Time-11", "parse": {"no_change": 4, "parsed": 46}, "status": "complete", "unique": 9}
+{"draws": 50, "id": "Time-13", "parse": {"invalid_json": 4, "no_change": 13, "parsed": 33}, "status": "complete", "unique": 15}
+{"draws": 50, "id": "Time-14", "parse": {"expected_complete_java_fence": 1, "no_change": 1, "parsed": 48}, "status": "complete", "unique": 17}
+{"draws": 50, "id": "Time-15", "parse": {"invalid_json": 2, "no_change": 32, "parsed": 16}, "status": "complete", "unique": 15}
+{"draws": 50, "id": "Time-19", "parse": {"expected_complete_java_fence": 1, "parsed": 49}, "status": "complete", "unique": 7}
+{"draws": 50, "id": "Time-22", "parse": {"no_change": 5, "parsed": 45}, "status": "complete", "unique": 27}
+{"id": "Time-26", "prompt_sha256": "edc613f7cc107ecf41242e64a67c322351fd8104e854a1c52803e79ac60498f0", "prompt_tokens": 3526, "status": "prompt_too_long"}
+{"draws": 50, "id": "Time-27", "parse": {"no_change": 3, "parsed": 47}, "status": "complete", "unique": 14}
+{"id": "Time-3", "prompt_sha256": "a3e4b375bc0ba7b03f909a7fc20aec6c3b23407e92a98c8745ffb7fd7ba788f1", "prompt_tokens": 3656, "status": "prompt_too_long"}
+{"draws": 50, "id": "Time-4", "parse": {"no_change": 2, "parsed": 48}, "status": "complete", "unique": 22}
+{"draws": 50, "id": "Time-5", "parse": {"parsed": 50}, "status": "complete", "unique": 48}
+{"draws": 50, "id": "Time-6", "parse": {"invalid_json": 4, "no_change": 11, "parsed": 35}, "status": "complete", "unique": 31}

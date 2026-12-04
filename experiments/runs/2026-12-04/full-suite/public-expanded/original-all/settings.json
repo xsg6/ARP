@@ -1,0 +1,62 @@
+{
+  "manifest": "/home/keyan/TYY/thesis-experiments/public-expanded-01/evaluation_manifest.jsonl",
+  "cache": "/home/keyan/TYY/thesis-experiments/public-expanded-01/analysis/features.npz",
+  "out": "/home/keyan/TYY/thesis-experiments/public-expanded-01/core-analysis/.assessment.C38KbPpG/results",
+  "roster": "/home/keyan/TYY/thesis-experiments/public-expanded-01/evaluation_roster.jsonl",
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "budgets": [
+    30.0,
+    60.0,
+    120.0,
+    240.0,
+    480.0
+  ],
+  "train_on": "all",
+  "select_fixed": true,
+  "skip_auc_ci": false,
+  "extended_studies": true,
+  "backend": "paper",
+  "device": "cpu",
+  "order_baseline": "source_order",
+  "manuscript_schedule": true,
+  "epochs": 100,
+  "reward": 0.25,
+  "threshold": 0.0,
+  "k": 1,
+  "attention_width": 64,
+  "hidden_width": 512,
+  "batch_size": 64,
+  "patience": 10,
+  "dropout": 0.2,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "rank_margin": 0.2,
+  "rank_weight": 0.5,
+  "calibration_temperatures": {
+    "diff": 403.4266153459851,
+    "probe": 0.22442331199462096,
+    "last": 403.4262804143386,
+    "mean": 403.42629520264217,
+    "fusion": 403.4273141055171,
+    "no_rank": 403.4262679014391,
+    "prefix_3": 403.4267133259265,
+    "prefix_5": 403.42677387550333,
+    "small": 403.42711328564167,
+    "large": 0.01173919979145075,
+    "edit_small": 2.4177892030223442,
+    "tiny": 403.4264705272934
+  },
+  "sha256": {
+    "manifest": "30ab518f0b7b2c0e122d24ce12356590a1dd466f985365aa9027a4ad89f82cc0",
+    "cache": "91a0da6ad1ee1277b5816fe788a8a58c54ff99d41bfc98787cd2e77501d73e63",
+    "roster": "8a64389d5d910f537c77f4cbf56abf52151abfea52c097688c6c7c0947d4dc04"
+  },
+  "fit_and_score_seconds": 42.48924120794982,
+  "cost_mae_seconds": 86.75485676538133
+}

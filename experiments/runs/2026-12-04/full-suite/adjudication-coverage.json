@@ -1,0 +1,55 @@
+{
+  "candidate_draws": {
+    "compile_failed": 1165,
+    "control_unverified_or_failed": 1346,
+    "independent_review": 18,
+    "local_test_failure_with_matching_controls": 490,
+    "passing_but_correctness_unresolved": 1,
+    "same_reference_text_after_common_indent_and_green_tests": 2,
+    "validation_pending": 1264
+  },
+  "candidate_status": {
+    "compile_failed": 1236,
+    "passed": 31,
+    "pending": 705,
+    "tests_failed": 363
+  },
+  "coverage": {
+    "cal": {
+      "all_labels": {
+        "0": 34
+      },
+      "defects": 40,
+      "defects_with_labels": 6,
+      "plausible_labels": {}
+    },
+    "test": {
+      "all_labels": {},
+      "defects": 197,
+      "defects_with_labels": 0,
+      "plausible_labels": {}
+    },
+    "train": {
+      "all_labels": {
+        "0": 185,
+        "1": 5
+      },
+      "defects": 158,
+      "defects_with_labels": 30,
+      "plausible_labels": {
+        "0": 2,
+        "1": 5
+      }
+    }
+  },
+  "label_basis": {
+    "compile_failed": 683,
+    "control_unverified_or_failed": 722,
+    "independent_review": 5,
+    "local_test_failure_with_matching_controls": 217,
+    "passing_but_correctness_unresolved": 1,
+    "same_reference_text_after_common_indent_and_green_tests": 2,
+    "validation_pending": 705
+  },
+  "seed": 57
+}

@@ -205,6 +205,45 @@ def paired(wide, a, b, rng):
                 hi=np.quantile(boot,.975),better=int((delta>0).sum()),worse=int((delta<0).sum()))
 
 
+def summarize_schedules(logs):
+    summary=logs.groupby(["policy","budget","rule"]).agg(
+        bugs=("group","size"), repaired=("success","sum"), returned=("returned","sum"),
+        retained=("retained","sum"), repairable=("repairable","sum"), attempts=("attempts","sum"),
+        seconds=("seconds","sum"))
+    summary["success_rate"]=summary.repaired/summary.bugs
+    summary["return_precision"]=summary.repaired/summary.returned.replace(0,np.nan)
+    summary["return_coverage"]=summary.returned/summary.bugs
+    summary["wrong_returns"]=summary.returned-summary.repaired
+    summary["retention"]=summary.retained/summary.repairable.replace(0,np.nan)
+    return summary
+
+
+def paired_schedules(logs, rng):
+    output = []
+    for (budget,rule),g in logs[logs.policy!="exhaustive"].groupby(["budget","rule"]):
+        for metric in ("success", "retained"):
+            eligible = g[g.repairable==1] if metric == "retained" else g
+            if len(eligible):
+                wide = eligible.pivot(index="group",columns="policy",values=metric)
+                output.append(dict(metric=metric,budget=budget,rule=rule,**paired(wide,"joint","ratio",rng)))
+    return output
+
+
+def cached_schedule(test, cold, args):
+    """Replay the same validations assuming predictions and representations are cached."""
+    decisions = []
+    settings = cold[["policy", "budget", "rule"]].drop_duplicates()
+    warm = test.assign(overhead=0.)
+    for _, group in warm.groupby("group"):
+        for setting in settings.itertuples(index=False):
+            decisions.append(dict(policy=setting.policy, budget=setting.budget, rule=setting.rule,
+                                  **replay(group,setting.policy,setting.budget,setting.rule,args)))
+    logs = pd.concat([pd.DataFrame(decisions), cold[~cold.group.isin(warm.group)]], ignore_index=True)
+    logs.to_csv(args.out/"cached_schedule_by_bug.csv", index=False)
+    summarize_schedules(logs).to_csv(args.out/"cached_schedule.csv")
+    pd.DataFrame(paired_schedules(logs, np.random.default_rng(839))).to_csv(args.out/"cached_schedule_paired.csv", index=False)
+
+
 def select_fixed(rows, scores, overhead):
     """Choose the cheapest development-set operating point retaining at least 95%."""
     dev=rows[rows.split=="cal"]
@@ -284,7 +323,7 @@ def assess(rows,x,h,overhead,args):
     p,u,raw,heads = scores["fusion"]
     test = test.assign(p=p[idx],u=u[idx],raw_p=raw[idx],
                        raw_u=expit(heads[:,idx]).std(0, ddof=int(manuscript)),overhead=overhead[idx])
-    test[["id","project","bug","p","u","raw_p","cost","seconds","overhead"]].to_csv(out/"predictions.csv",index=False)
+    test[["id","project","bug","p","u","raw_p","raw_u","cost","seconds","overhead"]].to_csv(out/"predictions.csv",index=False)
     ranks, quality, reliability = [], [], []
     rank_scores = {k:v[0] for k,v in scores.items()}
     order_baseline = getattr(args, "order_baseline", "generation")
@@ -381,16 +420,8 @@ def assess(rows,x,h,overhead,args):
     if getattr(args, "extended_studies", False):
         from validation_studies import write_studies
         write_studies(test, logs, scores["last"], train.seconds.median(), replay, args)
-    summary=logs.groupby(["policy","budget","rule"]).agg(
-        bugs=("group","size"), repaired=("success","sum"), returned=("returned","sum"),
-        retained=("retained","sum"), repairable=("repairable","sum"), attempts=("attempts","sum"),
-        seconds=("seconds","sum"))
-    summary["success_rate"]=summary.repaired/summary.bugs
-    summary["return_precision"]=summary.repaired/summary.returned.replace(0,np.nan)
-    summary["return_coverage"]=summary.returned/summary.bugs
-    summary["wrong_returns"]=summary.returned-summary.repaired
-    summary["retention"]=summary.retained/summary.repairable.replace(0,np.nan)
-    summary.to_csv(out/"schedule.csv")
+        cached_schedule(test, logs, args)
+    summarize_schedules(logs).to_csv(out/"schedule.csv")
     rng=np.random.default_rng(813)
     cis=[]
     for metric in ["mrr","top1","top5"]:
@@ -400,15 +431,7 @@ def assess(rows,x,h,overhead,args):
             baselines.extend(PREFIX_STATES)
         for baseline in baselines:
             cis.append(dict(metric=metric,**paired(wide,"fusion",baseline,rng)))
-    for (budget,rule),g in logs[logs.policy!="exhaustive"].groupby(["budget","rule"]):
-        for metric in ["success","retained"]:
-            if metric=="retained":
-                g_eval=g[g.repairable==1]
-            else:
-                g_eval=g
-            if len(g_eval):
-                wide=g_eval.pivot(index="group",columns="policy",values=metric)
-                cis.append(dict(metric=metric,budget=budget,rule=rule,**paired(wide,"joint","ratio",rng)))
+    cis.extend(paired_schedules(logs, rng))
     pd.DataFrame(cis).to_csv(out/"paired.csv",index=False)
     def digest(path):
         with open(path, "rb") as stream:

@@ -1,0 +1,3 @@
+Picked up JAVA_TOOL_OPTIONS: -Djava.awt.headless=true
+flag ? true : 1=false
+flag ? 'x' : 1=true
