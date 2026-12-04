@@ -53,6 +53,10 @@ def families(rows, x, h, args):
         cal &= plausible
     out = {}
     modes=["diff","probe","last","mean","fusion","no_rank"]
+    if getattr(args, "manuscript_schedule", False):
+        if len(args.seeds) < 2:
+            raise ValueError("manuscript disagreement requires at least two scorer members")
+        args.calibration_temperatures = {}
     if getattr(args, "extended_studies", False):
         modes.extend(PREFIX_STATES)
     cache=np.load(args.cache,allow_pickle=False)
@@ -78,6 +82,21 @@ def families(rows, x, h, args):
             heads.append(model.logits(x, hidden))
         raw = np.array(heads)
         mean = raw.mean(0)
+        if getattr(args, "manuscript_schedule", False):
+            from scipy.optimize import minimize_scalar
+            labels = rows.correct.to_numpy()[cal]
+            def calibration_loss(log_temperature):
+                probability = np.clip(expit(raw[:, cal] / np.exp(log_temperature)).mean(0),
+                                      1e-12, 1 - 1e-12)
+                return -np.mean(labels * np.log(probability) + (1-labels) * np.log1p(-probability))
+            fit = minimize_scalar(calibration_loss, bounds=(-6, 6), method="bounded")
+            if not fit.success:
+                raise RuntimeError(f"temperature fit failed for {mode}: {fit.message}")
+            temperature = float(np.exp(fit.x))
+            args.calibration_temperatures[mode] = temperature
+            probabilities = expit(raw / temperature)
+            out[mode] = (probabilities.mean(0), probabilities.std(0, ddof=1), expit(raw).mean(0), raw)
+            continue
         scaler = LogisticRegression(C=1.0).fit(mean[cal,None], rows.correct[cal])
         # Platt scaling is fitted only on calibration projects, including for weak ablations.
         probs = expit(scaler.intercept_[0] + scaler.coef_[0,0]*raw)
@@ -108,13 +127,18 @@ def replay(g, policy, budget, rule, args):
     passed = g.passed.to_numpy(bool)
     correct = g.correct.to_numpy(bool)
     # Charge the complete feature pass once, including unselected candidates.
+    manuscript = getattr(args, "manuscript_schedule", False)
     needs_score = policy not in {"exhaustive", "cost", "generation", "source_order"} or rule == "best"
     elapsed = g.overhead.sum() if needs_score else 0.
+    execution_budget = budget - elapsed
     left = np.ones(len(g), bool)
     chosen = []
     scale = 1.
     while left.any() and elapsed < budget:
         predicted = np.maximum(cost * scale, 1e-6)
+        reward = args.reward
+        if manuscript and np.isfinite(execution_budget):
+            reward *= (budget - elapsed) / execution_budget
         priority = p.copy()
         if policy == "exhaustive":
             priority = -np.arange(len(g), dtype=float)
@@ -122,23 +146,23 @@ def replay(g, policy, budget, rule, args):
             priority = g.gen_score.to_numpy()
         elif policy == "cost":
             priority = 1 / predicted
-        elif policy in {"ratio", "joint", "entropy", "uncalibrated"}:
-            bonus = u if policy == "joint" else 0.
+        elif policy in {"ratio", "joint", "entropy", "uncalibrated", "no_online"}:
+            bonus = u if policy in {"joint", "no_online"} else 0.
             if policy == "entropy":
                 t = np.clip(p, 1e-12, 1-1e-12)
                 bonus = -(t*np.log(t)+(1-t)*np.log1p(-t))
             prior = g.raw_p.to_numpy() if policy == "uncalibrated" else p
             if policy == "uncalibrated":
                 bonus = g.raw_u.to_numpy()
-            priority = (prior + args.reward*bonus) / predicted
+            priority = (prior + reward*bonus) / predicted
         elif policy == "no_cost":
-            priority = p + args.reward*u
+            priority = p + reward*u
         eligible = left.copy()
         if policy == "fixed":
             eligible &= p >= args.threshold
             if len(chosen) >= args.k:
                 break
-        if policy in {"cost", "ratio", "joint", "entropy", "uncalibrated", "no_cost"}:
+        if policy in {"cost", "ratio", "joint", "entropy", "uncalibrated", "no_cost", "no_online"}:
             if policy != "no_cost":
                 eligible &= predicted <= budget-elapsed
         if not eligible.any():
@@ -150,7 +174,12 @@ def replay(g, policy, budget, rule, args):
             return finish(g, chosen, rule, budget, correct, passed, return_scores, i)
         elapsed += actual[i]
         chosen.append(i)
-        scale = (1 + actual[chosen].sum()) / (1 + cost[chosen].sum())
+        if manuscript:
+            if policy != "no_online":
+                residual = np.clip(np.log((actual[i] + 1e-6) / (cost[i] + 1e-6)), -1, 1)
+                scale = np.exp(.75 * np.log(scale) + .25 * residual)
+        else:
+            scale = (1 + actual[chosen].sum()) / (1 + cost[chosen].sum())
         if rule == "first" and passed[i]:
             break
     return finish(g, chosen, rule, min(elapsed,budget), correct, passed, return_scores, None)
@@ -246,11 +275,15 @@ def assess(rows,x,h,overhead,args):
     missing = roster[~roster.group.isin(test.group)]
 
     train = rows.loc[rows.split == "train"]
-    costs = make_pipeline(StandardScaler(), Ridge(alpha=1)).fit(cost_features(train), np.log(train.seconds))
-    test["cost"] = np.exp(costs.predict(cost_features(test)))
+    manuscript = getattr(args, "manuscript_schedule", False)
+    target = np.log1p(train.seconds) if manuscript else np.log(train.seconds)
+    costs = make_pipeline(StandardScaler(), Ridge(alpha=1)).fit(cost_features(train), target)
+    prediction = costs.predict(cost_features(test))
+    test["cost"] = np.maximum(np.expm1(prediction), 1e-6) if manuscript else np.exp(prediction)
     idx = test.index
     p,u,raw,heads = scores["fusion"]
-    test = test.assign(p=p[idx],u=u[idx],raw_p=raw[idx],raw_u=expit(heads[:,idx]).std(0),overhead=overhead[idx])
+    test = test.assign(p=p[idx],u=u[idx],raw_p=raw[idx],
+                       raw_u=expit(heads[:,idx]).std(0, ddof=int(manuscript)),overhead=overhead[idx])
     test[["id","project","bug","p","u","raw_p","cost","seconds","overhead"]].to_csv(out/"predictions.csv",index=False)
     ranks, quality, reliability = [], [], []
     rank_scores = {k:v[0] for k,v in scores.items()}
@@ -327,6 +360,8 @@ def assess(rows,x,h,overhead,args):
     rank.groupby("method")[["mrr","top1","top5"]].mean().to_csv(out/"rank_all_bugs.csv")
     decisions = []
     policies = [order_baseline,"fixed","score","cost","ratio","joint","entropy","no_cost","uncalibrated"]
+    if manuscript:
+        policies.append("no_online")
     for _,g in test.groupby("group"):
         decisions.append(dict(policy="exhaustive",budget=np.inf,rule="all",
                               **replay(g,"exhaustive",np.inf,"all",args)))
@@ -400,6 +435,8 @@ if __name__=="__main__":
     ap.add_argument("--backend",choices=["paper","linear"],default="paper")
     ap.add_argument("--device",default="cpu")
     ap.add_argument("--order-baseline", choices=["generation", "source_order"], default="generation")
+    ap.add_argument("--manuscript-schedule", action="store_true",
+                    help="shared temperature, sample disagreement, decaying reward and EMA cost scaling")
     ap.add_argument("--epochs",type=int,default=100)
     ap.add_argument("--reward",type=float,required=True); ap.add_argument("--threshold",type=float,required=True)
     ap.add_argument("--k",type=int,required=True)

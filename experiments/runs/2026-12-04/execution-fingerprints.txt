@@ -1,0 +1,10 @@
+Architecture:                            x86_64
+CPU(s):                                  96
+Model name:                              Intel(R) Xeon(R) Gold 5318Y CPU @ 2.10GHz
+a83e47921152721569cb95d6d7b91c4be277d940
+a32c709808a29db36b70cf7334b0ce3e50ff6be9ffa60afacd4017c05d0a2e93  repository/experiments/scorer.py
+c48067f4388fbc01714f06ff269c4fa750d7b034cf2fe70f158fa4722f2cf057  repository/experiments/evaluate.py
+766235b199d52dda11ee635df54d09623caf0fca7cb2ae66ed36939bb84e607e  repository/experiments/reconstruct.py
+51324d444c49686eae3fb7a852e9dc696137139d87e6e278a4fec5a156da043b  pilot-updated.tgz
+cb46e3ccbb5c4c53da76dd360fe85858b348bf12df6d600bdcd371b77252485c  pilot-consolidation.tgz
+47c2bf9bf4eca74998d69f3d28d07a2c78b8e1d900ddae7792f31c460fdf3e19  reconstruct-refined.tgz

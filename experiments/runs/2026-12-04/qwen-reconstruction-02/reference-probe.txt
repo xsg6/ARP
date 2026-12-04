@@ -1,0 +1,6 @@
+real=Infinity
+imaginary=Infinity
+equals_INF=true
+same_object_as_INF=true
+isInfinite=true
+isNaN=false

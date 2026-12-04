@@ -20,7 +20,14 @@
   "qwen_reconstruction": {
     "evidence_scope": "Newly generated candidates for three localized defects. These are separate from the public scheduling cohort.",
     "label_rule": "A measured test failure is negative. A candidate identical to the reference and passing local tests is positive. Other cases preserve missing correctness.",
-    "raw_output_location_on_server": "Each qwen-reconstruction directory contains draws.jsonl, candidates.jsonl, validation.jsonl and per-candidate logs."
+    "raw_output_location_on_server": "Each qwen-reconstruction directory contains draws.jsonl, candidates.jsonl, validation.jsonl and per-candidate logs.",
+    "semantic_audit": "The locally passing Math-5 candidate matches the reference for numerical values and value equality but differs in reference identity. Correctness stays unadjudicated."
+  },
+  "manuscript_schedule": {
+    "server_result_path": "public-pilot-02/manuscript-results",
+    "cohort": "Same held-out defects and same validated candidate feature cache as the first public replay.",
+    "configuration": "Shared temperature, sample disagreement, reward scaled by remaining execution budget, log1p Ridge costs and clipped log-residual EMA.",
+    "status": "completed"
   },
   "recovery": [
     {

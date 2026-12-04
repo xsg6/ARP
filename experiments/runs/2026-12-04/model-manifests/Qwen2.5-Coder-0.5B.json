@@ -1,0 +1,45 @@
+{
+  "endpoint": "https://modelscope.cn/models/Qwen/Qwen2.5-Coder-0.5B/resolve/master",
+  "files": [
+    [
+      "config.json",
+      659,
+      "e6bf24d1cf58278dcb4ded7e885b71cb1c56299b34c8046b1b64395d17b1891f"
+    ],
+    [
+      "configuration.json",
+      73,
+      "f888421726665e8a84b738eed42a64875aed79de8be7daade851ac8bf4c0cef9"
+    ],
+    [
+      "generation_config.json",
+      139,
+      "215d4506cf90f3590fe821bee47dc92e99caa06f2c1b36076693b5209980009c"
+    ],
+    [
+      "merges.txt",
+      1671839,
+      "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+    ],
+    [
+      "model.safetensors",
+      988097824,
+      "aff8914ec707fcaf9e2d4dc97197cded50b1c63e1d3a7a82e56f54d83ea47f80"
+    ],
+    [
+      "tokenizer.json",
+      7031645,
+      "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+    ],
+    [
+      "tokenizer_config.json",
+      7228,
+      "283ec39d07ebfd1904aa2dee3c7d73524ed96c489fdb3915629900d3ab3ac319"
+    ],
+    [
+      "vocab.json",
+      2776833,
+      "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    ]
+  ]
+}

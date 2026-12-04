@@ -1,0 +1,26 @@
+{
+  "candidate_id": "31f90bb7b45642b5a12f5e1015d6dcc7e8bd2c6e7b10f88e8c88ac8b32c762ed",
+  "scope": "observable zero-reciprocal behavior",
+  "result": {
+    "reference": {
+      "real": "Infinity",
+      "imaginary": "Infinity",
+      "equals_INF": "true",
+      "same_object_as_INF": "true",
+      "isInfinite": "true",
+      "isNaN": "false",
+      "compile_seconds": 7.4355514110066
+    },
+    "candidate": {
+      "real": "Infinity",
+      "imaginary": "Infinity",
+      "equals_INF": "true",
+      "same_object_as_INF": "false",
+      "isInfinite": "true",
+      "isNaN": "false",
+      "compile_seconds": 7.431352518033236
+    }
+  },
+  "adjudication": null,
+  "note": "Numeric and value-equality observations agree. Object identity differs."
+}
