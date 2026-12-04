@@ -221,6 +221,11 @@ def locate_region(checkout, candidate, limit, logdir, env):
         if hunk[0] not in content:
             continue
         lines = content.splitlines(keepends=True)
+        expected_start = candidate["start_line"] - 1
+        expected_stop = expected_start + length
+        if candidate["file"] and expected_stop <= len(lines):
+            if "".join(lines[expected_start:expected_stop]).split() == hunk:
+                return target, encoding, lines, expected_start, expected_stop
         for first, line in enumerate(lines):
             last = first + length
             if last > len(lines) or hunk[0] not in line:

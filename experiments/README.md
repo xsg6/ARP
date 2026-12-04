@@ -85,6 +85,8 @@ CUDA_VISIBLE_DEVICES=2,5 python reconstruct.py generate "$TYY_ROOT/models/Qwen2.
 python reconstruct.py validate "$QWEN_RUN" --workers 3 --timeout 240
 ```
 
+第二轮使用新的结果目录，在 roster 阶段增加 `--changed-line-region`，将修改位置限制在有变更的连续行。生成阶段设 `--max-tokens 512 --prompt-version localized`。生成到上限和代码块未闭合的情况各自记录。
+
 测试失败的候选标为错误。通过本地测试且与开发者修复一致的候选有可核对的正确性依据。其余候选需要独立的语义正确性判定。公共候选结果和 Qwen 重建池各自记录，保留历史实验与重建实验之间的版本和来源差异。
 
 ## 原始候选导入

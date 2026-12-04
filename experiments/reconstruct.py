@@ -25,6 +25,21 @@ def reverse_source_patch(text):
     return "\n".join(reverse(line) for line in text.splitlines())
 
 
+def trim_shared_context(region):
+    original, reference = region["original"].splitlines(), region["patch"].splitlines()
+    first, last = 0, 0
+    while first < min(len(original), len(reference)) and original[first] == reference[first]:
+        first += 1
+    while last < min(len(original), len(reference)) - first and original[-1 - last] == reference[-1 - last]:
+        last += 1
+    old_stop = len(original) - last
+    new_stop = len(reference) - last
+    if not original[first:old_stop] or not reference[first:new_stop]:
+        raise ValueError("This pilot requires a nonempty replacement region")
+    return dict(region, start_line=region["start_line"]+first, end_line=region["end_line"]-last,
+                original="\n".join(original[first:old_stop]), patch="\n".join(reference[first:new_stop]))
+
+
 def build(args):
     args.output.mkdir(parents=True, exist_ok=True)
     logs = args.output / "roster-logs"
@@ -37,6 +52,8 @@ def build(args):
         region = parse_region(reverse_source_patch(reference))
         if region is None:
             raise ValueError(f"{key}: official source patch is outside the single-region pilot")
+        if args.changed_line_region:
+            region = trim_shared_context(region)
         with tempfile.TemporaryDirectory(dir=args.output) as directory:
             work = Path(directory)
             checkout = work / "buggy"
@@ -69,6 +86,7 @@ def generate(args):
 
     profile = args.output / "generation-settings.json"
     settings = dict(draws=args.draws, seed=args.seed, max_tokens=args.max_tokens, temperature=.8, top_p=.95,
+                    prompt_version=args.prompt_version,
                     roster_sha256=hashlib.sha256((args.output/"roster.jsonl").read_bytes()).hexdigest(),
                     model_sha256=hashlib.sha256((args.model/"download-manifest.json").read_bytes()).hexdigest())
     if profile.exists() and settings != json.loads(profile.read_text()):
@@ -86,7 +104,12 @@ def generate(args):
     device = model.get_input_embeddings().weight.device
     all_draws, candidates = [], []
     for defect in read_rows(args.output / "roster.jsonl"):
-        prompt = repair_prompt(defect) + "\nReturn the entire replacement region, including unchanged context lines."
+        prompt = repair_prompt(defect)
+        if args.prompt_version == "localized":
+            prompt += ("\nReplace only the text shown under Region. Return one complete Java code block. "
+                       "Do not include any surrounding method lines or explanation.")
+        else:
+            prompt += "\nReturn the entire replacement region, including unchanged context lines."
         messages = [{"role": "user", "content": prompt}]
         batch = tokenizer.apply_chat_template(messages, tokenize=True, add_generation_prompt=True,
                                               return_tensors="pt", return_dict=True).to(device)
@@ -107,11 +130,14 @@ def generate(args):
                     logits = model(tokens).logits[0, prompt_tokens-1:-1].float().log_softmax(-1)
                     score = logits.gather(1, generated.to(logits.device)[:, None]).mean().item()
                 text = tokenizer.decode(generated, skip_special_tokens=True).strip()
-                fenced = re.fullmatch(r"```(?:java)?\s*\n(.*?)\n?```", text, re.S)
-                patch = (fenced.group(1) if fenced else text).strip()
+                fenced = re.search(r"```(?:java)?[^\S\n]*\n(.*?)\n?```", text, re.S)
+                incomplete = text.startswith("```") and fenced is None
+                patch = "" if incomplete else (fenced.group(1) if fenced else text).strip()
                 row = dict(defect=defect["id"], draw=index, seed=seed, prompt_sha256=digest(prompt),
                            raw=text, patch=patch, gen_score=score, generated_tokens=len(generated),
-                           generation_seconds=time.monotonic()-start)
+                           generation_seconds=time.monotonic()-start,
+                           token_limit_hit=len(generated) == args.max_tokens,
+                           parse_status="incomplete_fence" if incomplete else "parsed" if patch else "empty")
                 save_rows(checkpoint, [row])
                 print(f"{defect['id']} draw {index+1}/{args.draws}: {len(generated)} tokens", flush=True)
             all_draws.append(row)
@@ -153,11 +179,13 @@ def main():
     roster = sub.add_parser("roster")
     roster.add_argument("d4j", type=Path)
     roster.add_argument("defects", nargs="+")
+    roster.add_argument("--changed-line-region", action="store_true")
     generation = sub.add_parser("generate")
     generation.add_argument("model", type=Path)
     generation.add_argument("--draws", type=int, default=4)
     generation.add_argument("--seed", type=int, default=11)
     generation.add_argument("--max-tokens", type=int, default=128)
+    generation.add_argument("--prompt-version", choices=["context", "localized"], default="context")
     validation = sub.add_parser("validate")
     validation.add_argument("--timeout", type=int, default=240)
     validation.add_argument("--workers", type=int, default=3)

@@ -42,9 +42,12 @@ def train_head(mode, seed, rows, x, h, train, cal, dims, args):
     opt=torch.optim.AdamW(net.parameters(),lr=args.learning_rate,weight_decay=args.weight_decay)
     y=rows.correct.to_numpy(int)
     ids=np.flatnonzero(train)
+    valid=np.flatnonzero(cal)
     counts=np.bincount(y[ids],minlength=2)
     if min(counts)==0:
         raise ValueError("both labels required in training")
+    if np.unique(y[valid]).size != 2:
+        raise ValueError("both labels required in the configured calibration cohort")
     weights=len(ids)/(2*counts)
     groups=[np.array(g.index) for _,g in rows.loc[train].groupby("group")]
     def score(batch):
@@ -81,7 +84,6 @@ def train_head(mode, seed, rows, x, h, train, cal, dims, args):
                 plus,minus=score(subset.ravel()).sigmoid().reshape(-1,2).T
                 loss=loss+args.rank_weight*(args.rank_margin-plus+minus).relu().mean()
             opt.zero_grad(); loss.backward(); opt.step()
-        valid=np.flatnonzero(cal & rows.passed.to_numpy(bool))
         auc=roc_auc_score(y[valid],predict(valid))
         if auc>best_auc:
             best_auc=auc; stale=0; best=copy.deepcopy(net.state_dict())

@@ -1,0 +1,9 @@
+{
+  "draws": 4,
+  "seed": 11,
+  "max_tokens": 128,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "roster_sha256": "368bc34f29617a4a6e3f125837bf88aa7bda52e4fe7083c2c176ae8175edc94b",
+  "model_sha256": "9c9a93224dc77a3bf2bf6f7253d5de9542184d46dee44fe710d82bcf73ebd2d1"
+}

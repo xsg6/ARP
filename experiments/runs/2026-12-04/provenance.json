@@ -1,0 +1,47 @@
+{
+  "manuscript_code_base": "bd3c97dc0c1ae3c5ba1c74a06358c7ec701c65da",
+  "experiment_date_asia_shanghai": "2026-12-04",
+  "server_artifact_root": "/home/keyan/TYY/thesis-experiments",
+  "public_pilot": {
+    "source": "https://github.com/claudeyj/patch_correctness/tree/7edb0083a4e54d769c789300aa0a28def694c057/ASE_Patches",
+    "benchmark": "Defects4J v2.0.1 and OpenJDK 8, intersected with the classic defect list",
+    "selection_seed": 57,
+    "workers": 4,
+    "timeout_seconds_per_phase": 240,
+    "cohort": "Up to three defects per project with both external label classes and up to two single-region APR patches per class. Closure is development. Chart, Lang, and Math are held out.",
+    "timing": "Measured per candidate with isolated checkout and four validation workers on a shared host. Budget metrics replay those timings offline with cached feature extraction costs.",
+    "full_input_files_on_server": [
+      "public-pilot-02/validation.jsonl",
+      "public-pilot-02/evaluation_manifest.jsonl",
+      "public-pilot-02/features.npz",
+      "public-pilot-02/jobs"
+    ]
+  },
+  "qwen_reconstruction": {
+    "evidence_scope": "Newly generated candidates for three localized defects. These are separate from the public scheduling cohort.",
+    "label_rule": "A measured test failure is negative. A candidate identical to the reference and passing local tests is positive. Other cases preserve missing correctness.",
+    "raw_output_location_on_server": "Each qwen-reconstruction directory contains draws.jsonl, candidates.jsonl, validation.jsonl and per-candidate logs."
+  },
+  "recovery": [
+    {
+      "stage": "Initial external cohort",
+      "cause": "The considered Shibboleth table only supplied developer patches as positive controls for the chosen projects.",
+      "resolution": "Used an independent ASE corpus that labels patches from APR tools."
+    },
+    {
+      "stage": "First GPU extraction",
+      "cause": "Peak-allocation counters were queried before the CUDA allocator was initialized on every visible device.",
+      "resolution": "Initialized each allocator and restarted feature extraction using the existing candidate checkpoints."
+    },
+    {
+      "stage": "First scoring attempt",
+      "cause": "Early stopping always filtered calibration to passing candidates. In the all-candidate setting this removed the only negative examples.",
+      "resolution": "Aligned training and calibration eligibility with the configured cohort, validated both classes and reused the completed feature cache."
+    },
+    {
+      "stage": "First Qwen reconstruction",
+      "cause": "A 128-token limit and broad replacement region produced truncated or structurally mismatched replacements.",
+      "resolution": "Preserved the first run and started a separate reconstruction with localized changes, explicit output parsing, and a 512-token limit."
+    }
+  ]
+}

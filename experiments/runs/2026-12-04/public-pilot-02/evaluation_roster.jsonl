@@ -1,0 +1,12 @@
+{"bug": "68", "project": "Closure", "split": "cal"}
+{"bug": "73", "project": "Closure", "split": "train"}
+{"bug": "126", "project": "Closure", "split": "train"}
+{"bug": "7", "project": "Chart", "split": "test"}
+{"bug": "1", "project": "Chart", "split": "test"}
+{"bug": "9", "project": "Chart", "split": "test"}
+{"bug": "24", "project": "Lang", "split": "test"}
+{"bug": "39", "project": "Lang", "split": "test"}
+{"bug": "55", "project": "Lang", "split": "test"}
+{"bug": "63", "project": "Math", "split": "test"}
+{"bug": "57", "project": "Math", "split": "test"}
+{"bug": "59", "project": "Math", "split": "test"}

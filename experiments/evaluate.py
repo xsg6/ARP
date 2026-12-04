@@ -46,9 +46,11 @@ def load(manifest, cache):
 
 def families(rows, x, h, args):
     train = rows.split.eq("train").to_numpy()
-    if args.train_on == "plausible":
-        train &= rows.passed.to_numpy(bool)
     cal = rows.split.eq("cal").to_numpy()
+    if args.train_on == "plausible":
+        plausible = rows.passed.to_numpy(bool)
+        train &= plausible
+        cal &= plausible
     out = {}
     modes=["diff","probe","last","mean","fusion","no_rank"]
     if getattr(args, "extended_studies", False):
