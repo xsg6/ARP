@@ -62,6 +62,31 @@ python prepare.py encode adjudicated.jsonl cache.npz --encoder-revision "$ENCODE
 
 生成阶段按缺陷精确去重，记录生成分数；验证阶段每个候选使用独立的 buggy checkout，记录编译与全套测试的耗时和输出。通过测试的候选 correct 留空，须按原协议独立核对功能正确性、解决分歧并保存标注依据。请在无凭据的隔离实验环境运行测试。
 
+## 公共候选补充实验与候选池重建
+
+`public_pilot.py` 从 [ASE Patch Correctness 数据](https://github.com/claudeyj/patch_correctness/tree/7edb0083a4e54d769c789300aa0a28def694c057/ASE_Patches) 选取已有正确性标签的工具补丁。将 GitHub API 的 `ASE_Patches` 子树递归 JSON 保存为 `ASE_INDEX_DIR/tree.json`，随后执行下列命令。补丁内容按 Git 对象哈希校验，程序用原代码片段在生产源码中定位唯一修改位置。
+
+```bash
+source /home/keyan/TYY/env.sh
+python public_pilot.py select "$ASE_INDEX_DIR" "$TYY_ROOT/datasets/defects4j-395.csv" "$D4J_HOME" "$RUN"
+python public_pilot.py validate "$RUN" --workers 4 --timeout 240
+TYY_PILOT_GPU_PAIR=2,5 bash run_public_pilot.sh "$TYY_ROOT" "$RUN"
+```
+
+抽样种子为 57。每项目最多三个同时具备两类标签的缺陷，每缺陷每类最多两个单区域候选。开发和测试按项目分开。开发分组只在本地验证后用开发缺陷的标签覆盖检查校准集可用性。通过本地测试的候选沿用外部标签，外部已标错误且本地测试失败的候选保留为负例。应用失败、基础设施失败、超时和正确标签与本地测试冲突均留在审计记录。时间来自 Defects4J 2.0.1 与 Java 8 的本地执行，回放用各阶段实测费用和模型前向费用。源数据没有模型生成概率，顺序基线明确记为 `source_order`。
+
+验证阶段以候选 ID 写入原子检查点和独立日志，重跑跳过已有记录。重启分析时会复用已完成的特征和评估文件，未完成的阶段使用新的暂存目录。该试跑的公共标签、受控选样、并行测时与回放口径需要随结果说明。
+
+`reconstruct.py` 从 Defects4J 重建单区域定位输入，在提示中保留修改前代码、上下文和触发测试信息。开发者修复内容另存供结果审计。新生成池的每个采样保存原始文本、种子、模型似然、生成耗时和去重关系。生成阶段按已经保存的抽样断点续跑。
+
+```bash
+python reconstruct.py roster "$D4J_HOME" Chart-1 Math-5 Time-4 "$QWEN_RUN"
+CUDA_VISIBLE_DEVICES=2,5 python reconstruct.py generate "$TYY_ROOT/models/Qwen2.5-Coder-7B-Instruct" "$QWEN_RUN" --draws 4 --max-tokens 128
+python reconstruct.py validate "$QWEN_RUN" --workers 3 --timeout 240
+```
+
+测试失败的候选标为错误。通过本地测试且与开发者修复一致的候选有可核对的正确性依据。其余候选需要独立的语义正确性判定。公共候选结果和 Qwen 重建池各自记录，保留历史实验与重建实验之间的版本和来源差异。
+
 ## 原始候选导入
 
 已有候选可直接整理为 adjudicated.jsonl，每项须含 id（全局唯一字符串）、project、bug、split、original、patch、gen_score（越大越优）、n_tests、seconds、passed、correct。同一缺陷的候选须在同一划分，测试项目与开发项目隔离。cal 来自开发项目，测试项目独立。正式评估请传入 --roster bugs.jsonl，对零候选缺陷按 MRR、Top-k、最终成功均为零计入分母；缺省仅评估清单中有候选的缺陷。测试集和候选池须与论文逐项对齐后才可引用结果。

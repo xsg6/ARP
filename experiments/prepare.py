@@ -119,27 +119,53 @@ def extract(args, rows):
     import torch
     from transformers import AutoModel, AutoModelForCausalLM, AutoTokenizer
     device=args.device
+    per_gpu_gib = getattr(args, "max_memory_gib", None)
+    gpu_indices = list(range(torch.cuda.device_count())) if per_gpu_gib else []
+    if per_gpu_gib and (not str(device).startswith("cuda") or len(gpu_indices) < 2):
+        raise ValueError("--max-memory-gib needs two or more visible CUDA devices")
+    if str(device).startswith("cuda"):
+        for target in ([f"cuda:{index}" for index in gpu_indices] or [device]):
+            # The peak counters require an initialized allocator on each visible GPU.
+            torch.empty(1, device=target)
     ids=np.array([r["id"] for r in rows])
     overhead=np.zeros(len(rows))
     def sync():
-        if str(device).startswith("cuda"):
+        if gpu_indices:
+            for index in gpu_indices:
+                torch.cuda.synchronize(index)
+        elif str(device).startswith("cuda"):
             torch.cuda.synchronize()
     def load(name, rev, cls):
         tok=AutoTokenizer.from_pretrained(name,revision=rev)
-        net=cls.from_pretrained(name,revision=rev,torch_dtype="auto").to(device).eval()
-        return tok,net
+        options = {}
+        if gpu_indices:
+            options = {
+                "device_map": "balanced",
+                "max_memory": {index: f"{per_gpu_gib}GiB" for index in gpu_indices},
+            }
+        net = cls.from_pretrained(name, revision=rev, dtype="auto", **options)
+        if not gpu_indices:
+            net = net.to(device)
+        return tok,net.eval()
 
     profiles=[]
     def profile(model_name,timings,arrays):
         profiles.append(dict(model=model_name,extraction_seconds=float(np.sum(timings)),
             feature_bytes=sum(a.nbytes for a in arrays),
-            peak_cuda_bytes=torch.cuda.max_memory_allocated() if str(device).startswith("cuda") else None))
+            peak_cuda_bytes=(
+                sum(torch.cuda.max_memory_allocated(index) for index in gpu_indices) if gpu_indices
+                else torch.cuda.max_memory_allocated() if str(device).startswith("cuda") else None
+            )))
     def reset_peak():
-        if str(device).startswith("cuda"):
+        if gpu_indices:
+            for index in gpu_indices:
+                torch.cuda.reset_peak_memory_stats(index)
+        elif str(device).startswith("cuda"):
             torch.cuda.reset_peak_memory_stats()
     reset_peak()
     diff=[]
     tok,net=load(args.encoder,args.encoder_revision,AutoModel)
+    input_device = net.get_input_embeddings().weight.device
     with torch.inference_mode():
         for i,row in enumerate(rows):
             sync(); start=time.perf_counter()
@@ -151,7 +177,7 @@ def extract(args, rows):
             for code in [buggy,patched]:
                 # UniXcoder encoder-only input format, mean over non-padding tokens.
                 tokens=[tok.cls_token,"<encoder-only>",tok.sep_token]+tok.tokenize(code)[:args.encoder_limit-4]+[tok.sep_token]
-                input_ids=torch.tensor([tok.convert_tokens_to_ids(tokens)],device=device)
+                input_ids=torch.tensor([tok.convert_tokens_to_ids(tokens)],device=input_device)
                 vec.append(net(input_ids=input_ids).last_hidden_state[0].float().mean(0).cpu().numpy())
             diff.append(np.concatenate([vec[0],vec[1],np.abs(vec[1]-vec[0])]))
             sync(); overhead[i]+=time.perf_counter()-start
@@ -162,6 +188,7 @@ def extract(args, rows):
     for name,rev in zip(args.decoders,args.decoder_revisions,strict=True):
         reset_peak()
         tok,net=load(name,rev,AutoModelForCausalLM)
+        input_device = net.get_input_embeddings().weight.device
         previous=overhead.copy()
         block=[]
         with torch.inference_mode():
@@ -172,10 +199,10 @@ def extract(args, rows):
                     raise ValueError("empty or oversized replacement: "+row["id"])
                 prefix=tok.encode("Buggy code:\n"+row.get("buggy_context",row["original"])+"\nReplacement:\n",add_special_tokens=False)
                 prefix=prefix[-(args.context-len(patch_ids)):]
-                inp=torch.tensor([prefix+patch_ids],device=device)
+                inp=torch.tensor([prefix+patch_ids],device=input_device)
                 state=net.base_model(input_ids=inp,use_cache=False).last_hidden_state[0]
                 positions=len(prefix)+np.maximum(1,np.arange(1,11)*len(patch_ids)//10)-1
-                block.append(state[torch.tensor(positions,device=device)].float().cpu().numpy())
+                block.append(state[torch.tensor(positions,device=state.device)].float().cpu().numpy())
                 sync(); overhead[i]+=time.perf_counter()-start
         profile(name,overhead-previous,block)
         blocks.append(np.stack(block)); widths.append(blocks[-1].shape[-1]); block_seconds.append(overhead-previous); del net
@@ -206,6 +233,7 @@ if __name__=="__main__":
     enc.add_argument("--decoders",nargs="+",default=["Qwen/Qwen2.5-Coder-1.5B","Qwen/Qwen2.5-Coder-7B"])
     enc.add_argument("--decoder-revisions",nargs="+",required=True)
     enc.add_argument("--encoder-limit",type=int,default=512); enc.add_argument("--context",type=int,default=4096)
+    enc.add_argument("--max-memory-gib", type=int, help="GiB per visible GPU for sharded feature extraction")
     args=ap.parse_args()
     items=records(args.input)
     if args.stage=="encode":

@@ -106,7 +106,7 @@ def replay(g, policy, budget, rule, args):
     passed = g.passed.to_numpy(bool)
     correct = g.correct.to_numpy(bool)
     # Charge the complete feature pass once, including unselected candidates.
-    needs_score = policy not in {"exhaustive", "cost", "generation"} or rule == "best"
+    needs_score = policy not in {"exhaustive", "cost", "generation", "source_order"} or rule == "best"
     elapsed = g.overhead.sum() if needs_score else 0.
     left = np.ones(len(g), bool)
     chosen = []
@@ -116,7 +116,7 @@ def replay(g, policy, budget, rule, args):
         priority = p.copy()
         if policy == "exhaustive":
             priority = -np.arange(len(g), dtype=float)
-        elif policy == "generation":
+        elif policy in {"generation", "source_order"}:
             priority = g.gen_score.to_numpy()
         elif policy == "cost":
             priority = 1 / predicted
@@ -252,7 +252,8 @@ def assess(rows,x,h,overhead,args):
     test[["id","project","bug","p","u","raw_p","cost","seconds","overhead"]].to_csv(out/"predictions.csv",index=False)
     ranks, quality, reliability = [], [], []
     rank_scores = {k:v[0] for k,v in scores.items()}
-    rank_scores["generation"] = rows.gen_score.to_numpy()
+    order_baseline = getattr(args, "order_baseline", "generation")
+    rank_scores[order_baseline] = rows.gen_score.to_numpy()
     if "ods_score" in rows:
         if not np.isfinite(rows.ods_score).all():
             raise ValueError("incomplete ODS scores")
@@ -300,7 +301,7 @@ def assess(rows,x,h,overhead,args):
         ds=cache["decoder_seconds"] if "decoder_seconds" in cache else None
         es=cache["edit_seconds"] if "edit_seconds" in cache else None
     for _,g in test.groupby("group"):
-        for method,order in [("exhaustive",list(g.index)),("generation_top20",list(g.nlargest(20,"gen_score").index))]:
+        for method,order in [("exhaustive",list(g.index)),(order_baseline+"_top20",list(g.nlargest(20,"gen_score").index))]:
             pick=test.loc[order]
             legacy.append(dict(group=g.group.iloc[0],method=method,retained=int(pick.correct.any()),
                                repairable=int(g.correct.any()),count=len(pick),seconds=pick.seconds.sum()))
@@ -323,7 +324,7 @@ def assess(rows,x,h,overhead,args):
     table.to_csv(out/"fixed_k_cost.csv")
     rank.groupby("method")[["mrr","top1","top5"]].mean().to_csv(out/"rank_all_bugs.csv")
     decisions = []
-    policies = ["generation","fixed","score","cost","ratio","joint","entropy","no_cost","uncalibrated"]
+    policies = [order_baseline,"fixed","score","cost","ratio","joint","entropy","no_cost","uncalibrated"]
     for _,g in test.groupby("group"):
         decisions.append(dict(policy="exhaustive",budget=np.inf,rule="all",
                               **replay(g,"exhaustive",np.inf,"all",args)))
@@ -357,7 +358,7 @@ def assess(rows,x,h,overhead,args):
     cis=[]
     for metric in ["mrr","top1","top5"]:
         wide=rank.pivot(index="group",columns="method",values=metric)
-        baselines = ["probe","last","diff","mean","no_rank","generation"]
+        baselines = ["probe","last","diff","mean","no_rank",order_baseline]
         if getattr(args, "extended_studies", False):
             baselines.extend(PREFIX_STATES)
         for baseline in baselines:
@@ -396,6 +397,7 @@ if __name__=="__main__":
                     help="evaluate prefix counts, cost prediction and representation-by-reward interactions")
     ap.add_argument("--backend",choices=["paper","linear"],default="paper")
     ap.add_argument("--device",default="cpu")
+    ap.add_argument("--order-baseline", choices=["generation", "source_order"], default="generation")
     ap.add_argument("--epochs",type=int,default=100)
     ap.add_argument("--reward",type=float,required=True); ap.add_argument("--threshold",type=float,required=True)
     ap.add_argument("--k",type=int,required=True)
