@@ -118,7 +118,7 @@ def cost_features(rows):
                                      (rows.patch.str.len()-rows.original.str.len()).abs(), rows.n_tests]))
 
 
-def replay(g, policy, budget, rule, args):
+def replay(g, policy, budget, rule, args, *, enforce_affordability=True):
     p = g.p.to_numpy()
     return_scores = g.return_p.to_numpy() if "return_p" in g else p
     u = g.u.to_numpy()
@@ -162,9 +162,8 @@ def replay(g, policy, budget, rule, args):
             eligible &= p >= args.threshold
             if len(chosen) >= args.k:
                 break
-        if policy in {"cost", "ratio", "joint", "entropy", "uncalibrated", "no_cost", "no_online"}:
-            if policy != "no_cost":
-                eligible &= predicted <= budget-elapsed
+        if enforce_affordability and policy in {"cost", "ratio", "joint", "entropy", "uncalibrated", "no_online"}:
+            eligible &= predicted <= budget-elapsed
         if not eligible.any():
             break
         i = int(np.argmax(np.where(eligible, priority, -np.inf)))

@@ -1,0 +1,66 @@
+{
+  "candidate_draws": {
+    "compile_failed": 12322,
+    "control_unverified_or_failed": 50,
+    "independent_review": 118,
+    "local_test_failure_with_matching_controls": 3871,
+    "passing_but_correctness_unresolved": 436,
+    "same_reference_text_after_common_indent_and_green_tests": 325,
+    "source_span_mismatch": 1,
+    "test_timeout": 95
+  },
+  "candidate_status": {
+    "compile_failed": 7307,
+    "passed": 233,
+    "source_span_mismatch": 1,
+    "test_timeout": 31,
+    "tests_failed": 1749
+  },
+  "coverage": {
+    "cal": {
+      "all_labels": {
+        "0": 135,
+        "1": 17
+      },
+      "defects": 40,
+      "defects_with_labels": 25,
+      "plausible_labels": {
+        "1": 17
+      }
+    },
+    "test": {
+      "all_labels": {
+        "0": 888,
+        "1": 58
+      },
+      "defects": 197,
+      "defects_with_labels": 144,
+      "plausible_labels": {
+        "1": 58
+      }
+    },
+    "train": {
+      "all_labels": {
+        "0": 726,
+        "1": 19
+      },
+      "defects": 158,
+      "defects_with_labels": 113,
+      "plausible_labels": {
+        "0": 2,
+        "1": 19
+      }
+    }
+  },
+  "label_basis": {
+    "compile_failed": 7296,
+    "control_unverified_or_failed": 13,
+    "independent_review": 57,
+    "local_test_failure_with_matching_controls": 1747,
+    "passing_but_correctness_unresolved": 137,
+    "same_reference_text_after_common_indent_and_green_tests": 39,
+    "source_span_mismatch": 1,
+    "test_timeout": 31
+  },
+  "seed": 57
+}

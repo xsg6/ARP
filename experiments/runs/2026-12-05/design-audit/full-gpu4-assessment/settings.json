@@ -1,0 +1,62 @@
+{
+  "manifest": "/home/keyan/TYY/thesis-experiments/full-suite-combined/analysis/manifest.jsonl",
+  "cache": "/home/keyan/TYY/thesis-experiments/design-audit-20261205/gpu4-full/features.npz",
+  "out": "/home/keyan/TYY/thesis-experiments/design-audit-20261205/full-gpu4-assessment",
+  "roster": "/home/keyan/TYY/thesis-experiments/full-suite-combined/analysis/roster.jsonl",
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "budgets": [
+    30.0,
+    60.0,
+    120.0,
+    240.0,
+    480.0
+  ],
+  "train_on": "all",
+  "select_fixed": true,
+  "skip_auc_ci": false,
+  "extended_studies": true,
+  "backend": "paper",
+  "device": "cuda",
+  "order_baseline": "generation",
+  "manuscript_schedule": true,
+  "epochs": 100,
+  "reward": 0.25,
+  "threshold": 0.4405304789543152,
+  "k": 2,
+  "attention_width": 64,
+  "hidden_width": 512,
+  "batch_size": 64,
+  "patience": 10,
+  "dropout": 0.2,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "rank_margin": 0.2,
+  "rank_weight": 0.5,
+  "calibration_temperatures": {
+    "diff": 1.1171837926363142,
+    "probe": 3.021402288288295,
+    "last": 7.636206620222094,
+    "mean": 4.7690013185544675,
+    "fusion": 2.104139208513749,
+    "no_rank": 3.803599401903299,
+    "prefix_3": 2.090005619929963,
+    "prefix_5": 5.6207146917801,
+    "small": 2.627220919549397,
+    "large": 2.1968434817640623,
+    "edit_small": 3.9494966869393755,
+    "tiny": 3.711706840905035
+  },
+  "sha256": {
+    "manifest": "c4d1acf931f7342e24c0acab57a299e8585c9890b3395f06f360f90424c8951b",
+    "cache": "787c49872ac69053ccc6aaaaf43fabe6c4bd7aadce93a406aaf79b70b5f39e9a",
+    "roster": "f5f319e7c5a9304386c7e01a73e44a1e71512ca8bdc6760dede5475dcaf85237"
+  },
+  "fit_and_score_seconds": 198.1665979968384,
+  "cost_mae_seconds": 46.64127898646884
+}

@@ -1,0 +1,737 @@
+[
+  {
+    "id": "00c98a0efe6e9bb5944423d49769ea0454b4a562c0ebafc551b3df5320379f31",
+    "defect": "Lang-25",
+    "correct": 0,
+    "reviewer": "Lang-25 lookup-table audit",
+    "evidence": "A returned public entity mapping differs from the official mapping.",
+    "differing_mappings": 40,
+    "examples": [
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ca",
+        "expected": "&Ecirc;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cb",
+        "expected": "&Euml;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cc",
+        "expected": "&Igrave;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cd",
+        "expected": "&Iacute;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ce",
+        "expected": "&Icirc;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cf",
+        "expected": "&Iuml;",
+        "observed": null
+      }
+    ],
+    "tables_measured": 10,
+    "official_source_sha256": "8c64284b9bfb3e396613a3a8c18b022a629f8a2a6db2e5b8329ed15339f6480a",
+    "candidate_source_sha256": "4b5fa1355efd0be0e7b147e6696ecfd36da8e840c6616266db49fa951c05f304"
+  },
+  {
+    "id": "270b20c2be8c09c2a00ed9ebe522990c7ad8bb5eb679c8640fb1393e4e8eedeb",
+    "defect": "Lang-25",
+    "correct": 0,
+    "reviewer": "Lang-25 lookup-table audit",
+    "evidence": "A returned public entity mapping differs from the official mapping.",
+    "differing_mappings": 48,
+    "examples": [
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ca",
+        "expected": "&Ecirc;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cb",
+        "expected": "&Euml;",
+        "observed": "&Ecirc;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cc",
+        "expected": "&Igrave;",
+        "observed": "&Euml;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cd",
+        "expected": "&Iacute;",
+        "observed": "&Igrave;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ce",
+        "expected": "&Icirc;",
+        "observed": "&Iacute;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cf",
+        "expected": "&Iuml;",
+        "observed": "&Icirc;"
+      }
+    ],
+    "tables_measured": 10,
+    "official_source_sha256": "8c64284b9bfb3e396613a3a8c18b022a629f8a2a6db2e5b8329ed15339f6480a",
+    "candidate_source_sha256": "f095a1521bce20c100e258b07fd36cab5b44cddbee57df003e639371479ddf19"
+  },
+  {
+    "id": "35eeabf954e8690bb2e1ff42b1bc904ab4a2cd12ca3f0406a172512ce17ac0f2",
+    "defect": "Lang-25",
+    "correct": 0,
+    "reviewer": "Lang-25 lookup-table audit",
+    "evidence": "A returned public entity mapping differs from the official mapping.",
+    "differing_mappings": 54,
+    "examples": [
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ca",
+        "expected": "&Ecirc;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cb",
+        "expected": "&Euml;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cc",
+        "expected": "&Igrave;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cd",
+        "expected": "&Iacute;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ce",
+        "expected": "&Icirc;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cf",
+        "expected": "&Iuml;",
+        "observed": null
+      }
+    ],
+    "tables_measured": 10,
+    "official_source_sha256": "8c64284b9bfb3e396613a3a8c18b022a629f8a2a6db2e5b8329ed15339f6480a",
+    "candidate_source_sha256": "4e83a7dadfc0cb44eb66fc789f65124de59fe44ff9a353ddd26fbc528fbf76de"
+  },
+  {
+    "id": "6c6159743ead18071d3dc7f6fbeb5f9cf989e6d118c4362a7e0f1f5caf39f439",
+    "defect": "Lang-25",
+    "correct": 0,
+    "reviewer": "Lang-25 lookup-table audit",
+    "evidence": "A returned public entity mapping differs from the official mapping.",
+    "differing_mappings": 54,
+    "examples": [
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ca",
+        "expected": "&Ecirc;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cb",
+        "expected": "&Euml;",
+        "observed": "&Ecirc;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cc",
+        "expected": "&Igrave;",
+        "observed": "&Euml;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cd",
+        "expected": "&Iacute;",
+        "observed": "&Igrave;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ce",
+        "expected": "&Icirc;",
+        "observed": "&Iacute;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cf",
+        "expected": "&Iuml;",
+        "observed": "&Icirc;"
+      }
+    ],
+    "tables_measured": 10,
+    "official_source_sha256": "8c64284b9bfb3e396613a3a8c18b022a629f8a2a6db2e5b8329ed15339f6480a",
+    "candidate_source_sha256": "2fa554d4e8b382608d8977508b93c3eb99860ea124da219daaba07da473f7d9c"
+  },
+  {
+    "id": "720c9d23e8effd4f7f5605ea99d4bfe372b4588d749f9b001d63474c13ea86fe",
+    "defect": "Lang-25",
+    "correct": 0,
+    "reviewer": "Lang-25 lookup-table audit",
+    "evidence": "A returned public entity mapping differs from the official mapping.",
+    "differing_mappings": 50,
+    "examples": [
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ca",
+        "expected": "&Ecirc;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cb",
+        "expected": "&Euml;",
+        "observed": "&Ecirc;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cc",
+        "expected": "&Igrave;",
+        "observed": "&Euml;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cd",
+        "expected": "&Iacute;",
+        "observed": "&Igrave;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ce",
+        "expected": "&Icirc;",
+        "observed": "&Iacute;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cf",
+        "expected": "&Iuml;",
+        "observed": "&Icirc;"
+      }
+    ],
+    "tables_measured": 10,
+    "official_source_sha256": "8c64284b9bfb3e396613a3a8c18b022a629f8a2a6db2e5b8329ed15339f6480a",
+    "candidate_source_sha256": "d247f01b9c75ce2e11c0ffc71c05b0fba2ab19a242b37b3c404fe9c5ba6a05f1"
+  },
+  {
+    "id": "7318f060103f8073fe5fd140a94663f1bdeababe366819125ee2bddc5a0a6dec",
+    "defect": "Lang-25",
+    "correct": 0,
+    "reviewer": "Lang-25 lookup-table audit",
+    "evidence": "A returned public entity mapping differs from the official mapping.",
+    "differing_mappings": 54,
+    "examples": [
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ca",
+        "expected": "&Ecirc;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cb",
+        "expected": "&Euml;",
+        "observed": "&Ecirc;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cc",
+        "expected": "&Igrave;",
+        "observed": "&Euml;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cd",
+        "expected": "&Iacute;",
+        "observed": "&Igrave;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ce",
+        "expected": "&Icirc;",
+        "observed": "&Iacute;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cf",
+        "expected": "&Iuml;",
+        "observed": "&Icirc;"
+      }
+    ],
+    "tables_measured": 10,
+    "official_source_sha256": "8c64284b9bfb3e396613a3a8c18b022a629f8a2a6db2e5b8329ed15339f6480a",
+    "candidate_source_sha256": "af7388883de113fa3d58df9dc7a4d7ac9cb191a781f9c6ab88ac9c5275fb7005"
+  },
+  {
+    "id": "88099993dfcd83eedc2811ac756d832efaffbf86e5ab105adf9f02027d4355a8",
+    "defect": "Lang-25",
+    "correct": 0,
+    "reviewer": "Lang-25 lookup-table audit",
+    "evidence": "A returned public entity mapping differs from the official mapping.",
+    "differing_mappings": 54,
+    "examples": [
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ca",
+        "expected": "&Ecirc;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cb",
+        "expected": "&Euml;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cc",
+        "expected": "&Igrave;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cd",
+        "expected": "&Iacute;",
+        "observed": "&Igrave;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ce",
+        "expected": "&Icirc;",
+        "observed": "&Iacute;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cf",
+        "expected": "&Iuml;",
+        "observed": "&Icirc;"
+      }
+    ],
+    "tables_measured": 10,
+    "official_source_sha256": "8c64284b9bfb3e396613a3a8c18b022a629f8a2a6db2e5b8329ed15339f6480a",
+    "candidate_source_sha256": "87047bf9410b95fb9c85cf5944f4cbd831814ef737fa895ccc40217fe486d939"
+  },
+  {
+    "id": "b128be41d6d383433edfb1fdfa7900d7c5a5d086f007c2a087308731bc3e0898",
+    "defect": "Lang-25",
+    "correct": 0,
+    "reviewer": "Lang-25 lookup-table audit",
+    "evidence": "A returned public entity mapping differs from the official mapping.",
+    "differing_mappings": 44,
+    "examples": [
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ca",
+        "expected": "&Ecirc;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cb",
+        "expected": "&Euml;",
+        "observed": "&Ecirc;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cc",
+        "expected": "&Igrave;",
+        "observed": "&Euml;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cd",
+        "expected": "&Iacute;",
+        "observed": "&Igrave;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ce",
+        "expected": "&Icirc;",
+        "observed": "&Iacute;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cf",
+        "expected": "&Iuml;",
+        "observed": "&Icirc;"
+      }
+    ],
+    "tables_measured": 10,
+    "official_source_sha256": "8c64284b9bfb3e396613a3a8c18b022a629f8a2a6db2e5b8329ed15339f6480a",
+    "candidate_source_sha256": "4352265d15b184f0daa2f984fbd853d9c9aa2ca3c33b36dca4c1d8f03f08c97b"
+  },
+  {
+    "id": "cdd5d40aebb2f038a81209fb12991678a3539e3296dc7f2962c6b18c706c598f",
+    "defect": "Lang-25",
+    "correct": 0,
+    "reviewer": "Lang-25 lookup-table audit",
+    "evidence": "A returned public entity mapping differs from the official mapping.",
+    "differing_mappings": 54,
+    "examples": [
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ca",
+        "expected": "&Ecirc;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cb",
+        "expected": "&Euml;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cc",
+        "expected": "&Igrave;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cd",
+        "expected": "&Iacute;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ce",
+        "expected": "&Icirc;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cf",
+        "expected": "&Iuml;",
+        "observed": null
+      }
+    ],
+    "tables_measured": 10,
+    "official_source_sha256": "8c64284b9bfb3e396613a3a8c18b022a629f8a2a6db2e5b8329ed15339f6480a",
+    "candidate_source_sha256": "a6b670d0f36733d0c5cb9a4410585f0ab28f824989ca913560173ceaf7413d15"
+  },
+  {
+    "id": "d4b648e0bf8f5ca8f1033e44eab7eafc73e75bc38b24d213cecee776c92ac26b",
+    "defect": "Lang-25",
+    "correct": 0,
+    "reviewer": "Lang-25 lookup-table audit",
+    "evidence": "A returned public entity mapping differs from the official mapping.",
+    "differing_mappings": 54,
+    "examples": [
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ca",
+        "expected": "&Ecirc;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cb",
+        "expected": "&Euml;",
+        "observed": "&Ecirc;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cc",
+        "expected": "&Igrave;",
+        "observed": "&Euml;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cd",
+        "expected": "&Iacute;",
+        "observed": "&Igrave;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ce",
+        "expected": "&Icirc;",
+        "observed": "&Iacute;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cf",
+        "expected": "&Iuml;",
+        "observed": "&Icirc;"
+      }
+    ],
+    "tables_measured": 10,
+    "official_source_sha256": "8c64284b9bfb3e396613a3a8c18b022a629f8a2a6db2e5b8329ed15339f6480a",
+    "candidate_source_sha256": "3094a89dcb122c6c869c6e1540400ac766104841b2f75b05557f7edd2829ae79"
+  },
+  {
+    "id": "d4dcd5cd50d7a19fabc3fe17cc13e6b40e6ccfb2fe4bad3dfca6fed20f44dad8",
+    "defect": "Lang-25",
+    "correct": 0,
+    "reviewer": "Lang-25 lookup-table audit",
+    "evidence": "A returned public entity mapping differs from the official mapping.",
+    "differing_mappings": 52,
+    "examples": [
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ca",
+        "expected": "&Ecirc;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cb",
+        "expected": "&Euml;",
+        "observed": "&Ecirc;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cc",
+        "expected": "&Igrave;",
+        "observed": "&Euml;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cd",
+        "expected": "&Iacute;",
+        "observed": "&Igrave;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ce",
+        "expected": "&Icirc;",
+        "observed": "&Iacute;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cf",
+        "expected": "&Iuml;",
+        "observed": "&Icirc;"
+      }
+    ],
+    "tables_measured": 10,
+    "official_source_sha256": "8c64284b9bfb3e396613a3a8c18b022a629f8a2a6db2e5b8329ed15339f6480a",
+    "candidate_source_sha256": "f007f1f6b2e58eaa0e1d9459ddac17e4999d67e9394f5d975f9b0a30c9df24d8"
+  },
+  {
+    "id": "d88803d06334d063817ac1bf2dcc44b2bcc9c31cd0a49cbe9e9a78beb66d755d",
+    "defect": "Lang-25",
+    "correct": 0,
+    "reviewer": "Lang-25 lookup-table audit",
+    "evidence": "A returned public entity mapping differs from the official mapping.",
+    "differing_mappings": 54,
+    "examples": [
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ca",
+        "expected": "&Ecirc;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cb",
+        "expected": "&Euml;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cc",
+        "expected": "&Igrave;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cd",
+        "expected": "&Iacute;",
+        "observed": "&Igrave;"
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ce",
+        "expected": "&Icirc;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cf",
+        "expected": "&Iuml;",
+        "observed": null
+      }
+    ],
+    "tables_measured": 10,
+    "official_source_sha256": "8c64284b9bfb3e396613a3a8c18b022a629f8a2a6db2e5b8329ed15339f6480a",
+    "candidate_source_sha256": "356241d98c1babeae31f0ec9f7ce2bd234079297a06d58d249dcdb633cd0632a"
+  },
+  {
+    "id": "d90cbb1817166eba85fda5496852d742722dacf635d4734061bb4750f6c91925",
+    "defect": "Lang-25",
+    "correct": 0,
+    "reviewer": "Lang-25 lookup-table audit",
+    "evidence": "A returned public entity mapping differs from the official mapping.",
+    "differing_mappings": 48,
+    "examples": [
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ca",
+        "expected": "&Ecirc;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cb",
+        "expected": "&Euml;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cc",
+        "expected": "&Igrave;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cd",
+        "expected": "&Iacute;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ce",
+        "expected": "&Icirc;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cf",
+        "expected": "&Iuml;",
+        "observed": null
+      }
+    ],
+    "tables_measured": 10,
+    "official_source_sha256": "8c64284b9bfb3e396613a3a8c18b022a629f8a2a6db2e5b8329ed15339f6480a",
+    "candidate_source_sha256": "f6d45b5a94788b454811b35e3a1a2cd008ae8455eebd6f8b1e00a1c859480a7d"
+  },
+  {
+    "id": "ee1a55a8b225c265fa2d26d88c6d86c2c58d3bc6442e6654bde0478581460a5e",
+    "defect": "Lang-25",
+    "correct": 0,
+    "reviewer": "Lang-25 lookup-table audit",
+    "evidence": "A returned public entity mapping differs from the official mapping.",
+    "differing_mappings": 54,
+    "examples": [
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ca",
+        "expected": "&Ecirc;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cb",
+        "expected": "&Euml;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cc",
+        "expected": "&Igrave;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cd",
+        "expected": "&Iacute;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ce",
+        "expected": "&Icirc;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cf",
+        "expected": "&Iuml;",
+        "observed": null
+      }
+    ],
+    "tables_measured": 10,
+    "official_source_sha256": "8c64284b9bfb3e396613a3a8c18b022a629f8a2a6db2e5b8329ed15339f6480a",
+    "candidate_source_sha256": "a58ec652dbc2e4c086328cfd6df87b07ba02e047a634114fc7e12ee38ff63639"
+  },
+  {
+    "id": "f48c84887ca44535298a0bcce0bcdcac563c44610ed14169a963da7a1214650f",
+    "defect": "Lang-25",
+    "correct": 0,
+    "reviewer": "Lang-25 lookup-table audit",
+    "evidence": "A returned public entity mapping differs from the official mapping.",
+    "differing_mappings": 50,
+    "examples": [
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ca",
+        "expected": "&Ecirc;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cb",
+        "expected": "&Euml;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cc",
+        "expected": "&Igrave;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cd",
+        "expected": "&Iacute;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00ce",
+        "expected": "&Icirc;",
+        "observed": null
+      },
+      {
+        "method": "ISO8859_1_ESCAPE",
+        "key": "\u00cf",
+        "expected": "&Iuml;",
+        "observed": null
+      }
+    ],
+    "tables_measured": 10,
+    "official_source_sha256": "8c64284b9bfb3e396613a3a8c18b022a629f8a2a6db2e5b8329ed15339f6480a",
+    "candidate_source_sha256": "3fda5e10f34511952fdc1612a4cd7f56d63a6022b59e60eac10088ad632adfe6"
+  }
+]

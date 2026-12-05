@@ -1,0 +1,141 @@
+[
+  {
+    "id": "02b3ca34486dcea3c73bd1f9e80c5bad49eb99f34216b6f33df694f600203986",
+    "defect": "Mockito-29",
+    "correct": 0,
+    "reviewer": "Mockito differential audit",
+    "evidence": "Same(null).describeTo must append the official null description; this candidate appends nothing.",
+    "expected": {
+      "describe_null": "same(null)",
+      "describe_text": "same(\"word\")",
+      "describe_custom": "same(custom description)"
+    },
+    "observed": {
+      "describe_null": "same()",
+      "describe_text": "same(\"word\")",
+      "describe_custom": "same(custom description)"
+    },
+    "official_source_sha256": "7cb9e40e2e8dc62b23ce5071a4a1d732140219da81c369bfa68712973e25f12a",
+    "candidate_source_sha256": "af0f5d927a9651018abcaf85812a6c6c16c868e2ca7579d5873b4e37df48ee08"
+  },
+  {
+    "id": "3ce237d4d9cc0105e42af6a949da286887bf6d26b974420ec5de49f9d321b1c9",
+    "defect": "Mockito-29",
+    "correct": 1,
+    "reviewer": "Mockito differential audit",
+    "evidence": "Across both null and non-null branches, the same string is appended once; wanted has declared type Object.",
+    "expected": {
+      "describe_null": "same(null)",
+      "describe_text": "same(\"word\")",
+      "describe_custom": "same(custom description)"
+    },
+    "observed": {
+      "describe_null": "same(null)",
+      "describe_text": "same(\"word\")",
+      "describe_custom": "same(custom description)"
+    },
+    "official_source_sha256": "7cb9e40e2e8dc62b23ce5071a4a1d732140219da81c369bfa68712973e25f12a",
+    "candidate_source_sha256": "8ef9e82aac1e5f5537833ac160c159f97e44050390bf9b7e27cd9dcf9bc4ff14"
+  },
+  {
+    "id": "55ac1276be3955d9d0a17e9c8d436d50c42cd7aef9d7534eb0ed414ae6eb7ae0",
+    "defect": "Mockito-29",
+    "correct": 1,
+    "reviewer": "Mockito differential audit",
+    "evidence": "Across both null and non-null branches, the same string is appended once; wanted has declared type Object.",
+    "expected": {
+      "describe_null": "same(null)",
+      "describe_text": "same(\"word\")",
+      "describe_custom": "same(custom description)"
+    },
+    "observed": {
+      "describe_null": "same(null)",
+      "describe_text": "same(\"word\")",
+      "describe_custom": "same(custom description)"
+    },
+    "official_source_sha256": "7cb9e40e2e8dc62b23ce5071a4a1d732140219da81c369bfa68712973e25f12a",
+    "candidate_source_sha256": "cbfe81a7012207e0b7de745679daa685eb4b93ba93045aa095c44b65173b56bf"
+  },
+  {
+    "id": "b580ac78a4415f84e136860541e0ed30b7221bf64280875223c343863dd8316f",
+    "defect": "Mockito-29",
+    "correct": 1,
+    "reviewer": "Mockito differential audit",
+    "evidence": "Across both null and non-null branches, the same string is appended once; wanted has declared type Object.",
+    "expected": {
+      "describe_null": "same(null)",
+      "describe_text": "same(\"word\")",
+      "describe_custom": "same(custom description)"
+    },
+    "observed": {
+      "describe_null": "same(null)",
+      "describe_text": "same(\"word\")",
+      "describe_custom": "same(custom description)"
+    },
+    "official_source_sha256": "7cb9e40e2e8dc62b23ce5071a4a1d732140219da81c369bfa68712973e25f12a",
+    "candidate_source_sha256": "22c103cc4495a4c09a4a6195c1f9cc574b38ed2414b293d9e2b89a903b601687"
+  },
+  {
+    "id": "07dd62457777d16154a509e658181578e0dc772f2f3b3557f0b4e346eb13271b",
+    "defect": "Mockito-38",
+    "correct": 0,
+    "reviewer": "Mockito differential audit",
+    "evidence": "An argument of null matches the literal description null in the official comparison; an early false changes that outcome.",
+    "expected": {
+      "matcher_null_argument_null": "true",
+      "matcher_other_argument_null": "false",
+      "matcher_same_text": "true",
+      "matcher_other_text": "false"
+    },
+    "observed": {
+      "matcher_null_argument_null": "false",
+      "matcher_other_argument_null": "false",
+      "matcher_same_text": "true",
+      "matcher_other_text": "false"
+    },
+    "official_source_sha256": "82bc11f5a87a13b1f0f0fd6855b689fa7cc95bba38e9cde5c1c57c6d9fc0b3da",
+    "candidate_source_sha256": "c1547def0476378aa03d42363b40ad90da8e2a27a75ef19d422985469286ceb4"
+  },
+  {
+    "id": "0b01ec6ca0d1966895b92deb2c53ba7d8f4e5b05f742826540859d8d567426c2",
+    "defect": "Mockito-38",
+    "correct": 0,
+    "reviewer": "Mockito differential audit",
+    "evidence": "An argument of null matches the literal description null in the official comparison; an early false changes that outcome.",
+    "expected": {
+      "matcher_null_argument_null": "true",
+      "matcher_other_argument_null": "false",
+      "matcher_same_text": "true",
+      "matcher_other_text": "false"
+    },
+    "observed": {
+      "matcher_null_argument_null": "false",
+      "matcher_other_argument_null": "false",
+      "matcher_same_text": "true",
+      "matcher_other_text": "false"
+    },
+    "official_source_sha256": "82bc11f5a87a13b1f0f0fd6855b689fa7cc95bba38e9cde5c1c57c6d9fc0b3da",
+    "candidate_source_sha256": "f1ae2542b4127f5b781de4f38350ae4e46f97b3315944d0f6e4d50ad578f0a44"
+  },
+  {
+    "id": "df443118d6162319dcc3ebdd1604fe9dc4db265037375fea4f37bc44d85e6b3f",
+    "defect": "Mockito-38",
+    "correct": 0,
+    "reviewer": "Mockito differential audit",
+    "evidence": "An argument of null matches the literal description null in the official comparison; an early false changes that outcome.",
+    "expected": {
+      "matcher_null_argument_null": "true",
+      "matcher_other_argument_null": "false",
+      "matcher_same_text": "true",
+      "matcher_other_text": "false"
+    },
+    "observed": {
+      "matcher_null_argument_null": "false",
+      "matcher_other_argument_null": "false",
+      "matcher_same_text": "true",
+      "matcher_other_text": "false"
+    },
+    "official_source_sha256": "82bc11f5a87a13b1f0f0fd6855b689fa7cc95bba38e9cde5c1c57c6d9fc0b3da",
+    "candidate_source_sha256": "a0f62970fb23a8a37992ba96b4a810ece16773dc431800fcc1cea4bfc27c91c5"
+  }
+]

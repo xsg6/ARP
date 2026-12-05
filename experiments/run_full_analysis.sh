@@ -196,15 +196,20 @@ reconstruction_analysis() {
 
 injection_analysis() {
     local run="$root/rq5-full-injection" out="$combined/analysis" arm path
-    await_file "$out/complete.txt" "$root/full-suite-analysis.pid"
+    local cache="${TYY_RQ5_FEATURE_CACHE:-$out/features.npz}"
+    local ready="${TYY_RQ5_ASSESSMENT_COMPLETE:-$out/complete.txt}"
+    local producer="${TYY_RQ5_ASSESSMENT_PID:-$root/full-suite-analysis.pid}"
+    await_file "$ready" "$producer"
     mkdir -p "$run"
     exec 9>"$run/.lock"
     flock -n 9
     export CUDA_VISIBLE_DEVICES="${TYY_RQ5_GPUS:-2,5}"
     python "$code/full_analysis.py" "$combined" "$run" injection-inputs
     if [[ ! -s "$run/adapter.pt" ]]; then
-        if [[ ! -s "$out/features.npz" ]]; then extract_features "$out/manifest.jsonl" "$out/features.npz"; fi
-        python "$code/injection.py" train "$out/manifest.jsonl" "$out/features.npz" "$run/adapter.pt.tmp" \
+        if [[ ! -s "$cache" && -z "${TYY_RQ5_FEATURE_CACHE:-}" ]]; then extract_features "$out/manifest.jsonl" "$cache"; fi
+        test -s "$cache"
+        printf 'RQ5 feature cache %s\n' "$cache"
+        python "$code/injection.py" train "$out/manifest.jsonl" "$cache" "$run/adapter.pt.tmp" \
             --model "$generator" --revision local --device cuda --max-memory-gib 9 --epochs 1 --lr .001 --seed 11
         mv "$run/adapter.pt.tmp" "$run/adapter.pt"
     fi

@@ -1,0 +1,101 @@
+{
+  "frozen_trace_verified": true,
+  "inputs": {
+    "predictions_sha256": "8173b8ad1fb2a808d5476f1c811492d09eeb01926d0f655b0ab1450205489268",
+    "manifest_sha256": "99dbb717167b1ed53061ffbdac538b05eacaeb517a8e39bcc5a9d9da00c69f36",
+    "gpu_features_sha256": "16919275ab21a6c6be338532303050c0d1b347b2fa3f6340e78c0ea00c760bd0"
+  },
+  "training_projects": {
+    "Closure": 42
+  },
+  "calibration": {
+    "defects": 1,
+    "candidates": 3,
+    "plausible_candidates": 1,
+    "temperature": 403.4273141055171,
+    "p": {
+      "min": 0.50211173,
+      "median": 0.5034715,
+      "max": 0.5049095
+    },
+    "u": {
+      "min": 0.0044947853,
+      "median": 0.0060200025,
+      "max": 0.007217652
+    },
+    "relative_bonus_at_start": {
+      "min": 0.0022369922466873218,
+      "median": 0.002989946929354861,
+      "max": 0.003587739420330947
+    },
+    "brier_raw": 0.3122617422381976,
+    "brier_calibrated": 0.25039876487508295,
+    "brier_half": 0.25
+  },
+  "planning": {
+    "estimate_seconds": {
+      "min": 124.0939161587889,
+      "median": 146.00777084792685,
+      "max": 171.49084837703057
+    },
+    "actual_seconds": {
+      "min": 26.62765212683007,
+      "median": 39.03529133507982,
+      "max": 187.09940187074244
+    },
+    "no_feature_overhead": [
+      {
+        "budget": 30.0,
+        "actual_can_run": 7,
+        "expected_can_run": 0,
+        "blocked_despite_actual_duration": 7,
+        "blocked_despite_affordable_correct": 5
+      },
+      {
+        "budget": 60.0,
+        "actual_can_run": 21,
+        "expected_can_run": 0,
+        "blocked_despite_actual_duration": 21,
+        "blocked_despite_affordable_correct": 20
+      },
+      {
+        "budget": 120.0,
+        "actual_can_run": 24,
+        "expected_can_run": 0,
+        "blocked_despite_actual_duration": 24,
+        "blocked_despite_affordable_correct": 23
+      },
+      {
+        "budget": 240.0,
+        "actual_can_run": 30,
+        "expected_can_run": 30,
+        "blocked_despite_actual_duration": 0,
+        "blocked_despite_affordable_correct": 0
+      },
+      {
+        "budget": 480.0,
+        "actual_can_run": 30,
+        "expected_can_run": 30,
+        "blocked_despite_actual_duration": 0,
+        "blocked_despite_affordable_correct": 0
+      }
+    ]
+  },
+  "feature_time_seconds": {
+    "cpu_features": {
+      "min": 30.126799914985895,
+      "median": 110.75516491476446,
+      "max": 310.4465638352558
+    },
+    "features_cached": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "gpu_features": {
+      "min": 0.1512552946805954,
+      "median": 0.38324919319711626,
+      "max": 0.6377078159712255
+    }
+  }
+}

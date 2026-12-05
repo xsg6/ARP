@@ -1,0 +1,47 @@
+{
+  "stage": "encode",
+  "input": "/home/keyan/TYY/thesis-experiments/full-suite-combined/analysis/manifest.jsonl",
+  "out": "/home/keyan/TYY/thesis-experiments/design-audit-20261205/gpu4-full/.encode.i8Ny2W/features.npz",
+  "device": "cuda",
+  "encoder": "/home/keyan/TYY/models/unixcoder-base",
+  "encoder_revision": "local",
+  "decoders": [
+    "/home/keyan/TYY/models/Qwen2.5-Coder-1.5B",
+    "/home/keyan/TYY/models/Qwen2.5-Coder-7B",
+    "/home/keyan/TYY/models/Qwen2.5-Coder-0.5B"
+  ],
+  "decoder_revisions": [
+    "local",
+    "local",
+    "local"
+  ],
+  "encoder_limit": 512,
+  "context": 1024,
+  "max_memory_gib": null,
+  "profile": [
+    {
+      "model": "/home/keyan/TYY/models/unixcoder-base",
+      "extraction_seconds": 29.0223794025369,
+      "feature_bytes": 16985088,
+      "peak_cuda_bytes": 532709376
+    },
+    {
+      "model": "/home/keyan/TYY/models/Qwen2.5-Coder-1.5B",
+      "extraction_seconds": 61.698820339515805,
+      "feature_bytes": 113233920,
+      "peak_cuda_bytes": 3170569216
+    },
+    {
+      "model": "/home/keyan/TYY/models/Qwen2.5-Coder-7B",
+      "extraction_seconds": 113.07204779982567,
+      "feature_bytes": 264212480,
+      "peak_cuda_bytes": 15440843776
+    },
+    {
+      "model": "/home/keyan/TYY/models/Qwen2.5-Coder-0.5B",
+      "extraction_seconds": 54.22541200835258,
+      "feature_bytes": 66053120,
+      "peak_cuda_bytes": 1043331072
+    }
+  ]
+}
