@@ -1,0 +1,75 @@
+{
+  "timestamp": "2026-12-06T19:42:25+08:00",
+  "defect_ids": [
+    "Lang-11"
+  ],
+  "target_injected_draws": 9850,
+  "paired_comparison_key": [
+    "defect",
+    "draw",
+    "prompt_sha256",
+    "batch_seed"
+  ],
+  "original_baseline": {
+    "count": 10,
+    "parse_status": {
+      "parsed": 9,
+      "no_change": 1
+    },
+    "invalid_json_fence_tags": {},
+    "token_limit_hits": 0,
+    "invalid_json_with_eos": 0,
+    "token_counts": [
+      39,
+      12,
+      39,
+      37,
+      42,
+      42,
+      67,
+      22,
+      38,
+      44
+    ],
+    "seconds_by_batch": {
+      "0": 3.158190578222275,
+      "5": 3.3251946587115526
+    }
+  },
+  "recovered_injected": {
+    "count": 10,
+    "parse_status": {
+      "invalid_json": 9,
+      "no_change": 1
+    },
+    "invalid_json_fence_tags": {
+      "json": 7,
+      "no fence": 2
+    },
+    "token_limit_hits": 4,
+    "invalid_json_with_eos": 5,
+    "token_counts": [
+      59,
+      11,
+      215,
+      198,
+      512,
+      17,
+      512,
+      512,
+      512,
+      76
+    ],
+    "seconds_by_batch": {
+      "0": 1012.4599588490091,
+      "5": 1007.4149867980741
+    }
+  },
+  "recovered_injected_arm": "/home/keyan/TYY/thesis-experiments/rq5-full-injection/recovery/injected-cuda-5",
+  "recovered_injected_unique_candidates": 0,
+  "classification_scope": "Early checkpoint on one defect. This is a parse diagnostic and does not estimate the injection effect.",
+  "input_checkpoint_sha256": {
+    "draws/Lang-11/000.jsonl": "335db9cdcb402825ec42d05dc18a9597640d2de672dc667156e4bd122f727a06",
+    "draws/Lang-11/005.jsonl": "5f81e4446903e00b5d455d2df33ad2283676f6b580b8a33b191d31b9992df8ad"
+  }
+}
