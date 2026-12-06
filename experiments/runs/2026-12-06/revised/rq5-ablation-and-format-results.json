@@ -1,0 +1,158 @@
+{
+  "timestamp": "2026-12-06T19:48:00+08:00",
+  "server_directory": "/home/keyan/TYY/thesis-experiments/revised-experiments-20261206",
+  "ablation": {
+    "defect": "Lang-11",
+    "baseline_draw": 0,
+    "prompt_sha256": "f680a5c9d6559eefee3c0761e936ad78d54929bbbbb3b1e6ef6b92967973ce2b",
+    "continuation_sha256": "75dff3559d62b3534734e54e3cb77d54057581a23e2832a78f3460595f4cb666",
+    "placement": "CPU BF16 decoder, one shared teacher-forced forward pass",
+    "cpu_threads": 16,
+    "scope": "One archived baseline continuation from one defect. No new samples or pass-at-k estimates.",
+    "response_format_diagnostics": [
+      {
+        "draw": 0,
+        "ended_with_eos": true,
+        "contains_complete_json_object": false,
+        "contains_complete_region_map": false
+      },
+      {
+        "draw": 2,
+        "ended_with_eos": true,
+        "contains_complete_json_object": true,
+        "contains_complete_region_map": true
+      },
+      {
+        "draw": 3,
+        "ended_with_eos": true,
+        "contains_complete_json_object": false,
+        "contains_complete_region_map": false
+      },
+      {
+        "draw": 4,
+        "ended_with_eos": false,
+        "contains_complete_json_object": false,
+        "contains_complete_region_map": false
+      },
+      {
+        "draw": 5,
+        "ended_with_eos": true,
+        "contains_complete_json_object": false,
+        "contains_complete_region_map": false
+      },
+      {
+        "draw": 6,
+        "ended_with_eos": false,
+        "contains_complete_json_object": false,
+        "contains_complete_region_map": false
+      },
+      {
+        "draw": 7,
+        "ended_with_eos": false,
+        "contains_complete_json_object": false,
+        "contains_complete_region_map": false
+      },
+      {
+        "draw": 8,
+        "ended_with_eos": false,
+        "contains_complete_json_object": true,
+        "contains_complete_region_map": true
+      },
+      {
+        "draw": 9,
+        "ended_with_eos": true,
+        "contains_complete_json_object": false,
+        "contains_complete_region_map": false
+      }
+    ],
+    "arms": {
+      "base": {
+        "mean_target_log_probability": -0.20921176671981812,
+        "first_token_log_probability": -0.1001785472035408,
+        "changed_top_token_positions": 0,
+        "exact_target_top_token_positions": 36
+      },
+      "normalization_only": {
+        "mean_target_log_probability": -1.4577678442001343,
+        "first_token_log_probability": -2.338181257247925,
+        "changed_top_token_positions": 0,
+        "exact_target_top_token_positions": 36
+      },
+      "learned_prototype": {
+        "mean_target_log_probability": -1.1876773834228516,
+        "first_token_log_probability": -1.5739452838897705,
+        "changed_top_token_positions": 1,
+        "exact_target_top_token_positions": 35
+      }
+    },
+    "prompt_tokens": 1026,
+    "continuation_tokens": 39,
+    "relative_norm_only_hidden_delta": 0.563868025907808,
+    "relative_prototype_hidden_delta": 0.023635208528538676
+  },
+  "ablation_input_sha256": "b65db9856c03a8aee26527ceae1f16f5b2a356f107f1fdaf14c1fa31f7d78109",
+  "format_sensitivity": {
+    "changed_patch_candidates": 2,
+    "complete_embedded_maps": [
+      {
+        "draw": 2,
+        "ended_with_eos": true,
+        "leading_nonspace_chars": 7,
+        "parser_result": "parsed",
+        "trailing_nonspace_chars": 303
+      },
+      {
+        "draw": 8,
+        "ended_with_eos": false,
+        "leading_nonspace_chars": 7,
+        "parser_result": "parsed",
+        "trailing_nonspace_chars": 1891
+      }
+    ],
+    "distinct_positive_training_defects": 11,
+    "inspected_draws": 10,
+    "positive_training_target_formats": {
+      "fenced_java": 16,
+      "json_object": 3
+    },
+    "scope": "Matched Lang-11 checkpoint only. Format sensitivity is isolated from the formal parser and the two injections arms.",
+    "source_manifest": "/home/keyan/TYY/thesis-experiments/full-suite-combined/analysis/manifest.jsonl",
+    "source_manifest_sha256": "c4d1acf931f7342e24c0acab57a299e8585c9890b3395f06f360f90424c8951b",
+    "strict_invalid_draws": 9,
+    "training_positives": 19,
+    "validation": [
+      {
+        "candidate_id": "04caa10c32e9ef5e8d3a47056af4f4c2c952847c4bbe23c01c6d6e797e653cbf",
+        "original_draws": [
+          8
+        ],
+        "status": "tests_failed",
+        "wall_seconds": 38.53630310157314,
+        "checkout_seconds": 13.085810800082982,
+        "apply_seconds": 0.0697443257085979,
+        "attempt": 1,
+        "sha256": "b2986a37d2cb4fa95464878debff45334440639a88e62d3434dabfec498bc237"
+      },
+      {
+        "candidate_id": "f195379ea9843f1d02c9137942cedf79906f4d50730e3671b3667385e84e2810",
+        "original_draws": [
+          2
+        ],
+        "status": "compile_failed",
+        "wall_seconds": 18.931897080037743,
+        "checkout_seconds": 13.087008846923709,
+        "apply_seconds": 0.06867020390927792,
+        "attempt": 1,
+        "sha256": "6143986527ee898879fdba60ad0b3f067ebdae304cfd072b10d5f61f4bbf7031"
+      }
+    ],
+    "input_sha256": "40d20c59452cb0492b0907a0e702145d111d329510930819320ed619ccf4d573"
+  },
+  "experiment_design": {
+    "existing_main_run": "Preserve the strict parser, frozen adapter and generation checkpoints.",
+    "ablation_design": "Base, unchanged hook with a zero prototype, and unchanged hook with the learned prototype.",
+    "interpretation": "The zero prototype keeps layer normalization active. The base versus zero-prototype comparison measures layer normalization on a fixed continuation. The two hooked arms compare the prototype under identical normalization.",
+    "limitation": "One previously archived continuation from Lang-11. Teacher forcing does not measure free generation or repair accuracy."
+  },
+  "code_sha256": "572682fc895779886601fd3f99d042ad573773d305eecc81d0cb61680aca77e4"
+}
