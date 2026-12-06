@@ -1,0 +1,176 @@
+{
+  "checked_at": "2026-12-06T18:55:18+08:00",
+  "completed_at": "2026-12-06T06:35:05+08:00",
+  "dataset": {
+    "defects": 395,
+    "draws": 19750,
+    "eligible": 1843,
+    "outcomes": {
+      "compile_failed": 7307,
+      "passed": 233,
+      "source_span_mismatch": 1,
+      "test_timeout": 31,
+      "tests_failed": 1749
+    },
+    "label_coverage": {
+      "cal": {
+        "all_labels": {
+          "0": 135,
+          "1": 17
+        },
+        "defects": 40,
+        "defects_with_labels": 25,
+        "plausible_labels": {
+          "1": 17
+        }
+      },
+      "test": {
+        "all_labels": {
+          "0": 888,
+          "1": 58
+        },
+        "defects": 197,
+        "defects_with_labels": 144,
+        "plausible_labels": {
+          "1": 58
+        }
+      },
+      "train": {
+        "all_labels": {
+          "0": 726,
+          "1": 19
+        },
+        "defects": 158,
+        "defects_with_labels": 113,
+        "plausible_labels": {
+          "0": 2,
+          "1": 19
+        }
+      }
+    }
+  },
+  "rank_mrr": {
+    "fusion": 0.5932367149758454,
+    "generation": 0.6829710144927537,
+    "last": 0.6466183574879227,
+    "small": 0.57324016563147
+  },
+  "schedule": {
+    "schedule": [
+      {
+        "policy": "joint",
+        "budget": "60.0",
+        "bugs": "197",
+        "repaired": "0",
+        "attempts": "0",
+        "repairable": "23"
+      },
+      {
+        "policy": "joint",
+        "budget": "240.0",
+        "bugs": "197",
+        "repaired": "9",
+        "attempts": "105",
+        "repairable": "23"
+      },
+      {
+        "policy": "joint",
+        "budget": "480.0",
+        "bugs": "197",
+        "repaired": "16",
+        "attempts": "315",
+        "repairable": "23"
+      },
+      {
+        "policy": "ratio",
+        "budget": "60.0",
+        "bugs": "197",
+        "repaired": "0",
+        "attempts": "0",
+        "repairable": "23"
+      },
+      {
+        "policy": "ratio",
+        "budget": "240.0",
+        "bugs": "197",
+        "repaired": "9",
+        "attempts": "105",
+        "repairable": "23"
+      },
+      {
+        "policy": "ratio",
+        "budget": "480.0",
+        "bugs": "197",
+        "repaired": "17",
+        "attempts": "315",
+        "repairable": "23"
+      }
+    ],
+    "cached_schedule": [
+      {
+        "policy": "joint",
+        "budget": "60.0",
+        "bugs": "197",
+        "repaired": "0",
+        "attempts": "0",
+        "repairable": "23"
+      },
+      {
+        "policy": "joint",
+        "budget": "240.0",
+        "bugs": "197",
+        "repaired": "21",
+        "attempts": "662",
+        "repairable": "23"
+      },
+      {
+        "policy": "joint",
+        "budget": "480.0",
+        "bugs": "197",
+        "repaired": "23",
+        "attempts": "809",
+        "repairable": "23"
+      },
+      {
+        "policy": "ratio",
+        "budget": "60.0",
+        "bugs": "197",
+        "repaired": "0",
+        "attempts": "0",
+        "repairable": "23"
+      },
+      {
+        "policy": "ratio",
+        "budget": "240.0",
+        "bugs": "197",
+        "repaired": "21",
+        "attempts": "661",
+        "repairable": "23"
+      },
+      {
+        "policy": "ratio",
+        "budget": "480.0",
+        "bugs": "197",
+        "repaired": "23",
+        "attempts": "809",
+        "repairable": "23"
+      }
+    ]
+  },
+  "settings": {
+    "k": 2,
+    "threshold": 0.27657520771026634,
+    "reward": 0.25,
+    "cost_mae_seconds": 46.64127898646884
+  },
+  "rq5": {
+    "baseline_defects": 197,
+    "baseline_draws": 9850,
+    "baseline_unique": 4493,
+    "baseline_passed": 165,
+    "injected_draws": 0,
+    "injection_complete": false,
+    "last_error": "CUDA OOM during model loading",
+    "resume": "queued for the original GPU pair (2,5)"
+  }
+}
