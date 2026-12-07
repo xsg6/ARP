@@ -1,0 +1,108 @@
+{
+  "candidate_count": 9321,
+  "development_label_updates": [
+    "83661bdec064aa71e66f905c2b1ffca877edf0e7acebaa796903163bd4e229f9",
+    "c576a26ba103d7e15cac05ac9ad4fa1c5289bc5e24e94d34951c1699c58dc743",
+    "cab42b6d66911bfaa517e4361c721073559039062599d48c43de7a3d97c1c996",
+    "d57c5a8174095effff52d835c7cea9cb4b5c3560c6e8534bf305f92b95778e3b",
+    "f0584538323d53f7872fe3cf4bb3f96385aa3137b11449337db2ef5637d63953"
+  ],
+  "folds": [
+    {
+      "train": {
+        "candidates": 1145,
+        "defects": 44,
+        "positive": 10
+      },
+      "early_stop": {
+        "candidates": 1079,
+        "defects": 44,
+        "positive": 2
+      },
+      "calibration": {
+        "candidates": 904,
+        "defects": 43,
+        "positive": 13
+      },
+      "out_of_fold": {
+        "candidates": 1668,
+        "defects": 66,
+        "positive": 18
+      }
+    },
+    {
+      "train": {
+        "candidates": 1110,
+        "defects": 43,
+        "positive": 11
+      },
+      "early_stop": {
+        "candidates": 1095,
+        "defects": 44,
+        "positive": 11
+      },
+      "calibration": {
+        "candidates": 1014,
+        "defects": 45,
+        "positive": 9
+      },
+      "out_of_fold": {
+        "candidates": 1577,
+        "defects": 65,
+        "positive": 12
+      }
+    },
+    {
+      "train": {
+        "candidates": 1195,
+        "defects": 44,
+        "positive": 16
+      },
+      "early_stop": {
+        "candidates": 1051,
+        "defects": 43,
+        "positive": 4
+      },
+      "calibration": {
+        "candidates": 999,
+        "defects": 44,
+        "positive": 10
+      },
+      "out_of_fold": {
+        "candidates": 1551,
+        "defects": 66,
+        "positive": 13
+      }
+    }
+  ],
+  "coverage": {
+    "train": {
+      "0": 3791,
+      "1": 23,
+      "unknown": 32
+    },
+    "cal": {
+      "0": 962,
+      "1": 20
+    },
+    "test": {
+      "0": 4312,
+      "1": 58,
+      "unknown": 123
+    }
+  },
+  "zero_beta_identical_replay_pairs": 15760,
+  "scheduler_checks": [
+    "First versus best return",
+    "Best-return scoring costs",
+    "Unknown-label correctness bounds",
+    "Late candidate rejection",
+    "No labels/outcomes in online decision records"
+  ],
+  "checkpoint_count": 60,
+  "limitations": [
+    "Historical validation durations exclude cleanup; replay is not a new end-to-end timing measurement",
+    "Live validation includes cleanup and rejects late passing results",
+    "Only 18 development defects and 23 test defects have known correct candidates"
+  ]
+}

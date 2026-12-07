@@ -1,0 +1,358 @@
+{
+  "observed": "2026-12-07T15:44:37.600343+08:00",
+  "live_completed": 186,
+  "live_expected": 788,
+  "live_by_arm": {
+    "probability": {
+      "completed": 48,
+      "returned": 9,
+      "attempts": 255,
+      "deadline_overshoots": 20
+    },
+    "generation": {
+      "completed": 45,
+      "returned": 9,
+      "attempts": 254,
+      "deadline_overshoots": 19
+    },
+    "ratio": {
+      "completed": 49,
+      "returned": 10,
+      "attempts": 254,
+      "deadline_overshoots": 21
+    },
+    "joint": {
+      "completed": 44,
+      "returned": 7,
+      "attempts": 235,
+      "deadline_overshoots": 19
+    }
+  },
+  "phases": {
+    "features": true,
+    "scores": true,
+    "replay": true,
+    "injection_generation": true,
+    "injection_validation": true,
+    "live": false,
+    "audit": true
+  },
+  "completed_results": {
+    "main_60s_replay": [
+      {
+        "density": "10",
+        "features": "charged_measured_features",
+        "arm": "generation",
+        "beta": "0.0",
+        "budget": "60",
+        "rule": "first",
+        "defects": "197.0",
+        "attempted": "1419.0",
+        "correct_lower": "8.0",
+        "correct_upper": "22.0",
+        "unknown_returned": "14.0",
+        "elapsed": "11096.632835453376",
+        "returned": "23.0"
+      },
+      {
+        "density": "10",
+        "features": "charged_measured_features",
+        "arm": "probability",
+        "beta": "0.0",
+        "budget": "60",
+        "rule": "first",
+        "defects": "197.0",
+        "attempted": "1215.0",
+        "correct_lower": "7.0",
+        "correct_upper": "23.0",
+        "unknown_returned": "16.0",
+        "elapsed": "11115.433521006722",
+        "returned": "24.0"
+      },
+      {
+        "density": "10",
+        "features": "charged_measured_features",
+        "arm": "ratio",
+        "beta": "0.0",
+        "budget": "60",
+        "rule": "first",
+        "defects": "197.0",
+        "attempted": "1240.0",
+        "correct_lower": "7.0",
+        "correct_upper": "21.0",
+        "unknown_returned": "14.0",
+        "elapsed": "11105.010143447667",
+        "returned": "22.0"
+      },
+      {
+        "density": "10",
+        "features": "charged_measured_features",
+        "arm": "joint",
+        "beta": "0.0",
+        "budget": "60",
+        "rule": "first",
+        "defects": "197.0",
+        "attempted": "1240.0",
+        "correct_lower": "7.0",
+        "correct_upper": "21.0",
+        "unknown_returned": "14.0",
+        "elapsed": "11105.010143447667",
+        "returned": "22.0"
+      },
+      {
+        "density": "10",
+        "features": "precomputed_features",
+        "arm": "generation",
+        "beta": "0.0",
+        "budget": "60",
+        "rule": "first",
+        "defects": "197.0",
+        "attempted": "1419.0",
+        "correct_lower": "8.0",
+        "correct_upper": "22.0",
+        "unknown_returned": "14.0",
+        "elapsed": "11096.632835453376",
+        "returned": "23.0"
+      },
+      {
+        "density": "10",
+        "features": "precomputed_features",
+        "arm": "probability",
+        "beta": "0.0",
+        "budget": "60",
+        "rule": "first",
+        "defects": "197.0",
+        "attempted": "1259.0",
+        "correct_lower": "8.0",
+        "correct_upper": "25.0",
+        "unknown_returned": "17.0",
+        "elapsed": "11074.282410968095",
+        "returned": "26.0"
+      },
+      {
+        "density": "10",
+        "features": "precomputed_features",
+        "arm": "ratio",
+        "beta": "0.0",
+        "budget": "60",
+        "rule": "first",
+        "defects": "197.0",
+        "attempted": "1278.0",
+        "correct_lower": "7.0",
+        "correct_upper": "23.0",
+        "unknown_returned": "16.0",
+        "elapsed": "11067.420132522471",
+        "returned": "24.0"
+      },
+      {
+        "density": "10",
+        "features": "precomputed_features",
+        "arm": "joint",
+        "beta": "0.0",
+        "budget": "60",
+        "rule": "first",
+        "defects": "197.0",
+        "attempted": "1278.0",
+        "correct_lower": "7.0",
+        "correct_upper": "23.0",
+        "unknown_returned": "16.0",
+        "elapsed": "11067.420132522471",
+        "returned": "24.0"
+      }
+    ],
+    "development_selected_beta": {
+      "1": {
+        "density": 1,
+        "beta": 0.0,
+        "correct_lower": 3,
+        "correct_upper": 3,
+        "elapsed": 11858.888881106861
+      },
+      "3": {
+        "density": 3,
+        "beta": 0.0,
+        "correct_lower": 2,
+        "correct_upper": 3,
+        "elapsed": 11857.205783603247
+      },
+      "5": {
+        "density": 5,
+        "beta": 0.0,
+        "correct_lower": 4,
+        "correct_upper": 4,
+        "elapsed": 11843.641171370633
+      },
+      "10": {
+        "density": 10,
+        "beta": 0.0,
+        "correct_lower": 3,
+        "correct_upper": 4,
+        "elapsed": 11861.531073782593
+      }
+    },
+    "dev95_pruning": [
+      {
+        "density": "1",
+        "arm": "generation",
+        "k": "25",
+        "threshold": "-0.5281243960357989",
+        "dev_retained": "18",
+        "dev_repairable": "18",
+        "dev_retention": "1.0",
+        "dev_validation_seconds": "86465.28692849912",
+        "test_known_repairable": "23",
+        "test_known_retained": "23",
+        "test_seconds": "63557.06735628843"
+      },
+      {
+        "density": "1",
+        "arm": "probability",
+        "k": "19",
+        "threshold": "0.004458450681214068",
+        "dev_retained": "18",
+        "dev_repairable": "18",
+        "dev_retention": "1.0",
+        "dev_validation_seconds": "94931.41450740024",
+        "test_known_repairable": "23",
+        "test_known_retained": "23",
+        "test_seconds": "63045.51141841384"
+      },
+      {
+        "density": "3",
+        "arm": "generation",
+        "k": "25",
+        "threshold": "-0.5281243960357989",
+        "dev_retained": "18",
+        "dev_repairable": "18",
+        "dev_retention": "1.0",
+        "dev_validation_seconds": "86465.28692849912",
+        "test_known_repairable": "23",
+        "test_known_retained": "23",
+        "test_seconds": "63557.06735628843"
+      },
+      {
+        "density": "3",
+        "arm": "probability",
+        "k": "18",
+        "threshold": "0.004237534892837744",
+        "dev_retained": "18",
+        "dev_repairable": "18",
+        "dev_retention": "1.0",
+        "dev_validation_seconds": "92365.40521325497",
+        "test_known_repairable": "23",
+        "test_known_retained": "23",
+        "test_seconds": "63730.16998288594"
+      },
+      {
+        "density": "5",
+        "arm": "generation",
+        "k": "25",
+        "threshold": "-0.5281243960357989",
+        "dev_retained": "18",
+        "dev_repairable": "18",
+        "dev_retention": "1.0",
+        "dev_validation_seconds": "86465.28692849912",
+        "test_known_repairable": "23",
+        "test_known_retained": "23",
+        "test_seconds": "63557.06735628843"
+      },
+      {
+        "density": "5",
+        "arm": "probability",
+        "k": "26",
+        "threshold": "0.001272621381984062",
+        "dev_retained": "18",
+        "dev_repairable": "18",
+        "dev_retention": "1.0",
+        "dev_validation_seconds": "113142.41432628036",
+        "test_known_repairable": "23",
+        "test_known_retained": "23",
+        "test_seconds": "73456.18038381264"
+      },
+      {
+        "density": "10",
+        "arm": "generation",
+        "k": "25",
+        "threshold": "-0.5281243960357989",
+        "dev_retained": "18",
+        "dev_repairable": "18",
+        "dev_retention": "1.0",
+        "dev_validation_seconds": "86465.28692849912",
+        "test_known_repairable": "23",
+        "test_known_retained": "23",
+        "test_seconds": "63557.06735628843"
+      },
+      {
+        "density": "10",
+        "arm": "probability",
+        "k": "26",
+        "threshold": "0.0009276066130885732",
+        "dev_retained": "18",
+        "dev_repairable": "18",
+        "dev_retention": "1.0",
+        "dev_validation_seconds": "113039.28149952553",
+        "test_known_repairable": "23",
+        "test_known_retained": "23",
+        "test_seconds": "73544.368816528"
+      }
+    ],
+    "injection": {
+      "base_residual_identical_text_draws": 13,
+      "by_arm": {
+        "base": {
+          "correct_lower": 0,
+          "correct_upper": 0,
+          "draws": 20,
+          "no_change": 4,
+          "parsed": 16,
+          "test_passing_draws": 2,
+          "unknown_passing_draws": 0,
+          "validation_compile_failed": 12,
+          "validation_passed": 2,
+          "validation_tests_failed": 2
+        },
+        "normalization_only": {
+          "draws": 20,
+          "expected_complete_java_fence": 10,
+          "invalid_json": 10
+        },
+        "original_injection": {
+          "draws": 20,
+          "expected_complete_java_fence": 8,
+          "invalid_json": 10,
+          "parsed": 2,
+          "test_passing_draws": 0,
+          "validation_compile_failed": 2
+        },
+        "residual_injection": {
+          "correct_lower": 0,
+          "correct_upper": 0,
+          "draws": 20,
+          "no_change": 4,
+          "parsed": 16,
+          "test_passing_draws": 2,
+          "unknown_passing_draws": 0,
+          "validation_compile_failed": 12,
+          "validation_passed": 2,
+          "validation_tests_failed": 2
+        }
+      },
+      "scope": "Four development cases only; descriptive parsing/compilation/test diagnostic, not held-out repair efficacy",
+      "unique_candidates": 21
+    }
+  },
+  "gpu_use": {
+    "feature_extraction": 0,
+    "neural_scoring": 5,
+    "residual_injection": 0,
+    "live_validation": "CPU Java compilation/tests"
+  },
+  "scope": "Exploratory redesign; live validation still in progress. Do not treat replay or development injection probe as final held-out repair results.",
+  "limitations": [
+    "Frozen pools include unresolved correctness labels",
+    "Only 18 development defects and 23 test defects have confirmed correct candidates",
+    "Per-fold early-stop positives range from 2 to 11, so model selection remains data-limited",
+    "Historical replay excludes archived cleanup time; real live runs count it",
+    "Beta zero makes ratio and joint identical policies"
+  ]
+}

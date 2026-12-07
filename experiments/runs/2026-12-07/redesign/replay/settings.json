@@ -1,0 +1,49 @@
+{
+  "pool_manifest_sha256": "b930540d8d2518f5b5dd2f7b4926172615e861d79fd9bb0fdb300ee296124b52",
+  "score_settings_sha256": "be52cae93e641f59a6a702f19a9e48422501441e7622659c6266a27b88a11924",
+  "cost_model": "size_band_median",
+  "development_cost_errors": {
+    "global_median": 24.067834061877747,
+    "size_band_median": 23.824894728119673
+  },
+  "selected_beta": {
+    "1": {
+      "density": 1,
+      "beta": 0.0,
+      "correct_lower": 3,
+      "correct_upper": 3,
+      "elapsed": 11858.888881106861
+    },
+    "3": {
+      "density": 3,
+      "beta": 0.0,
+      "correct_lower": 2,
+      "correct_upper": 3,
+      "elapsed": 11857.205783603247
+    },
+    "5": {
+      "density": 5,
+      "beta": 0.0,
+      "correct_lower": 4,
+      "correct_upper": 4,
+      "elapsed": 11843.641171370633
+    },
+    "10": {
+      "density": 10,
+      "beta": 0.0,
+      "correct_lower": 3,
+      "correct_upper": 4,
+      "elapsed": 11861.531073782593
+    }
+  },
+  "candidates": 9321,
+  "test_candidates": 4493,
+  "test_defects": 197,
+  "main_budget": 60,
+  "primary_return_rule": "first",
+  "additional_return_rule": "best",
+  "label_scope": "Unknown labels retained, correctness bounded",
+  "cost_selection": "Leave-project-out development model selection and OOF cost prediction; fit all development data only for test",
+  "timing_scope": "Measured-duration replay with recorded feature charges; live deadline validation is a separate run",
+  "multiplicity": "All densities and budgets reported; tests are exploratory on previously inspected projects"
+}

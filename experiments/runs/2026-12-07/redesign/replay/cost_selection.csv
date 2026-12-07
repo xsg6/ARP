@@ -1,0 +1,7 @@
+model,held_out_project,defects,candidates,defect_macro_mae
+global_median,Closure,133,3218,26.85551181729847
+global_median,Mockito,38,939,26.3662969073662
+global_median,Time,27,670,7.101066298932659
+size_band_median,Closure,133,3218,26.547008730182345
+size_band_median,Mockito,38,939,26.177991089289137
+size_band_median,Time,27,670,7.1041975429798505

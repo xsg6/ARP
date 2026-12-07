@@ -1,0 +1,1 @@
+{"draws": 80, "max_tokens": 512, "draws_per_arm_defect": 5, "dtype": "bfloat16", "sampling": {"temperature": 0.8, "top_p": 0.95}, "scope": "Development diagnostic only", "model_manifest_sha256": "9c9a93224dc77a3bf2bf6f7253d5de9542184d46dee44fe710d82bcf73ebd2d1", "selected": {"lr": 0.0003, "epoch": 10, "strength": 0.1, "calibration_defect_mean_nll": 0.4624492592045239}}
