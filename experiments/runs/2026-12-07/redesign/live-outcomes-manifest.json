@@ -1,0 +1,9 @@
+{
+  "raw_bytes": 2049398,
+  "raw_sha256": "ee724099eaf720173f51adefb97f6d13175a86119d2f44cc168bcb9d1ff80c36",
+  "gzip_bytes": 381453,
+  "gzip_sha256": "ef130aba21defc244273a76380499c78cf411272d47387aec9cc684adac0f30d",
+  "records": 788,
+  "validation_attempts": 4160,
+  "format": "Gzip-compressed UTF-8 JSON Lines; full per-arm attempt and stage timing records"
+}

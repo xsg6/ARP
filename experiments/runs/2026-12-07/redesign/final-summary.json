@@ -1,0 +1,525 @@
+{
+  "observed": "2026-12-07T17:04:54.749172+08:00",
+  "live_completed": 788,
+  "live_expected": 788,
+  "live_by_arm": {
+    "joint": {
+      "completed": 197,
+      "returned": 18,
+      "attempts": 1035,
+      "deadline_overshoots": 64
+    },
+    "probability": {
+      "completed": 197,
+      "returned": 19,
+      "attempts": 980,
+      "deadline_overshoots": 70
+    },
+    "generation": {
+      "completed": 197,
+      "returned": 18,
+      "attempts": 1142,
+      "deadline_overshoots": 63
+    },
+    "ratio": {
+      "completed": 197,
+      "returned": 23,
+      "attempts": 1003,
+      "deadline_overshoots": 59
+    }
+  },
+  "phases": {
+    "features": true,
+    "scores": true,
+    "replay": true,
+    "injection_generation": true,
+    "injection_validation": true,
+    "live": true,
+    "audit": true
+  },
+  "live": {
+    "generation": {
+      "attempted": 1142.0,
+      "correct_lower": 7.0,
+      "correct_upper": 17.0,
+      "defects": 197.0,
+      "elapsed_seconds": 11894.610603704117,
+      "overshoot_count": 63.0,
+      "overshoot_seconds": 647.2064978098497,
+      "returned": 18.0,
+      "unknown_returned": 10.0
+    },
+    "joint": {
+      "attempted": 1035.0,
+      "correct_lower": 6.0,
+      "correct_upper": 17.0,
+      "defects": 197.0,
+      "elapsed_seconds": 12071.013438301161,
+      "overshoot_count": 64.0,
+      "overshoot_seconds": 843.1322255213745,
+      "returned": 18.0,
+      "unknown_returned": 11.0
+    },
+    "probability": {
+      "attempted": 980.0,
+      "correct_lower": 6.0,
+      "correct_upper": 18.0,
+      "defects": 197.0,
+      "elapsed_seconds": 11732.224727731664,
+      "overshoot_count": 70.0,
+      "overshoot_seconds": 507.1980360643938,
+      "returned": 19.0,
+      "unknown_returned": 12.0
+    },
+    "ratio": {
+      "attempted": 1003.0,
+      "correct_lower": 8.0,
+      "correct_upper": 22.0,
+      "defects": 197.0,
+      "elapsed_seconds": 11796.794237783644,
+      "overshoot_count": 59.0,
+      "overshoot_seconds": 650.0130144082941,
+      "returned": 23.0,
+      "unknown_returned": 14.0
+    }
+  },
+  "replay_settings": {
+    "pool_manifest_sha256": "b930540d8d2518f5b5dd2f7b4926172615e861d79fd9bb0fdb300ee296124b52",
+    "score_settings_sha256": "be52cae93e641f59a6a702f19a9e48422501441e7622659c6266a27b88a11924",
+    "cost_model": "size_band_median",
+    "development_cost_errors": {
+      "global_median": 24.067834061877747,
+      "size_band_median": 23.824894728119673
+    },
+    "selected_beta": {
+      "1": {
+        "density": 1,
+        "beta": 0.0,
+        "correct_lower": 3,
+        "correct_upper": 3,
+        "elapsed": 11858.888881106861
+      },
+      "3": {
+        "density": 3,
+        "beta": 0.0,
+        "correct_lower": 2,
+        "correct_upper": 3,
+        "elapsed": 11857.205783603247
+      },
+      "5": {
+        "density": 5,
+        "beta": 0.0,
+        "correct_lower": 4,
+        "correct_upper": 4,
+        "elapsed": 11843.641171370633
+      },
+      "10": {
+        "density": 10,
+        "beta": 0.0,
+        "correct_lower": 3,
+        "correct_upper": 4,
+        "elapsed": 11861.531073782593
+      }
+    },
+    "candidates": 9321,
+    "test_candidates": 4493,
+    "test_defects": 197,
+    "main_budget": 60,
+    "primary_return_rule": "first",
+    "additional_return_rule": "best",
+    "label_scope": "Unknown labels retained, correctness bounded",
+    "cost_selection": "Leave-project-out development model selection and OOF cost prediction; fit all development data only for test",
+    "timing_scope": "Measured-duration replay with recorded feature charges; live deadline validation is a separate run",
+    "multiplicity": "All densities and budgets reported; tests are exploratory on previously inspected projects"
+  },
+  "injection": {
+    "base_residual_identical_text_draws": 13,
+    "by_arm": {
+      "base": {
+        "correct_lower": 0,
+        "correct_upper": 0,
+        "draws": 20,
+        "no_change": 4,
+        "parsed": 16,
+        "test_passing_draws": 2,
+        "unknown_passing_draws": 0,
+        "validation_compile_failed": 12,
+        "validation_passed": 2,
+        "validation_tests_failed": 2
+      },
+      "normalization_only": {
+        "draws": 20,
+        "expected_complete_java_fence": 10,
+        "invalid_json": 10
+      },
+      "original_injection": {
+        "draws": 20,
+        "expected_complete_java_fence": 8,
+        "invalid_json": 10,
+        "parsed": 2,
+        "test_passing_draws": 0,
+        "validation_compile_failed": 2
+      },
+      "residual_injection": {
+        "correct_lower": 0,
+        "correct_upper": 0,
+        "draws": 20,
+        "no_change": 4,
+        "parsed": 16,
+        "test_passing_draws": 2,
+        "unknown_passing_draws": 0,
+        "validation_compile_failed": 12,
+        "validation_passed": 2,
+        "validation_tests_failed": 2
+      }
+    },
+    "scope": "Four development cases only; descriptive parsing/compilation/test diagnostic, not held-out repair efficacy",
+    "unique_candidates": 21
+  },
+  "injection_selection": {
+    "trials": [
+      {
+        "lr": 1e-05,
+        "epoch": 1,
+        "strength": 0.0,
+        "calibration_defect_mean_nll": 0.5035038309437888
+      },
+      {
+        "lr": 1e-05,
+        "epoch": 1,
+        "strength": 0.01,
+        "calibration_defect_mean_nll": 0.5035038309437888
+      },
+      {
+        "lr": 1e-05,
+        "epoch": 1,
+        "strength": 0.05,
+        "calibration_defect_mean_nll": 0.5035038309437888
+      },
+      {
+        "lr": 1e-05,
+        "epoch": 1,
+        "strength": 0.1,
+        "calibration_defect_mean_nll": 0.5035038309437888
+      },
+      {
+        "lr": 1e-05,
+        "epoch": 3,
+        "strength": 0.0,
+        "calibration_defect_mean_nll": 0.5035038309437888
+      },
+      {
+        "lr": 1e-05,
+        "epoch": 3,
+        "strength": 0.01,
+        "calibration_defect_mean_nll": 0.5035038309437888
+      },
+      {
+        "lr": 1e-05,
+        "epoch": 3,
+        "strength": 0.05,
+        "calibration_defect_mean_nll": 0.5035038348819528
+      },
+      {
+        "lr": 1e-05,
+        "epoch": 3,
+        "strength": 0.1,
+        "calibration_defect_mean_nll": 0.5035038783081941
+      },
+      {
+        "lr": 1e-05,
+        "epoch": 10,
+        "strength": 0.0,
+        "calibration_defect_mean_nll": 0.5035038309437888
+      },
+      {
+        "lr": 1e-05,
+        "epoch": 10,
+        "strength": 0.01,
+        "calibration_defect_mean_nll": 0.5035038772438254
+      },
+      {
+        "lr": 1e-05,
+        "epoch": 10,
+        "strength": 0.05,
+        "calibration_defect_mean_nll": 0.5035035025860582
+      },
+      {
+        "lr": 1e-05,
+        "epoch": 10,
+        "strength": 0.1,
+        "calibration_defect_mean_nll": 0.5034919624882085
+      },
+      {
+        "lr": 0.0001,
+        "epoch": 1,
+        "strength": 0.0,
+        "calibration_defect_mean_nll": 0.5035038309437888
+      },
+      {
+        "lr": 0.0001,
+        "epoch": 1,
+        "strength": 0.01,
+        "calibration_defect_mean_nll": 0.5035038348819528
+      },
+      {
+        "lr": 0.0001,
+        "epoch": 1,
+        "strength": 0.05,
+        "calibration_defect_mean_nll": 0.5035187960735389
+      },
+      {
+        "lr": 0.0001,
+        "epoch": 1,
+        "strength": 0.1,
+        "calibration_defect_mean_nll": 0.5034954253051962
+      },
+      {
+        "lr": 0.0001,
+        "epoch": 3,
+        "strength": 0.0,
+        "calibration_defect_mean_nll": 0.5035038309437888
+      },
+      {
+        "lr": 0.0001,
+        "epoch": 3,
+        "strength": 0.01,
+        "calibration_defect_mean_nll": 0.5035187869199685
+      },
+      {
+        "lr": 0.0001,
+        "epoch": 3,
+        "strength": 0.05,
+        "calibration_defect_mean_nll": 0.5035591413932188
+      },
+      {
+        "lr": 0.0001,
+        "epoch": 3,
+        "strength": 0.1,
+        "calibration_defect_mean_nll": 0.5048439555934497
+      },
+      {
+        "lr": 0.0001,
+        "epoch": 10,
+        "strength": 0.0,
+        "calibration_defect_mean_nll": 0.5035038309437888
+      },
+      {
+        "lr": 0.0001,
+        "epoch": 10,
+        "strength": 0.01,
+        "calibration_defect_mean_nll": 0.5035752086767128
+      },
+      {
+        "lr": 0.0001,
+        "epoch": 10,
+        "strength": 0.05,
+        "calibration_defect_mean_nll": 0.49929053975003107
+      },
+      {
+        "lr": 0.0001,
+        "epoch": 10,
+        "strength": 0.1,
+        "calibration_defect_mean_nll": 0.4905953530754362
+      },
+      {
+        "lr": 0.0003,
+        "epoch": 1,
+        "strength": 0.0,
+        "calibration_defect_mean_nll": 0.5035038309437888
+      },
+      {
+        "lr": 0.0003,
+        "epoch": 1,
+        "strength": 0.01,
+        "calibration_defect_mean_nll": 0.503503788049732
+      },
+      {
+        "lr": 0.0003,
+        "epoch": 1,
+        "strength": 0.05,
+        "calibration_defect_mean_nll": 0.5035587523664747
+      },
+      {
+        "lr": 0.0003,
+        "epoch": 1,
+        "strength": 0.1,
+        "calibration_defect_mean_nll": 0.5048788620957306
+      },
+      {
+        "lr": 0.0003,
+        "epoch": 3,
+        "strength": 0.0,
+        "calibration_defect_mean_nll": 0.5035038309437888
+      },
+      {
+        "lr": 0.0003,
+        "epoch": 3,
+        "strength": 0.01,
+        "calibration_defect_mean_nll": 0.503495535573789
+      },
+      {
+        "lr": 0.0003,
+        "epoch": 3,
+        "strength": 0.05,
+        "calibration_defect_mean_nll": 0.5027457213827542
+      },
+      {
+        "lr": 0.0003,
+        "epoch": 3,
+        "strength": 0.1,
+        "calibration_defect_mean_nll": 0.49498137437871526
+      },
+      {
+        "lr": 0.0003,
+        "epoch": 10,
+        "strength": 0.0,
+        "calibration_defect_mean_nll": 0.5035038309437888
+      },
+      {
+        "lr": 0.0003,
+        "epoch": 10,
+        "strength": 0.01,
+        "calibration_defect_mean_nll": 0.5039454576160226
+      },
+      {
+        "lr": 0.0003,
+        "epoch": 10,
+        "strength": 0.05,
+        "calibration_defect_mean_nll": 0.4843923064747027
+      },
+      {
+        "lr": 0.0003,
+        "epoch": 10,
+        "strength": 0.1,
+        "calibration_defect_mean_nll": 0.4624492592045239
+      }
+    ],
+    "selected": {
+      "lr": 0.0003,
+      "epoch": 10,
+      "strength": 0.1,
+      "calibration_defect_mean_nll": 0.4624492592045239
+    },
+    "train_candidates": 23,
+    "train_defects": 11,
+    "calibration_candidates": 20,
+    "manifest_sha256": "b930540d8d2518f5b5dd2f7b4926172615e861d79fd9bb0fdb300ee296124b52",
+    "cache_sha256": "eb0a2ddd5ebe2c912998d02c1c9858684d33d1c5b4573cfa2c7fe6a1a7f584d8",
+    "identity_zero_strength_exact": true
+  },
+  "audit": {
+    "candidate_count": 9321,
+    "development_label_updates": [
+      "83661bdec064aa71e66f905c2b1ffca877edf0e7acebaa796903163bd4e229f9",
+      "c576a26ba103d7e15cac05ac9ad4fa1c5289bc5e24e94d34951c1699c58dc743",
+      "cab42b6d66911bfaa517e4361c721073559039062599d48c43de7a3d97c1c996",
+      "d57c5a8174095effff52d835c7cea9cb4b5c3560c6e8534bf305f92b95778e3b",
+      "f0584538323d53f7872fe3cf4bb3f96385aa3137b11449337db2ef5637d63953"
+    ],
+    "folds": [
+      {
+        "train": {
+          "candidates": 1145,
+          "defects": 44,
+          "positive": 10
+        },
+        "early_stop": {
+          "candidates": 1079,
+          "defects": 44,
+          "positive": 2
+        },
+        "calibration": {
+          "candidates": 904,
+          "defects": 43,
+          "positive": 13
+        },
+        "out_of_fold": {
+          "candidates": 1668,
+          "defects": 66,
+          "positive": 18
+        }
+      },
+      {
+        "train": {
+          "candidates": 1110,
+          "defects": 43,
+          "positive": 11
+        },
+        "early_stop": {
+          "candidates": 1095,
+          "defects": 44,
+          "positive": 11
+        },
+        "calibration": {
+          "candidates": 1014,
+          "defects": 45,
+          "positive": 9
+        },
+        "out_of_fold": {
+          "candidates": 1577,
+          "defects": 65,
+          "positive": 12
+        }
+      },
+      {
+        "train": {
+          "candidates": 1195,
+          "defects": 44,
+          "positive": 16
+        },
+        "early_stop": {
+          "candidates": 1051,
+          "defects": 43,
+          "positive": 4
+        },
+        "calibration": {
+          "candidates": 999,
+          "defects": 44,
+          "positive": 10
+        },
+        "out_of_fold": {
+          "candidates": 1551,
+          "defects": 66,
+          "positive": 13
+        }
+      }
+    ],
+    "coverage": {
+      "train": {
+        "0": 3791,
+        "1": 23,
+        "unknown": 32
+      },
+      "cal": {
+        "0": 962,
+        "1": 20
+      },
+      "test": {
+        "0": 4312,
+        "1": 58,
+        "unknown": 123
+      }
+    },
+    "zero_beta_identical_replay_pairs": 15760,
+    "scheduler_checks": [
+      "First versus best return",
+      "Best-return scoring costs",
+      "Unknown-label correctness bounds",
+      "Late candidate rejection",
+      "No labels/outcomes in online decision records"
+    ],
+    "checkpoint_count": 60,
+    "limitations": [
+      "Historical validation durations exclude cleanup; replay is not a new end-to-end timing measurement",
+      "Live validation includes cleanup and rejects late passing results",
+      "Only 18 development defects and 23 test defects have known correct candidates"
+    ]
+  },
+  "interpretation": [
+    "Selected beta is zero; joint and ratio share the same policy. Live differences measure repeated-runtime variability.",
+    "Unknown correctness is reported as lower and upper bounds.",
+    "New results on previously inspected test projects remain exploratory.",
+    "Historical-cost replay, live precomputed-score validation and four-case injection diagnostics have distinct scopes."
+  ]
+}

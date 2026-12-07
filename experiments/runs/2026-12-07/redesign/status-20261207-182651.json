@@ -1,0 +1,142 @@
+{
+  "observed": "2026-12-07T18:26:49.160103+08:00",
+  "live_completed": 788,
+  "live_expected": 788,
+  "live_by_arm": {
+    "joint": {
+      "completed": 197,
+      "returned": 18,
+      "attempts": 1035,
+      "deadline_overshoots": 64
+    },
+    "probability": {
+      "completed": 197,
+      "returned": 19,
+      "attempts": 980,
+      "deadline_overshoots": 70
+    },
+    "generation": {
+      "completed": 197,
+      "returned": 18,
+      "attempts": 1142,
+      "deadline_overshoots": 63
+    },
+    "ratio": {
+      "completed": 197,
+      "returned": 23,
+      "attempts": 1003,
+      "deadline_overshoots": 59
+    }
+  },
+  "phases": {
+    "features": true,
+    "scores": true,
+    "replay": true,
+    "injection_generation": true,
+    "injection_validation": true,
+    "live": true,
+    "audit": true
+  },
+  "live_process": null,
+  "results": {
+    "joint": {
+      "completed": 197,
+      "attempted": 1035,
+      "test_passing_returns": 18,
+      "known_correct": 6,
+      "known_incorrect": 1,
+      "unknown_correctness": 11
+    },
+    "probability": {
+      "completed": 197,
+      "attempted": 980,
+      "test_passing_returns": 19,
+      "known_correct": 6,
+      "known_incorrect": 1,
+      "unknown_correctness": 12
+    },
+    "generation": {
+      "completed": 197,
+      "attempted": 1142,
+      "test_passing_returns": 18,
+      "known_correct": 7,
+      "known_incorrect": 1,
+      "unknown_correctness": 10
+    },
+    "ratio": {
+      "completed": 197,
+      "attempted": 1003,
+      "test_passing_returns": 23,
+      "known_correct": 8,
+      "known_incorrect": 1,
+      "unknown_correctness": 14
+    }
+  },
+  "attempt_statuses": {
+    "test_timeout": 213,
+    "compile_failed": 3036,
+    "tests_failed": 355,
+    "checkout_timeout": 349,
+    "passed": 79,
+    "compile_timeout": 122,
+    "apply_timeout": 6
+  },
+  "interrupted_files": [],
+  "attention_marker": false,
+  "final_summary": true,
+  "ready_to_sync": true,
+  "late_results_incorrectly_accepted": [],
+  "overshoot_seconds": {
+    "count": 256,
+    "maximum": 183.20014492375776,
+    "total": 2647.549773803912
+  },
+  "supervisor_log": "Completed and summarized 2026-12-07T17:04:54.862432+08:00\n",
+  "latest_log": ", 7, False), ('generation', 12, False)]\nCompleted ('Math', '88') [('ratio', 11, False), ('probability', 8, False), ('generation', 7, False), ('joint', 12, False)]\nCompleted ('Math', '9') [('probability', 1, False), ('generation', 1, False), ('joint', 1, False), ('ratio', 1, False)]\nCompleted ('Math', '90') [('joint', 7, False), ('ratio', 9, False), ('generation', 9, False), ('probability', 6, False)]\nCompleted ('Math', '92') [('ratio', 8, False), ('generation', 6, False), ('probability', 7, False), ('joint', 8, False)]\nCompleted ('Math', '91') [('generation', 10, False), ('joint', 8, False), ('ratio', 7, False), ('probability', 8, False)]\nCompleted ('Math', '93') [('probability', 11, False), ('generation', 9, False), ('joint', 7, False), ('ratio', 11, False)]\nCompleted ('Math', '94') [('generation', 11, False), ('ratio', 1, False), ('probability', 1, False), ('joint', 1, False)]\nCompleted ('Math', '95') [('probability', 7, False), ('ratio', 7, False), ('generation', 9, False), ('joint', 8, False)]\nCompleted ('Math', '96') [('ratio', 4, False), ('generation', 3, False), ('probability', 4, False), ('joint', 4, False)]\nCompleted ('Math', '97') [('joint', 8, False), ('ratio', 10, False), ('probability', 10, False), ('generation', 10, False)]\nCompleted ('Math', '98') [('joint', 8, False), ('generation', 6, False), ('probability', 7, False), ('ratio', 8, False)]\nCompleted ('Math', '99') [('generation', 4, False), ('ratio', 4, False), ('joint', 5, False), ('probability', 5, False)]\n",
+  "final_live": {
+    "generation": {
+      "attempted": 1142.0,
+      "correct_lower": 7.0,
+      "correct_upper": 17.0,
+      "defects": 197.0,
+      "elapsed_seconds": 11894.610603704117,
+      "overshoot_count": 63.0,
+      "overshoot_seconds": 647.2064978098497,
+      "returned": 18.0,
+      "unknown_returned": 10.0
+    },
+    "joint": {
+      "attempted": 1035.0,
+      "correct_lower": 6.0,
+      "correct_upper": 17.0,
+      "defects": 197.0,
+      "elapsed_seconds": 12071.013438301161,
+      "overshoot_count": 64.0,
+      "overshoot_seconds": 843.1322255213745,
+      "returned": 18.0,
+      "unknown_returned": 11.0
+    },
+    "probability": {
+      "attempted": 980.0,
+      "correct_lower": 6.0,
+      "correct_upper": 18.0,
+      "defects": 197.0,
+      "elapsed_seconds": 11732.224727731664,
+      "overshoot_count": 70.0,
+      "overshoot_seconds": 507.1980360643938,
+      "returned": 19.0,
+      "unknown_returned": 12.0
+    },
+    "ratio": {
+      "attempted": 1003.0,
+      "correct_lower": 8.0,
+      "correct_upper": 22.0,
+      "defects": 197.0,
+      "elapsed_seconds": 11796.794237783644,
+      "overshoot_count": 59.0,
+      "overshoot_seconds": 650.0130144082941,
+      "returned": 23.0,
+      "unknown_returned": 14.0
+    }
+  }
+}
