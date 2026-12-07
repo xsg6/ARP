@@ -1,0 +1,87 @@
+{
+  "stage_model": {
+    "leave_project_out": [
+      {
+        "held_project": "Closure",
+        "compile_training_rows": 1609,
+        "stage_training_rows": [
+          1609,
+          1340,
+          269,
+          269
+        ],
+        "full_validation_log_sigma": 0.6354013604904674
+      },
+      {
+        "held_project": "Mockito",
+        "compile_training_rows": 3889,
+        "stage_training_rows": [
+          3888,
+          3112,
+          777,
+          776
+        ],
+        "full_validation_log_sigma": 0.522299753117187
+      },
+      {
+        "held_project": "Time",
+        "compile_training_rows": 4158,
+        "stage_training_rows": [
+          4157,
+          3344,
+          814,
+          813
+        ],
+        "full_validation_log_sigma": 0.4229154124905745
+      }
+    ],
+    "defect_macro_mae": 24.29780873103212
+  },
+  "previous_selected": {
+    "model": "log_linear",
+    "defect_macro_mae": 23.382638676027515,
+    "sigma_by_held_project": {
+      "Closure": 0.9406310020143954,
+      "Mockito": 0.9596347572402287,
+      "Time": 1.0077156384318362
+    }
+  },
+  "previous_all": [
+    {
+      "model": "global_median",
+      "defect_macro_mae": 24.067834061877747,
+      "sigma_by_held_project": {
+        "Closure": 0.9660638496873779,
+        "Mockito": 1.0236141898185815,
+        "Time": 1.0507642090335931
+      }
+    },
+    {
+      "model": "size_band_median",
+      "defect_macro_mae": 23.824894728119673,
+      "sigma_by_held_project": {
+        "Closure": 0.9551191590378194,
+        "Mockito": 1.0023788543704066,
+        "Time": 1.030278378747279
+      }
+    },
+    {
+      "model": "log_linear",
+      "defect_macro_mae": 23.382638676027515,
+      "sigma_by_held_project": {
+        "Closure": 0.9406310020143954,
+        "Mockito": 0.9596347572402287,
+        "Time": 1.0077156384318362
+      }
+    },
+    {
+      "model": "histogram_tree",
+      "defect_macro_mae": 28.868956105837817,
+      "sigma_by_held_project": {
+        "Closure": 0.5266972729152967,
+        "Mockito": 0.7888827877584802,
+        "Time": 0.8092407129658702
+      }
+    }
+  ]
+}

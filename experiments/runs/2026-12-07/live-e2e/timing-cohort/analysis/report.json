@@ -1,0 +1,1219 @@
+{
+  "generated_utc": "2026-12-07T13:42:26.851210+00:00",
+  "scope": "Prospective engineering/live replication on development data, not unseen confirmation",
+  "complete": true,
+  "completed_jobs": 240,
+  "expected_jobs": 240,
+  "cohort_defects": 24,
+  "known_repairable_defects_in_cohort": 1,
+  "interpretation": "Separate cohort-specific results. Frozen original candidates, warm resident encoders, no feature/score reuse. Admission queue and cleanup are not hidden; strict submission-budget success is reported separately.",
+  "cold_model_loading": "Model initialization after Python imports is recorded in gpu-ready.json; it is not charged per admitted request and is not a separately measured cold end-to-end benchmark.",
+  "by_budget_arm": [
+    {
+      "budget": 120,
+      "arm": "fusion5_mean",
+      "jobs": 24,
+      "returned": 1,
+      "known_correct": 1,
+      "known_incorrect": 0,
+      "unknown": 0,
+      "correct_upper": 1,
+      "known_correct_within_submission_budget": 1,
+      "status_counts": {
+        "budget_timeout": 22,
+        "returned": 1,
+        "pool_exhausted": 1
+      },
+      "interruption_stage_counts": {
+        "checkout": 8,
+        "test": 9,
+        "outside_validation": 1,
+        "compile": 4
+      },
+      "completed_candidates": 177,
+      "started_candidates": 198,
+      "timings": {
+        "decision_seconds": {
+          "n": 24,
+          "mean": 114.62899478150455,
+          "median": 120.00047841388732,
+          "p95": 120.00159229314886,
+          "maximum": 120.00205188477412,
+          "sum": 2751.095874756109
+        },
+        "submission_to_decision_seconds": {
+          "n": 24,
+          "mean": 116.59144844989835,
+          "median": 120.0012407170143,
+          "p95": 132.53875486331523,
+          "maximum": 143.06218318175524,
+          "sum": 2798.1947627975605
+        },
+        "admission_queue_seconds": {
+          "n": 24,
+          "mean": 1.9624536683938156,
+          "median": 0.0003308304585516453,
+          "p95": 12.538601060723865,
+          "maximum": 23.06131655909121,
+          "sum": 47.09888804145157
+        },
+        "feature_seconds": {
+          "n": 24,
+          "mean": 3.0195645532609583,
+          "median": 1.8817747456487268,
+          "p95": 8.974842126201828,
+          "maximum": 14.864373869262636,
+          "sum": 72.469549278263
+        },
+        "score_seconds": {
+          "n": 24,
+          "mean": 0.008057314339869967,
+          "median": 0.007191700162366033,
+          "p95": 0.013222001981921493,
+          "maximum": 0.014659140724688768,
+          "sum": 0.1933755441568792
+        },
+        "cancellation_reap_seconds": {
+          "n": 24,
+          "mean": 0.01086683536414057,
+          "median": 0.007386538665741682,
+          "p95": 0.029206062806770173,
+          "maximum": 0.03150074137374759,
+          "sum": 0.2608040487393737
+        },
+        "event_persistence_seconds": {
+          "n": 24,
+          "mean": 0.00776883662911132,
+          "median": 0.0011199889704585075,
+          "p95": 0.0025105753913521756,
+          "maximum": 0.16022984497249126,
+          "sum": 0.18645207909867167
+        },
+        "decision_overshoot_seconds": {
+          "n": 24,
+          "mean": 0.0006247754984845718,
+          "median": 0.000478413887321949,
+          "p95": 0.001592293148860334,
+          "maximum": 0.002051884774118662,
+          "sum": 0.014994611963629723
+        }
+      },
+      "completed_stage_time_totals": {
+        "candidate_load": 11.347910163458437,
+        "checkout": 1109.1287992573343,
+        "apply": 10.601523185148835,
+        "compile": 668.924688400235,
+        "test": 603.9106745747849
+      },
+      "cleanup_seconds": {
+        "n": 24,
+        "mean": 0.7466269324262006,
+        "median": 0.42895187623798847,
+        "p95": 1.993628219165838,
+        "maximum": 4.774750269018114,
+        "sum": 17.919046378228813
+      }
+    },
+    {
+      "budget": 120,
+      "arm": "fusion5_uncertainty",
+      "jobs": 24,
+      "returned": 1,
+      "known_correct": 1,
+      "known_incorrect": 0,
+      "unknown": 0,
+      "correct_upper": 1,
+      "known_correct_within_submission_budget": 1,
+      "status_counts": {
+        "budget_timeout": 22,
+        "returned": 1,
+        "pool_exhausted": 1
+      },
+      "interruption_stage_counts": {
+        "checkout": 8,
+        "compile": 4,
+        "test": 9,
+        "outside_validation": 1
+      },
+      "completed_candidates": 164,
+      "started_candidates": 186,
+      "timings": {
+        "decision_seconds": {
+          "n": 24,
+          "mean": 115.32105945791893,
+          "median": 120.00063306139782,
+          "p95": 120.00162071883679,
+          "maximum": 120.29692124668509,
+          "sum": 2767.7054269900545
+        },
+        "submission_to_decision_seconds": {
+          "n": 24,
+          "mean": 115.79331477366698,
+          "median": 120.00097466656007,
+          "p95": 122.51938282812479,
+          "maximum": 122.84388687415048,
+          "sum": 2779.0395545680076
+        },
+        "admission_queue_seconds": {
+          "n": 24,
+          "mean": 0.47225531574804336,
+          "median": 0.00029059802182018757,
+          "p95": 2.8355220541823654,
+          "maximum": 4.155876087024808,
+          "sum": 11.33412757795304
+        },
+        "feature_seconds": {
+          "n": 24,
+          "mean": 2.9883456612975956,
+          "median": 1.852112349588424,
+          "p95": 8.845886698598033,
+          "maximum": 14.676073252223432,
+          "sum": 71.7202958711423
+        },
+        "score_seconds": {
+          "n": 24,
+          "mean": 0.007490918176093449,
+          "median": 0.007194129982963204,
+          "p95": 0.010755942785181105,
+          "maximum": 0.014204933773726225,
+          "sum": 0.17978203622624278
+        },
+        "cancellation_reap_seconds": {
+          "n": 24,
+          "mean": 0.029771014698781073,
+          "median": 0.007565629202872515,
+          "p95": 0.18180330917239151,
+          "maximum": 0.26407716842368245,
+          "sum": 0.7145043527707458
+        },
+        "event_persistence_seconds": {
+          "n": 24,
+          "mean": 0.001209115299085776,
+          "median": 0.0010634534992277622,
+          "p95": 0.002370501775294542,
+          "maximum": 0.006037490908056498,
+          "sum": 0.029018767178058624
+        },
+        "decision_overshoot_seconds": {
+          "n": 24,
+          "mean": 0.012982497282791883,
+          "median": 0.0006330613978207111,
+          "p95": 0.0016207188367843614,
+          "maximum": 0.2969212466850877,
+          "sum": 0.3115799347870052
+        }
+      },
+      "completed_stage_time_totals": {
+        "candidate_load": 7.320160313975066,
+        "checkout": 1201.316865349654,
+        "apply": 14.842316471040249,
+        "compile": 618.3330054897815,
+        "test": 599.5376397059299
+      },
+      "cleanup_seconds": {
+        "n": 24,
+        "mean": 0.5240776346181519,
+        "median": 0.32295687845908105,
+        "p95": 1.6286222416907534,
+        "maximum": 2.82093300903216,
+        "sum": 12.577863230835646
+      }
+    },
+    {
+      "budget": 120,
+      "arm": "generation",
+      "jobs": 24,
+      "returned": 1,
+      "known_correct": 0,
+      "known_incorrect": 0,
+      "unknown": 1,
+      "correct_upper": 1,
+      "known_correct_within_submission_budget": 0,
+      "status_counts": {
+        "budget_timeout": 23,
+        "returned": 1
+      },
+      "interruption_stage_counts": {
+        "test": 11,
+        "checkout": 8,
+        "compile": 4
+      },
+      "completed_candidates": 203,
+      "started_candidates": 226,
+      "timings": {
+        "decision_seconds": {
+          "n": 24,
+          "mean": 117.81166971698015,
+          "median": 120.00047178193927,
+          "p95": 120.001403298066,
+          "maximum": 120.00206169299781,
+          "sum": 2827.4800732075237
+        },
+        "submission_to_decision_seconds": {
+          "n": 24,
+          "mean": 117.81190932289853,
+          "median": 120.00073331501335,
+          "p95": 120.00160930657293,
+          "maximum": 120.00231993757188,
+          "sum": 2827.4858237495646
+        },
+        "admission_queue_seconds": {
+          "n": 24,
+          "mean": 0.00023960591837142906,
+          "median": 0.00019201193936169147,
+          "p95": 0.0005306991981342433,
+          "maximum": 0.0005725990049540997,
+          "sum": 0.005750542040914297
+        },
+        "feature_seconds": {
+          "n": 24,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0,
+          "sum": 0.0
+        },
+        "score_seconds": {
+          "n": 24,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0,
+          "sum": 0.0
+        },
+        "cancellation_reap_seconds": {
+          "n": 24,
+          "mean": 0.009891041030641645,
+          "median": 0.007499791914597154,
+          "p95": 0.015560247981920839,
+          "maximum": 0.03147511603310704,
+          "sum": 0.23738498473539948
+        },
+        "event_persistence_seconds": {
+          "n": 24,
+          "mean": 0.0011874465077805023,
+          "median": 0.0010979881044477224,
+          "p95": 0.002054493408650159,
+          "maximum": 0.002362058963626623,
+          "sum": 0.028498716186732054
+        },
+        "decision_overshoot_seconds": {
+          "n": 24,
+          "mean": 0.0005773368951243659,
+          "median": 0.0004717819392681122,
+          "p95": 0.0014032980659976592,
+          "maximum": 0.002061692997813225,
+          "sum": 0.013856085482984781
+        }
+      },
+      "completed_stage_time_totals": {
+        "candidate_load": 8.520260143559426,
+        "checkout": 1279.1254705949686,
+        "apply": 11.577524647582322,
+        "compile": 693.0871761133894,
+        "test": 543.4095931639895
+      },
+      "cleanup_seconds": {
+        "n": 24,
+        "mean": 0.538724077884884,
+        "median": 0.4033783155027777,
+        "p95": 1.3079970656428481,
+        "maximum": 1.5027745948173106,
+        "sum": 12.929377869237214
+      }
+    },
+    {
+      "budget": 120,
+      "arm": "last_mean",
+      "jobs": 24,
+      "returned": 1,
+      "known_correct": 1,
+      "known_incorrect": 0,
+      "unknown": 0,
+      "correct_upper": 1,
+      "known_correct_within_submission_budget": 1,
+      "status_counts": {
+        "budget_timeout": 22,
+        "returned": 1,
+        "pool_exhausted": 1
+      },
+      "interruption_stage_counts": {
+        "checkout": 11,
+        "compile": 4,
+        "test": 7
+      },
+      "completed_candidates": 175,
+      "started_candidates": 197,
+      "timings": {
+        "decision_seconds": {
+          "n": 24,
+          "mean": 113.71063779108226,
+          "median": 120.00060177966952,
+          "p95": 120.00143070535269,
+          "maximum": 120.00190271390602,
+          "sum": 2729.0553069859743
+        },
+        "submission_to_decision_seconds": {
+          "n": 24,
+          "mean": 114.48933505491975,
+          "median": 120.00103520625271,
+          "p95": 125.21492106919177,
+          "maximum": 126.57256538420916,
+          "sum": 2747.744041318074
+        },
+        "admission_queue_seconds": {
+          "n": 24,
+          "mean": 0.7786972638374815,
+          "median": 0.00025222008116543293,
+          "p95": 5.2142117101466265,
+          "maximum": 6.571942368987948,
+          "sum": 18.688734332099557
+        },
+        "feature_seconds": {
+          "n": 24,
+          "mean": 2.9689665370776006,
+          "median": 1.8878194594290107,
+          "p95": 8.890537487436076,
+          "maximum": 14.820209365803748,
+          "sum": 71.25519688986242
+        },
+        "score_seconds": {
+          "n": 24,
+          "mean": 0.004029303362282614,
+          "median": 0.0038602540735155344,
+          "p95": 0.004967151256278157,
+          "maximum": 0.007964258082211018,
+          "sum": 0.09670328069478273
+        },
+        "cancellation_reap_seconds": {
+          "n": 24,
+          "mean": 0.011818216764368117,
+          "median": 0.007963051088154316,
+          "p95": 0.015786638017743826,
+          "maximum": 0.03138682711869478,
+          "sum": 0.2836372023448348
+        },
+        "event_persistence_seconds": {
+          "n": 24,
+          "mean": 0.022158123649811994,
+          "median": 0.0009053896646946669,
+          "p95": 0.0023806127952411766,
+          "maximum": 0.5064918110147119,
+          "sum": 0.5317949675954878
+        },
+        "decision_overshoot_seconds": {
+          "n": 24,
+          "mean": 0.0006209455314092338,
+          "median": 0.0006017796695232391,
+          "p95": 0.0014307053526863445,
+          "maximum": 0.001902713906019926,
+          "sum": 0.014902692753821611
+        }
+      },
+      "completed_stage_time_totals": {
+        "candidate_load": 3.4117104411125183,
+        "checkout": 1139.0832085530274,
+        "apply": 12.077795516699553,
+        "compile": 698.3168762275018,
+        "test": 581.414162623696
+      },
+      "cleanup_seconds": {
+        "n": 24,
+        "mean": 0.6253689678851515,
+        "median": 0.3751245036255568,
+        "p95": 1.5825983275193718,
+        "maximum": 1.7959792669862509,
+        "sum": 15.008855229243636
+      }
+    },
+    {
+      "budget": 120,
+      "arm": "last_uncertainty",
+      "jobs": 24,
+      "returned": 1,
+      "known_correct": 1,
+      "known_incorrect": 0,
+      "unknown": 0,
+      "correct_upper": 1,
+      "known_correct_within_submission_budget": 1,
+      "status_counts": {
+        "budget_timeout": 22,
+        "returned": 1,
+        "pool_exhausted": 1
+      },
+      "interruption_stage_counts": {
+        "test": 8,
+        "compile": 7,
+        "checkout": 7
+      },
+      "completed_candidates": 166,
+      "started_candidates": 188,
+      "timings": {
+        "decision_seconds": {
+          "n": 24,
+          "mean": 115.28160278438979,
+          "median": 120.00049776025116,
+          "p95": 120.00156793557107,
+          "maximum": 120.00168651295826,
+          "sum": 2766.758466825355
+        },
+        "submission_to_decision_seconds": {
+          "n": 24,
+          "mean": 115.46011160938845,
+          "median": 120.0009890657384,
+          "p95": 120.88750656642951,
+          "maximum": 121.51124206697568,
+          "sum": 2771.042678625323
+        },
+        "admission_queue_seconds": {
+          "n": 24,
+          "mean": 0.17850882499866808,
+          "median": 0.0002439694944769144,
+          "p95": 0.8865161119960243,
+          "maximum": 1.5107053508982062,
+          "sum": 4.284211799968034
+        },
+        "feature_seconds": {
+          "n": 24,
+          "mean": 2.960048467211891,
+          "median": 1.8790186820551753,
+          "p95": 8.881124974600962,
+          "maximum": 14.648625458125025,
+          "sum": 71.04116321308538
+        },
+        "score_seconds": {
+          "n": 24,
+          "mean": 0.0039573867300835746,
+          "median": 0.00384712521918118,
+          "p95": 0.0045981380390003315,
+          "maximum": 0.0077512566931545734,
+          "sum": 0.0949772815220058
+        },
+        "cancellation_reap_seconds": {
+          "n": 24,
+          "mean": 0.011483790294732898,
+          "median": 0.007515967125073075,
+          "p95": 0.02910484585445371,
+          "maximum": 0.031694985926151276,
+          "sum": 0.27561096707358956
+        },
+        "event_persistence_seconds": {
+          "n": 24,
+          "mean": 0.0010471705851765971,
+          "median": 0.0008955311495810747,
+          "p95": 0.001944470289163291,
+          "maximum": 0.002101078163832426,
+          "sum": 0.02513209404423833
+        },
+        "decision_overshoot_seconds": {
+          "n": 24,
+          "mean": 0.0005916838417761028,
+          "median": 0.0004977602511644363,
+          "p95": 0.0015679355710744858,
+          "maximum": 0.0016865129582583904,
+          "sum": 0.014200412202626467
+        }
+      },
+      "completed_stage_time_totals": {
+        "candidate_load": 5.199357521254569,
+        "checkout": 1128.9957912866957,
+        "apply": 15.513571887277067,
+        "compile": 668.7549081104808,
+        "test": 649.9092335212044
+      },
+      "cleanup_seconds": {
+        "n": 24,
+        "mean": 0.5944651128180946,
+        "median": 0.4378375937230885,
+        "p95": 1.6346676600165657,
+        "maximum": 1.8111083558760583,
+        "sum": 14.26716270763427
+      }
+    },
+    {
+      "budget": 240,
+      "arm": "fusion5_mean",
+      "jobs": 24,
+      "returned": 1,
+      "known_correct": 1,
+      "known_incorrect": 0,
+      "unknown": 0,
+      "correct_upper": 1,
+      "known_correct_within_submission_budget": 1,
+      "status_counts": {
+        "budget_timeout": 18,
+        "pool_exhausted": 5,
+        "returned": 1
+      },
+      "interruption_stage_counts": {
+        "checkout": 8,
+        "test": 7,
+        "compile": 3
+      },
+      "completed_candidates": 340,
+      "started_candidates": 358,
+      "timings": {
+        "decision_seconds": {
+          "n": 24,
+          "mean": 220.0858890666083,
+          "median": 240.00024980306625,
+          "p95": 240.00161072823684,
+          "maximum": 240.00183028075844,
+          "sum": 5282.0613375985995
+        },
+        "submission_to_decision_seconds": {
+          "n": 24,
+          "mean": 222.3809085507916,
+          "median": 240.00105121405795,
+          "p95": 249.10064264587126,
+          "maximum": 253.13859747117385,
+          "sum": 5337.141805218998
+        },
+        "admission_queue_seconds": {
+          "n": 24,
+          "mean": 2.2950194841832854,
+          "median": 0.00028636306524276733,
+          "p95": 12.58968143060337,
+          "maximum": 24.773122330196202,
+          "sum": 55.08046762039885
+        },
+        "feature_seconds": {
+          "n": 24,
+          "mean": 2.991181516457194,
+          "median": 1.9203990290407091,
+          "p95": 9.03884086944162,
+          "maximum": 14.952046241145581,
+          "sum": 71.78835639497265
+        },
+        "score_seconds": {
+          "n": 24,
+          "mean": 0.007949328108225018,
+          "median": 0.00771303684450686,
+          "p95": 0.012337665678933258,
+          "maximum": 0.014964078087359667,
+          "sum": 0.19078387459740043
+        },
+        "cancellation_reap_seconds": {
+          "n": 24,
+          "mean": 0.012102781853172928,
+          "median": 0.008203357458114624,
+          "p95": 0.02942563381511715,
+          "maximum": 0.031504999846220016,
+          "sum": 0.2904667644761503
+        },
+        "event_persistence_seconds": {
+          "n": 24,
+          "mean": 0.0017218277983677883,
+          "median": 0.0015376647934317589,
+          "p95": 0.003663617931306361,
+          "maximum": 0.004074279218912125,
+          "sum": 0.04132386716082692
+        },
+        "decision_overshoot_seconds": {
+          "n": 24,
+          "mean": 0.0004986112859720985,
+          "median": 0.0002498030662536621,
+          "p95": 0.0016107282368466244,
+          "maximum": 0.0018302807584404945,
+          "sum": 0.011966670863330364
+        }
+      },
+      "completed_stage_time_totals": {
+        "candidate_load": 20.054518269374967,
+        "checkout": 2197.850139307324,
+        "apply": 25.337304478045553,
+        "compile": 1235.1706128651276,
+        "test": 1462.5547217451967
+      },
+      "cleanup_seconds": {
+        "n": 24,
+        "mean": 0.7649709946126677,
+        "median": 0.6080346761737019,
+        "p95": 1.4710613932926206,
+        "maximum": 2.29340628022328,
+        "sum": 18.359303870704025
+      }
+    },
+    {
+      "budget": 240,
+      "arm": "fusion5_uncertainty",
+      "jobs": 24,
+      "returned": 1,
+      "known_correct": 1,
+      "known_incorrect": 0,
+      "unknown": 0,
+      "correct_upper": 1,
+      "known_correct_within_submission_budget": 1,
+      "status_counts": {
+        "budget_timeout": 16,
+        "pool_exhausted": 7,
+        "returned": 1
+      },
+      "interruption_stage_counts": {
+        "checkout": 6,
+        "test": 6,
+        "compile": 4
+      },
+      "completed_candidates": 348,
+      "started_candidates": 364,
+      "timings": {
+        "decision_seconds": {
+          "n": 24,
+          "mean": 218.99281033140142,
+          "median": 240.00026328442618,
+          "p95": 240.0009886629181,
+          "maximum": 240.0014748610556,
+          "sum": 5255.827447953634
+        },
+        "submission_to_decision_seconds": {
+          "n": 24,
+          "mean": 220.46477351207673,
+          "median": 240.00092730275355,
+          "p95": 246.12278455994092,
+          "maximum": 250.96734426170588,
+          "sum": 5291.154564289842
+        },
+        "admission_queue_seconds": {
+          "n": 24,
+          "mean": 1.4719631806753266,
+          "median": 0.0002693468704819679,
+          "p95": 7.19338520511519,
+          "maximum": 10.966454178094864,
+          "sum": 35.32711633620784
+        },
+        "feature_seconds": {
+          "n": 24,
+          "mean": 3.004267960165938,
+          "median": 1.8756057310383767,
+          "p95": 8.92633674365933,
+          "maximum": 14.999243855010718,
+          "sum": 72.1024310439825
+        },
+        "score_seconds": {
+          "n": 24,
+          "mean": 0.022834367176983505,
+          "median": 0.007965847617015243,
+          "p95": 0.014001346495933825,
+          "maximum": 0.3695385670289397,
+          "sum": 0.5480248122476041
+        },
+        "cancellation_reap_seconds": {
+          "n": 24,
+          "mean": 0.013767747130865851,
+          "median": 0.007672834442928433,
+          "p95": 0.031792050180956724,
+          "maximum": 0.034345464780926704,
+          "sum": 0.33042593114078045
+        },
+        "event_persistence_seconds": {
+          "n": 24,
+          "mean": 0.0016709792544133961,
+          "median": 0.0018673709128051996,
+          "p95": 0.002787256916053593,
+          "maximum": 0.003167145885527134,
+          "sum": 0.04010350210592151
+        },
+        "decision_overshoot_seconds": {
+          "n": 24,
+          "mean": 0.00041965668788179755,
+          "median": 0.00026328442618250847,
+          "p95": 0.000988662918098271,
+          "maximum": 0.001474861055612564,
+          "sum": 0.010071760509163141
+        }
+      },
+      "completed_stage_time_totals": {
+        "candidate_load": 17.581197143066674,
+        "checkout": 2164.106952978298,
+        "apply": 21.235503000207245,
+        "compile": 1274.4161771987565,
+        "test": 1437.633368935436
+      },
+      "cleanup_seconds": {
+        "n": 24,
+        "mean": 0.9203134754595036,
+        "median": 0.6208205313887447,
+        "p95": 1.7066693412838498,
+        "maximum": 5.581925403792411,
+        "sum": 22.087523411028087
+      }
+    },
+    {
+      "budget": 240,
+      "arm": "generation",
+      "jobs": 24,
+      "returned": 1,
+      "known_correct": 0,
+      "known_incorrect": 0,
+      "unknown": 1,
+      "correct_upper": 1,
+      "known_correct_within_submission_budget": 0,
+      "status_counts": {
+        "budget_timeout": 17,
+        "pool_exhausted": 6,
+        "returned": 1
+      },
+      "interruption_stage_counts": {
+        "checkout": 6,
+        "compile": 5,
+        "test": 6
+      },
+      "completed_candidates": 357,
+      "started_candidates": 374,
+      "timings": {
+        "decision_seconds": {
+          "n": 24,
+          "mean": 217.91687410520777,
+          "median": 240.00063193426467,
+          "p95": 240.0020847130101,
+          "maximum": 240.2847129367292,
+          "sum": 5230.004978524987
+        },
+        "submission_to_decision_seconds": {
+          "n": 24,
+          "mean": 217.9171342541813,
+          "median": 240.00085076037794,
+          "p95": 240.00224571186118,
+          "maximum": 240.28492052294314,
+          "sum": 5230.011222100351
+        },
+        "admission_queue_seconds": {
+          "n": 24,
+          "mean": 0.00026014897351463634,
+          "median": 0.00018213363364338875,
+          "p95": 0.00043147632386535394,
+          "maximum": 0.0013500694185495377,
+          "sum": 0.006243575364351273
+        },
+        "feature_seconds": {
+          "n": 24,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0,
+          "sum": 0.0
+        },
+        "score_seconds": {
+          "n": 24,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0,
+          "sum": 0.0
+        },
+        "cancellation_reap_seconds": {
+          "n": 24,
+          "mean": 0.022088776672414195,
+          "median": 0.007848233450204134,
+          "p95": 0.03231327901594341,
+          "maximum": 0.21136189019307494,
+          "sum": 0.5301306401379406
+        },
+        "event_persistence_seconds": {
+          "n": 24,
+          "mean": 0.00864474888658151,
+          "median": 0.0015761649701744318,
+          "p95": 0.038632882316596756,
+          "maximum": 0.09462371608242393,
+          "sum": 0.20747397327795625
+        },
+        "decision_overshoot_seconds": {
+          "n": 24,
+          "mean": 0.01241444842889905,
+          "median": 0.0006319342646747828,
+          "p95": 0.002084713010117411,
+          "maximum": 0.28471293672919273,
+          "sum": 0.2979467622935772
+        }
+      },
+      "completed_stage_time_totals": {
+        "candidate_load": 13.569757375400513,
+        "checkout": 2211.8788276687264,
+        "apply": 23.28919337876141,
+        "compile": 1109.2720981556922,
+        "test": 1637.2912448085845
+      },
+      "cleanup_seconds": {
+        "n": 24,
+        "mean": 1.0859450908804622,
+        "median": 0.8273894358426332,
+        "p95": 2.5046456490410485,
+        "maximum": 3.642288764938712,
+        "sum": 26.062682181131095
+      }
+    },
+    {
+      "budget": 240,
+      "arm": "last_mean",
+      "jobs": 24,
+      "returned": 1,
+      "known_correct": 1,
+      "known_incorrect": 0,
+      "unknown": 0,
+      "correct_upper": 1,
+      "known_correct_within_submission_budget": 1,
+      "status_counts": {
+        "budget_timeout": 17,
+        "pool_exhausted": 6,
+        "returned": 1
+      },
+      "interruption_stage_counts": {
+        "checkout": 7,
+        "compile": 4,
+        "test": 6
+      },
+      "completed_candidates": 316,
+      "started_candidates": 333,
+      "timings": {
+        "decision_seconds": {
+          "n": 24,
+          "mean": 220.4194360122201,
+          "median": 240.00053402315825,
+          "p95": 240.0019519735826,
+          "maximum": 240.0028380639851,
+          "sum": 5290.0664642932825
+        },
+        "submission_to_decision_seconds": {
+          "n": 24,
+          "mean": 220.66686459483267,
+          "median": 240.00098844920285,
+          "p95": 240.09173920613247,
+          "maximum": 244.2596525498666,
+          "sum": 5296.004750275984
+        },
+        "admission_queue_seconds": {
+          "n": 24,
+          "mean": 0.2474285826125803,
+          "median": 0.00023126439191401005,
+          "p95": 1.2055626639863448,
+          "maximum": 4.258963722735643,
+          "sum": 5.938285982701927
+        },
+        "feature_seconds": {
+          "n": 24,
+          "mean": 2.9877894525416195,
+          "median": 1.8635876569896936,
+          "p95": 8.808412324497468,
+          "maximum": 15.12101709889248,
+          "sum": 71.70694686099887
+        },
+        "score_seconds": {
+          "n": 24,
+          "mean": 0.004188118289069583,
+          "median": 0.003941150149330497,
+          "p95": 0.0062192126875743265,
+          "maximum": 0.008058421313762665,
+          "sum": 0.10051483893766999
+        },
+        "cancellation_reap_seconds": {
+          "n": 24,
+          "mean": 0.014802322625958672,
+          "median": 0.007577186916023493,
+          "p95": 0.03161582865286618,
+          "maximum": 0.03846759721636772,
+          "sum": 0.3552557430230081
+        },
+        "event_persistence_seconds": {
+          "n": 24,
+          "mean": 0.015506974382636448,
+          "median": 0.0016390744131058455,
+          "p95": 0.13144228612072734,
+          "maximum": 0.1836752169765532,
+          "sum": 0.37216738518327475
+        },
+        "decision_overshoot_seconds": {
+          "n": 24,
+          "mean": 0.0006104090522664288,
+          "median": 0.0005340231582522392,
+          "p95": 0.0019519735826179373,
+          "maximum": 0.0028380639851093292,
+          "sum": 0.014649817254394293
+        }
+      },
+      "completed_stage_time_totals": {
+        "candidate_load": 13.221209638752043,
+        "checkout": 2128.0892664585263,
+        "apply": 29.890605176333338,
+        "compile": 1281.434004722163,
+        "test": 1562.1872234563343
+      },
+      "cleanup_seconds": {
+        "n": 24,
+        "mean": 0.7612005960933553,
+        "median": 0.5686583500355482,
+        "p95": 1.850318753789179,
+        "maximum": 2.4473287579603493,
+        "sum": 18.26881430624053
+      }
+    },
+    {
+      "budget": 240,
+      "arm": "last_uncertainty",
+      "jobs": 24,
+      "returned": 1,
+      "known_correct": 1,
+      "known_incorrect": 0,
+      "unknown": 0,
+      "correct_upper": 1,
+      "known_correct_within_submission_budget": 1,
+      "status_counts": {
+        "budget_timeout": 18,
+        "pool_exhausted": 5,
+        "returned": 1
+      },
+      "interruption_stage_counts": {
+        "checkout": 8,
+        "test": 6,
+        "compile": 3,
+        "outside_validation": 1
+      },
+      "completed_candidates": 317,
+      "started_candidates": 335,
+      "timings": {
+        "decision_seconds": {
+          "n": 24,
+          "mean": 220.10452381079085,
+          "median": 240.00029659457505,
+          "p95": 240.0014587676851,
+          "maximum": 240.00196172110736,
+          "sum": 5282.50857145898
+        },
+        "submission_to_decision_seconds": {
+          "n": 24,
+          "mean": 220.63790211009714,
+          "median": 240.00063114170916,
+          "p95": 242.4329829189228,
+          "maximum": 249.36011037789285,
+          "sum": 5295.309650642332
+        },
+        "admission_queue_seconds": {
+          "n": 24,
+          "mean": 0.533378299306302,
+          "median": 0.0002089785411953926,
+          "p95": 2.4322230936260847,
+          "maximum": 9.35912311496213,
+          "sum": 12.801079183351249
+        },
+        "feature_seconds": {
+          "n": 24,
+          "mean": 2.971985483134631,
+          "median": 1.8537949761375785,
+          "p95": 8.858006808604104,
+          "maximum": 14.811994950287044,
+          "sum": 71.32765159523115
+        },
+        "score_seconds": {
+          "n": 24,
+          "mean": 0.004110416145219157,
+          "median": 0.003716508625075221,
+          "p95": 0.004842267511412501,
+          "maximum": 0.010962437838315964,
+          "sum": 0.09864998748525977
+        },
+        "cancellation_reap_seconds": {
+          "n": 24,
+          "mean": 0.01690580010957395,
+          "median": 0.011927857995033264,
+          "p95": 0.03167703966610134,
+          "maximum": 0.0636950209736824,
+          "sum": 0.4057392026297748
+        },
+        "event_persistence_seconds": {
+          "n": 24,
+          "mean": 0.0016656197258271277,
+          "median": 0.0015109586529433727,
+          "p95": 0.003387398552149533,
+          "maximum": 0.003788348753005266,
+          "sum": 0.039974873419851065
+        },
+        "decision_overshoot_seconds": {
+          "n": 24,
+          "mean": 0.0005148411728441715,
+          "median": 0.000296594575047493,
+          "p95": 0.0014587676851078857,
+          "maximum": 0.001961721107363701,
+          "sum": 0.012356188148260117
+        }
+      },
+      "completed_stage_time_totals": {
+        "candidate_load": 13.837539390660822,
+        "checkout": 2144.765279388521,
+        "apply": 21.06651125755161,
+        "compile": 1169.0583480703644,
+        "test": 1507.842041509226
+      },
+      "cleanup_seconds": {
+        "n": 24,
+        "mean": 0.8322603067111535,
+        "median": 0.5813495083712041,
+        "p95": 2.074606851814313,
+        "maximum": 4.141392036341131,
+        "sum": 19.974247361067683
+      }
+    }
+  ],
+  "paired_correctness": [
+    {
+      "budget": 120,
+      "left": "fusion5_mean",
+      "right": "last_mean",
+      "n": 24,
+      "count_difference": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "paired_bootstrap_95_count_interval": [
+        0.0,
+        0.0
+      ],
+      "limitation": "Development-cohort descriptive bootstrap; not a new confirmatory test after model selection"
+    },
+    {
+      "budget": 120,
+      "left": "fusion5_uncertainty",
+      "right": "last_uncertainty",
+      "n": 24,
+      "count_difference": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "paired_bootstrap_95_count_interval": [
+        0.0,
+        0.0
+      ],
+      "limitation": "Development-cohort descriptive bootstrap; not a new confirmatory test after model selection"
+    },
+    {
+      "budget": 120,
+      "left": "fusion5_uncertainty",
+      "right": "fusion5_mean",
+      "n": 24,
+      "count_difference": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "paired_bootstrap_95_count_interval": [
+        0.0,
+        0.0
+      ],
+      "limitation": "Development-cohort descriptive bootstrap; not a new confirmatory test after model selection"
+    },
+    {
+      "budget": 120,
+      "left": "last_uncertainty",
+      "right": "last_mean",
+      "n": 24,
+      "count_difference": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "paired_bootstrap_95_count_interval": [
+        0.0,
+        0.0
+      ],
+      "limitation": "Development-cohort descriptive bootstrap; not a new confirmatory test after model selection"
+    },
+    {
+      "budget": 120,
+      "left": "fusion5_uncertainty",
+      "right": "generation",
+      "n": 24,
+      "count_difference": 1.0,
+      "wins": 1,
+      "losses": 0,
+      "paired_bootstrap_95_count_interval": [
+        0.0,
+        3.0
+      ],
+      "limitation": "Development-cohort descriptive bootstrap; not a new confirmatory test after model selection"
+    },
+    {
+      "budget": 240,
+      "left": "fusion5_mean",
+      "right": "last_mean",
+      "n": 24,
+      "count_difference": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "paired_bootstrap_95_count_interval": [
+        0.0,
+        0.0
+      ],
+      "limitation": "Development-cohort descriptive bootstrap; not a new confirmatory test after model selection"
+    },
+    {
+      "budget": 240,
+      "left": "fusion5_uncertainty",
+      "right": "last_uncertainty",
+      "n": 24,
+      "count_difference": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "paired_bootstrap_95_count_interval": [
+        0.0,
+        0.0
+      ],
+      "limitation": "Development-cohort descriptive bootstrap; not a new confirmatory test after model selection"
+    },
+    {
+      "budget": 240,
+      "left": "fusion5_uncertainty",
+      "right": "fusion5_mean",
+      "n": 24,
+      "count_difference": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "paired_bootstrap_95_count_interval": [
+        0.0,
+        0.0
+      ],
+      "limitation": "Development-cohort descriptive bootstrap; not a new confirmatory test after model selection"
+    },
+    {
+      "budget": 240,
+      "left": "last_uncertainty",
+      "right": "last_mean",
+      "n": 24,
+      "count_difference": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "paired_bootstrap_95_count_interval": [
+        0.0,
+        0.0
+      ],
+      "limitation": "Development-cohort descriptive bootstrap; not a new confirmatory test after model selection"
+    },
+    {
+      "budget": 240,
+      "left": "fusion5_uncertainty",
+      "right": "generation",
+      "n": 24,
+      "count_difference": 1.0,
+      "wins": 1,
+      "losses": 0,
+      "paired_bootstrap_95_count_interval": [
+        0.0,
+        3.0
+      ],
+      "limitation": "Development-cohort descriptive bootstrap; not a new confirmatory test after model selection"
+    }
+  ],
+  "anomalies": [],
+  "feature_recoveries": [],
+  "feature_failures": [],
+  "execution_attempts": 240,
+  "infrastructure_attempts": [],
+  "attempt_decision_seconds_including_retries": 40182.5639485945,
+  "cleanup_status_counts": {
+    "removed": 240
+  },
+  "cleanup_resource_seconds": {
+    "n": 240,
+    "mean": 0.7393953189389625,
+    "median": 0.4845332212280482,
+    "p95": 1.8569668586598695,
+    "maximum": 5.581925403792411,
+    "sum": 177.454876545351
+  },
+  "warnings": [
+    "Do not treat budget timeouts as infrastructure crashes. Interrupted stage durations are censored, never filled from historical data.",
+    "Completed stage totals exclude the unfinished portion of the interrupted stage; decision_seconds contains that real elapsed time.",
+    "Passed tests do not establish semantic correctness; unknown and disputed labels are retained as unknown."
+  ]
+}

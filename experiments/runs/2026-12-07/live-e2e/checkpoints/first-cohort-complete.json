@@ -1,0 +1,10 @@
+{
+  "snapshot_utc": "2026-12-07T14:17:53.167402+00:00",
+  "historical_checkpoint_not_latest_status": true,
+  "timing_cohort_complete": true,
+  "timing_jobs": 240,
+  "repairable_diagnostic_completed_at_snapshot": 154,
+  "repairable_diagnostic_expected": 180,
+  "mask_training_started": false,
+  "full_raw_log_archive_pending": true
+}
