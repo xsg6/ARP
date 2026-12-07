@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-12-07T14:40:00+08:00",
+  "arm": "/home/keyan/TYY/thesis-experiments/rq5-full-injection/recovery/injected-gpu0-resume-20261207-0",
+  "gpu": "0",
+  "placement": "cuda-single",
+  "attempt": 0,
+  "draws": 495,
+  "target": 9850,
+  "defects_complete": 9,
+  "parse_status": {
+    "expected_complete_java_fence": 218,
+    "parsed": 31,
+    "invalid_json": 241,
+    "no_change": 4,
+    "invalid_region_map": 1
+  },
+  "unique_candidates": 30,
+  "validation": {
+    "compile_failed": 25,
+    "tests_failed": 1
+  }
+}
