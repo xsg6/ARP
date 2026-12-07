@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "duplicate_and_empty_mask_tests": true,
+  "all_valid_equal_to_original_bitwise": true,
+  "scope": "Implementation safety/invariance only, no efficacy claim"
+}

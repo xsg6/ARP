@@ -1,0 +1,43 @@
+{
+  "created_utc": "2026-12-07T12:50:36.591861+00:00",
+  "scope": "Development-only matched prefix-position masking ablation; starts only after both live timing cohorts finish",
+  "inputs": "Frozen original feature cache; only artificial region-header positions and duplicates within selected density are masked. No re-encoding, new candidate generation or outcome filtering.",
+  "modes": [
+    "masked-fusion5",
+    "masked-fusion10"
+  ],
+  "unmasked_controls": [
+    "hard-fusion5",
+    "hard-fusion10"
+  ],
+  "folds": 3,
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "epochs": 12,
+  "hidden": 64,
+  "attention": 16,
+  "dropout": 0.1,
+  "lr": 0.0003,
+  "weight_decay": 0.01,
+  "hard_negative_preference": 0.7,
+  "positive_negative_batch_ratio": "1:1",
+  "expected_heads": 30,
+  "parameters": "Identical architecture/initialization and sampling to unmasked hard-negative controls; mask adds no trainable parameters.",
+  "selection": "Report both variants and all K=1/3/5/10/20 metrics; no test-set fitting/scoring",
+  "files": {
+    "check_prefix_mask.py": "46e9721527b57a67045596226790d0995555a7e4aaf9b65ae95086961e5246ca",
+    "optimization_score_masked.py": "6e754b780277883232f122ef5851dd0f418d9c114e9ab873efb79af166497bc1",
+    "optimization_score_hardneg.py": "123123730d6480bc02e00c50ce807309c440407b953c860569910f55aa7fe3c7",
+    "build_masked_variant.py": "a198c0fd79b203bc647991febba0c8910fc9ef294f96c0b492a8baac5a192367",
+    "prefix_mask.py": "fa54a48cfa7cfa705b6aa8d1cab2e9fb702efcd1eb47f7ae5ff1612aa1791d2a"
+  },
+  "pretraining_amendment": {
+    "time": "2026-12-07T13:05:01.652577+00:00",
+    "change": "Record and charge per-candidate metadata/tokenization/mask preprocessing time; shared tokenizer loading separate. No model outcomes observed."
+  }
+}
