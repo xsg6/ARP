@@ -1,0 +1,549 @@
+{
+  "timestamp": "2026-12-07T14:36:27+08:00",
+  "formal_injection": {
+    "arm": "/home/keyan/TYY/thesis-experiments/rq5-full-injection/recovery/injected-gpu0-resume-20261207-0",
+    "gpu": "0",
+    "placement": "cuda-single",
+    "attempt": 0,
+    "draws": 415,
+    "target_draws": 9850,
+    "defects_seen": 9,
+    "complete_defects": 8,
+    "parse_status": {
+      "invalid_json": 206,
+      "no_change": 4,
+      "parsed": 27,
+      "expected_complete_java_fence": 177,
+      "invalid_region_map": 1
+    },
+    "token_limit_hits": 237,
+    "unique_candidates": 26,
+    "validation_status": {
+      "compile_failed": 25,
+      "tests_failed": 1
+    },
+    "pending_validation": 0,
+    "latest_checkpoint": "/home/keyan/TYY/thesis-experiments/rq5-full-injection/recovery/injected-gpu0-resume-20261207-0/draws/Lang-4/010.jsonl",
+    "latest_checkpoint_modified": "2026-12-07T14:36:22+08:00",
+    "migration": {
+      "source": "/home/keyan/TYY/thesis-experiments/rq5-full-injection/recovery/injected-cuda-5",
+      "created": "2026-12-07T14:35:37.942639+08:00",
+      "source_settings_sha256": "6e27c76bf1e50df7dc6d3377824a98c27064b62371ffa6d42d5c579d1d6fe512",
+      "placement": "cuda-single",
+      "gpu": "0",
+      "resident_layers": 0,
+      "inherited_batches": 96,
+      "inherited_draws": 405
+    },
+    "baseline_placement_check": {
+      "baseline_settings_sha256": "4c1ff8ee60c20c8d3270abed45bef8a6b85bc67f0b21ba695816a9e3a925fbb6",
+      "comparisons": [
+        {
+          "defect": "Math-79",
+          "draws": 5,
+          "identical_outputs": 5,
+          "max_logprob_difference": 0
+        },
+        {
+          "defect": "Math-70",
+          "draws": 5,
+          "identical_outputs": 5,
+          "max_logprob_difference": 0
+        }
+      ],
+      "fields_checked": [
+        "draws",
+        "batch_size",
+        "long_prompt_batch_size",
+        "temperature",
+        "top_p",
+        "top_k",
+        "seed",
+        "max_tokens",
+        "max_input_tokens",
+        "prompt_version",
+        "log_probability",
+        "roster_sha256",
+        "model_manifest_sha256",
+        "libraries"
+      ]
+    }
+  },
+  "single_gpu_canary": {
+    "comparisons": [
+      {
+        "defect": "Math-79",
+        "draws": 5,
+        "identical_outputs": 5,
+        "max_logprob_difference": 0,
+        "mode": "baseline",
+        "new_seconds": 3.00502546178177,
+        "old_seconds": 0.8961919108405709,
+        "peak_allocated_bytes": 16407577600,
+        "peak_reserved_bytes": 16653484032
+      },
+      {
+        "defect": "Math-70",
+        "draws": 5,
+        "identical_outputs": 5,
+        "max_logprob_difference": 0,
+        "mode": "baseline",
+        "new_seconds": 0.6094996202737093,
+        "old_seconds": 0.8468039119616151,
+        "peak_allocated_bytes": 16262736384,
+        "peak_reserved_bytes": 16653484032
+      },
+      {
+        "defect": "Lang-11",
+        "draws": 5,
+        "identical_outputs": 5,
+        "max_logprob_difference": 0,
+        "mode": "injected",
+        "new_seconds": 12.539233450777829,
+        "old_seconds": 1012.4599588490091,
+        "peak_allocated_bytes": 17466673152,
+        "peak_reserved_bytes": 18226348032
+      }
+    ],
+    "dtype": "bfloat16",
+    "exact_canary_match": true,
+    "gpu": 0,
+    "model": "/home/keyan/TYY/models/Qwen2.5-Coder-7B-Instruct"
+  },
+  "generation_probe": {
+    "settings": {
+      "adapter_sha256": "086a0f0c6db73b2b7851188dcd91b3ceac4bcb4a506ea18b42f9e2d1ddadb2e2",
+      "arms": [
+        "base",
+        "normalization_only",
+        "learned_prototype"
+      ],
+      "cases": [
+        {
+          "defect": "Mockito-38",
+          "output_format": "java",
+          "prompt_tokens": 890
+        },
+        {
+          "defect": "Closure-120",
+          "output_format": "json",
+          "prompt_tokens": 1051
+        },
+        {
+          "defect": "Closure-13",
+          "output_format": "java",
+          "prompt_tokens": 937
+        },
+        {
+          "defect": "Closure-133",
+          "output_format": "json",
+          "prompt_tokens": 1077
+        }
+      ],
+      "device": "cpu",
+      "dtype": "float32",
+      "implementation_sha256": "0a2cc4e1e1696fe81de2145f1beb74e9735523162ed4ee243339796ea2da0fbd",
+      "libraries": {
+        "accelerate": "1.12.0",
+        "torch": "2.9.1+cu128",
+        "transformers": "4.57.3"
+      },
+      "manifest_sha256": "c4d1acf931f7342e24c0acab57a299e8585c9890b3395f06f360f90424c8951b",
+      "max_new_tokens": 64,
+      "max_prompt_tokens": 1536,
+      "model": "/home/keyan/TYY/models/Qwen2.5-Coder-7B-Instruct",
+      "model_manifest_sha256": "9c9a93224dc77a3bf2bf6f7253d5de9542184d46dee44fe710d82bcf73ebd2d1",
+      "roster_sha256": "bd5c438f650b878ea574e0f82278bc52434a504c920a932840217df761000b67",
+      "sampling": "Same uniform draw per token across three arms after temperature and nucleus filtering",
+      "scope": "Calibration-defect free-generation diagnostic, one draw per arm per defect",
+      "seed": 57,
+      "selection": "Shortest eligible calibration prompts per output format, sorted by prompt token count then defect ID",
+      "temperature": 0.8,
+      "threads": 12,
+      "top_p": 0.95
+    },
+    "cases": [
+      {
+        "arm": "base",
+        "batch_seconds": 73.60333070810884,
+        "defect": "Closure-120",
+        "output_format": "json",
+        "parse_status": "no_change",
+        "prompt_sha256": "31271c1213922dc737eca2cf8b5a2628d4e4a433a1edc4a3cbae78f26c5f4aee",
+        "prompt_tokens": 1051,
+        "seed": 16636585212627,
+        "split": "cal",
+        "stopped_on_eos": true,
+        "generated_tokens": 12
+      },
+      {
+        "arm": "normalization_only",
+        "batch_seconds": 73.60333070810884,
+        "defect": "Closure-120",
+        "output_format": "json",
+        "parse_status": "invalid_json",
+        "prompt_sha256": "31271c1213922dc737eca2cf8b5a2628d4e4a433a1edc4a3cbae78f26c5f4aee",
+        "prompt_tokens": 1051,
+        "seed": 16636585212627,
+        "split": "cal",
+        "stopped_on_eos": false,
+        "generated_tokens": 64
+      },
+      {
+        "arm": "learned_prototype",
+        "batch_seconds": 73.60333070810884,
+        "defect": "Closure-120",
+        "output_format": "json",
+        "parse_status": "invalid_json",
+        "prompt_sha256": "31271c1213922dc737eca2cf8b5a2628d4e4a433a1edc4a3cbae78f26c5f4aee",
+        "prompt_tokens": 1051,
+        "seed": 16636585212627,
+        "split": "cal",
+        "stopped_on_eos": false,
+        "generated_tokens": 64
+      },
+      {
+        "arm": "base",
+        "batch_seconds": 45.80984646687284,
+        "defect": "Closure-13",
+        "output_format": "java",
+        "parse_status": "no_change",
+        "prompt_sha256": "24de8e9ec5aee6a9a68853954e7acdc57da9551cf9e35cd92bb036b1d6f4c47d",
+        "prompt_tokens": 937,
+        "seed": 47465735577762,
+        "split": "cal",
+        "stopped_on_eos": true,
+        "generated_tokens": 14
+      },
+      {
+        "arm": "normalization_only",
+        "batch_seconds": 45.80984646687284,
+        "defect": "Closure-13",
+        "output_format": "java",
+        "parse_status": "expected_complete_java_fence",
+        "prompt_sha256": "24de8e9ec5aee6a9a68853954e7acdc57da9551cf9e35cd92bb036b1d6f4c47d",
+        "prompt_tokens": 937,
+        "seed": 47465735577762,
+        "split": "cal",
+        "stopped_on_eos": true,
+        "generated_tokens": 22
+      },
+      {
+        "arm": "learned_prototype",
+        "batch_seconds": 45.80984646687284,
+        "defect": "Closure-13",
+        "output_format": "java",
+        "parse_status": "expected_complete_java_fence",
+        "prompt_sha256": "24de8e9ec5aee6a9a68853954e7acdc57da9551cf9e35cd92bb036b1d6f4c47d",
+        "prompt_tokens": 937,
+        "seed": 47465735577762,
+        "split": "cal",
+        "stopped_on_eos": true,
+        "generated_tokens": 20
+      },
+      {
+        "arm": "base",
+        "batch_seconds": 75.06815986195579,
+        "defect": "Closure-133",
+        "output_format": "json",
+        "parse_status": "parsed",
+        "prompt_sha256": "e101fa8232490b176113aebcfa15746d990e9a05220abf80aa3732b5567be5b0",
+        "prompt_tokens": 1077,
+        "seed": 36714237116044,
+        "split": "cal",
+        "stopped_on_eos": true,
+        "generated_tokens": 30
+      },
+      {
+        "arm": "normalization_only",
+        "batch_seconds": 75.06815986195579,
+        "defect": "Closure-133",
+        "output_format": "json",
+        "parse_status": "invalid_json",
+        "prompt_sha256": "e101fa8232490b176113aebcfa15746d990e9a05220abf80aa3732b5567be5b0",
+        "prompt_tokens": 1077,
+        "seed": 36714237116044,
+        "split": "cal",
+        "stopped_on_eos": false,
+        "generated_tokens": 64
+      },
+      {
+        "arm": "learned_prototype",
+        "batch_seconds": 75.06815986195579,
+        "defect": "Closure-133",
+        "output_format": "json",
+        "parse_status": "invalid_json",
+        "prompt_sha256": "e101fa8232490b176113aebcfa15746d990e9a05220abf80aa3732b5567be5b0",
+        "prompt_tokens": 1077,
+        "seed": 36714237116044,
+        "split": "cal",
+        "stopped_on_eos": false,
+        "generated_tokens": 64
+      },
+      {
+        "arm": "base",
+        "batch_seconds": 74.89856136590242,
+        "defect": "Mockito-38",
+        "output_format": "java",
+        "parse_status": "parsed",
+        "prompt_sha256": "52fd560a6d8847feffdc200d037d42b3a0e223a8935c9f600d6b5a83d211ad10",
+        "prompt_tokens": 890,
+        "seed": 5854049770940,
+        "split": "cal",
+        "stopped_on_eos": true,
+        "generated_tokens": 13
+      },
+      {
+        "arm": "normalization_only",
+        "batch_seconds": 74.89856136590242,
+        "defect": "Mockito-38",
+        "output_format": "java",
+        "parse_status": "expected_complete_java_fence",
+        "prompt_sha256": "52fd560a6d8847feffdc200d037d42b3a0e223a8935c9f600d6b5a83d211ad10",
+        "prompt_tokens": 890,
+        "seed": 5854049770940,
+        "split": "cal",
+        "stopped_on_eos": false,
+        "generated_tokens": 64
+      },
+      {
+        "arm": "learned_prototype",
+        "batch_seconds": 74.89856136590242,
+        "defect": "Mockito-38",
+        "output_format": "java",
+        "parse_status": "expected_complete_java_fence",
+        "prompt_sha256": "52fd560a6d8847feffdc200d037d42b3a0e223a8935c9f600d6b5a83d211ad10",
+        "prompt_tokens": 890,
+        "seed": 5854049770940,
+        "split": "cal",
+        "stopped_on_eos": false,
+        "generated_tokens": 64
+      }
+    ]
+  },
+  "teacher_forced_probe": {
+    "started_at": "2026-12-06T14:27:59+00:00",
+    "scope": "calibration split only; passed and independently labeled correct candidates",
+    "sample_rule": "At most one candidate per defect; alternate JSON and Java starting from the rarer format; order defects and candidates by SHA256 keyed with the sample seed.",
+    "sample_seed": 57,
+    "requested_defects": 4,
+    "eligible_calibration": {
+      "json": {
+        "defects": 0,
+        "candidates": 0
+      },
+      "java": {
+        "defects": 7,
+        "candidates": 17
+      }
+    },
+    "unsupported_calibration_candidates": 0,
+    "manifest_sha256": "c4d1acf931f7342e24c0acab57a299e8585c9890b3395f06f360f90424c8951b",
+    "plan_only": false,
+    "cases": [
+      {
+        "id": "1d79bb2beca9c9a1d1d09b3652814f5f0f1482eefb67d69ccc8050d0dc9e890a",
+        "project": "Closure",
+        "bug": "11",
+        "format": "java",
+        "prompt_sha256": "fabe02f5658d57cb53fc02be66f2b01cb747d58f6c154b3b13d71df339c9b42c",
+        "target_sha256": "969797882481108a99ba63870ed924906db9b1f875e5939e77cf85ce4d9920bb",
+        "prompt_tokens": 1211,
+        "target_tokens_including_eos": 11,
+        "first_target_token_id": 73594,
+        "arms": {
+          "no_hook": {
+            "mean_target_token_log_p": -0.7565404718572443,
+            "mean_non_eos_target_token_log_p": -0.8321889877319336,
+            "first_target_token_log_p": -1.1547069549560547,
+            "first_target_token_p": 0.3151498764823277,
+            "eos_at_target_end_log_p": -0.0000553131103515625,
+            "eos_at_target_end_p": 0.9999446884193903,
+            "eos_at_first_step_p": 5.905527023231208e-7,
+            "hidden_delta_over_no_hook_l2": 0
+          },
+          "zero_z": {
+            "mean_target_token_log_p": -3.3338759162209253,
+            "mean_non_eos_target_token_log_p": -3.4750188827514648,
+            "first_target_token_log_p": -3.4025392532348633,
+            "first_target_token_p": 0.03328863427781287,
+            "eos_at_target_end_log_p": -1.9224462509155273,
+            "eos_at_target_end_p": 0.1462487630160979,
+            "eos_at_first_step_p": 0.00012005756123466952,
+            "hidden_delta_over_no_hook_l2": 0.5950888590865243
+          },
+          "frozen_z": {
+            "mean_target_token_log_p": -2.802427898753773,
+            "mean_non_eos_target_token_log_p": -2.8909215927124023,
+            "first_target_token_log_p": -2.514240264892578,
+            "first_target_token_p": 0.08092436994283926,
+            "eos_at_target_end_log_p": -1.9174909591674805,
+            "eos_at_target_end_p": 0.14697526683722575,
+            "eos_at_first_step_p": 0.00009475269559143634,
+            "hidden_delta_over_no_hook_l2": 0.5958679089608495
+          }
+        },
+        "pre_layer_norm_gate_times_z_over_no_hook_l2": 0.047346274599509706,
+        "frozen_z_minus_zero_z_over_no_hook_l2": 0.0194828109849159,
+        "elapsed_seconds": 74.27367350412533
+      },
+      {
+        "id": "c25ff05101fb3172c5f9fd9b0b7d3446fc5a85035da87ee628621e3046dc5fed",
+        "project": "Mockito",
+        "bug": "29",
+        "format": "java",
+        "prompt_sha256": "a2a4cd869220dc18ad7224c2bd8eab8aa6196fcfec8a68ef4ef8d47e66bdb9ca",
+        "target_sha256": "dd5defc42011ccdcd269ef6c55e8d30ecf608045e65e9d5d7f6c5c4f253e2bc2",
+        "prompt_tokens": 993,
+        "target_tokens_including_eos": 20,
+        "first_target_token_id": 73594,
+        "arms": {
+          "no_hook": {
+            "mean_target_token_log_p": -0.17116069793701172,
+            "mean_non_eos_target_token_log_p": -0.18016855340254934,
+            "first_target_token_log_p": -1.2352161407470703,
+            "first_target_token_p": 0.29077190791798796,
+            "eos_at_target_end_log_p": -0.000011444091796875,
+            "eos_at_target_end_p": 0.9999885559736865,
+            "eos_at_first_step_p": 4.2434622745346336e-7,
+            "hidden_delta_over_no_hook_l2": 0
+          },
+          "zero_z": {
+            "mean_target_token_log_p": -1.748274850845337,
+            "mean_non_eos_target_token_log_p": -1.7350220931203741,
+            "first_target_token_log_p": -3.486623764038086,
+            "first_target_token_p": 0.03060402434777002,
+            "eos_at_target_end_log_p": -2.000077247619629,
+            "eos_at_target_end_p": 0.13532482931190645,
+            "eos_at_first_step_p": 0.00010368804186975314,
+            "hidden_delta_over_no_hook_l2": 0.5992867433638343
+          },
+          "frozen_z": {
+            "mean_target_token_log_p": -1.4424960613250732,
+            "mean_non_eos_target_token_log_p": -1.4136755090010793,
+            "first_target_token_log_p": -2.64215087890625,
+            "first_target_token_p": 0.07120794505729963,
+            "eos_at_target_end_log_p": -1.990086555480957,
+            "eos_at_target_end_p": 0.13668359421926593,
+            "eos_at_first_step_p": 0.00008337593170600977,
+            "hidden_delta_over_no_hook_l2": 0.6000252827466169
+          }
+        },
+        "pre_layer_norm_gate_times_z_over_no_hook_l2": 0.04726907121442694,
+        "frozen_z_minus_zero_z_over_no_hook_l2": 0.019768803533809845,
+        "elapsed_seconds": 65.36391953099519
+      },
+      {
+        "id": "109539df961a567644a41a96b2109907afb9d72d56bea3b7099f2a2e05f82d39",
+        "project": "Closure",
+        "bug": "19",
+        "format": "java",
+        "prompt_sha256": "80db33bbafda18c7426c9328e2ab710c5e621fb7313d9d979b3dea7b9b6d9039",
+        "target_sha256": "936a8d09438b43c511496041f0df5099c02ebbda3f9cb5e7d2f126b772fc6e4f",
+        "prompt_tokens": 1069,
+        "target_tokens_including_eos": 13,
+        "first_target_token_id": 73594,
+        "arms": {
+          "no_hook": {
+            "mean_target_token_log_p": -0.55767455467811,
+            "mean_non_eos_target_token_log_p": -0.604145367940267,
+            "first_target_token_log_p": -1.5173225402832031,
+            "first_target_token_p": 0.21929826386909979,
+            "eos_at_target_end_log_p": -0.0000247955322265625,
+            "eos_at_target_end_p": 0.9999752047751801,
+            "eos_at_first_step_p": 9.857899472492223e-7,
+            "hidden_delta_over_no_hook_l2": 0
+          },
+          "zero_z": {
+            "mean_target_token_log_p": -2.490638806269719,
+            "mean_non_eos_target_token_log_p": -2.5305097103118896,
+            "first_target_token_log_p": -3.5143651962280273,
+            "first_target_token_p": 0.02976669296671199,
+            "eos_at_target_end_log_p": -2.012187957763672,
+            "eos_at_target_end_p": 0.13369583358660198,
+            "eos_at_first_step_p": 0.00015620126902560425,
+            "hidden_delta_over_no_hook_l2": 0.5870750818825978
+          },
+          "frozen_z": {
+            "mean_target_token_log_p": -2.0918254118699293,
+            "mean_non_eos_target_token_log_p": -2.099444548288981,
+            "first_target_token_log_p": -2.6847610473632812,
+            "first_target_token_p": 0.06823749757831803,
+            "eos_at_target_end_log_p": -2.0003957748413086,
+            "eos_at_target_end_p": 0.13528173153427353,
+            "eos_at_first_step_p": 0.00012374828101952297,
+            "hidden_delta_over_no_hook_l2": 0.5879963566056416
+          }
+        },
+        "pre_layer_norm_gate_times_z_over_no_hook_l2": 0.049115144090662304,
+        "frozen_z_minus_zero_z_over_no_hook_l2": 0.02208756148497621,
+        "elapsed_seconds": 57.835714186076075
+      },
+      {
+        "id": "ca4a41dcab7eebf032f23a668b479a8b1544443d7ab42e40e9fc6d1644d7be9f",
+        "project": "Closure",
+        "bug": "126",
+        "format": "java",
+        "prompt_sha256": "24a7281e283fbb279ddad4aaca4bd15230a0cce65cca2f3174f107802bf0d877",
+        "target_sha256": "b4ba740ec6749103ccf0950a7c294c61c73f93edc4f5ca61314827997848da28",
+        "prompt_tokens": 1174,
+        "target_tokens_including_eos": 19,
+        "first_target_token_id": 73594,
+        "arms": {
+          "no_hook": {
+            "mean_target_token_log_p": -0.9750735634251645,
+            "mean_non_eos_target_token_log_p": -1.0292401843600802,
+            "first_target_token_log_p": -1.4146995544433594,
+            "first_target_token_p": 0.2429986103351433,
+            "eos_at_target_end_log_p": -0.0000743865966796875,
+            "eos_at_target_end_p": 0.9999256161699346,
+            "eos_at_first_step_p": 3.228914770826485e-7,
+            "hidden_delta_over_no_hook_l2": 0
+          },
+          "zero_z": {
+            "mean_target_token_log_p": -3.3800703851800216,
+            "mean_non_eos_target_token_log_p": -3.4522789319356284,
+            "first_target_token_log_p": -3.447136878967285,
+            "first_target_token_p": 0.031836658218372615,
+            "eos_at_target_end_log_p": -2.0803165435791016,
+            "eos_at_target_end_p": 0.12489067260040829,
+            "eos_at_first_step_p": 0.00010454563545504501,
+            "hidden_delta_over_no_hook_l2": 0.5904339712031244
+          },
+          "frozen_z": {
+            "mean_target_token_log_p": -3.027374267578125,
+            "mean_non_eos_target_token_log_p": -3.0803272459242077,
+            "first_target_token_log_p": -2.555950164794922,
+            "first_target_token_p": 0.07761844670323198,
+            "eos_at_target_end_log_p": -2.074220657348633,
+            "eos_at_target_end_p": 0.12565431711211889,
+            "eos_at_first_step_p": 0.00008146597049950164,
+            "hidden_delta_over_no_hook_l2": 0.5912415829728839
+          }
+        },
+        "pre_layer_norm_gate_times_z_over_no_hook_l2": 0.04801636485332006,
+        "frozen_z_minus_zero_z_over_no_hook_l2": 0.01988014685532083,
+        "elapsed_seconds": 62.81630235398188
+      }
+    ],
+    "model_path": "/home/keyan/TYY/models/Qwen2.5-Coder-7B-Instruct",
+    "model_revision": "local",
+    "device": "cpu",
+    "dtype": "bfloat16",
+    "adapter_sha256": "086a0f0c6db73b2b7851188dcd91b3ceac4bcb4a506ea18b42f9e2d1ddadb2e2",
+    "model_manifest_sha256": "9c9a93224dc77a3bf2bf6f7253d5de9542184d46dee44fe710d82bcf73ebd2d1",
+    "backbone_passes_per_case": 1,
+    "torch_threads": 10,
+    "logit_chunk_tokens": 16,
+    "eos_token_id": 151645,
+    "definition": "EOS is measured after conditioning on the entire recorded target; all log probabilities use the natural log and include that EOS unless specified."
+  },
+  "code_sha256": {
+    "revised-experiments-20261207/code/full_suite.py": "367a3ea73776709841667373e20f29ccd790a77c6e0391c21831a206faa55157",
+    "revised-experiments-20261207/code/resume_rq5_gpu.py": "f4ff95a0e127a605aabc251d9db7f3a750ae923ef53f434ca25b11d4fdc7d698",
+    "revised-experiments-20261207/code/run_rq5_recovery.sh": "45613e988a96c6493fad6c36ddf8c7e61bfa59fb6152e96f28f9f4d0bf4438a4",
+    "revised-experiments-20261206/code/probe_gpu_placement.py": "a5fdafdc2b1889940b7588debcc9020503410323e4881fce64fbe1f926ca2739",
+    "revised-experiments-20261206/code/probe_injection_dev_generation.py": "0a2cc4e1e1696fe81de2145f1beb74e9735523162ed4ee243339796ea2da0fbd",
+    "revised-experiments-20261206/code/probe_injection_dev_scores.py": "7a6ebc4b244db29639249465f9f527e67bed9eace21ac23647590fc5c3bba68a"
+  }
+}
