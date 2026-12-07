@@ -1,0 +1,22 @@
+{
+  "status": "test_timeout",
+  "elapsed_seconds": 2.4026973452419043,
+  "deadline_seconds": 2.5,
+  "stages": {
+    "checkout": {
+      "seconds": 1.0662142410874367,
+      "exit_code": 0
+    },
+    "apply": {
+      "seconds": 3.2689888030290604e-05
+    },
+    "compile": {
+      "seconds": 1.066402189899236,
+      "exit_code": 0
+    },
+    "test": {
+      "seconds": 0.26977148465812206,
+      "exit_code": 124
+    }
+  }
+}
