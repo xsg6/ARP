@@ -1,0 +1,40 @@
+{
+  "created": "2026-12-07T15:18:03.906817+08:00",
+  "scope": "Protocol implementation details recorded before scoring or observing new test outcomes",
+  "feature": {
+    "context": 2048,
+    "batch_max": 4,
+    "oom": "Halve batch immediately; per-defect model checkpoints",
+    "physical_gpu": 0,
+    "measured_cost": "Warm loaded models; per-defect batched extraction plus all applied scoring heads; excludes offline training and model loading"
+  },
+  "scoring": {
+    "physical_gpu": 5,
+    "checkpoints": "All 60 heads saved",
+    "training": "Defect-disjoint fit, early-stop, calibration and outer OOF groups",
+    "dev_cost": "Leave-project-out estimates"
+  },
+  "labels": {
+    "amendment": "pool-v2/label-amendment.json",
+    "membership": "Identical candidate IDs and feature input fields; five development-only verdict updates"
+  },
+  "live": {
+    "budget": 60,
+    "workers": 8,
+    "arms": 4,
+    "test_defects": 197,
+    "scope": "Real validation with precomputed scores; preparation-inclusive measurements reported separately in replay",
+    "deadline": "Checkout/application/compile/test/cleanup share one deadline; late results rejected"
+  },
+  "injection": {
+    "training": "One optimizer step per defect with equal-weight candidate mean loss",
+    "prototype": "Mean of per-defect mean edit embeddings",
+    "validation": "20 held-out correct candidates; 80 generation draws on four development cases",
+    "scope": "Supplementary development diagnostic"
+  },
+  "limitations": [
+    "Previously inspected test projects make this exploratory, not a new untouched confirmatory test",
+    "Correctness bounds preserve unresolved labels",
+    "Prefix densities share full decoder forward cost; no claim that fewer extracted positions avoid decoder computation"
+  ]
+}
