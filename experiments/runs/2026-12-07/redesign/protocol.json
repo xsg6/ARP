@@ -1,0 +1,81 @@
+{
+  "version": "2026-12-07-r2",
+  "scope": "Exploratory redesign on previously inspected Defects4J projects",
+  "candidate_pool": "All original 9321 deduplicated candidates. Membership is independent of semantic label availability.",
+  "primary_question": "Does uncertainty improve correctly returned patches over probability/cost under the same deadline?",
+  "splits": {
+    "development": [
+      "Closure",
+      "Mockito",
+      "Time"
+    ],
+    "test": [
+      "Chart",
+      "Lang",
+      "Math"
+    ],
+    "group_unit": "defect",
+    "development_split_seed": 57
+  },
+  "main_budget_seconds": 60,
+  "sensitivity_budgets_seconds": [
+    30,
+    120,
+    240,
+    480
+  ],
+  "main_return_rule": "first test-passing candidate",
+  "additional_return_rule": "highest predicted probability among completed passing candidates",
+  "arms": [
+    "generation_score",
+    "calibrated_probability",
+    "calibrated_probability_per_cost",
+    "calibrated_probability_plus_uncertainty_per_cost"
+  ],
+  "beta_grid": [
+    0,
+    0.05,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "head_seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "prefix_counts": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "budget_execution": "One monotonic deadline shared across preparation, selection, application, checkout, compile, tests and cleanup. Each subprocess receives the remaining deadline.",
+  "feature_cost": "Record per-model GPU extraction and score time. Cache replay and live precomputed-feature validation are reported with explicit scopes.",
+  "unknown_correctness": "Keep unknown-label candidates in every strategy. Report lower and upper correctness bounds.",
+  "labels": "Use existing independent verdicts and conduct additional concrete behavioral checks. Test-passing alone is not assigned a positive label.",
+  "selection": "Use defect-disjoint development fits, early stop, calibration and out-of-fold parameter selection. Choose beta by development lower-bound correct returns, then elapsed cost, then smaller beta.",
+  "injection": {
+    "priority": "supplement after main scheduling",
+    "form": "h + alpha * delta(h,z)",
+    "identity_check": "alpha zero exactly restores logits",
+    "strength_grid": [
+      0,
+      0.01,
+      0.05,
+      0.1
+    ],
+    "learning_rates": [
+      0.00001,
+      0.0001,
+      0.0003
+    ],
+    "max_epochs": 10,
+    "selection": "development likelihood with defect-balanced examples and held-out cases",
+    "dtype": "bfloat16",
+    "generation_max_tokens": 512
+  },
+  "inference": "Paired defect-level outcomes and confidence intervals. Revised results on already inspected test projects are exploratory."
+}
