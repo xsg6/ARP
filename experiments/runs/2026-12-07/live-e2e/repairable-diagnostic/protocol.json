@@ -1,0 +1,111 @@
+{
+  "scope": "Separate development mechanism diagnostic on ALL 18 known-repairable defects. Outcome-stratified cohort; NOT an estimate of whole-benchmark repair rate.",
+  "cohort_selection": "All development defects having at least one independently labeled correct generated candidate in the frozen pool; no selection by method gain or new live outcomes.",
+  "seed": "live-e2e-20261207-v1",
+  "defects": [
+    "Closure-11",
+    "Closure-115",
+    "Closure-126",
+    "Closure-19",
+    "Closure-31",
+    "Closure-46",
+    "Closure-52",
+    "Closure-73",
+    "Closure-77",
+    "Closure-86",
+    "Closure-92",
+    "Closure-93",
+    "Closure-97",
+    "Mockito-26",
+    "Mockito-29",
+    "Mockito-34",
+    "Mockito-38",
+    "Time-11"
+  ],
+  "candidates": 263,
+  "arms": [
+    {
+      "name": "generation",
+      "mode": null,
+      "beta": 0
+    },
+    {
+      "name": "last_mean",
+      "mode": "hard-last",
+      "beta": 0
+    },
+    {
+      "name": "last_uncertainty",
+      "mode": "hard-last",
+      "beta": 0.5
+    },
+    {
+      "name": "fusion5_mean",
+      "mode": "hard-fusion5",
+      "beta": 0
+    },
+    {
+      "name": "fusion5_uncertainty",
+      "mode": "hard-fusion5",
+      "beta": 0.5
+    }
+  ],
+  "budgets": [
+    120,
+    240
+  ],
+  "main_budget": 240,
+  "repetitions": 1,
+  "workers": 8,
+  "expected_jobs": 180,
+  "ranking": "p + beta*(remaining/budget)*u; gamma=0, no completion-probability extension",
+  "return_rule": "first test-passing candidate; late results rejected; unknown correctness retained as unknown",
+  "timing": "Warm resident-model deployment: fresh tokenization/encoding/calibrated scoring and fresh checkout/apply/compile/test under each arm deadline. No feature/score cache reuse. Admission queue and model startup reported separately, including system total. Independent parent controls acceptance; cleanup asynchronous and measured separately.",
+  "boundary": "Starts with already-generated fixed candidates, not LLM candidate generation. End-to-end here means candidate-pool-to-validation-decision.",
+  "scheduling": "Defects ordered by seeded hash, arms and budgets independently rotated by seeded hash; one job per defect active at a time",
+  "oom": "Immediately halve encoding batch 2->1; if still OOM reload 7B with CPU weight offload and record transition",
+  "retries": "Budget timeouts are outcomes, not rerun. Infrastructure errors at most one automatic rerun; retain failed attempt and extra resource time.",
+  "subset_policy": "Do not remove defects or replace them after outcomes are observed; results are cohort-specific, not overall benchmark repair rates",
+  "frozen_manifest_sha256": "b930540d8d2518f5b5dd2f7b4926172615e861d79fd9bb0fdb300ee296124b52",
+  "online_input_sha256": "acf286675effff90baa91449888e9302d47f131d8845445ce7aecf519292e8c4",
+  "checkpoints": {
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-last/head-0-11.pt": "647574a28004b6913a594b7125562597d7c2ec511871ebee6bf01307f9bb07d4",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-last/head-0-23.pt": "bb51cd5f8fffd44a7119729d3548c2136cc7648ed489c3d6e0219d4920077aa4",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-last/head-0-37.pt": "258cd609112f74d7df128b814fc37f5a0d14069f45972103b30d2f6a0b5010d3",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-last/head-0-53.pt": "8825e3d6753bc1e9cb2ffa6be065a42a83025ea2b25f607dbf218af04d93095f",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-last/head-0-71.pt": "256df2bace492f844ce39ca57268e3e0aa6097e1b67429f4b0895c70b9dfa54a",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-last/head-1-11.pt": "61da652e4d0346e85daa8e1914568a52b964037d48091aa7f7a42ee2d046c110",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-last/head-1-23.pt": "4b7efc53146c33aa4b9ed59cba7b5a0f0a759e7e251f0f849b0b9ec852dd8bac",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-last/head-1-37.pt": "c0bd867d303ed9d2a26c062d6d47c8f4d5abf999a071376eb8deb216eb5ff11e",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-last/head-1-53.pt": "c0e22541beeff56f7188a577d2b720bbee7b1a8755cc4d223cd4e873dcee4e45",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-last/head-1-71.pt": "0b3f5712b03ee56ff6a8731b8ba57d7e2b10c74d6f6ae3b7af7560dfbbf048f3",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-last/head-2-11.pt": "550683a76107b37cb2748b87a0138c4c2a9a7716d84dcd57f021131fa230f54e",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-last/head-2-23.pt": "6d7117f05f28ce2e3e4da6503ae818b83952ea71fcc81e5ef7b5808c2b569b86",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-last/head-2-37.pt": "cd4ab61630620d61503c20eb3b16f1b5772dcdb6c116300d173b06ca925fd815",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-last/head-2-53.pt": "26998c5408b78074a9831d426944b3f146248d1d80e13c516fbea39933f4b674",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-last/head-2-71.pt": "919e5f1569af008a1b7326cbcfe46633d0b2406eb576b7aa978b7ce1a0d9c2d2",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-fusion5/head-0-11.pt": "88dc086209a19c546b5924768916a53c9eedec1f30b46d49cde6eb10ccd65571",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-fusion5/head-0-23.pt": "07dab1e5919093b0755e41d87d501c2598dc69b1099a372cd04c80aedf39604a",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-fusion5/head-0-37.pt": "1cd9e208beaf4dcb0caa1bc8bfba540014c2c373bd48a7439b279b52ef5e00e6",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-fusion5/head-0-53.pt": "400fc5b13b56230ed301d79e1bf96f9c8509a14d45b656bd24aae17ad4e15e3e",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-fusion5/head-0-71.pt": "604a5da8f4b2a31c0650d48a2943049e10f199b2e05c734979922a17332a2c41",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-fusion5/head-1-11.pt": "6951e59a6f13a4f17a481c887a91dad9621350cdb9b2602e6b754a281b48829f",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-fusion5/head-1-23.pt": "8dd929b10bee6cf492d841beadbc72f3d97455872e22c8299bbd4ebe25865f09",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-fusion5/head-1-37.pt": "067713aef25a4a20d314e43d55c7e5a378f898fad51cc5bdbea5780db50b0890",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-fusion5/head-1-53.pt": "3641489b1a18f07402d5c60d3eda07222bdddc7537f5d3e5a53cb7abd7d923e0",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-fusion5/head-1-71.pt": "9a910f022301d76146511188e14ae2dff6c0ef9ef964ea3090a893fffc5d0ac5",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-fusion5/head-2-11.pt": "95a34c5e36db45422ee64d11359d2c5f8707309ab278fba4498545954f8e7876",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-fusion5/head-2-23.pt": "cee687887c900adf28c62165ee1465fb91b7362b7cdf49708e42236e6c0f9920",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-fusion5/head-2-37.pt": "fbf67e060889f43343ae93aeb7da02b4cfbe03813d6be765c33c4267f05d8014",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-fusion5/head-2-53.pt": "aa52d5d5279bb9b7189238fa7f7cf59a70aaacbdb577639cc43ce9921d5ac71c",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-fusion5/head-2-71.pt": "8afb9a3e2ac12f8cbe7b9995183c6cfcc0cc2b8b8c44fa8ccd3bfb34bb8382b7"
+  },
+  "physical_gpus_selected_at_launch": [
+    1
+  ],
+  "code_state": "Code hashes are frozen after real canary, before main run",
+  "canary": "Reuse passed identical validation/timing logic and numerical parity from parent round; namespace-only key change prevents overwriting parent artifacts.",
+  "shared_feature_service_root": "/home/keyan/TYY/thesis-experiments/live-e2e-20261207",
+  "parent_round": "/home/keyan/TYY/thesis-experiments/live-e2e-20261207",
+  "motivation": "The blind 24-defect timing cohort contains only one known-repairable defect. Retain it unchanged for timing; separately diagnose mechanism on the complete known-repairable stratum."
+}

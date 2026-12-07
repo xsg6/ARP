@@ -1,0 +1,12 @@
+{
+  "created": "2026-12-07T12:19:35.310081+00:00",
+  "main_completed_jobs": 20,
+  "main_expected_jobs": 240,
+  "diagnostic_expected_jobs": 180,
+  "diagnostic_status": "queued after timing cohort",
+  "primary_scope": "Warm-model candidate-pool-to-validation-decision live timing; no feature/score reuse; candidate generation excluded",
+  "server_roots": [
+    "/home/keyan/TYY/thesis-experiments/live-e2e-20261207",
+    "/home/keyan/TYY/thesis-experiments/live-e2e-repairable-20261207"
+  ]
+}

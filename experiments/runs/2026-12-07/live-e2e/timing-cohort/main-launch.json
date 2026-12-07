@@ -1,0 +1,7 @@
+{
+  "pid": 717201,
+  "started": "2026-12-07T12:11:48.212890+00:00",
+  "expected_jobs": 240,
+  "physical_gpu": 1,
+  "monitor_pid": 717202
+}

@@ -1,0 +1,330 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "key": "canary-Time-1",
+      "defect": "Time-1",
+      "arm": "official_fix_canary",
+      "mode": null,
+      "beta": 0,
+      "budget": 240,
+      "repetition": 0,
+      "attempt_number": 1,
+      "status": "returned",
+      "stop_reason": "worker_result",
+      "returned_id": "Time-1",
+      "decision_seconds": 23.162424807902426,
+      "decision_overshoot_seconds": 0.0,
+      "admission_queue_seconds": 0.0011341748759150505,
+      "submission_to_decision_seconds": 23.16355898277834,
+      "cancellation_reap_seconds": 0.01538413017988205,
+      "worker_pid": 654858,
+      "worker_returncode": 0,
+      "attempts": [
+        {
+          "event": "candidate_end",
+          "monotonic": 4089502.549216582,
+          "id": "Time-1",
+          "status": "passed",
+          "stages": {
+            "candidate_load": {
+              "seconds": 7.59027898311615e-07
+            },
+            "checkout": {
+              "seconds": 4.662054396234453,
+              "exit_code": 0,
+              "pid": 654860
+            },
+            "apply": {
+              "seconds": 0.0010954299941658974
+            },
+            "compile": {
+              "seconds": 6.02969586616382,
+              "exit_code": 0,
+              "pid": 655812
+            },
+            "test": {
+              "seconds": 12.277941720094532,
+              "exit_code": 0,
+              "pid": 656946
+            }
+          },
+          "seconds": 22.97128967102617,
+          "completed_monotonic": 4089502.549212101,
+          "received_monotonic": 4089502.549311492
+        }
+      ],
+      "last_event": {
+        "event": "result",
+        "monotonic": 4089502.549269339,
+        "status": "returned",
+        "returned_id": "Time-1",
+        "attempts": [
+          {
+            "id": "Time-1",
+            "status": "passed",
+            "stages": {
+              "candidate_load": {
+                "seconds": 7.59027898311615e-07
+              },
+              "checkout": {
+                "seconds": 4.662054396234453,
+                "exit_code": 0,
+                "pid": 654860
+              },
+              "apply": {
+                "seconds": 0.0010954299941658974
+              },
+              "compile": {
+                "seconds": 6.02969586616382,
+                "exit_code": 0,
+                "pid": 655812
+              },
+              "test": {
+                "seconds": 12.277941720094532,
+                "exit_code": 0,
+                "pid": 656946
+              }
+            },
+            "seconds": 22.97128967102617,
+            "completed_monotonic": 4089502.549212101
+          }
+        ],
+        "received_monotonic": 4089502.549358661
+      },
+      "events_path": "/home/keyan/TYY/thesis-experiments/live-e2e-20261207/events/canary-Time-1.jsonl",
+      "feature_event": null,
+      "error": null,
+      "work": "/home/keyan/TYY/thesis-experiments/live-e2e-20261207/work/canary-Time-1",
+      "event_persistence_seconds": 0.0007334919646382332
+    },
+    {
+      "key": "canary-Closure-1",
+      "defect": "Closure-1",
+      "arm": "official_fix_canary",
+      "mode": null,
+      "beta": 0,
+      "budget": 240,
+      "repetition": 0,
+      "attempt_number": 1,
+      "status": "returned",
+      "stop_reason": "worker_result",
+      "returned_id": "Closure-1",
+      "decision_seconds": 100.78781515592709,
+      "decision_overshoot_seconds": 0.0,
+      "admission_queue_seconds": 0.0013514328747987747,
+      "submission_to_decision_seconds": 100.78916658880189,
+      "cancellation_reap_seconds": 0.015297022182494402,
+      "worker_pid": 654857,
+      "worker_returncode": 0,
+      "attempts": [
+        {
+          "event": "candidate_end",
+          "monotonic": 4089580.173894945,
+          "id": "Closure-1",
+          "status": "passed",
+          "stages": {
+            "candidate_load": {
+              "seconds": 9.85804945230484e-07
+            },
+            "checkout": {
+              "seconds": 4.133952661883086,
+              "exit_code": 0,
+              "pid": 654861
+            },
+            "apply": {
+              "seconds": 0.0007346482016146183
+            },
+            "compile": {
+              "seconds": 11.206143892835826,
+              "exit_code": 0,
+              "pid": 655701
+            },
+            "test": {
+              "seconds": 85.24661909090355,
+              "exit_code": 0,
+              "pid": 657881
+            }
+          },
+          "seconds": 100.5879911640659,
+          "completed_monotonic": 4089580.173890051,
+          "received_monotonic": 4089580.173998365
+        }
+      ],
+      "last_event": {
+        "event": "result",
+        "monotonic": 4089580.17395207,
+        "status": "returned",
+        "returned_id": "Closure-1",
+        "attempts": [
+          {
+            "id": "Closure-1",
+            "status": "passed",
+            "stages": {
+              "candidate_load": {
+                "seconds": 9.85804945230484e-07
+              },
+              "checkout": {
+                "seconds": 4.133952661883086,
+                "exit_code": 0,
+                "pid": 654861
+              },
+              "apply": {
+                "seconds": 0.0007346482016146183
+              },
+              "compile": {
+                "seconds": 11.206143892835826,
+                "exit_code": 0,
+                "pid": 655701
+              },
+              "test": {
+                "seconds": 85.24661909090355,
+                "exit_code": 0,
+                "pid": 657881
+              }
+            },
+            "seconds": 100.5879911640659,
+            "completed_monotonic": 4089580.173890051
+          }
+        ],
+        "received_monotonic": 4089580.174041829
+      },
+      "events_path": "/home/keyan/TYY/thesis-experiments/live-e2e-20261207/events/canary-Closure-1.jsonl",
+      "feature_event": null,
+      "error": null,
+      "work": "/home/keyan/TYY/thesis-experiments/live-e2e-20261207/work/canary-Closure-1",
+      "event_persistence_seconds": 0.0002649831585586071
+    },
+    {
+      "key": "canary-Mockito-1",
+      "defect": "Mockito-1",
+      "arm": "official_fix_canary",
+      "mode": null,
+      "beta": 0,
+      "budget": 240,
+      "repetition": 0,
+      "attempt_number": 1,
+      "status": "returned",
+      "stop_reason": "worker_result",
+      "returned_id": "Mockito-1",
+      "decision_seconds": 159.3930957042612,
+      "decision_overshoot_seconds": 0.0,
+      "admission_queue_seconds": 0.001172178890556097,
+      "submission_to_decision_seconds": 159.39426788315177,
+      "cancellation_reap_seconds": 0.015310410875827074,
+      "worker_pid": 654856,
+      "worker_returncode": 0,
+      "attempts": [
+        {
+          "event": "candidate_end",
+          "monotonic": 4089638.77949498,
+          "id": "Mockito-1",
+          "status": "passed",
+          "stages": {
+            "candidate_load": {
+              "seconds": 9.918585419654846e-07
+            },
+            "checkout": {
+              "seconds": 5.610091075766832,
+              "exit_code": 0,
+              "pid": 654862
+            },
+            "apply": {
+              "seconds": 0.0005503599531948566
+            },
+            "compile": {
+              "seconds": 53.767788000870496,
+              "exit_code": 0,
+              "pid": 656369
+            },
+            "test": {
+              "seconds": 99.81463835015893,
+              "exit_code": 0,
+              "pid": 667220
+            }
+          },
+          "seconds": 159.1935980822891,
+          "completed_monotonic": 4089638.779490502,
+          "received_monotonic": 4089638.779591968
+        }
+      ],
+      "last_event": {
+        "event": "result",
+        "monotonic": 4089638.779548274,
+        "status": "returned",
+        "returned_id": "Mockito-1",
+        "attempts": [
+          {
+            "id": "Mockito-1",
+            "status": "passed",
+            "stages": {
+              "candidate_load": {
+                "seconds": 9.918585419654846e-07
+              },
+              "checkout": {
+                "seconds": 5.610091075766832,
+                "exit_code": 0,
+                "pid": 654862
+              },
+              "apply": {
+                "seconds": 0.0005503599531948566
+              },
+              "compile": {
+                "seconds": 53.767788000870496,
+                "exit_code": 0,
+                "pid": 656369
+              },
+              "test": {
+                "seconds": 99.81463835015893,
+                "exit_code": 0,
+                "pid": 667220
+              }
+            },
+            "seconds": 159.1935980822891,
+            "completed_monotonic": 4089638.779490502
+          }
+        ],
+        "received_monotonic": 4089638.779625153
+      },
+      "events_path": "/home/keyan/TYY/thesis-experiments/live-e2e-20261207/events/canary-Mockito-1.jsonl",
+      "feature_event": null,
+      "error": null,
+      "work": "/home/keyan/TYY/thesis-experiments/live-e2e-20261207/work/canary-Mockito-1",
+      "event_persistence_seconds": 0.00026861997321248055
+    },
+    {
+      "key": "canary-forced-deadline",
+      "defect": "Time-1",
+      "arm": "official_fix_canary",
+      "mode": null,
+      "beta": 0,
+      "budget": 1.0,
+      "repetition": 0,
+      "attempt_number": 1,
+      "status": "budget_timeout",
+      "stop_reason": "budget_timeout",
+      "returned_id": "",
+      "decision_seconds": 1.0017298492603004,
+      "decision_overshoot_seconds": 0.0017298492603003979,
+      "admission_queue_seconds": 0.0003776480443775654,
+      "submission_to_decision_seconds": 1.002107497304678,
+      "cancellation_reap_seconds": 0.003250420093536377,
+      "worker_pid": 694002,
+      "worker_returncode": -9,
+      "attempts": [],
+      "last_event": {
+        "event": "worker_output",
+        "text": "Picked up JAVA_TOOL_OPTIONS: -Djava.awt.headless=true -Xmx2g -XX:ParallelGCThreads=2 -XX:ConcGCThreads=1",
+        "received_monotonic": 4089639.611402093
+      },
+      "events_path": "/home/keyan/TYY/thesis-experiments/live-e2e-20261207/events/canary-forced-deadline.jsonl",
+      "feature_event": null,
+      "error": null,
+      "work": "/home/keyan/TYY/thesis-experiments/live-e2e-20261207/work/canary-forced-deadline",
+      "event_persistence_seconds": 0.000631286296993494
+    }
+  ],
+  "java_child_states": {
+    "694016": "gone"
+  }
+}

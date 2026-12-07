@@ -1,0 +1,49 @@
+{
+  "scope": "Pre-main numerical parity on fixed first hash-selected defect, no fitting or parameter selection",
+  "limits": {
+    "min_cosine": 0.999,
+    "max_relative_feature_error": 0.035,
+    "max_absolute_probability_error": 0.01
+  },
+  "records": [
+    {
+      "model": "hard-last",
+      "defect": "Closure-58",
+      "candidates": 15,
+      "blocks": [
+        {
+          "block": "edit",
+          "min_cosine": 0.999999999996061,
+          "max_relative_error": 2.8407553263979877e-06
+        },
+        {
+          "block": "prefix",
+          "min_cosine": 0.9997406620471267,
+          "max_relative_error": 0.022853352174319098
+        }
+      ],
+      "max_absolute_probability_error": 0.00010147110142689,
+      "passed": true
+    },
+    {
+      "model": "hard-fusion5",
+      "defect": "Closure-58",
+      "candidates": 15,
+      "blocks": [
+        {
+          "block": "edit",
+          "min_cosine": 0.999999999996061,
+          "max_relative_error": 2.8407553263979877e-06
+        },
+        {
+          "block": "prefix",
+          "min_cosine": 0.9997406620471267,
+          "max_relative_error": 0.022853352174319098
+        }
+      ],
+      "max_absolute_probability_error": 0.0036754743786579086,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

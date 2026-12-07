@@ -1,0 +1,22 @@
+{
+  "pid": 654714,
+  "physical_gpu": 1,
+  "startup_seconds": 57.073076494038105,
+  "model_loads": [
+    {
+      "model": "unixcoder-base",
+      "load_seconds": 1.939615092240274
+    },
+    {
+      "model": "Qwen2.5-Coder-1.5B",
+      "load_seconds": 18.902349575888366
+    },
+    {
+      "model": "Qwen2.5-Coder-7B",
+      "load_seconds": 33.550585937686265
+    }
+  ],
+  "cuda_name": "NVIDIA GeForce RTX 4090",
+  "allocated_bytes": 17795119104,
+  "batch": 2
+}
