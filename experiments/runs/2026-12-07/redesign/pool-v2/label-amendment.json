@@ -1,0 +1,10 @@
+{
+  "source_manifest_sha256": "d329052bde2f291d9d23011c99eb4e4ab3914c23a5fd54c2f7ca69112f1bc6ee",
+  "new_manifest_sha256": "b930540d8d2518f5b5dd2f7b4926172615e861d79fd9bb0fdb300ee296124b52",
+  "review_sha256": "eaeb578f2467eb6bfd20268e63ee50bdd0dd27226bf527d8b8d0f09d918d6a09",
+  "changed_labels": 5,
+  "new_correct": 4,
+  "new_incorrect": 1,
+  "identical_candidate_order_and_feature_fields": true,
+  "scope": "Development labels amended before any new scoring or test comparison"
+}
