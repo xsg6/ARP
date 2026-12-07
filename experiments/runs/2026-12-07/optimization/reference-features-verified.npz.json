@@ -1,0 +1,9 @@
+{
+  "manifest_sha256": "25f032b87dab78b160d25a80f0f77a2258691ff6055bd5035b5a97ed116c41be",
+  "source_cache_sha256": {
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/reference-features.npz": "3e09b34f73ece82e06284d811bcdf003bb98aedf4b282011935cbe75fd2b99df",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/reference-supplement-features.npz": "38c57c75456d48e2883677660b2ee914285f3cff57deec58379a548b4dbafee4"
+  },
+  "rows": 199,
+  "scope": "Byte-identical feature inputs reused; only source newline normalization provenance amended"
+}

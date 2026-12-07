@@ -1,0 +1,375 @@
+{
+  "scope": "Exploratory development diagnostic after model selection, all else matched",
+  "settings": {
+    "beta": [
+      0.0,
+      0.5
+    ],
+    "gamma": 0.0,
+    "completion": false,
+    "rule": "first",
+    "features_charged": true
+  },
+  "curves": [
+    {
+      "model": "hard-last",
+      "beta": 0.0,
+      "gamma": 0.0,
+      "completion": false,
+      "by_budget": [
+        {
+          "budget": 60,
+          "correct_lower": 3.0,
+          "correct_upper": 3.0,
+          "unknown": 0.0,
+          "returned": 3.0,
+          "attempted": 920.0,
+          "elapsed": 11859.36516172858
+        },
+        {
+          "budget": 120,
+          "correct_lower": 8.0,
+          "correct_upper": 8.0,
+          "unknown": 0.0,
+          "returned": 9.0,
+          "attempted": 1628.0,
+          "elapsed": 23003.06088930089
+        },
+        {
+          "budget": 240,
+          "correct_lower": 9.0,
+          "correct_upper": 11.0,
+          "unknown": 2.0,
+          "returned": 13.0,
+          "attempted": 2613.0,
+          "elapsed": 41492.10506048426
+        },
+        {
+          "budget": 480,
+          "correct_lower": 13.0,
+          "correct_upper": 17.0,
+          "unknown": 4.0,
+          "returned": 19.0,
+          "attempted": 3474.0,
+          "elapsed": 64415.15804605931
+        }
+      ]
+    },
+    {
+      "model": "hard-last",
+      "beta": 0.5,
+      "gamma": 0.0,
+      "completion": false,
+      "by_budget": [
+        {
+          "budget": 60,
+          "correct_lower": 3.0,
+          "correct_upper": 3.0,
+          "unknown": 0.0,
+          "returned": 3.0,
+          "attempted": 915.0,
+          "elapsed": 11859.36516172858
+        },
+        {
+          "budget": 120,
+          "correct_lower": 8.0,
+          "correct_upper": 8.0,
+          "unknown": 0.0,
+          "returned": 9.0,
+          "attempted": 1628.0,
+          "elapsed": 23003.06088930089
+        },
+        {
+          "budget": 240,
+          "correct_lower": 9.0,
+          "correct_upper": 11.0,
+          "unknown": 2.0,
+          "returned": 13.0,
+          "attempted": 2616.0,
+          "elapsed": 41506.394808426034
+        },
+        {
+          "budget": 480,
+          "correct_lower": 13.0,
+          "correct_upper": 18.0,
+          "unknown": 5.0,
+          "returned": 20.0,
+          "attempted": 3476.0,
+          "elapsed": 64095.023577370215
+        }
+      ]
+    },
+    {
+      "model": "hard-fusion5",
+      "beta": 0.0,
+      "gamma": 0.0,
+      "completion": false,
+      "by_budget": [
+        {
+          "budget": 60,
+          "correct_lower": 1.0,
+          "correct_upper": 1.0,
+          "unknown": 0.0,
+          "returned": 1.0,
+          "attempted": 975.0,
+          "elapsed": 11875.375795242377
+        },
+        {
+          "budget": 120,
+          "correct_lower": 8.0,
+          "correct_upper": 8.0,
+          "unknown": 0.0,
+          "returned": 9.0,
+          "attempted": 1708.0,
+          "elapsed": 23113.34953382658
+        },
+        {
+          "budget": 240,
+          "correct_lower": 13.0,
+          "correct_upper": 15.0,
+          "unknown": 2.0,
+          "returned": 17.0,
+          "attempted": 2717.0,
+          "elapsed": 41312.83598064771
+        },
+        {
+          "budget": 480,
+          "correct_lower": 15.0,
+          "correct_upper": 19.0,
+          "unknown": 4.0,
+          "returned": 21.0,
+          "attempted": 3510.0,
+          "elapsed": 63619.68647175655
+        }
+      ]
+    },
+    {
+      "model": "hard-fusion5",
+      "beta": 0.5,
+      "gamma": 0.0,
+      "completion": false,
+      "by_budget": [
+        {
+          "budget": 60,
+          "correct_lower": 1.0,
+          "correct_upper": 1.0,
+          "unknown": 0.0,
+          "returned": 2.0,
+          "attempted": 962.0,
+          "elapsed": 11852.184567845892
+        },
+        {
+          "budget": 120,
+          "correct_lower": 10.0,
+          "correct_upper": 10.0,
+          "unknown": 0.0,
+          "returned": 11.0,
+          "attempted": 1707.0,
+          "elapsed": 23050.101651108824
+        },
+        {
+          "budget": 240,
+          "correct_lower": 13.0,
+          "correct_upper": 15.0,
+          "unknown": 2.0,
+          "returned": 17.0,
+          "attempted": 2714.0,
+          "elapsed": 41136.33720043814
+        },
+        {
+          "budget": 480,
+          "correct_lower": 15.0,
+          "correct_upper": 19.0,
+          "unknown": 4.0,
+          "returned": 21.0,
+          "attempted": 3508.0,
+          "elapsed": 63444.78821468679
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "beta": 0.0,
+      "budget": 60,
+      "left": "hard-fusion5",
+      "right": "hard-last",
+      "defects": 198,
+      "sum_difference": -2.0,
+      "mean_difference": -0.010101010101010102,
+      "bootstrap_95_sum_interval": [
+        -5.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 2,
+      "ties": 196,
+      "changed_defects": {
+        "Mockito-29": -1.0,
+        "Mockito-34": -1.0
+      },
+      "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+    },
+    {
+      "beta": 0.0,
+      "budget": 120,
+      "left": "hard-fusion5",
+      "right": "hard-last",
+      "defects": 198,
+      "sum_difference": 0.0,
+      "mean_difference": 0.0,
+      "bootstrap_95_sum_interval": [
+        -3.0,
+        3.0
+      ],
+      "wins": 1,
+      "losses": 1,
+      "ties": 196,
+      "changed_defects": {
+        "Closure-86": -1.0,
+        "Closure-93": 1.0
+      },
+      "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+    },
+    {
+      "beta": 0.0,
+      "budget": 240,
+      "left": "hard-fusion5",
+      "right": "hard-last",
+      "defects": 198,
+      "sum_difference": 4.0,
+      "mean_difference": 0.020202020202020204,
+      "bootstrap_95_sum_interval": [
+        0.0,
+        9.0
+      ],
+      "wins": 5,
+      "losses": 1,
+      "ties": 192,
+      "changed_defects": {
+        "Closure-11": 1.0,
+        "Closure-52": 1.0,
+        "Closure-77": 1.0,
+        "Closure-86": -1.0,
+        "Closure-93": 1.0,
+        "Closure-97": 1.0
+      },
+      "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+    },
+    {
+      "beta": 0.0,
+      "budget": 480,
+      "left": "hard-fusion5",
+      "right": "hard-last",
+      "defects": 198,
+      "sum_difference": 2.0,
+      "mean_difference": 0.010101010101010102,
+      "bootstrap_95_sum_interval": [
+        -2.0,
+        6.0
+      ],
+      "wins": 3,
+      "losses": 1,
+      "ties": 194,
+      "changed_defects": {
+        "Closure-52": 1.0,
+        "Closure-77": 1.0,
+        "Closure-86": -1.0,
+        "Closure-93": 1.0
+      },
+      "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+    },
+    {
+      "beta": 0.5,
+      "budget": 60,
+      "left": "hard-fusion5",
+      "right": "hard-last",
+      "defects": 198,
+      "sum_difference": -2.0,
+      "mean_difference": -0.010101010101010102,
+      "bootstrap_95_sum_interval": [
+        -5.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 2,
+      "ties": 196,
+      "changed_defects": {
+        "Mockito-29": -1.0,
+        "Mockito-34": -1.0
+      },
+      "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+    },
+    {
+      "beta": 0.5,
+      "budget": 120,
+      "left": "hard-fusion5",
+      "right": "hard-last",
+      "defects": 198,
+      "sum_difference": 2.0,
+      "mean_difference": 0.010101010101010102,
+      "bootstrap_95_sum_interval": [
+        -2.0,
+        6.0
+      ],
+      "wins": 3,
+      "losses": 1,
+      "ties": 194,
+      "changed_defects": {
+        "Closure-11": 1.0,
+        "Closure-86": -1.0,
+        "Closure-93": 1.0,
+        "Closure-97": 1.0
+      },
+      "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+    },
+    {
+      "beta": 0.5,
+      "budget": 240,
+      "left": "hard-fusion5",
+      "right": "hard-last",
+      "defects": 198,
+      "sum_difference": 4.0,
+      "mean_difference": 0.020202020202020204,
+      "bootstrap_95_sum_interval": [
+        0.0,
+        9.0
+      ],
+      "wins": 5,
+      "losses": 1,
+      "ties": 192,
+      "changed_defects": {
+        "Closure-11": 1.0,
+        "Closure-52": 1.0,
+        "Closure-77": 1.0,
+        "Closure-86": -1.0,
+        "Closure-93": 1.0,
+        "Closure-97": 1.0
+      },
+      "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+    },
+    {
+      "beta": 0.5,
+      "budget": 480,
+      "left": "hard-fusion5",
+      "right": "hard-last",
+      "defects": 198,
+      "sum_difference": 2.0,
+      "mean_difference": 0.010101010101010102,
+      "bootstrap_95_sum_interval": [
+        -2.0,
+        6.0
+      ],
+      "wins": 3,
+      "losses": 1,
+      "ties": 194,
+      "changed_defects": {
+        "Closure-52": 1.0,
+        "Closure-77": 1.0,
+        "Closure-86": -1.0,
+        "Closure-93": 1.0
+      },
+      "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+    }
+  ]
+}

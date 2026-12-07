@@ -1,0 +1,17 @@
+{
+  "original_incident": {
+    "observed": "2026-12-07T18:50:50.936719",
+    "cause": "23 Mockito development reference patch hashes differ from frozen roster. The original assertion stopped ingestion before any training.",
+    "resolution": "Preserve the provenance requirement, explicitly exclude mismatched sources, and record all excluded IDs. Source mismatch diagnosis remains pending."
+  },
+  "status": "resolved_before_final_training",
+  "cause": "23 official-source files differ from roster hash only by CRLF/LF. All canonical hashes match; Mockito-22 excluded due failed fixed-version control.",
+  "accepted_auxiliary_references": 197,
+  "raw_and_canonical_hashes_preserved": true,
+  "code": "build_reference_supervision.py",
+  "evidence": [
+    "reference-line-ending-audit.json",
+    "reference-provenance-amendment.json",
+    "references-verified/audit.json"
+  ]
+}

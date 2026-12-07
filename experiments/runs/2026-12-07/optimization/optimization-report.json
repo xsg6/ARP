@@ -1,0 +1,526 @@
+{
+  "title": "毕业论文实验优化与创新点归因分析",
+  "date": "2026-12-07",
+  "scope": "仅开发集探索：198 个缺陷、4828 个原始生成候选，18 个已知可修复缺陷；本轮未训练或评分测试集。旧测试集曾在历史轮次使用，不能视为全新确认集。",
+  "completed": {
+    "new_trained_heads": 165,
+    "training_gpu_physical_index": 5,
+    "folds": 3,
+    "seeds": 5,
+    "scoring_variants": 15,
+    "new_training_variants": 11,
+    "calibration_ablation_variants": 4,
+    "replay_budgets": [
+      60,
+      120,
+      240,
+      480
+    ],
+    "repeated_shuffles": 100,
+    "reference_auxiliary_candidates": 197,
+    "references_used_as_evaluation_candidates": 0
+  },
+  "conclusions": [
+    "小型归一化多前缀网络的 Top-5 从旧模型 11/18 提升到 14/18，但同训练单前缀也是 14/18；此改善不能单独归因于多前缀。",
+    "困难负例条件下，5 前缀 Top-10 为 17/18，匹配单前缀为 16/18；Top-1 为 5/18 对 7/18，存在指标权衡。配对 Top-10 差异区间跨零。",
+    "5 前缀困难负例方案的已知正确返回曲线为 1/10/13/15，生成顺序为 2/7/8/11（60/120/240/480 秒，计语义提取与打分成本）。短预算有退化。",
+    "同一 5 前缀模型 beta=.5 与 beta=0 在 120 秒为 10 对 8，在 240 秒均为 13；第二创新点只出现局部开发集迹象，未获正式确认。",
+    "5 前缀方案选中的 gamma=0，不能据此声称成本分母有贡献。10 前缀选择 gamma=.5 加完成概率，但全预算总收益低于 5 前缀。",
+    "官方修复仅作训练辅助的尝试使排名变差，保留负结果，不作为推荐配置。",
+    "当前最合理的主线是固定候选池的预算化正确补丁保留/返回能力；分别检验多前缀、不确定性和成本，而非用总体 AUC 或测试通过数代替创新点证据。"
+  ],
+  "limitations": [
+    "18 个已知可修复开发缺陷较少，已进行多配置探索；配对 bootstrap 与打乱对照均为开发诊断，不是经过多重比较校正的确认性推断。",
+    "预算结果是历史实测验证时长回放，非本轮真实 Java 并发端到端计时。历史设置/清理长尾未重构，不能据此直接宣称实际加速倍数。",
+    "测试通过不等于语义正确；未知标注保留未知，结果同时给出上下界。",
+    "独立超时控制器通过合成回归，尚未集成并完成新一轮真实修复基准验证。"
+  ],
+  "budget_diagnosis": {
+    "candidates": 4828,
+    "defects": 198,
+    "known_correct_candidates": 43,
+    "unknown_candidates": 32,
+    "known_repairable_defects": 18,
+    "fastest_correct_validation_quantiles": [
+      31.126725159119815,
+      60.50749032420572,
+      84.54645340982825,
+      103.23946211475413,
+      132.90654887026176
+    ],
+    "oracle_feasible": {
+      "30": 0,
+      "60": 5,
+      "120": 17,
+      "240": 18,
+      "480": 18
+    },
+    "note": "Oracle lower execution cost only: no extraction, setup stalls or uncertainty. Not a deployable baseline."
+  },
+  "prefix_diagnosis": {
+    "scope": "Development Qwen tokenizer audit, no re-encoding or outcome-based filtering",
+    "candidates": 4828,
+    "positions": 48280,
+    "positions_on_region_headers": 11906,
+    "candidates_with_region_headers": 2298,
+    "candidates_with_duplicate_positions": 612,
+    "known_correct_with_duplicate_positions": 13,
+    "known_correct_token_quantiles": [
+      3.0,
+      8.0,
+      13.0,
+      18.5,
+      97.0
+    ]
+  },
+  "shuffle_diagnosis": [
+    {
+      "budget": 60,
+      "observed_lower_correct": 1.0,
+      "shuffled_mean": 1.46,
+      "shuffled_95_range": [
+        1.0,
+        2.0
+      ],
+      "fraction_shuffled_at_least_observed": 1.0
+    },
+    {
+      "budget": 120,
+      "observed_lower_correct": 10.0,
+      "shuffled_mean": 7.87,
+      "shuffled_95_range": [
+        6.0,
+        9.0
+      ],
+      "fraction_shuffled_at_least_observed": 0.01
+    },
+    {
+      "budget": 240,
+      "observed_lower_correct": 13.0,
+      "shuffled_mean": 11.04,
+      "shuffled_95_range": [
+        9.0,
+        13.0
+      ],
+      "fraction_shuffled_at_least_observed": 0.11
+    },
+    {
+      "budget": 480,
+      "observed_lower_correct": 15.0,
+      "shuffled_mean": 14.83,
+      "shuffled_95_range": [
+        14.0,
+        16.0
+      ],
+      "fraction_shuffled_at_least_observed": 0.67
+    }
+  ],
+  "matched_factorial": {
+    "scope": "Exploratory development diagnostic after model selection, all else matched",
+    "settings": {
+      "beta": [
+        0.0,
+        0.5
+      ],
+      "gamma": 0.0,
+      "completion": false,
+      "rule": "first",
+      "features_charged": true
+    },
+    "curves": [
+      {
+        "model": "hard-last",
+        "beta": 0.0,
+        "gamma": 0.0,
+        "completion": false,
+        "by_budget": [
+          {
+            "budget": 60,
+            "correct_lower": 3.0,
+            "correct_upper": 3.0,
+            "unknown": 0.0,
+            "returned": 3.0,
+            "attempted": 920.0,
+            "elapsed": 11859.36516172858
+          },
+          {
+            "budget": 120,
+            "correct_lower": 8.0,
+            "correct_upper": 8.0,
+            "unknown": 0.0,
+            "returned": 9.0,
+            "attempted": 1628.0,
+            "elapsed": 23003.06088930089
+          },
+          {
+            "budget": 240,
+            "correct_lower": 9.0,
+            "correct_upper": 11.0,
+            "unknown": 2.0,
+            "returned": 13.0,
+            "attempted": 2613.0,
+            "elapsed": 41492.10506048426
+          },
+          {
+            "budget": 480,
+            "correct_lower": 13.0,
+            "correct_upper": 17.0,
+            "unknown": 4.0,
+            "returned": 19.0,
+            "attempted": 3474.0,
+            "elapsed": 64415.15804605931
+          }
+        ]
+      },
+      {
+        "model": "hard-last",
+        "beta": 0.5,
+        "gamma": 0.0,
+        "completion": false,
+        "by_budget": [
+          {
+            "budget": 60,
+            "correct_lower": 3.0,
+            "correct_upper": 3.0,
+            "unknown": 0.0,
+            "returned": 3.0,
+            "attempted": 915.0,
+            "elapsed": 11859.36516172858
+          },
+          {
+            "budget": 120,
+            "correct_lower": 8.0,
+            "correct_upper": 8.0,
+            "unknown": 0.0,
+            "returned": 9.0,
+            "attempted": 1628.0,
+            "elapsed": 23003.06088930089
+          },
+          {
+            "budget": 240,
+            "correct_lower": 9.0,
+            "correct_upper": 11.0,
+            "unknown": 2.0,
+            "returned": 13.0,
+            "attempted": 2616.0,
+            "elapsed": 41506.394808426034
+          },
+          {
+            "budget": 480,
+            "correct_lower": 13.0,
+            "correct_upper": 18.0,
+            "unknown": 5.0,
+            "returned": 20.0,
+            "attempted": 3476.0,
+            "elapsed": 64095.023577370215
+          }
+        ]
+      },
+      {
+        "model": "hard-fusion5",
+        "beta": 0.0,
+        "gamma": 0.0,
+        "completion": false,
+        "by_budget": [
+          {
+            "budget": 60,
+            "correct_lower": 1.0,
+            "correct_upper": 1.0,
+            "unknown": 0.0,
+            "returned": 1.0,
+            "attempted": 975.0,
+            "elapsed": 11875.375795242377
+          },
+          {
+            "budget": 120,
+            "correct_lower": 8.0,
+            "correct_upper": 8.0,
+            "unknown": 0.0,
+            "returned": 9.0,
+            "attempted": 1708.0,
+            "elapsed": 23113.34953382658
+          },
+          {
+            "budget": 240,
+            "correct_lower": 13.0,
+            "correct_upper": 15.0,
+            "unknown": 2.0,
+            "returned": 17.0,
+            "attempted": 2717.0,
+            "elapsed": 41312.83598064771
+          },
+          {
+            "budget": 480,
+            "correct_lower": 15.0,
+            "correct_upper": 19.0,
+            "unknown": 4.0,
+            "returned": 21.0,
+            "attempted": 3510.0,
+            "elapsed": 63619.68647175655
+          }
+        ]
+      },
+      {
+        "model": "hard-fusion5",
+        "beta": 0.5,
+        "gamma": 0.0,
+        "completion": false,
+        "by_budget": [
+          {
+            "budget": 60,
+            "correct_lower": 1.0,
+            "correct_upper": 1.0,
+            "unknown": 0.0,
+            "returned": 2.0,
+            "attempted": 962.0,
+            "elapsed": 11852.184567845892
+          },
+          {
+            "budget": 120,
+            "correct_lower": 10.0,
+            "correct_upper": 10.0,
+            "unknown": 0.0,
+            "returned": 11.0,
+            "attempted": 1707.0,
+            "elapsed": 23050.101651108824
+          },
+          {
+            "budget": 240,
+            "correct_lower": 13.0,
+            "correct_upper": 15.0,
+            "unknown": 2.0,
+            "returned": 17.0,
+            "attempted": 2714.0,
+            "elapsed": 41136.33720043814
+          },
+          {
+            "budget": 480,
+            "correct_lower": 15.0,
+            "correct_upper": 19.0,
+            "unknown": 4.0,
+            "returned": 21.0,
+            "attempted": 3508.0,
+            "elapsed": 63444.78821468679
+          }
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "beta": 0.0,
+        "budget": 60,
+        "left": "hard-fusion5",
+        "right": "hard-last",
+        "defects": 198,
+        "sum_difference": -2.0,
+        "mean_difference": -0.010101010101010102,
+        "bootstrap_95_sum_interval": [
+          -5.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 2,
+        "ties": 196,
+        "changed_defects": {
+          "Mockito-29": -1.0,
+          "Mockito-34": -1.0
+        },
+        "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+      },
+      {
+        "beta": 0.0,
+        "budget": 120,
+        "left": "hard-fusion5",
+        "right": "hard-last",
+        "defects": 198,
+        "sum_difference": 0.0,
+        "mean_difference": 0.0,
+        "bootstrap_95_sum_interval": [
+          -3.0,
+          3.0
+        ],
+        "wins": 1,
+        "losses": 1,
+        "ties": 196,
+        "changed_defects": {
+          "Closure-86": -1.0,
+          "Closure-93": 1.0
+        },
+        "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+      },
+      {
+        "beta": 0.0,
+        "budget": 240,
+        "left": "hard-fusion5",
+        "right": "hard-last",
+        "defects": 198,
+        "sum_difference": 4.0,
+        "mean_difference": 0.020202020202020204,
+        "bootstrap_95_sum_interval": [
+          0.0,
+          9.0
+        ],
+        "wins": 5,
+        "losses": 1,
+        "ties": 192,
+        "changed_defects": {
+          "Closure-11": 1.0,
+          "Closure-52": 1.0,
+          "Closure-77": 1.0,
+          "Closure-86": -1.0,
+          "Closure-93": 1.0,
+          "Closure-97": 1.0
+        },
+        "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+      },
+      {
+        "beta": 0.0,
+        "budget": 480,
+        "left": "hard-fusion5",
+        "right": "hard-last",
+        "defects": 198,
+        "sum_difference": 2.0,
+        "mean_difference": 0.010101010101010102,
+        "bootstrap_95_sum_interval": [
+          -2.0,
+          6.0
+        ],
+        "wins": 3,
+        "losses": 1,
+        "ties": 194,
+        "changed_defects": {
+          "Closure-52": 1.0,
+          "Closure-77": 1.0,
+          "Closure-86": -1.0,
+          "Closure-93": 1.0
+        },
+        "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+      },
+      {
+        "beta": 0.5,
+        "budget": 60,
+        "left": "hard-fusion5",
+        "right": "hard-last",
+        "defects": 198,
+        "sum_difference": -2.0,
+        "mean_difference": -0.010101010101010102,
+        "bootstrap_95_sum_interval": [
+          -5.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 2,
+        "ties": 196,
+        "changed_defects": {
+          "Mockito-29": -1.0,
+          "Mockito-34": -1.0
+        },
+        "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+      },
+      {
+        "beta": 0.5,
+        "budget": 120,
+        "left": "hard-fusion5",
+        "right": "hard-last",
+        "defects": 198,
+        "sum_difference": 2.0,
+        "mean_difference": 0.010101010101010102,
+        "bootstrap_95_sum_interval": [
+          -2.0,
+          6.0
+        ],
+        "wins": 3,
+        "losses": 1,
+        "ties": 194,
+        "changed_defects": {
+          "Closure-11": 1.0,
+          "Closure-86": -1.0,
+          "Closure-93": 1.0,
+          "Closure-97": 1.0
+        },
+        "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+      },
+      {
+        "beta": 0.5,
+        "budget": 240,
+        "left": "hard-fusion5",
+        "right": "hard-last",
+        "defects": 198,
+        "sum_difference": 4.0,
+        "mean_difference": 0.020202020202020204,
+        "bootstrap_95_sum_interval": [
+          0.0,
+          9.0
+        ],
+        "wins": 5,
+        "losses": 1,
+        "ties": 192,
+        "changed_defects": {
+          "Closure-11": 1.0,
+          "Closure-52": 1.0,
+          "Closure-77": 1.0,
+          "Closure-86": -1.0,
+          "Closure-93": 1.0,
+          "Closure-97": 1.0
+        },
+        "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+      },
+      {
+        "beta": 0.5,
+        "budget": 480,
+        "left": "hard-fusion5",
+        "right": "hard-last",
+        "defects": 198,
+        "sum_difference": 2.0,
+        "mean_difference": 0.010101010101010102,
+        "bootstrap_95_sum_interval": [
+          -2.0,
+          6.0
+        ],
+        "wins": 3,
+        "losses": 1,
+        "ties": 194,
+        "changed_defects": {
+          "Closure-52": 1.0,
+          "Closure-77": 1.0,
+          "Closure-86": -1.0,
+          "Closure-93": 1.0
+        },
+        "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+      }
+    ]
+  },
+  "records": {
+    "server_root": "/home/keyan/TYY/thesis-experiments/optimization-20261207",
+    "github_branch": "thesis-experiments-20261204",
+    "github_path": "experiments/runs/2026-12-07/optimization",
+    "data_archive": {
+      "path": "development-data.zip",
+      "bytes": 8353694,
+      "sha256": "fbf15e027bb53b5f07730bad410a9a5ab022d6fb2edc4d4f78dcd69387c47001",
+      "trained_checkpoints": 165,
+      "models": 15,
+      "candidates": 4828,
+      "archive_validation": "ZIP CRC checks passed"
+    },
+    "validation": {
+      "zip_crc_passed": true,
+      "exact_candidate_score_rows": 72420,
+      "policy_outcome_rows": 95040,
+      "aggregate_groups_reconciled": 480,
+      "groups_match_original_summaries": true
+    }
+  },
+  "literature": [
+    {
+      "title": "SeAPR",
+      "url": "https://arxiv.org/abs/2104.04611",
+      "implication": "Prior execution-feedback prioritization exists; feedback alone is not a new contribution"
+    },
+    {
+      "title": "Automated Patch Correctness Assessment in the Loop",
+      "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.77",
+      "implication": "Distinguish validation scheduling, post-hoc correctness assessment, and test plausibility"
+    }
+  ]
+}

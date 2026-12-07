@@ -1,0 +1,5 @@
+{
+  "observed": "2026-12-07T18:50:50.936719",
+  "cause": "23 Mockito development reference patch hashes differ from frozen roster. The original assertion stopped ingestion before any training.",
+  "resolution": "Preserve the provenance requirement, explicitly exclude mismatched sources, and record all excluded IDs. Source mismatch diagnosis remains pending."
+}

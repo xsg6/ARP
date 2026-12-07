@@ -1,0 +1,122 @@
+{
+  "models": [
+    {
+      "name": "hard-edit",
+      "augmentation": false,
+      "mode": "edit",
+      "candidates": 4828,
+      "known_labels": 4796,
+      "known_repairable_defects": 18,
+      "retained_at_k": {
+        "1": 6,
+        "3": 9,
+        "5": 10,
+        "10": 16,
+        "20": 18
+      },
+      "mrr_known_repairable": 0.46263088763088767,
+      "candidate_brier": 0.008844843443646649,
+      "candidate_average_precision": 0.04272017742874153,
+      "candidate_auc": 0.7049599029254473,
+      "mean_uncertainty": 0.002227311699263034,
+      "uncertainty_probability_correlation": 0.6918150361474438
+    },
+    {
+      "name": "hard-last",
+      "augmentation": false,
+      "mode": "last",
+      "candidates": 4828,
+      "known_labels": 4796,
+      "known_repairable_defects": 18,
+      "retained_at_k": {
+        "1": 7,
+        "3": 10,
+        "5": 12,
+        "10": 16,
+        "20": 18
+      },
+      "mrr_known_repairable": 0.5177048260381594,
+      "candidate_brier": 0.00882007929090715,
+      "candidate_average_precision": 0.03713594224481852,
+      "candidate_auc": 0.6214337089426996,
+      "mean_uncertainty": 0.0024139667918558596,
+      "uncertainty_probability_correlation": 0.8511470059238758
+    },
+    {
+      "name": "hard-fusion3",
+      "augmentation": false,
+      "mode": "fusion3",
+      "candidates": 4828,
+      "known_labels": 4796,
+      "known_repairable_defects": 18,
+      "retained_at_k": {
+        "1": 5,
+        "3": 7,
+        "5": 12,
+        "10": 16,
+        "20": 18
+      },
+      "mrr_known_repairable": 0.4308882475549142,
+      "candidate_brier": 0.008801543000315689,
+      "candidate_average_precision": 0.03890004790584883,
+      "candidate_auc": 0.6082180654568229,
+      "mean_uncertainty": 0.0024870913807602964,
+      "uncertainty_probability_correlation": 0.6943105570588977
+    },
+    {
+      "name": "hard-fusion5",
+      "augmentation": false,
+      "mode": "fusion5",
+      "candidates": 4828,
+      "known_labels": 4796,
+      "known_repairable_defects": 18,
+      "retained_at_k": {
+        "1": 5,
+        "3": 11,
+        "5": 13,
+        "10": 17,
+        "20": 18
+      },
+      "mrr_known_repairable": 0.48870439988861036,
+      "candidate_brier": 0.008817100857403672,
+      "candidate_average_precision": 0.05217851208016198,
+      "candidate_auc": 0.6249565757734404,
+      "mean_uncertainty": 0.004229959387328016,
+      "uncertainty_probability_correlation": 0.7427494473768943
+    },
+    {
+      "name": "hard-fusion10",
+      "augmentation": false,
+      "mode": "fusion10",
+      "candidates": 4828,
+      "known_labels": 4796,
+      "known_repairable_defects": 18,
+      "retained_at_k": {
+        "1": 5,
+        "3": 9,
+        "5": 13,
+        "10": 16,
+        "20": 18
+      },
+      "mrr_known_repairable": 0.45866402116402116,
+      "candidate_brier": 0.009325598401220903,
+      "candidate_average_precision": 0.06028282509683111,
+      "candidate_auc": 0.6267914022477848,
+      "mean_uncertainty": 0.004838842384337713,
+      "uncertainty_probability_correlation": 0.8603035330019382
+    }
+  ],
+  "generator_ranking": {
+    "candidates": 4828,
+    "known_repairable_defects": 18,
+    "retained_at_k": {
+      "1": 6,
+      "3": 7,
+      "5": 8,
+      "10": 13,
+      "20": 17
+    },
+    "mrr_known_repairable": 0.4189291491007177
+  },
+  "scope": "Development-only. Test rows never scored or used for fitting/selection."
+}

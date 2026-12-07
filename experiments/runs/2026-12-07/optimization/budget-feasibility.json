@@ -1,0 +1,22 @@
+{
+  "candidates": 4828,
+  "defects": 198,
+  "known_correct_candidates": 43,
+  "unknown_candidates": 32,
+  "known_repairable_defects": 18,
+  "fastest_correct_validation_quantiles": [
+    31.126725159119815,
+    60.50749032420572,
+    84.54645340982825,
+    103.23946211475413,
+    132.90654887026176
+  ],
+  "oracle_feasible": {
+    "30": 0,
+    "60": 5,
+    "120": 17,
+    "240": 18,
+    "480": 18
+  },
+  "note": "Oracle lower execution cost only: no extraction, setup stalls or uncertainty. Not a deployable baseline."
+}

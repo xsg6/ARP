@@ -1,0 +1,94 @@
+[
+  {
+    "defect": "Mockito-6",
+    "canonical_matches": true
+  },
+  {
+    "defect": "Mockito-7",
+    "canonical_matches": true
+  },
+  {
+    "defect": "Mockito-8",
+    "canonical_matches": true
+  },
+  {
+    "defect": "Mockito-9",
+    "canonical_matches": true
+  },
+  {
+    "defect": "Mockito-10",
+    "canonical_matches": true
+  },
+  {
+    "defect": "Mockito-12",
+    "canonical_matches": true
+  },
+  {
+    "defect": "Mockito-13",
+    "canonical_matches": true
+  },
+  {
+    "defect": "Mockito-14",
+    "canonical_matches": true
+  },
+  {
+    "defect": "Mockito-15",
+    "canonical_matches": true
+  },
+  {
+    "defect": "Mockito-16",
+    "canonical_matches": true
+  },
+  {
+    "defect": "Mockito-17",
+    "canonical_matches": true
+  },
+  {
+    "defect": "Mockito-22",
+    "canonical_matches": true
+  },
+  {
+    "defect": "Mockito-23",
+    "canonical_matches": true
+  },
+  {
+    "defect": "Mockito-25",
+    "canonical_matches": true
+  },
+  {
+    "defect": "Mockito-26",
+    "canonical_matches": true
+  },
+  {
+    "defect": "Mockito-27",
+    "canonical_matches": true
+  },
+  {
+    "defect": "Mockito-28",
+    "canonical_matches": true
+  },
+  {
+    "defect": "Mockito-30",
+    "canonical_matches": true
+  },
+  {
+    "defect": "Mockito-31",
+    "canonical_matches": true
+  },
+  {
+    "defect": "Mockito-32",
+    "canonical_matches": true
+  },
+  {
+    "defect": "Mockito-35",
+    "canonical_matches": true
+  },
+  {
+    "defect": "Mockito-37",
+    "canonical_matches": true
+  },
+  {
+    "defect": "Mockito-38",
+    "canonical_matches": true
+  }
+]

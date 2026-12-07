@@ -1,0 +1,56 @@
+{
+  "fast": {
+    "command": [
+      "/home/keyan/TYY/.venv/bin/python",
+      "-c",
+      "print(\"completed\")"
+    ],
+    "budget_seconds": 1.0,
+    "decision_elapsed": 0.014110753312706947,
+    "timed_out": false,
+    "accepted": true,
+    "returncode": 0,
+    "cancellation_reap_seconds": 4.4010113924741745e-05,
+    "process_still_running": false,
+    "stdout_tail": "completed\n",
+    "stdout_truncated": false,
+    "timing_contract": "Decision deadline is independent; cancellation/cleanup resource time is not hidden or claimed to be capped"
+  },
+  "slow_cleanup": {
+    "command": [
+      "/home/keyan/TYY/.venv/bin/python",
+      "-c",
+      "import time; print(\"cleanup started\",flush=True); time.sleep(3)"
+    ],
+    "budget_seconds": 0.3,
+    "decision_elapsed": 0.3009743853472173,
+    "timed_out": true,
+    "accepted": false,
+    "returncode": -9,
+    "cancellation_reap_seconds": 0.0012407307513058186,
+    "process_still_running": false,
+    "stdout_tail": "cleanup started\n",
+    "stdout_truncated": false,
+    "timing_contract": "Decision deadline is independent; cancellation/cleanup resource time is not hidden or claimed to be capped"
+  },
+  "nested_child": {
+    "command": [
+      "/home/keyan/TYY/.venv/bin/python",
+      "-c",
+      "import subprocess,time; p=subprocess.Popen([\"sleep\",\"10\"]); print(p.pid,flush=True); time.sleep(10)"
+    ],
+    "budget_seconds": 0.3,
+    "decision_elapsed": 0.3006434179842472,
+    "timed_out": true,
+    "accepted": false,
+    "returncode": -9,
+    "cancellation_reap_seconds": 0.0032935519702732563,
+    "process_still_running": false,
+    "stdout_tail": "3965802\n",
+    "stdout_truncated": false,
+    "timing_contract": "Decision deadline is independent; cancellation/cleanup resource time is not hidden or claimed to be capped"
+  },
+  "nested_child_final_state": "gone",
+  "passed": true,
+  "scope": "Synthetic supervisor regression only; this is not a new repair benchmark"
+}

@@ -1,0 +1,61 @@
+{
+  "status": "Prepared protocol; new confirmatory candidates and execution NOT started",
+  "motivation": "Separate ranking/pruning gains from uncertainty and cost gains, then confirm on projects not previously used for model/design selection.",
+  "main_budget": 240,
+  "budget_curve": [
+    60,
+    120,
+    240,
+    480
+  ],
+  "selection": "Freeze now; no new tuning on confirmation labels",
+  "candidate_pool": "Same original generated candidates for every method; no official reference insertion; report all defects and unknown-correctness bounds",
+  "models": [
+    "single_last",
+    "fusion_5"
+  ],
+  "beta": [
+    0,
+    0.5
+  ],
+  "gamma_primary": 0,
+  "completion_primary": false,
+  "cost_ablation": {
+    "gamma": [
+      0,
+      0.5,
+      1
+    ],
+    "completion": [
+      false,
+      true
+    ],
+    "note": "Explicit ablation/extension; gamma=0 does not substantiate cost-aware innovation"
+  },
+  "scoring": {
+    "hidden": 64,
+    "attention": 16,
+    "dropout": 0.1,
+    "epochs": 12,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01,
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71
+    ],
+    "supervision": "Generated positives; 1:1 positive/negative batches; 70% preference for available compilable incorrect training negatives",
+    "calibration": "Shared monotone calibrator, identical five member probabilities for mean and uncertainty"
+  },
+  "attribution": "Same beta/gamma/return rule for single versus multi-prefix; same scores/cost for uncertainty-on versus beta=0; repeated shuffled and entropy controls",
+  "endpoints": [
+    "Top-5/Top-10 retained correct defects at fixed K",
+    "Correct returns within budget, lower/upper unknown-label bounds",
+    "Feature+score+validation decision latency and separate setup/cleanup resource cost"
+  ],
+  "prospective_representation_change": "Select distinct actual code-token positions, exclude artificial region headers, then re-encode and compare under the same pool and compute budget. NOT implemented/encoded in this round.",
+  "live_execution_gate": "Integrate independent deadline controller and pre-created isolated workspaces; replay a small real Java canary before whole live experiment. Synthetic deadline regression alone is insufficient.",
+  "stop_rule": "If multi-prefix or uncertainty does not beat the matched baseline, report lack of support/conditions; do not remove difficult defects or tune on confirmation labels."
+}

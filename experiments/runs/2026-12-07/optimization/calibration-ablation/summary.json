@@ -1,0 +1,81 @@
+{
+  "models": [
+    {
+      "name": "legacy-last",
+      "candidates": 4828,
+      "known_labels": 4796,
+      "known_repairable_defects": 18,
+      "retained_at_k": {
+        "1": 7,
+        "3": 10,
+        "5": 11,
+        "10": 15,
+        "20": 18
+      },
+      "mrr_known_repairable": 0.5316276803118908,
+      "candidate_brier": 0.008830521844859442,
+      "candidate_average_precision": 0.045775406460156834,
+      "candidate_auc": 0.6857847430509005,
+      "mean_uncertainty": 0.007110075178841899,
+      "uncertainty_probability_correlation": 0.4411514235390787
+    },
+    {
+      "name": "coherent-last",
+      "candidates": 4828,
+      "known_labels": 4796,
+      "known_repairable_defects": 18,
+      "retained_at_k": {
+        "1": 7,
+        "3": 10,
+        "5": 12,
+        "10": 15,
+        "20": 18
+      },
+      "mrr_known_repairable": 0.5339004075846181,
+      "candidate_brier": 0.008826476717748043,
+      "candidate_average_precision": 0.04627839597535913,
+      "candidate_auc": 0.6823010191849457,
+      "mean_uncertainty": 0.0020056895669308184,
+      "uncertainty_probability_correlation": 0.6264721766551737
+    },
+    {
+      "name": "legacy-fusion",
+      "candidates": 4828,
+      "known_labels": 4796,
+      "known_repairable_defects": 18,
+      "retained_at_k": {
+        "1": 6,
+        "3": 8,
+        "5": 11,
+        "10": 15,
+        "20": 17
+      },
+      "mrr_known_repairable": 0.4691307149640483,
+      "candidate_brier": 0.008659492434567923,
+      "candidate_average_precision": 0.06316472559178897,
+      "candidate_auc": 0.7078418037078172,
+      "mean_uncertainty": 0.02005494629008285,
+      "uncertainty_probability_correlation": 0.7521450596035681
+    },
+    {
+      "name": "coherent-fusion",
+      "candidates": 4828,
+      "known_labels": 4796,
+      "known_repairable_defects": 18,
+      "retained_at_k": {
+        "1": 6,
+        "3": 8,
+        "5": 11,
+        "10": 15,
+        "20": 17
+      },
+      "mrr_known_repairable": 0.46866775200108535,
+      "candidate_brier": 0.008899998697840932,
+      "candidate_average_precision": 0.06493598270677955,
+      "candidate_auc": 0.7050675460786089,
+      "mean_uncertainty": 0.006567028693180808,
+      "uncertainty_probability_correlation": 0.9396363364389599
+    }
+  ],
+  "scope": "Development-only calibration ablation of frozen legacy heads. MI is undefined for inconsistent legacy p/u and is not evaluated for those variants."
+}

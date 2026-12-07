@@ -1,0 +1,6934 @@
+[
+  {
+    "model": "last-reference",
+    "budget": 60,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-reference",
+    "budget": 60,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-reference",
+    "budget": 60,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-reference",
+    "budget": 60,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-reference",
+    "budget": 60,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 1,
+    "ties": 196,
+    "changed_defects": {
+      "Mockito-29": -1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-reference",
+    "budget": 120,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-86": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-reference",
+    "budget": 120,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-86": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-reference",
+    "budget": 120,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-86": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-reference",
+    "budget": 120,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 1,
+    "ties": 196,
+    "changed_defects": {
+      "Closure-19": -1.0,
+      "Closure-86": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-reference",
+    "budget": 120,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      -3,
+      -1
+    ],
+    "defects": 198,
+    "sum_difference": -1.0,
+    "mean_difference": -0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -6.0,
+      3.0
+    ],
+    "wins": 2,
+    "losses": 3,
+    "ties": 193,
+    "changed_defects": {
+      "Closure-19": -1.0,
+      "Closure-52": -1.0,
+      "Closure-93": 1.0,
+      "Mockito-29": -1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-reference",
+    "budget": 240,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-reference",
+    "budget": 240,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-reference",
+    "budget": 240,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-reference",
+    "budget": 240,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-reference",
+    "budget": 240,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      -1,
+      3
+    ],
+    "defects": 198,
+    "sum_difference": 2.0,
+    "mean_difference": 0.010101010101010102,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      8.0
+    ],
+    "wins": 5,
+    "losses": 3,
+    "ties": 190,
+    "changed_defects": {
+      "Closure-11": 1.0,
+      "Closure-31": -1.0,
+      "Closure-52": -1.0,
+      "Closure-92": 1.0,
+      "Closure-93": 1.0,
+      "Mockito-29": -1.0,
+      "Mockito-34": 1.0,
+      "Mockito-38": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-reference",
+    "budget": 480,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-reference",
+    "budget": 480,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-reference",
+    "budget": 480,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-reference",
+    "budget": 480,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      -2,
+      -2
+    ],
+    "defects": 198,
+    "sum_difference": -2.0,
+    "mean_difference": -0.010101010101010102,
+    "bootstrap_95_sum_interval": [
+      -5.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 2,
+    "ties": 196,
+    "changed_defects": {
+      "Closure-115": -1.0,
+      "Closure-77": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-reference",
+    "budget": 480,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      -2,
+      3
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      5.0
+    ],
+    "wins": 3,
+    "losses": 2,
+    "ties": 193,
+    "changed_defects": {
+      "Closure-93": 1.0,
+      "Closure-97": -1.0,
+      "Mockito-29": -1.0,
+      "Mockito-34": 1.0,
+      "Mockito-38": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-reference",
+    "budget": 60,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-reference",
+    "budget": 60,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-reference",
+    "budget": 60,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-reference",
+    "budget": 60,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-reference",
+    "budget": 60,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -2.0,
+      5.0
+    ],
+    "wins": 2,
+    "losses": 1,
+    "ties": 195,
+    "changed_defects": {
+      "Closure-92": 1.0,
+      "Mockito-29": -1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-reference",
+    "budget": 120,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 1,
+    "ties": 196,
+    "changed_defects": {
+      "Closure-93": -1.0,
+      "Mockito-29": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-reference",
+    "budget": 120,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 1,
+    "ties": 196,
+    "changed_defects": {
+      "Closure-93": -1.0,
+      "Mockito-29": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-reference",
+    "budget": 120,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 1,
+    "ties": 196,
+    "changed_defects": {
+      "Closure-93": -1.0,
+      "Mockito-29": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-reference",
+    "budget": 120,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      -2,
+      -1
+    ],
+    "defects": 198,
+    "sum_difference": -2.0,
+    "mean_difference": -0.010101010101010102,
+    "bootstrap_95_sum_interval": [
+      -6.0,
+      2.0
+    ],
+    "wins": 1,
+    "losses": 3,
+    "ties": 194,
+    "changed_defects": {
+      "Closure-11": -1.0,
+      "Closure-46": -1.0,
+      "Closure-93": -1.0,
+      "Mockito-29": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-reference",
+    "budget": 120,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      -2,
+      -1
+    ],
+    "defects": 198,
+    "sum_difference": -1.0,
+    "mean_difference": -0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -5.0,
+      3.0
+    ],
+    "wins": 2,
+    "losses": 3,
+    "ties": 193,
+    "changed_defects": {
+      "Closure-19": -1.0,
+      "Closure-52": -1.0,
+      "Closure-86": -1.0,
+      "Closure-92": 1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-reference",
+    "budget": 240,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-29": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-reference",
+    "budget": 240,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-29": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-reference",
+    "budget": 240,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-29": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-reference",
+    "budget": 240,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      -2,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": -1.0,
+    "mean_difference": -0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -5.0,
+      3.0
+    ],
+    "wins": 2,
+    "losses": 3,
+    "ties": 193,
+    "changed_defects": {
+      "Closure-11": -1.0,
+      "Closure-46": -1.0,
+      "Closure-97": -1.0,
+      "Mockito-29": 1.0,
+      "Time-11": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-reference",
+    "budget": 240,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      -1,
+      3
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      5.0
+    ],
+    "wins": 3,
+    "losses": 2,
+    "ties": 193,
+    "changed_defects": {
+      "Closure-31": -1.0,
+      "Closure-86": -1.0,
+      "Closure-92": 1.0,
+      "Closure-93": 1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-reference",
+    "budget": 480,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-29": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-reference",
+    "budget": 480,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-29": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-reference",
+    "budget": 480,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-29": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-reference",
+    "budget": 480,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      3
+    ],
+    "defects": 198,
+    "sum_difference": 2.0,
+    "mean_difference": 0.010101010101010102,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      5.0
+    ],
+    "wins": 2,
+    "losses": 0,
+    "ties": 196,
+    "changed_defects": {
+      "Mockito-29": 1.0,
+      "Time-11": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-reference",
+    "budget": 480,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      1,
+      5
+    ],
+    "defects": 198,
+    "sum_difference": 3.0,
+    "mean_difference": 0.015151515151515152,
+    "bootstrap_95_sum_interval": [
+      -1.0,
+      8.0
+    ],
+    "wins": 4,
+    "losses": 1,
+    "ties": 193,
+    "changed_defects": {
+      "Closure-46": 1.0,
+      "Closure-77": 1.0,
+      "Closure-86": -1.0,
+      "Closure-93": 1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-generated",
+    "budget": 60,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-generated",
+    "budget": 60,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-generated",
+    "budget": 60,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-generated",
+    "budget": 60,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-generated",
+    "budget": 60,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -2.0,
+      4.0
+    ],
+    "wins": 2,
+    "losses": 1,
+    "ties": 195,
+    "changed_defects": {
+      "Closure-92": 1.0,
+      "Mockito-34": 1.0,
+      "Time-11": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-generated",
+    "budget": 120,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-generated",
+    "budget": 120,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-generated",
+    "budget": 120,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-generated",
+    "budget": 120,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-generated",
+    "budget": 120,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      0,
+      2
+    ],
+    "defects": 198,
+    "sum_difference": 2.0,
+    "mean_difference": 0.010101010101010102,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      7.0
+    ],
+    "wins": 4,
+    "losses": 2,
+    "ties": 192,
+    "changed_defects": {
+      "Closure-19": -1.0,
+      "Closure-46": 1.0,
+      "Closure-52": -1.0,
+      "Closure-92": 1.0,
+      "Closure-93": 1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-generated",
+    "budget": 240,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-generated",
+    "budget": 240,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-generated",
+    "budget": 240,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-generated",
+    "budget": 240,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-generated",
+    "budget": 240,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      0,
+      3
+    ],
+    "defects": 198,
+    "sum_difference": 2.0,
+    "mean_difference": 0.010101010101010102,
+    "bootstrap_95_sum_interval": [
+      -4.0,
+      8.0
+    ],
+    "wins": 5,
+    "losses": 3,
+    "ties": 190,
+    "changed_defects": {
+      "Closure-126": 1.0,
+      "Closure-19": -1.0,
+      "Closure-31": -1.0,
+      "Closure-46": 1.0,
+      "Closure-52": -1.0,
+      "Closure-92": 1.0,
+      "Closure-93": 1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-generated",
+    "budget": 480,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-generated",
+    "budget": 480,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-generated",
+    "budget": 480,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-generated",
+    "budget": 480,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "last-generated",
+    "budget": 480,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      2,
+      6
+    ],
+    "defects": 198,
+    "sum_difference": 4.0,
+    "mean_difference": 0.020202020202020204,
+    "bootstrap_95_sum_interval": [
+      1.0,
+      8.0
+    ],
+    "wins": 4,
+    "losses": 0,
+    "ties": 194,
+    "changed_defects": {
+      "Closure-126": 1.0,
+      "Closure-46": 1.0,
+      "Closure-93": 1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-reference",
+    "budget": 60,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-reference",
+    "budget": 60,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-reference",
+    "budget": 60,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-reference",
+    "budget": 60,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-reference",
+    "budget": 60,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      -1,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": -1.0,
+    "mean_difference": -0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -4.0,
+      2.0
+    ],
+    "wins": 1,
+    "losses": 2,
+    "ties": 195,
+    "changed_defects": {
+      "Mockito-29": -1.0,
+      "Mockito-34": 1.0,
+      "Time-11": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-reference",
+    "budget": 120,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-reference",
+    "budget": 120,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-reference",
+    "budget": 120,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-reference",
+    "budget": 120,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      -1,
+      -1
+    ],
+    "defects": 198,
+    "sum_difference": -1.0,
+    "mean_difference": -0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 1,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-31": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-reference",
+    "budget": 120,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      -7,
+      -4
+    ],
+    "defects": 198,
+    "sum_difference": -5.0,
+    "mean_difference": -0.025252525252525252,
+    "bootstrap_95_sum_interval": [
+      -11.0,
+      1.0
+    ],
+    "wins": 2,
+    "losses": 7,
+    "ties": 189,
+    "changed_defects": {
+      "Closure-19": -1.0,
+      "Closure-52": -1.0,
+      "Closure-73": -1.0,
+      "Closure-86": -1.0,
+      "Closure-93": 1.0,
+      "Mockito-26": -1.0,
+      "Mockito-29": -1.0,
+      "Mockito-34": 1.0,
+      "Time-11": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-reference",
+    "budget": 240,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-reference",
+    "budget": 240,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-reference",
+    "budget": 240,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-reference",
+    "budget": 240,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      -2,
+      -1
+    ],
+    "defects": 198,
+    "sum_difference": -1.0,
+    "mean_difference": -0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 1,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-31": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-reference",
+    "budget": 240,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      -3,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -6.0,
+      5.0
+    ],
+    "wins": 4,
+    "losses": 4,
+    "ties": 190,
+    "changed_defects": {
+      "Closure-115": 1.0,
+      "Closure-31": -1.0,
+      "Closure-52": -1.0,
+      "Closure-92": 1.0,
+      "Closure-93": 1.0,
+      "Mockito-29": -1.0,
+      "Mockito-34": 1.0,
+      "Time-11": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-reference",
+    "budget": 480,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-reference",
+    "budget": 480,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-reference",
+    "budget": 480,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-reference",
+    "budget": 480,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-reference",
+    "budget": 480,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      -2,
+      5
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -4.0,
+      6.0
+    ],
+    "wins": 4,
+    "losses": 3,
+    "ties": 191,
+    "changed_defects": {
+      "Closure-115": 1.0,
+      "Closure-77": 1.0,
+      "Closure-93": 1.0,
+      "Closure-97": -1.0,
+      "Mockito-29": -1.0,
+      "Mockito-34": 1.0,
+      "Time-11": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-generated",
+    "budget": 60,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-generated",
+    "budget": 60,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-generated",
+    "budget": 60,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-generated",
+    "budget": 60,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-generated",
+    "budget": 60,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -4.0,
+      4.0
+    ],
+    "wins": 2,
+    "losses": 2,
+    "ties": 194,
+    "changed_defects": {
+      "Closure-92": 1.0,
+      "Mockito-29": -1.0,
+      "Mockito-34": 1.0,
+      "Time-11": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-generated",
+    "budget": 120,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-generated",
+    "budget": 120,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-generated",
+    "budget": 120,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-generated",
+    "budget": 120,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-generated",
+    "budget": 120,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      -1,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -6.0,
+      6.0
+    ],
+    "wins": 5,
+    "losses": 5,
+    "ties": 188,
+    "changed_defects": {
+      "Closure-19": -1.0,
+      "Closure-31": 1.0,
+      "Closure-46": 1.0,
+      "Closure-52": -1.0,
+      "Closure-86": -1.0,
+      "Closure-92": 1.0,
+      "Closure-93": 1.0,
+      "Mockito-26": -1.0,
+      "Mockito-29": -1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-generated",
+    "budget": 240,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-generated",
+    "budget": 240,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-generated",
+    "budget": 240,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-generated",
+    "budget": 240,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-generated",
+    "budget": 240,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      1,
+      3
+    ],
+    "defects": 198,
+    "sum_difference": 3.0,
+    "mean_difference": 0.015151515151515152,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      9.0
+    ],
+    "wins": 6,
+    "losses": 3,
+    "ties": 189,
+    "changed_defects": {
+      "Closure-11": 1.0,
+      "Closure-126": 1.0,
+      "Closure-19": -1.0,
+      "Closure-46": 1.0,
+      "Closure-52": -1.0,
+      "Closure-86": -1.0,
+      "Closure-92": 1.0,
+      "Closure-93": 1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-generated",
+    "budget": 480,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-generated",
+    "budget": 480,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-generated",
+    "budget": 480,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-generated",
+    "budget": 480,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "fusion-generated",
+    "budget": 480,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      0,
+      6
+    ],
+    "defects": 198,
+    "sum_difference": 3.0,
+    "mean_difference": 0.015151515151515152,
+    "bootstrap_95_sum_interval": [
+      -1.0,
+      8.0
+    ],
+    "wins": 4,
+    "losses": 1,
+    "ties": 193,
+    "changed_defects": {
+      "Closure-126": 1.0,
+      "Closure-46": 1.0,
+      "Closure-86": -1.0,
+      "Closure-93": 1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-generated",
+    "budget": 60,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-generated",
+    "budget": 60,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      -1,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-generated",
+    "budget": 60,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      -1,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-generated",
+    "budget": 60,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      -1,
+      -1
+    ],
+    "defects": 198,
+    "sum_difference": -1.0,
+    "mean_difference": -0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 1,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-34": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-generated",
+    "budget": 60,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 1,
+    "ties": 196,
+    "changed_defects": {
+      "Closure-92": 1.0,
+      "Time-11": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-generated",
+    "budget": 120,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-generated",
+    "budget": 120,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-generated",
+    "budget": 120,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-generated",
+    "budget": 120,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      -2,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": -1.0,
+    "mean_difference": -0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 1,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-34": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-generated",
+    "budget": 120,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -4.0,
+      4.0
+    ],
+    "wins": 2,
+    "losses": 2,
+    "ties": 194,
+    "changed_defects": {
+      "Closure-19": -1.0,
+      "Closure-52": -1.0,
+      "Closure-92": 1.0,
+      "Closure-93": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-generated",
+    "budget": 240,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-19": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-generated",
+    "budget": 240,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-19": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-generated",
+    "budget": 240,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-19": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-generated",
+    "budget": 240,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      -3,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": -1.0,
+    "mean_difference": -0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -5.0,
+      2.0
+    ],
+    "wins": 1,
+    "losses": 2,
+    "ties": 195,
+    "changed_defects": {
+      "Closure-19": 1.0,
+      "Closure-31": -1.0,
+      "Mockito-34": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-generated",
+    "budget": 240,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      -1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -4.0,
+      4.0
+    ],
+    "wins": 2,
+    "losses": 2,
+    "ties": 194,
+    "changed_defects": {
+      "Closure-31": -1.0,
+      "Closure-52": -1.0,
+      "Closure-92": 1.0,
+      "Closure-93": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-generated",
+    "budget": 480,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-generated",
+    "budget": 480,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-generated",
+    "budget": 480,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-generated",
+    "budget": 480,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      -1,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": -1.0,
+    "mean_difference": -0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 1,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-34": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "edit-generated",
+    "budget": 480,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      0,
+      4
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      6.0
+    ],
+    "wins": 3,
+    "losses": 2,
+    "ties": 193,
+    "changed_defects": {
+      "Closure-126": 1.0,
+      "Closure-52": -1.0,
+      "Closure-77": 1.0,
+      "Closure-93": 1.0,
+      "Closure-97": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion5",
+    "budget": 60,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion5",
+    "budget": 60,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion5",
+    "budget": 60,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion5",
+    "budget": 60,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion5",
+    "budget": 60,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      -1,
+      -1
+    ],
+    "defects": 198,
+    "sum_difference": -1.0,
+    "mean_difference": -0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -4.0,
+      2.0
+    ],
+    "wins": 1,
+    "losses": 2,
+    "ties": 195,
+    "changed_defects": {
+      "Closure-92": 1.0,
+      "Mockito-29": -1.0,
+      "Time-11": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion5",
+    "budget": 120,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      2,
+      2
+    ],
+    "defects": 198,
+    "sum_difference": 2.0,
+    "mean_difference": 0.010101010101010102,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      5.0
+    ],
+    "wins": 2,
+    "losses": 0,
+    "ties": 196,
+    "changed_defects": {
+      "Closure-11": 1.0,
+      "Closure-97": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion5",
+    "budget": 120,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      2,
+      2
+    ],
+    "defects": 198,
+    "sum_difference": 2.0,
+    "mean_difference": 0.010101010101010102,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      5.0
+    ],
+    "wins": 2,
+    "losses": 0,
+    "ties": 196,
+    "changed_defects": {
+      "Closure-11": 1.0,
+      "Closure-97": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion5",
+    "budget": 120,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      2,
+      2
+    ],
+    "defects": 198,
+    "sum_difference": 2.0,
+    "mean_difference": 0.010101010101010102,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      5.0
+    ],
+    "wins": 2,
+    "losses": 0,
+    "ties": 196,
+    "changed_defects": {
+      "Closure-11": 1.0,
+      "Closure-97": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion5",
+    "budget": 120,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      2,
+      2
+    ],
+    "defects": 198,
+    "sum_difference": 2.0,
+    "mean_difference": 0.010101010101010102,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      5.0
+    ],
+    "wins": 2,
+    "losses": 0,
+    "ties": 196,
+    "changed_defects": {
+      "Closure-11": 1.0,
+      "Closure-97": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion5",
+    "budget": 120,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      1,
+      3
+    ],
+    "defects": 198,
+    "sum_difference": 3.0,
+    "mean_difference": 0.015151515151515152,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      9.0
+    ],
+    "wins": 6,
+    "losses": 3,
+    "ties": 189,
+    "changed_defects": {
+      "Closure-11": 1.0,
+      "Closure-19": -1.0,
+      "Closure-46": 1.0,
+      "Closure-52": -1.0,
+      "Closure-86": -1.0,
+      "Closure-92": 1.0,
+      "Closure-93": 1.0,
+      "Closure-97": 1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion5",
+    "budget": 240,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion5",
+    "budget": 240,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion5",
+    "budget": 240,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion5",
+    "budget": 240,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion5",
+    "budget": 240,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      3,
+      6
+    ],
+    "defects": 198,
+    "sum_difference": 5.0,
+    "mean_difference": 0.025252525252525252,
+    "bootstrap_95_sum_interval": [
+      -1.0,
+      12.0
+    ],
+    "wins": 8,
+    "losses": 3,
+    "ties": 187,
+    "changed_defects": {
+      "Closure-11": 1.0,
+      "Closure-126": 1.0,
+      "Closure-19": -1.0,
+      "Closure-31": -1.0,
+      "Closure-46": 1.0,
+      "Closure-77": 1.0,
+      "Closure-86": -1.0,
+      "Closure-92": 1.0,
+      "Closure-93": 1.0,
+      "Closure-97": 1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion5",
+    "budget": 480,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion5",
+    "budget": 480,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion5",
+    "budget": 480,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion5",
+    "budget": 480,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion5",
+    "budget": 480,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      1,
+      6
+    ],
+    "defects": 198,
+    "sum_difference": 4.0,
+    "mean_difference": 0.020202020202020204,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      9.0
+    ],
+    "wins": 5,
+    "losses": 1,
+    "ties": 192,
+    "changed_defects": {
+      "Closure-126": 1.0,
+      "Closure-46": 1.0,
+      "Closure-77": 1.0,
+      "Closure-86": -1.0,
+      "Closure-93": 1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-last",
+    "budget": 60,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-last",
+    "budget": 60,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-last",
+    "budget": 60,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-last",
+    "budget": 60,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-last",
+    "budget": 60,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -2.0,
+      4.0
+    ],
+    "wins": 2,
+    "losses": 1,
+    "ties": 195,
+    "changed_defects": {
+      "Closure-92": 1.0,
+      "Mockito-34": 1.0,
+      "Time-11": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-last",
+    "budget": 120,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      1,
+      2
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-97": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-last",
+    "budget": 120,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      1,
+      2
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-97": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-last",
+    "budget": 120,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      1,
+      2
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-97": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-last",
+    "budget": 120,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      1,
+      2
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-97": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-last",
+    "budget": 120,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      0,
+      3
+    ],
+    "defects": 198,
+    "sum_difference": 2.0,
+    "mean_difference": 0.010101010101010102,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      7.0
+    ],
+    "wins": 4,
+    "losses": 2,
+    "ties": 192,
+    "changed_defects": {
+      "Closure-19": -1.0,
+      "Closure-46": 1.0,
+      "Closure-52": -1.0,
+      "Closure-92": 1.0,
+      "Closure-97": 1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-last",
+    "budget": 240,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      1,
+      2
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-97": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-last",
+    "budget": 240,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      1,
+      2
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-97": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-last",
+    "budget": 240,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      1,
+      2
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-97": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-last",
+    "budget": 240,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      1,
+      2
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-97": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-last",
+    "budget": 240,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      0,
+      4
+    ],
+    "defects": 198,
+    "sum_difference": 2.0,
+    "mean_difference": 0.010101010101010102,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      8.0
+    ],
+    "wins": 5,
+    "losses": 3,
+    "ties": 190,
+    "changed_defects": {
+      "Closure-126": 1.0,
+      "Closure-19": -1.0,
+      "Closure-31": -1.0,
+      "Closure-46": 1.0,
+      "Closure-52": -1.0,
+      "Closure-92": 1.0,
+      "Closure-97": 1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-last",
+    "budget": 480,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-last",
+    "budget": 480,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-last",
+    "budget": 480,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-last",
+    "budget": 480,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-last",
+    "budget": 480,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      0,
+      4
+    ],
+    "defects": 198,
+    "sum_difference": 2.0,
+    "mean_difference": 0.010101010101010102,
+    "bootstrap_95_sum_interval": [
+      -2.0,
+      6.0
+    ],
+    "wins": 3,
+    "losses": 1,
+    "ties": 194,
+    "changed_defects": {
+      "Closure-126": 1.0,
+      "Closure-46": 1.0,
+      "Closure-52": -1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-edit",
+    "budget": 60,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-edit",
+    "budget": 60,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-edit",
+    "budget": 60,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-edit",
+    "budget": 60,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-edit",
+    "budget": 60,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 1,
+    "ties": 196,
+    "changed_defects": {
+      "Closure-92": 1.0,
+      "Time-11": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-edit",
+    "budget": 120,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-edit",
+    "budget": 120,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-edit",
+    "budget": 120,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-edit",
+    "budget": 120,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-edit",
+    "budget": 120,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      -1,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -4.0,
+      4.0
+    ],
+    "wins": 2,
+    "losses": 2,
+    "ties": 194,
+    "changed_defects": {
+      "Closure-19": -1.0,
+      "Closure-52": -1.0,
+      "Closure-92": 1.0,
+      "Closure-93": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-edit",
+    "budget": 240,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-19": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-edit",
+    "budget": 240,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-19": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-edit",
+    "budget": 240,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-19": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-edit",
+    "budget": 240,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-19": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-edit",
+    "budget": 240,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      0,
+      2
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -2.0,
+      5.0
+    ],
+    "wins": 2,
+    "losses": 1,
+    "ties": 195,
+    "changed_defects": {
+      "Closure-52": -1.0,
+      "Closure-92": 1.0,
+      "Closure-93": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-edit",
+    "budget": 480,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-edit",
+    "budget": 480,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-edit",
+    "budget": 480,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-edit",
+    "budget": 480,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-edit",
+    "budget": 480,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      0,
+      4
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      6.0
+    ],
+    "wins": 3,
+    "losses": 2,
+    "ties": 193,
+    "changed_defects": {
+      "Closure-126": 1.0,
+      "Closure-52": -1.0,
+      "Closure-77": 1.0,
+      "Closure-93": 1.0,
+      "Closure-97": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion3",
+    "budget": 60,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion3",
+    "budget": 60,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Time-11": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion3",
+    "budget": 60,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Time-11": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion3",
+    "budget": 60,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion3",
+    "budget": 60,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      2,
+      2
+    ],
+    "defects": 198,
+    "sum_difference": 2.0,
+    "mean_difference": 0.010101010101010102,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      5.0
+    ],
+    "wins": 2,
+    "losses": 0,
+    "ties": 196,
+    "changed_defects": {
+      "Closure-92": 1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion3",
+    "budget": 120,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-31": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion3",
+    "budget": 120,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-31": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion3",
+    "budget": 120,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-31": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion3",
+    "budget": 120,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-31": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion3",
+    "budget": 120,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      -2,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -6.0,
+      6.0
+    ],
+    "wins": 4,
+    "losses": 4,
+    "ties": 190,
+    "changed_defects": {
+      "Closure-19": -1.0,
+      "Closure-31": 1.0,
+      "Closure-46": 1.0,
+      "Closure-52": -1.0,
+      "Closure-86": -1.0,
+      "Closure-92": 1.0,
+      "Mockito-26": -1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion3",
+    "budget": 240,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-31": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion3",
+    "budget": 240,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-31": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion3",
+    "budget": 240,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-31": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion3",
+    "budget": 240,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion3",
+    "budget": 240,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      -1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -4.0,
+      6.0
+    ],
+    "wins": 4,
+    "losses": 3,
+    "ties": 191,
+    "changed_defects": {
+      "Closure-126": 1.0,
+      "Closure-19": -1.0,
+      "Closure-46": 1.0,
+      "Closure-52": -1.0,
+      "Closure-86": -1.0,
+      "Closure-92": 1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion3",
+    "budget": 480,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion3",
+    "budget": 480,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      -1,
+      -1
+    ],
+    "defects": 198,
+    "sum_difference": -1.0,
+    "mean_difference": -0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 1,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-93": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion3",
+    "budget": 480,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      -1,
+      -1
+    ],
+    "defects": 198,
+    "sum_difference": -1.0,
+    "mean_difference": -0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 1,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-93": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion3",
+    "budget": 480,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion3",
+    "budget": 480,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      -1,
+      5
+    ],
+    "defects": 198,
+    "sum_difference": 2.0,
+    "mean_difference": 0.010101010101010102,
+    "bootstrap_95_sum_interval": [
+      -2.0,
+      6.0
+    ],
+    "wins": 3,
+    "losses": 1,
+    "ties": 194,
+    "changed_defects": {
+      "Closure-126": 1.0,
+      "Closure-46": 1.0,
+      "Closure-52": -1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion10",
+    "budget": 60,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion10",
+    "budget": 60,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion10",
+    "budget": 60,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion10",
+    "budget": 60,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion10",
+    "budget": 60,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -2.0,
+      5.0
+    ],
+    "wins": 2,
+    "losses": 1,
+    "ties": 195,
+    "changed_defects": {
+      "Closure-92": 1.0,
+      "Mockito-29": -1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion10",
+    "budget": 120,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion10",
+    "budget": 120,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion10",
+    "budget": 120,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion10",
+    "budget": 120,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion10",
+    "budget": 120,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      -1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -6.0,
+      6.0
+    ],
+    "wins": 4,
+    "losses": 4,
+    "ties": 190,
+    "changed_defects": {
+      "Closure-19": -1.0,
+      "Closure-31": 1.0,
+      "Closure-46": 1.0,
+      "Closure-52": -1.0,
+      "Closure-86": -1.0,
+      "Closure-92": 1.0,
+      "Mockito-26": -1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion10",
+    "budget": 240,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-11": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion10",
+    "budget": 240,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-11": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion10",
+    "budget": 240,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-11": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion10",
+    "budget": 240,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      1,
+      2
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-11": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion10",
+    "budget": 240,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      0,
+      4
+    ],
+    "defects": 198,
+    "sum_difference": 2.0,
+    "mean_difference": 0.010101010101010102,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      8.0
+    ],
+    "wins": 5,
+    "losses": 3,
+    "ties": 190,
+    "changed_defects": {
+      "Closure-11": 1.0,
+      "Closure-126": 1.0,
+      "Closure-19": -1.0,
+      "Closure-46": 1.0,
+      "Closure-52": -1.0,
+      "Closure-86": -1.0,
+      "Closure-92": 1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion10",
+    "budget": 480,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-77": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion10",
+    "budget": 480,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-77": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion10",
+    "budget": 480,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-77": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion10",
+    "budget": 480,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "hard-fusion10",
+    "budget": 480,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      0,
+      6
+    ],
+    "defects": 198,
+    "sum_difference": 3.0,
+    "mean_difference": 0.015151515151515152,
+    "bootstrap_95_sum_interval": [
+      -2.0,
+      8.0
+    ],
+    "wins": 5,
+    "losses": 2,
+    "ties": 191,
+    "changed_defects": {
+      "Closure-126": 1.0,
+      "Closure-46": 1.0,
+      "Closure-52": -1.0,
+      "Closure-77": 1.0,
+      "Closure-86": -1.0,
+      "Closure-93": 1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-fusion",
+    "budget": 60,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-fusion",
+    "budget": 60,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-fusion",
+    "budget": 60,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-fusion",
+    "budget": 60,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-fusion",
+    "budget": 60,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      1,
+      2
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -2.0,
+      4.0
+    ],
+    "wins": 2,
+    "losses": 1,
+    "ties": 195,
+    "changed_defects": {
+      "Closure-92": 1.0,
+      "Mockito-34": 1.0,
+      "Time-11": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-fusion",
+    "budget": 120,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      -1,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 1,
+    "ties": 196,
+    "changed_defects": {
+      "Closure-52": -1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-fusion",
+    "budget": 120,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      -1,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 1,
+    "ties": 196,
+    "changed_defects": {
+      "Closure-52": -1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-fusion",
+    "budget": 120,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      -1,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 1,
+    "ties": 196,
+    "changed_defects": {
+      "Closure-52": -1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-fusion",
+    "budget": 120,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      -1,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 1,
+    "ties": 196,
+    "changed_defects": {
+      "Closure-52": -1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-fusion",
+    "budget": 120,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      -3,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": -1.0,
+    "mean_difference": -0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -6.0,
+      4.0
+    ],
+    "wins": 3,
+    "losses": 4,
+    "ties": 191,
+    "changed_defects": {
+      "Closure-19": -1.0,
+      "Closure-52": -1.0,
+      "Closure-92": 1.0,
+      "Closure-97": 1.0,
+      "Mockito-26": -1.0,
+      "Mockito-34": 1.0,
+      "Time-11": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-fusion",
+    "budget": 240,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      -1,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 1,
+    "ties": 196,
+    "changed_defects": {
+      "Mockito-34": 1.0,
+      "Mockito-38": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-fusion",
+    "budget": 240,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      -1,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 1,
+    "ties": 196,
+    "changed_defects": {
+      "Mockito-34": 1.0,
+      "Mockito-38": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-fusion",
+    "budget": 240,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      -1,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 1,
+    "ties": 196,
+    "changed_defects": {
+      "Mockito-34": 1.0,
+      "Mockito-38": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-fusion",
+    "budget": 240,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      -1,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 1,
+    "ties": 196,
+    "changed_defects": {
+      "Mockito-34": 1.0,
+      "Mockito-38": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-fusion",
+    "budget": 240,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      -3,
+      2
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -5.0,
+      5.0
+    ],
+    "wins": 3,
+    "losses": 3,
+    "ties": 192,
+    "changed_defects": {
+      "Closure-19": -1.0,
+      "Closure-31": -1.0,
+      "Closure-92": 1.0,
+      "Closure-97": 1.0,
+      "Mockito-34": 1.0,
+      "Time-11": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-fusion",
+    "budget": 480,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      -3,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -4.0,
+      4.0
+    ],
+    "wins": 2,
+    "losses": 2,
+    "ties": 194,
+    "changed_defects": {
+      "Closure-126": 1.0,
+      "Closure-93": -1.0,
+      "Mockito-34": 1.0,
+      "Mockito-38": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-fusion",
+    "budget": 480,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      -3,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -4.0,
+      4.0
+    ],
+    "wins": 2,
+    "losses": 2,
+    "ties": 194,
+    "changed_defects": {
+      "Closure-126": 1.0,
+      "Closure-93": -1.0,
+      "Mockito-34": 1.0,
+      "Mockito-38": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-fusion",
+    "budget": 480,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      -3,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -4.0,
+      4.0
+    ],
+    "wins": 2,
+    "losses": 2,
+    "ties": 194,
+    "changed_defects": {
+      "Closure-126": 1.0,
+      "Closure-93": -1.0,
+      "Mockito-34": 1.0,
+      "Mockito-38": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-fusion",
+    "budget": 480,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      -3,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -4.0,
+      4.0
+    ],
+    "wins": 2,
+    "losses": 2,
+    "ties": 194,
+    "changed_defects": {
+      "Closure-126": 1.0,
+      "Closure-93": -1.0,
+      "Mockito-34": 1.0,
+      "Mockito-38": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-fusion",
+    "budget": 480,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      -2,
+      4
+    ],
+    "defects": 198,
+    "sum_difference": 2.0,
+    "mean_difference": 0.010101010101010102,
+    "bootstrap_95_sum_interval": [
+      -1.0,
+      6.0
+    ],
+    "wins": 3,
+    "losses": 1,
+    "ties": 194,
+    "changed_defects": {
+      "Closure-115": 1.0,
+      "Closure-126": 1.0,
+      "Mockito-34": 1.0,
+      "Time-11": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-last",
+    "budget": 60,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-last",
+    "budget": 60,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-last",
+    "budget": 60,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-last",
+    "budget": 60,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-last",
+    "budget": 60,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -4.0,
+      4.0
+    ],
+    "wins": 2,
+    "losses": 2,
+    "ties": 194,
+    "changed_defects": {
+      "Closure-92": 1.0,
+      "Mockito-29": -1.0,
+      "Mockito-34": 1.0,
+      "Time-11": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-last",
+    "budget": 120,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-last",
+    "budget": 120,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-last",
+    "budget": 120,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-last",
+    "budget": 120,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-last",
+    "budget": 120,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      0,
+      2
+    ],
+    "defects": 198,
+    "sum_difference": 2.0,
+    "mean_difference": 0.010101010101010102,
+    "bootstrap_95_sum_interval": [
+      -4.0,
+      8.0
+    ],
+    "wins": 5,
+    "losses": 3,
+    "ties": 190,
+    "changed_defects": {
+      "Closure-19": -1.0,
+      "Closure-46": 1.0,
+      "Closure-52": -1.0,
+      "Closure-92": 1.0,
+      "Closure-93": 1.0,
+      "Mockito-26": -1.0,
+      "Mockito-34": 1.0,
+      "Mockito-38": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-last",
+    "budget": 240,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-last",
+    "budget": 240,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-last",
+    "budget": 240,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-last",
+    "budget": 240,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-last",
+    "budget": 240,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      1,
+      5
+    ],
+    "defects": 198,
+    "sum_difference": 4.0,
+    "mean_difference": 0.020202020202020204,
+    "bootstrap_95_sum_interval": [
+      -2.0,
+      10.0
+    ],
+    "wins": 7,
+    "losses": 3,
+    "ties": 188,
+    "changed_defects": {
+      "Closure-11": 1.0,
+      "Closure-126": 1.0,
+      "Closure-19": -1.0,
+      "Closure-31": -1.0,
+      "Closure-46": 1.0,
+      "Closure-52": -1.0,
+      "Closure-92": 1.0,
+      "Closure-93": 1.0,
+      "Mockito-34": 1.0,
+      "Mockito-38": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-last",
+    "budget": 480,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-last",
+    "budget": 480,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-last",
+    "budget": 480,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-last",
+    "budget": 480,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "legacy-last",
+    "budget": 480,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      0,
+      6
+    ],
+    "defects": 198,
+    "sum_difference": 3.0,
+    "mean_difference": 0.015151515151515152,
+    "bootstrap_95_sum_interval": [
+      -2.0,
+      8.0
+    ],
+    "wins": 5,
+    "losses": 2,
+    "ties": 191,
+    "changed_defects": {
+      "Closure-126": 1.0,
+      "Closure-46": 1.0,
+      "Closure-52": -1.0,
+      "Closure-93": 1.0,
+      "Closure-97": -1.0,
+      "Mockito-34": 1.0,
+      "Mockito-38": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-last",
+    "budget": 60,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-last",
+    "budget": 60,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-last",
+    "budget": 60,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-last",
+    "budget": 60,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-last",
+    "budget": 60,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -4.0,
+      4.0
+    ],
+    "wins": 2,
+    "losses": 2,
+    "ties": 194,
+    "changed_defects": {
+      "Closure-92": 1.0,
+      "Mockito-29": -1.0,
+      "Mockito-34": 1.0,
+      "Time-11": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-last",
+    "budget": 120,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-last",
+    "budget": 120,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-last",
+    "budget": 120,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-last",
+    "budget": 120,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-last",
+    "budget": 120,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      -1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -4.0,
+      6.0
+    ],
+    "wins": 4,
+    "losses": 3,
+    "ties": 191,
+    "changed_defects": {
+      "Closure-19": -1.0,
+      "Closure-46": 1.0,
+      "Closure-52": -1.0,
+      "Closure-92": 1.0,
+      "Closure-93": 1.0,
+      "Mockito-26": -1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-last",
+    "budget": 240,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-last",
+    "budget": 240,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-last",
+    "budget": 240,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-last",
+    "budget": 240,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-last",
+    "budget": 240,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      1,
+      5
+    ],
+    "defects": 198,
+    "sum_difference": 4.0,
+    "mean_difference": 0.020202020202020204,
+    "bootstrap_95_sum_interval": [
+      -2.0,
+      10.0
+    ],
+    "wins": 7,
+    "losses": 3,
+    "ties": 188,
+    "changed_defects": {
+      "Closure-11": 1.0,
+      "Closure-126": 1.0,
+      "Closure-19": -1.0,
+      "Closure-31": -1.0,
+      "Closure-46": 1.0,
+      "Closure-52": -1.0,
+      "Closure-92": 1.0,
+      "Closure-93": 1.0,
+      "Mockito-34": 1.0,
+      "Mockito-38": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-last",
+    "budget": 480,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-52": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-last",
+    "budget": 480,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-77": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-last",
+    "budget": 480,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      1,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Closure-77": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-last",
+    "budget": 480,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 198,
+    "changed_defects": {},
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-last",
+    "budget": 480,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      1,
+      8
+    ],
+    "defects": 198,
+    "sum_difference": 5.0,
+    "mean_difference": 0.025252525252525252,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      10.0
+    ],
+    "wins": 6,
+    "losses": 1,
+    "ties": 191,
+    "changed_defects": {
+      "Closure-126": 1.0,
+      "Closure-46": 1.0,
+      "Closure-77": 1.0,
+      "Closure-93": 1.0,
+      "Closure-97": -1.0,
+      "Mockito-34": 1.0,
+      "Mockito-38": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-fusion",
+    "budget": 60,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-fusion",
+    "budget": 60,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-fusion",
+    "budget": 60,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-fusion",
+    "budget": 60,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-fusion",
+    "budget": 60,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      1,
+      2
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -2.0,
+      4.0
+    ],
+    "wins": 2,
+    "losses": 1,
+    "ties": 195,
+    "changed_defects": {
+      "Closure-92": 1.0,
+      "Mockito-34": 1.0,
+      "Time-11": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-fusion",
+    "budget": 120,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      -1,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 1,
+    "ties": 196,
+    "changed_defects": {
+      "Closure-52": -1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-fusion",
+    "budget": 120,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      -1,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 1,
+    "ties": 196,
+    "changed_defects": {
+      "Closure-52": -1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-fusion",
+    "budget": 120,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      -1,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 1,
+    "ties": 196,
+    "changed_defects": {
+      "Closure-52": -1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-fusion",
+    "budget": 120,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      -1,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -3.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 1,
+    "ties": 196,
+    "changed_defects": {
+      "Closure-52": -1.0,
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-fusion",
+    "budget": 120,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      -3,
+      0
+    ],
+    "defects": 198,
+    "sum_difference": -1.0,
+    "mean_difference": -0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      -6.0,
+      4.0
+    ],
+    "wins": 3,
+    "losses": 4,
+    "ties": 191,
+    "changed_defects": {
+      "Closure-19": -1.0,
+      "Closure-52": -1.0,
+      "Closure-92": 1.0,
+      "Closure-97": 1.0,
+      "Mockito-26": -1.0,
+      "Mockito-34": 1.0,
+      "Time-11": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-fusion",
+    "budget": 240,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-fusion",
+    "budget": 240,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-fusion",
+    "budget": 240,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-fusion",
+    "budget": 240,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-fusion",
+    "budget": 240,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      -3,
+      2
+    ],
+    "defects": 198,
+    "sum_difference": 0.0,
+    "mean_difference": 0.0,
+    "bootstrap_95_sum_interval": [
+      -5.0,
+      5.0
+    ],
+    "wins": 3,
+    "losses": 3,
+    "ties": 192,
+    "changed_defects": {
+      "Closure-19": -1.0,
+      "Closure-31": -1.0,
+      "Closure-92": 1.0,
+      "Closure-97": 1.0,
+      "Mockito-34": 1.0,
+      "Time-11": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-fusion",
+    "budget": 480,
+    "control": "matched_no_uncertainty",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-fusion",
+    "budget": 480,
+    "control": "best_development_cost",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-fusion",
+    "budget": 480,
+    "control": "entropy_control",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-fusion",
+    "budget": 480,
+    "control": "shuffled_control",
+    "unknown_label_delta_bounds": [
+      0,
+      1
+    ],
+    "defects": 198,
+    "sum_difference": 1.0,
+    "mean_difference": 0.005050505050505051,
+    "bootstrap_95_sum_interval": [
+      0.0,
+      3.0
+    ],
+    "wins": 1,
+    "losses": 0,
+    "ties": 197,
+    "changed_defects": {
+      "Mockito-34": 1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  },
+  {
+    "model": "coherent-fusion",
+    "budget": 480,
+    "control": "generation",
+    "unknown_label_delta_bounds": [
+      -2,
+      6
+    ],
+    "defects": 198,
+    "sum_difference": 2.0,
+    "mean_difference": 0.010101010101010102,
+    "bootstrap_95_sum_interval": [
+      -2.0,
+      6.0
+    ],
+    "wins": 3,
+    "losses": 1,
+    "ties": 194,
+    "changed_defects": {
+      "Closure-115": 1.0,
+      "Closure-93": 1.0,
+      "Mockito-34": 1.0,
+      "Time-11": -1.0
+    },
+    "inference": "Exploratory, fixed selected configurations; project-stratified paired defect bootstrap. Does not account for tuning or multiple comparisons."
+  }
+]

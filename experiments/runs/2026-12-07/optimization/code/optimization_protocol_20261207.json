@@ -1,0 +1,47 @@
+{
+  "version": "development-optimization-20261207",
+  "scope": "Exploratory method development. Previously inspected Chart/Lang/Math results cannot be a new confirmatory holdout.",
+  "primary_objectives": [
+    "Improve within-defect semantic ranking at equal candidate coverage and measured feature cost",
+    "Test whether coherent ensemble disagreement adds value beyond the identical ensemble mean and cost baseline"
+  ],
+  "development_projects": ["Closure", "Mockito", "Time"],
+  "selection_boundary": "Run and select on development defects only. Preserve the full original candidate membership for every scheduling arm. Official fixes are auxiliary training examples only, never inserted into generated candidate pools or used as evaluation successes.",
+  "auxiliary_supervision": "Use development-only official reference replacements with verified buggy/fixed controls and matching source patch hashes. Add at most one reference per training defect; exclude all held-out/calibration defect references from each fitted model.",
+  "score_experiment": {
+    "modes": ["edit", "last", "fusion"],
+    "augmentation": [false, true],
+    "seeds": [11, 23, 37, 53, 71],
+    "outer_folds": "Reuse frozen defect-disjoint OOF folds. Merge former fit and early-stop groups for training; retain separate calibration and OOF groups.",
+    "normalization": "Parameter-free LayerNorm per edit/decoder block before projection",
+    "hidden_width": 64,
+    "attention_width": 16,
+    "dropout": 0.1,
+    "epochs": 12,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01,
+    "batch_size": 64,
+    "sampling": "Defect bootstrap per ensemble member; balanced positive/negative pairs within each sampled defect when both exist",
+    "rank_weight": 0.5,
+    "rank_margin": 0.2,
+    "calibration": "Fit a shared monotone sigmoid transform to the mean of member probabilities on held-out calibration defects; mean and standard deviation are computed from the same calibrated members. No test labels in fitting or selection."
+  },
+  "ranking_metrics": ["Known-correct defect Recall@1/3/5/10/20", "Known-correct defect MRR", "development-only 95% retention selection", "candidate Brier and average precision", "measured inference cost"],
+  "scheduling": {
+    "primary_budget": 240,
+    "sensitivity_budgets": [60, 120, 240, 480],
+    "budget_rationale": "Development-only minimum recorded correct-validation durations: 5/18 feasible at 60 seconds, 17/18 at 120, 18/18 at 240. These are feasibility diagnostics, not attainable policy results.",
+    "selection_metric": "Mean development lower-bound correct returns across all four budgets; ties use elapsed time then smaller beta and simpler policy",
+    "beta_grid": [0, 0.25, 0.5, 1],
+    "gamma_grid": [0, 0.5, 1],
+    "comparators": ["generator", "mean", "mean/cost", "mean plus disagreement over cost", "entropy instead of disagreement", "shuffled disagreement"],
+    "return_rules": ["first", "best"],
+    "unknown_labels": "Retained in execution; report lower/upper correctness bounds",
+    "cost_candidates": ["global median", "size-band median", "log-linear static model", "shallow histogram tree"],
+    "online_cost": "Use observed durations only. A common scale cancels from ratio ranking unless feasibility or completion probability is explicitly modeled; report this invariant and ablate any deadline-aware extension."
+  },
+  "timing": "Historical-duration replay is diagnostic. Fix independent deadline enforcement and workspace lifecycle before a new live timing claim; retain and report preparation, validation, cancellation and cleanup separately.",
+  "novelty_boundary": "Execution-history-driven prioritization already exists, including SeAPR. Do not relabel existing online feedback as a new contribution without comparison.",
+  "sources": ["https://arxiv.org/abs/2104.04611", "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.77"],
+  "reporting": "Publish all predefined variants and negative results. Any promising selected method still needs a previously unused project/defect evaluation before a confirmatory thesis claim."
+}

@@ -1,0 +1,16 @@
+{
+  "scope": "Development Qwen tokenizer audit, no re-encoding or outcome-based filtering",
+  "candidates": 4828,
+  "positions": 48280,
+  "positions_on_region_headers": 11906,
+  "candidates_with_region_headers": 2298,
+  "candidates_with_duplicate_positions": 612,
+  "known_correct_with_duplicate_positions": 13,
+  "known_correct_token_quantiles": [
+    3.0,
+    8.0,
+    13.0,
+    18.5,
+    97.0
+  ]
+}

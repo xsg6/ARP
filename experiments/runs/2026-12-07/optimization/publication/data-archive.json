@@ -1,0 +1,9 @@
+{
+  "path": "development-data.zip",
+  "bytes": 8353694,
+  "sha256": "fbf15e027bb53b5f07730bad410a9a5ab022d6fb2edc4d4f78dcd69387c47001",
+  "trained_checkpoints": 165,
+  "models": 15,
+  "candidates": 4828,
+  "archive_validation": "ZIP CRC checks passed"
+}

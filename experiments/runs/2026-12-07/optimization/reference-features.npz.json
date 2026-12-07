@@ -1,0 +1,20 @@
+{
+  "manifest_sha256": "217c80892e372c5c99b161832d42abbeddd9477069a420aa425434622af54b82",
+  "code_sha256": "3597aa64f441e53f972044173c70db0aad5d3fdfe8c051594fefc52d322e1b16",
+  "context": 2048,
+  "max_batch": 1,
+  "device": "cuda with lossless CPU weight offload",
+  "physical_gpu": "5",
+  "gpu_memory": "10GiB",
+  "grouping": "Batch within each defect; measured batch duration divided among its candidates, preserving total per-defect cost",
+  "models": {
+    "unixcoder-base": "925fea7ac905c1cf77b0b013b5bcae18d9facac8c7edce05641f06ce05e1998f",
+    "Qwen2.5-Coder-1.5B": "0ac3d10cdc3aa605346b3563b7e5ef3e394053271bcdf8f2d800f39518ab2f81",
+    "Qwen2.5-Coder-7B": "2819ef19c4e0659cdeb0d3439ac36758b54488739a25fb974f62f8839ad20cdb"
+  },
+  "total_seconds": [
+    2.2747474433854222,
+    4.787161022890359,
+    111.72345247957855
+  ]
+}

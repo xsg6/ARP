@@ -1,0 +1,422 @@
+[
+  {
+    "model": "coherent-fusion",
+    "selected_joint": {
+      "name": "candidate",
+      "signal": "u",
+      "beta": 0.5,
+      "gamma": 0.0,
+      "completion": false
+    },
+    "lower_correct_curve": [
+      3.0,
+      6.0,
+      8.0,
+      13.0
+    ],
+    "no_uncertainty_curve": [
+      2.0,
+      6.0,
+      7.0,
+      12.0
+    ],
+    "shuffle_curve": [
+      2.0,
+      6.0,
+      7.0,
+      12.0
+    ]
+  },
+  {
+    "model": "coherent-last",
+    "selected_joint": {
+      "name": "candidate",
+      "signal": "u",
+      "beta": 0.25,
+      "gamma": 0.0,
+      "completion": true
+    },
+    "lower_correct_curve": [
+      2.0,
+      8.0,
+      12.0,
+      16.0
+    ],
+    "no_uncertainty_curve": [
+      2.0,
+      8.0,
+      12.0,
+      15.0
+    ],
+    "shuffle_curve": [
+      2.0,
+      8.0,
+      12.0,
+      16.0
+    ]
+  },
+  {
+    "model": "legacy-fusion",
+    "selected_joint": {
+      "name": "candidate",
+      "signal": "u",
+      "beta": 1.0,
+      "gamma": 0.0,
+      "completion": false
+    },
+    "lower_correct_curve": [
+      3.0,
+      6.0,
+      8.0,
+      13.0
+    ],
+    "no_uncertainty_curve": [
+      2.0,
+      6.0,
+      8.0,
+      13.0
+    ],
+    "shuffle_curve": [
+      2.0,
+      6.0,
+      8.0,
+      13.0
+    ]
+  },
+  {
+    "model": "legacy-last",
+    "selected_joint": {
+      "name": "candidate",
+      "signal": "u",
+      "beta": 0.0,
+      "gamma": 0.0,
+      "completion": false
+    },
+    "lower_correct_curve": [
+      2.0,
+      9.0,
+      12.0,
+      14.0
+    ],
+    "no_uncertainty_curve": [
+      2.0,
+      9.0,
+      12.0,
+      14.0
+    ],
+    "shuffle_curve": [
+      2.0,
+      9.0,
+      12.0,
+      14.0
+    ]
+  },
+  {
+    "model": "edit-generated",
+    "selected_joint": {
+      "name": "candidate",
+      "signal": "u",
+      "beta": 1.0,
+      "gamma": 0.0,
+      "completion": true
+    },
+    "lower_correct_curve": [
+      2.0,
+      7.0,
+      8.0,
+      12.0
+    ],
+    "no_uncertainty_curve": [
+      2.0,
+      7.0,
+      7.0,
+      12.0
+    ],
+    "shuffle_curve": [
+      3.0,
+      8.0,
+      9.0,
+      13.0
+    ]
+  },
+  {
+    "model": "edit-reference",
+    "selected_joint": {
+      "name": "candidate",
+      "signal": "u",
+      "beta": 0.5,
+      "gamma": 0.0,
+      "completion": false
+    },
+    "lower_correct_curve": [
+      1.0,
+      2.0,
+      8.0,
+      12.0
+    ],
+    "no_uncertainty_curve": [
+      1.0,
+      2.0,
+      8.0,
+      12.0
+    ],
+    "shuffle_curve": [
+      1.0,
+      3.0,
+      9.0,
+      12.0
+    ]
+  },
+  {
+    "model": "fusion-generated",
+    "selected_joint": {
+      "name": "candidate",
+      "signal": "u",
+      "beta": 0.0,
+      "gamma": 0.0,
+      "completion": false
+    },
+    "lower_correct_curve": [
+      2.0,
+      7.0,
+      11.0,
+      14.0
+    ],
+    "no_uncertainty_curve": [
+      2.0,
+      7.0,
+      11.0,
+      14.0
+    ],
+    "shuffle_curve": [
+      2.0,
+      7.0,
+      11.0,
+      14.0
+    ]
+  },
+  {
+    "model": "fusion-reference",
+    "selected_joint": {
+      "name": "candidate",
+      "signal": "u",
+      "beta": 0.25,
+      "gamma": 0.0,
+      "completion": false
+    },
+    "lower_correct_curve": [
+      3.0,
+      6.0,
+      9.0,
+      14.0
+    ],
+    "no_uncertainty_curve": [
+      3.0,
+      6.0,
+      8.0,
+      13.0
+    ],
+    "shuffle_curve": [
+      3.0,
+      8.0,
+      10.0,
+      12.0
+    ]
+  },
+  {
+    "model": "last-generated",
+    "selected_joint": {
+      "name": "candidate",
+      "signal": "u",
+      "beta": 0.5,
+      "gamma": 0.0,
+      "completion": false
+    },
+    "lower_correct_curve": [
+      3.0,
+      9.0,
+      10.0,
+      15.0
+    ],
+    "no_uncertainty_curve": [
+      3.0,
+      9.0,
+      10.0,
+      15.0
+    ],
+    "shuffle_curve": [
+      3.0,
+      9.0,
+      10.0,
+      15.0
+    ]
+  },
+  {
+    "model": "last-reference",
+    "selected_joint": {
+      "name": "candidate",
+      "signal": "u",
+      "beta": 0.5,
+      "gamma": 0.0,
+      "completion": false
+    },
+    "lower_correct_curve": [
+      2.0,
+      6.0,
+      10.0,
+      12.0
+    ],
+    "no_uncertainty_curve": [
+      2.0,
+      5.0,
+      10.0,
+      12.0
+    ],
+    "shuffle_curve": [
+      2.0,
+      6.0,
+      10.0,
+      14.0
+    ]
+  },
+  {
+    "model": "hard-edit",
+    "selected_joint": {
+      "name": "candidate",
+      "signal": "u",
+      "beta": 0.25,
+      "gamma": 0.0,
+      "completion": false
+    },
+    "lower_correct_curve": [
+      2.0,
+      7.0,
+      9.0,
+      12.0
+    ],
+    "no_uncertainty_curve": [
+      2.0,
+      7.0,
+      8.0,
+      12.0
+    ],
+    "shuffle_curve": [
+      2.0,
+      7.0,
+      8.0,
+      12.0
+    ]
+  },
+  {
+    "model": "hard-fusion10",
+    "selected_joint": {
+      "name": "candidate",
+      "signal": "u",
+      "beta": 1.0,
+      "gamma": 0.5,
+      "completion": true
+    },
+    "lower_correct_curve": [
+      3.0,
+      7.0,
+      10.0,
+      14.0
+    ],
+    "no_uncertainty_curve": [
+      3.0,
+      7.0,
+      9.0,
+      13.0
+    ],
+    "shuffle_curve": [
+      3.0,
+      7.0,
+      9.0,
+      14.0
+    ]
+  },
+  {
+    "model": "hard-fusion3",
+    "selected_joint": {
+      "name": "candidate",
+      "signal": "u",
+      "beta": 0.5,
+      "gamma": 0.0,
+      "completion": true
+    },
+    "lower_correct_curve": [
+      4.0,
+      7.0,
+      9.0,
+      13.0
+    ],
+    "no_uncertainty_curve": [
+      3.0,
+      6.0,
+      8.0,
+      14.0
+    ],
+    "shuffle_curve": [
+      4.0,
+      6.0,
+      9.0,
+      13.0
+    ]
+  },
+  {
+    "model": "hard-fusion5",
+    "selected_joint": {
+      "name": "candidate",
+      "signal": "u",
+      "beta": 0.5,
+      "gamma": 0.0,
+      "completion": false
+    },
+    "lower_correct_curve": [
+      1.0,
+      10.0,
+      13.0,
+      15.0
+    ],
+    "no_uncertainty_curve": [
+      1.0,
+      8.0,
+      13.0,
+      15.0
+    ],
+    "shuffle_curve": [
+      1.0,
+      8.0,
+      13.0,
+      15.0
+    ]
+  },
+  {
+    "model": "hard-last",
+    "selected_joint": {
+      "name": "candidate",
+      "signal": "u",
+      "beta": 1.0,
+      "gamma": 0.0,
+      "completion": false
+    },
+    "lower_correct_curve": [
+      3.0,
+      9.0,
+      10.0,
+      13.0
+    ],
+    "no_uncertainty_curve": [
+      3.0,
+      8.0,
+      9.0,
+      13.0
+    ],
+    "shuffle_curve": [
+      3.0,
+      8.0,
+      9.0,
+      13.0
+    ]
+  }
+]

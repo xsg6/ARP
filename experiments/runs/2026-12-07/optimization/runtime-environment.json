@@ -1,0 +1,16 @@
+{
+  "python": "3.12.3",
+  "system": "Linux-7.0.0-31-generic-x86_64-with-glibc2.39",
+  "packages": {
+    "torch": "2.9.1+cu128",
+    "transformers": "4.57.3",
+    "accelerate": "1.12.0",
+    "numpy": "2.2.6",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.7.2",
+    "tokenizers": "0.22.2"
+  },
+  "training_gpu_index": 5,
+  "gpu_identity": "5, NVIDIA GeForce RTX 4090, GPU-f1988c49-df3f-3886-163e-f7df100701bd, 580.178.04, 24564 MiB",
+  "note": "Identity/runtime snapshot after completed training; reference encoding used lossless CPU weight offload with GPU 5."
+}

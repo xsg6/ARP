@@ -1,0 +1,6 @@
+{
+  "observed": "2026-12-07T18:53:47.421187",
+  "evidence": "All 23 mismatched Mockito hashes match exactly after CRLF-to-LF normalization. No program text change is needed.",
+  "action": "Accept exact canonical hash matches, retain both raw and canonical provenance, and encode only added reference IDs.",
+  "timing": "Recorded before any optimized scorer training or development outcomes"
+}

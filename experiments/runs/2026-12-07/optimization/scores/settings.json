@@ -1,0 +1,28 @@
+{
+  "scope": "Development-only. Test rows never scored or used for fitting/selection.",
+  "previous_manifest_sha256": "b930540d8d2518f5b5dd2f7b4926172615e861d79fd9bb0fdb300ee296124b52",
+  "reference_manifest_sha256": "d01b028da61851e0eebc29ec535d2a6d9b507e2492f14d245e915b00a18f94e4",
+  "reference_cache_sha256": "7c15fac421c693a8f19ce5d36492da500fdfacd6d3f7461d519a8d7a018d5a93",
+  "code_sha256": "04377e2b4711764a44f0d1adfdd69f42a812bb5093cbc54c86fef8e48d16c655",
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "modes": [
+    "edit",
+    "last",
+    "fusion"
+  ],
+  "augmentation": [
+    false,
+    true
+  ],
+  "generated_candidates": 4828,
+  "reference_candidates": 197,
+  "architecture": "Per-block parameter-free LayerNorm, hidden64, attention16, dropout0.1",
+  "training": "12 epochs, AdamW lr3e-4 wd0.01, defect bootstrap and balanced within-defect pairs",
+  "calibration": "Shared monotone sigmoid fitted to ensemble mean probability; p and u derived from identical member probabilities"
+}

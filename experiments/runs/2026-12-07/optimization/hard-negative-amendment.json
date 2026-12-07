@@ -1,0 +1,27 @@
+{
+  "observed": "2026-12-07T19:07:23.148941",
+  "scope": "Development-only iterative optimization amendment. No test predictions or outcomes accessed for selection.",
+  "reason": "Uniform defect sampling still makes positives rare when most development defects lack correct generated candidates. Reference augmentation degraded development ranking.",
+  "changes": {
+    "supervision": "Original generated candidates only",
+    "batch": "32 correct and 32 incorrect; positive defect groups sampled uniformly",
+    "hard_negatives": "70% preference for available compilable incorrect candidates",
+    "paired_ranking_examples": 16,
+    "prefix_modes": [
+      "edit",
+      "last",
+      "fusion3",
+      "fusion5",
+      "fusion10"
+    ],
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71
+    ],
+    "epochs": 12
+  },
+  "reporting": "Keep every earlier negative result and all five new variants; compare last and fusion under identical sampling/training."
+}

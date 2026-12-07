@@ -1,0 +1,16 @@
+{
+  "completed": 1796642154.455356,
+  "variants": 5,
+  "development_candidates": 4828,
+  "main_budget": 240,
+  "budgets": [
+    60,
+    120,
+    240,
+    480
+  ],
+  "scope": "Development-only measured-duration replay; not a held-out or live timing result",
+  "timing": "Uses historical validation and measured extraction/head inference; live setup/cleanup stalls and tiny Python/calibration overhead are not reconstructed",
+  "cost_feedback": "Observed completed validation durations only; completion-aware extension uses a shrunk per-defect log-scale. Fixed-ratio common rescaling does not change priority order.",
+  "selection": "Mean lower-bound correct returns across all four budgets, then elapsed cost, smaller beta and simpler policy. All grid results retained."
+}
