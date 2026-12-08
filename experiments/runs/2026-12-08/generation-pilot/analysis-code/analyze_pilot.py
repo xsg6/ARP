@@ -41,7 +41,7 @@ for (bug,arm,seed),rows in by_chain.items():
     for r in rows:
         prompt,provenance=build_prompt(items[bug],arm,previous)
         assert provenance==r['feedback'] and digest(prompt)==r['prompt_sha256']
-        assert (ROOT/'prompts'/(r['key']+'.txt')).read_text()==prompt
+        assert (ROOT/'prompts'/(r['key']+'.txt')).read_bytes()==prompt.encode('utf-8')
         generation=read(ROOT/'generations'/(r['key']+'.json'))
         assert generation['ok'] and generation['request']['seed']==draw_seed(bug,seed,r['draw'])
         assert generation['request']['prompt_sha256']==r['prompt_sha256'] and generation['raw']==r['raw']
@@ -86,6 +86,7 @@ save(ROOT/'analysis/labeled-draws.json',labeled)
 summaries=[];per_defect=[]
 for arm in ARMS:
     rs=[r for r in labeled if r['arm']==arm]
+    chain_records=[read(p) for p in (ROOT/'chains').glob('*.json') if read(p)['arm']==arm]
     unique={r['candidate_id'] for r in rs if r['candidate_id']}
     compiled={r['candidate_id'] for r in rs if r['candidate_id'] and r['compilable']}
     passing={r['candidate_id'] for r in rs if r['validation_status']=='passed'}
@@ -104,7 +105,11 @@ for arm in ARMS:
         chains_with_test_passing=len({(r['defect'],r['replicate_seed']) for r in rs if r['validation_status']=='passed'}),
         chains_with_known_correct=len({(r['defect'],r['replicate_seed']) for r in rs if r['validation_status']=='passed' and r['correct']==1}),
         generated_tokens=sum(r['generated_tokens'] for r in rs),input_tokens=sum(r['input_tokens'] for r in rs),
-        timing={name:stats([r[name] for r in rs]) for name in ('generation_seconds','validation_seconds','gpu_queue_seconds','cleanup_seconds','parse_seconds')}))
+        timing={name:stats([r[name] for r in rs]) for name in ('generation_seconds','validation_seconds','gpu_queue_seconds','cleanup_seconds','parse_seconds')},
+        observed_chain_wall_seconds=stats([r['current_run_wall_seconds'] for r in chain_records]),
+        chain_admission_wait_seconds=stats([r['chain_admission_wait_seconds'] for r in chain_records]),
+        chain_wall_excluding_gpu_queue_seconds=stats([r['current_run_wall_seconds']-r['gpu_queue_seconds'] for r in chain_records]),
+        timing_note='Observed chain wall includes prompt construction, diagnostic extraction, persistence and all other bookkeeping. Subtracting GPU queue time is descriptive, not a causal exclusive-machine speedup.'))
     for bug in protocol['defects']:
         rr=[r for r in rs if r['defect']==bug]
         per_defect.append(dict(defect=bug,project=items[bug]['project'],regions=len(items[bug]['regions']),arm=arm,draws=len(rr),
@@ -112,6 +117,15 @@ for arm in ARMS:
             unique_compilable=len({r['candidate_id'] for r in rr if r['compilable']}),
             passing=any(r['validation_status']=='passed' for r in rr),known_correct=any(r['correct']==1 and r['validation_status']=='passed' for r in rr)))
 lookup={(r['defect'],r['arm']):r for r in per_defect};paired=[]
+stratum_results=[]
+for spec in protocol['strata']:
+    for arm in ARMS:
+        rows=[r for r in labeled if r['defect'] in spec['chosen'] and r['arm']==arm]
+        stratum_results.append(dict(project=spec['project'],kind=spec['kind'],defects=spec['chosen'],arm=arm,draws=len(rows),
+            parsed_draws=sum(r['parse_status']=='parsed' for r in rows),compilable_draws=sum(r['compilable'] for r in rows),
+            unique_compilable_candidates=len({r['candidate_id'] for r in rows if r['compilable']}),
+            passing_defects=len({r['defect'] for r in rows if r['validation_status']=='passed'}),
+            known_correct_defects=len({r['defect'] for r in rows if r['validation_status']=='passed' and r['correct']==1})))
 for left,right in (('marked_resample','legacy_resample'),('marked_feedback','marked_resample')):
     differences=np.asarray([lookup[b,left]['compilable_rate']-lookup[b,right]['compilable_rate'] for b in protocol['defects']])
     boot=np.random.default_rng(81208).choice(differences,(10000,len(differences))).mean(1)
@@ -123,7 +137,7 @@ for left,right in (('marked_resample','legacy_resample'),('marked_feedback','mar
 attempts=[read(p) for p in (ROOT/'attempts').glob('*.json') if p.stem not in ('deadline-probe',) and not p.stem.startswith('control-')]
 generation_results=[read(ROOT/'generations'/(r['key']+'.json')) for r in raw]
 report=dict(complete=True,scope=protocol['scope'],draws=288,chains=72,defects=12,by_arm=summaries,paired=paired,
-    by_defect=per_defect,anomalies=anomalies,
+    by_defect=per_defect,by_sampling_stratum=stratum_results,anomalies=anomalies,
     integrity=dict(frozen_files_unchanged=True,prompts_reconstructed=288,raw_outputs_reparsed=288,feedback_uses_verified=audited_feedback,
         within_chain_cache_hits_verified=cache_hits,common_initial_pairs=initial_pairs,
         exact_common_initial_outputs=sum(r['identical_raw'] for r in initial_pairs),all_controls_passed=True),

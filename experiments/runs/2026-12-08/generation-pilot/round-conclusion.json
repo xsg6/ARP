@@ -1,0 +1,123 @@
+{
+  "status": "completed_and_audited",
+  "utc": "2026-12-08T06:56:51.995983+00:00",
+  "scope": "Exploratory development pilot of generation-interface boundaries and observable diagnostic revision; not confirmatory or a novelty claim.",
+  "selection": "12 fixed hash-selected development defects: two per project x single/multi-region stratum; two seeds and four draws per arm/defect/seed.",
+  "results": [
+    {
+      "arm": "legacy_resample",
+      "draws": 96,
+      "parsed_draws": 77,
+      "compilable_draws": 29,
+      "compilable_per_raw_draw": 0.3020833333333333,
+      "unique_parsed_candidates": 64,
+      "unique_compilable_candidates": 20,
+      "unique_compilable_fraction": 0.3125,
+      "unique_test_passing_candidates": 2,
+      "unique_known_correct_candidates": 2,
+      "unique_known_incorrect_passing": 0,
+      "unique_unknown_passing": 0,
+      "defects_with_test_passing": 2,
+      "defects_with_known_correct": 2,
+      "truncated_draws": 1,
+      "within_chain_duplicate_draws": 8,
+      "generated_tokens": 9465,
+      "input_tokens": 186744
+    },
+    {
+      "arm": "marked_resample",
+      "draws": 96,
+      "parsed_draws": 37,
+      "compilable_draws": 20,
+      "compilable_per_raw_draw": 0.20833333333333334,
+      "unique_parsed_candidates": 32,
+      "unique_compilable_candidates": 15,
+      "unique_compilable_fraction": 0.46875,
+      "unique_test_passing_candidates": 0,
+      "unique_known_correct_candidates": 0,
+      "unique_known_incorrect_passing": 0,
+      "unique_unknown_passing": 0,
+      "defects_with_test_passing": 0,
+      "defects_with_known_correct": 0,
+      "truncated_draws": 0,
+      "within_chain_duplicate_draws": 3,
+      "generated_tokens": 9107,
+      "input_tokens": 192496
+    },
+    {
+      "arm": "marked_feedback",
+      "draws": 96,
+      "parsed_draws": 43,
+      "compilable_draws": 22,
+      "compilable_per_raw_draw": 0.22916666666666666,
+      "unique_parsed_candidates": 31,
+      "unique_compilable_candidates": 15,
+      "unique_compilable_fraction": 0.4838709677419355,
+      "unique_test_passing_candidates": 2,
+      "unique_known_correct_candidates": 1,
+      "unique_known_incorrect_passing": 0,
+      "unique_unknown_passing": 1,
+      "defects_with_test_passing": 1,
+      "defects_with_known_correct": 1,
+      "truncated_draws": 1,
+      "within_chain_duplicate_draws": 12,
+      "generated_tokens": 9198,
+      "input_tokens": 222628
+    }
+  ],
+  "paired": [
+    {
+      "left": "marked_resample",
+      "right": "legacy_resample",
+      "independent_units": "12 reused development defects, averaging two seeds within each defect",
+      "mean_compilable_rate_difference": -0.09375,
+      "defect_wins": 1,
+      "defect_losses": 7,
+      "descriptive_bootstrap_95_interval": [
+        -0.2708333333333333,
+        0.125
+      ],
+      "unique_compilable_candidate_difference": -5,
+      "known_correct_defect_difference": -2
+    },
+    {
+      "left": "marked_feedback",
+      "right": "marked_resample",
+      "independent_units": "12 reused development defects, averaging two seeds within each defect",
+      "mean_compilable_rate_difference": 0.020833333333333332,
+      "defect_wins": 3,
+      "defect_losses": 3,
+      "descriptive_bootstrap_95_interval": [
+        -0.0625,
+        0.11458333333333333
+      ],
+      "unique_compilable_candidate_difference": 0,
+      "known_correct_defect_difference": 1
+    }
+  ],
+  "runtime": {
+    "validation_attempts": 134,
+    "infrastructure_attempts": [],
+    "generation_failed_attempts": [],
+    "total_validation_attempt_seconds": 3820.8551420546137
+  },
+  "interpretation": [
+    "Report all three arms. Primary compilable-per-draw counts include invalid and unchanged outputs in the denominator and count exact duplicate draws; unique candidate counts expose repetition.",
+    "The within-chain validation cache applies equally to all arms. Every generated draw and its tokens remain charged; reused validation outcomes are explicitly linked to earlier completed observations.",
+    "Marked-feedback is compared against independent marked resampling with identical initial prompts and paired seeds. This evaluates the complete diagnostic-revision package, not a single isolated diagnostic component.",
+    "Actual total tokens, generation/validation time, queue time and cleanup are reported. Equal caps do not imply equal resource consumption.",
+    "Do not compare the new cohort compilation percentage directly against the previous 80.7% unique-candidate failure rate over 198 defects.",
+    "Known-correct results use exact existing adjudicated candidates or reference-text equivalence with fresh green tests. Other passing candidates remain unknown, not automatically correct.",
+    "Any positive result is exploratory and requires broader independent evaluation; this pilot does not establish novelty or independent significance."
+  ],
+  "preregistration": {
+    "repository": "xsg6/ARP",
+    "branch": "thesis-experiments-20261204",
+    "commit": "ece9e862c31c54e0246428975275107fd0f045c8",
+    "path": "experiments/runs/2026-12-08/generation-pilot",
+    "before_any_selected_defect_generation": true
+  },
+  "all_raw_outputs_and_diagnostics_retained": true,
+  "models_retained_at": "/home/keyan/TYY/models/Qwen2.5-Coder-7B-Instruct",
+  "server_root": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208"
+}

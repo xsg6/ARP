@@ -1,0 +1,381 @@
+{
+  "analysis_type": "Post-hoc interpretation of the frozen pilot; no corrected parsing, candidate filtering, new generation, or label upgrade.",
+  "written_utc": "2026-12-08T07:01:33.775105+00:00",
+  "conclusion_zh": "本轮明确边界提示及错误反馈均未优于原提示。应先修正新提示的输出接口歧义，再单独检验边界和反馈的作用；当前结果不能支持创新点优势。",
+  "observed_evidence": {
+    "raw_draws_per_arm": 96,
+    "compilable_draws": [
+      29,
+      20,
+      22
+    ],
+    "unique_compilable_candidates": [
+      20,
+      15,
+      15
+    ],
+    "known_correct_defects": [
+      2,
+      0,
+      1
+    ],
+    "invalid_region_map_draws": {
+      "marked_feedback": 39,
+      "marked_resample": 46
+    },
+    "invalid_region_map_total": 85,
+    "mapping_errors_on_multiple_regions": 69,
+    "extra_key_occurrences": [
+      [
+        "Region 1",
+        60
+      ],
+      [
+        "Region 2",
+        46
+      ],
+      [
+        "Region 3",
+        24
+      ],
+      [
+        "Region 4",
+        15
+      ],
+      [
+        "region-1",
+        10
+      ],
+      [
+        "REPLACE_REGION_1",
+        10
+      ],
+      [
+        "REPLACE_REGION_2",
+        10
+      ],
+      [
+        "REPLACE_REGION_3",
+        10
+      ],
+      [
+        "REPLACE_REGION_4",
+        10
+      ],
+      [
+        "region-2",
+        9
+      ],
+      [
+        "region-3",
+        8
+      ],
+      [
+        "region-4",
+        8
+      ],
+      [
+        "region-5",
+        8
+      ],
+      [
+        "REPLACE_REGION_10",
+        7
+      ],
+      [
+        "REPLACE_REGION_11",
+        7
+      ],
+      [
+        "REPLACE_REGION_12",
+        7
+      ],
+      [
+        "REPLACE_REGION_13",
+        7
+      ],
+      [
+        "REPLACE_REGION_14",
+        7
+      ],
+      [
+        "REPLACE_REGION_15",
+        7
+      ],
+      [
+        "REPLACE_REGION_16",
+        7
+      ],
+      [
+        "REPLACE_REGION_17",
+        7
+      ],
+      [
+        "REPLACE_REGION_18",
+        7
+      ],
+      [
+        "REPLACE_REGION_19",
+        7
+      ],
+      [
+        "REPLACE_REGION_20",
+        7
+      ],
+      [
+        "REPLACE_REGION_5",
+        7
+      ],
+      [
+        "REPLACE_REGION_6",
+        7
+      ],
+      [
+        "REPLACE_REGION_7",
+        7
+      ],
+      [
+        "REPLACE_REGION_8",
+        7
+      ],
+      [
+        "REPLACE_REGION_9",
+        7
+      ],
+      [
+        "Replace Region 3",
+        6
+      ],
+      [
+        "Replace Region 4",
+        6
+      ],
+      [
+        "Replace Region 5",
+        6
+      ],
+      [
+        "Region 5",
+        4
+      ],
+      [
+        "region-10",
+        3
+      ],
+      [
+        "region-11",
+        3
+      ],
+      [
+        "region-12",
+        3
+      ],
+      [
+        "region-13",
+        3
+      ],
+      [
+        "region-14",
+        3
+      ],
+      [
+        "region-15",
+        3
+      ],
+      [
+        "region-16",
+        3
+      ],
+      [
+        "region-17",
+        3
+      ],
+      [
+        "region-18",
+        3
+      ],
+      [
+        "region-19",
+        3
+      ],
+      [
+        "region-20",
+        3
+      ],
+      [
+        "region-6",
+        3
+      ],
+      [
+        "region-7",
+        3
+      ],
+      [
+        "region-8",
+        3
+      ],
+      [
+        "region-9",
+        3
+      ],
+      [
+        "122",
+        1
+      ],
+      [
+        "136",
+        1
+      ],
+      [
+        "150",
+        1
+      ],
+      [
+        "164",
+        1
+      ],
+      [
+        "178",
+        1
+      ],
+      [
+        "192",
+        1
+      ],
+      [
+        "206",
+        1
+      ],
+      [
+        "Replace Region 1",
+        1
+      ],
+      [
+        "Replace Region 10",
+        1
+      ],
+      [
+        "Replace Region 11",
+        1
+      ],
+      [
+        "Replace Region 12",
+        1
+      ],
+      [
+        "Replace Region 13",
+        1
+      ],
+      [
+        "Replace Region 14",
+        1
+      ],
+      [
+        "Replace Region 15",
+        1
+      ],
+      [
+        "Replace Region 16",
+        1
+      ],
+      [
+        "Replace Region 17",
+        1
+      ],
+      [
+        "Replace Region 18",
+        1
+      ],
+      [
+        "Replace Region 19",
+        1
+      ],
+      [
+        "Replace Region 2",
+        1
+      ],
+      [
+        "Replace Region 20",
+        1
+      ],
+      [
+        "Replace Region 6",
+        1
+      ],
+      [
+        "Replace Region 7",
+        1
+      ],
+      [
+        "Replace Region 8",
+        1
+      ],
+      [
+        "Replace Region 9",
+        1
+      ],
+      [
+        "region1",
+        1
+      ],
+      [
+        "region2",
+        1
+      ],
+      [
+        "region3",
+        1
+      ],
+      [
+        "region4",
+        1
+      ],
+      [
+        "insert-region-2",
+        1
+      ],
+      [
+        "insert-region-3",
+        1
+      ],
+      [
+        "REGION_1",
+        1
+      ],
+      [
+        " Region 1",
+        1
+      ]
+    ],
+    "test_passing_unknown_candidates": [
+      {
+        "candidate_id": "b90f163af0a3d5e23babc7c110bda306a898cb7ef4a86b13d46ad9c052ac2d2d",
+        "defect": "Closure-115",
+        "arm": "marked_feedback"
+      }
+    ]
+  },
+  "explanations_zh": [
+    "新提示使用 REPLACE_REGION_1、Region 1 等边界标签，但仅要求 region-number keys，未显式枚举合法数字字符串键或提供具体 JSON 模板。实际输出多次把标签当作键，严格解析器拒绝它们。这是这版提示接口的明确缺陷；不能据此断定边界信息本身无效。",
+    "本轮反馈对解析错误只给 invalid_region_map 等状态名，没有指出实际缺失键和多余键；因此并未充分纠正已观察到的输出协议错误。",
+    "去重且成功解析后的可编译比例从 20/64 提高至 15/32 和 15/31，但新方案大量输出在解析阶段被拒绝；不同方案保留下来的候选集合不同，该条件比例不能替代每次原始生成的产出率。",
+    "反馈相对边界重采样增加 2 次可编译输出，去重后的可编译候选仍为 15 个；且只覆盖 1 个已知正确缺陷，弱于原提示的 2 个，不能声称稳定增益。",
+    "更短的验证耗时部分来自解析失败而跳过编译测试，不能解释为有效修复效率提高。所有原始生成、重复、无修改及格式失败均已保留。",
+    "本轮仅 2 次输出截断，不能把主要退化归因于 512 token 上限；但多区域和复杂补丁的预算适配仍需单独检验。"
+  ],
+  "proposed_next_controlled_test_zh": [
+    "先在合成单区域、多区域、插入和删除案例上验证输出协议：显式列出所有合法数字字符串键，提供占位模板，并把边界标签与输出键清楚分开。",
+    "解析反馈提供实际缺失键和多余键，仍只使用当前候选可观察信息；不向生成器提供参考补丁或正确性标注。",
+    "将修正后的接口作为所有对照共同基础，再分别消融边界信息与反馈；冻结提示、预算和种子后开展新的开发实验，保留本轮负结果。",
+    "随后单独比较表达式或语句级编辑与完整方法生成，以及类型/接口上下文；不要在同一轮同时修改提示、粒度、温度和 token 上限。",
+    "开发阶段选定方案后，在未参与调参的缺陷上开展独立评估，以缺陷为统计单位，并同时报告原始生成产出、去重覆盖、正确修复和实测总成本。"
+  ],
+  "limitations_zh": [
+    "12 个复用的开发缺陷，按项目和区域数量分层抽样；不是独立确认集，也不能直接与旧候选池 80.7% 的编译失败率比较。",
+    "288 次生成共享缺陷与链式历史，不能作为 288 个独立样本；本轮描述性差异不构成独立显著性证明。",
+    "仍沿用已定位的编辑位置；尚未检验端到端故障定位。一个新测试通过候选语义正确性未知，保留未知标注。",
+    "采用相同上限，而非强制相同实际 token 消耗；反馈额外输入、共享服务器排队及各环节耗时均单独记录。"
+  ],
+  "analysis_incident": "Post-run prompt audit newline normalization only; 288 raw prompt hashes match, no experimental generation or validation was rerun.",
+  "protocol_and_raw_results_unchanged": true
+}

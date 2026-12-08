@@ -1,0 +1,142 @@
+[
+  {
+    "key": "Closure-115-legacy_resample-s11-d0",
+    "defect": "Closure-115",
+    "arm": "legacy_resample",
+    "candidate_id": "f782ea1bd1afc453521cc10989522dca2ba2cbb5ab7275bd1100f6223c6d2906",
+    "replacements": [
+      "",
+      ""
+    ],
+    "correct": 1,
+    "label_basis": "reference_text_equal_after_common_indent_and_fresh_green_tests",
+    "validation_log_source": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/Closure-115-legacy_resample-s11-d0-a1"
+  },
+  {
+    "key": "Closure-115-legacy_resample-s11-d1",
+    "defect": "Closure-115",
+    "arm": "legacy_resample",
+    "candidate_id": "f782ea1bd1afc453521cc10989522dca2ba2cbb5ab7275bd1100f6223c6d2906",
+    "replacements": [
+      "",
+      ""
+    ],
+    "correct": 1,
+    "label_basis": "reference_text_equal_after_common_indent_and_fresh_green_tests",
+    "validation_log_source": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/Closure-115-legacy_resample-s11-d0-a1"
+  },
+  {
+    "key": "Closure-115-legacy_resample-s11-d2",
+    "defect": "Closure-115",
+    "arm": "legacy_resample",
+    "candidate_id": "f782ea1bd1afc453521cc10989522dca2ba2cbb5ab7275bd1100f6223c6d2906",
+    "replacements": [
+      "",
+      ""
+    ],
+    "correct": 1,
+    "label_basis": "reference_text_equal_after_common_indent_and_fresh_green_tests",
+    "validation_log_source": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/Closure-115-legacy_resample-s11-d0-a1"
+  },
+  {
+    "key": "Closure-115-legacy_resample-s23-d0",
+    "defect": "Closure-115",
+    "arm": "legacy_resample",
+    "candidate_id": "f782ea1bd1afc453521cc10989522dca2ba2cbb5ab7275bd1100f6223c6d2906",
+    "replacements": [
+      "",
+      ""
+    ],
+    "correct": 1,
+    "label_basis": "reference_text_equal_after_common_indent_and_fresh_green_tests",
+    "validation_log_source": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/Closure-115-legacy_resample-s23-d0-a1"
+  },
+  {
+    "key": "Closure-115-legacy_resample-s23-d1",
+    "defect": "Closure-115",
+    "arm": "legacy_resample",
+    "candidate_id": "f782ea1bd1afc453521cc10989522dca2ba2cbb5ab7275bd1100f6223c6d2906",
+    "replacements": [
+      "",
+      ""
+    ],
+    "correct": 1,
+    "label_basis": "reference_text_equal_after_common_indent_and_fresh_green_tests",
+    "validation_log_source": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/Closure-115-legacy_resample-s23-d0-a1"
+  },
+  {
+    "key": "Closure-115-legacy_resample-s23-d3",
+    "defect": "Closure-115",
+    "arm": "legacy_resample",
+    "candidate_id": "f782ea1bd1afc453521cc10989522dca2ba2cbb5ab7275bd1100f6223c6d2906",
+    "replacements": [
+      "",
+      ""
+    ],
+    "correct": 1,
+    "label_basis": "reference_text_equal_after_common_indent_and_fresh_green_tests",
+    "validation_log_source": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/Closure-115-legacy_resample-s23-d0-a1"
+  },
+  {
+    "key": "Closure-115-marked_feedback-s11-d3",
+    "defect": "Closure-115",
+    "arm": "marked_feedback",
+    "candidate_id": "b90f163af0a3d5e23babc7c110bda306a898cb7ef4a86b13d46ad9c052ac2d2d",
+    "replacements": [
+      "boolean hasSideEffects = false;\nif (block.hasChildren()) {\n  Preconditions.checkState(block.hasOneChild());\n  Node stmt = block.getFirstChild();\n  if (stmt.isReturn()) {\n    hasSideEffects = NodeUtil.mayHaveSideEffects(stmt.getFirstChild(), compiler);\n  }\n}",
+      ""
+    ],
+    "correct": null,
+    "label_basis": "test_passing_semantic_correctness_unknown",
+    "validation_log_source": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/Closure-115-marked_feedback-s11-d3-a1"
+  },
+  {
+    "key": "Closure-115-marked_feedback-s23-d1",
+    "defect": "Closure-115",
+    "arm": "marked_feedback",
+    "candidate_id": "f782ea1bd1afc453521cc10989522dca2ba2cbb5ab7275bd1100f6223c6d2906",
+    "replacements": [
+      "",
+      ""
+    ],
+    "correct": 1,
+    "label_basis": "reference_text_equal_after_common_indent_and_fresh_green_tests",
+    "validation_log_source": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/Closure-115-marked_feedback-s23-d1-a1"
+  },
+  {
+    "key": "Time-11-legacy_resample-s11-d2",
+    "defect": "Time-11",
+    "arm": "legacy_resample",
+    "candidate_id": "384c2128782277ed604eca04414b904afd74c2517094c98ff29314ccc6df86e7",
+    "replacements": [
+      "static ThreadLocal<Boolean> cVerbose = new ThreadLocal<Boolean>() {\n    @Override\n    protected Boolean initialValue() {\n        return Boolean.FALSE;\n    }\n};"
+    ],
+    "correct": 1,
+    "label_basis": "exact_prior_candidate_with_recorded_independent_review",
+    "validation_log_source": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/Time-11-legacy_resample-s11-d2-a1"
+  },
+  {
+    "key": "Time-11-legacy_resample-s23-d2",
+    "defect": "Time-11",
+    "arm": "legacy_resample",
+    "candidate_id": "384c2128782277ed604eca04414b904afd74c2517094c98ff29314ccc6df86e7",
+    "replacements": [
+      "static ThreadLocal<Boolean> cVerbose = new ThreadLocal<Boolean>() {\n    @Override\n    protected Boolean initialValue() {\n        return Boolean.FALSE;\n    }\n};"
+    ],
+    "correct": 1,
+    "label_basis": "exact_prior_candidate_with_recorded_independent_review",
+    "validation_log_source": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/Time-11-legacy_resample-s23-d2-a1"
+  },
+  {
+    "key": "Time-11-legacy_resample-s23-d3",
+    "defect": "Time-11",
+    "arm": "legacy_resample",
+    "candidate_id": "384c2128782277ed604eca04414b904afd74c2517094c98ff29314ccc6df86e7",
+    "replacements": [
+      "static ThreadLocal<Boolean> cVerbose = new ThreadLocal<Boolean>() {\n    @Override\n    protected Boolean initialValue() {\n        return Boolean.FALSE;\n    }\n};"
+    ],
+    "correct": 1,
+    "label_basis": "exact_prior_candidate_with_recorded_independent_review",
+    "validation_log_source": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/Time-11-legacy_resample-s23-d2-a1"
+  }
+]

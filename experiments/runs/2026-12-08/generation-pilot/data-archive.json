@@ -1,0 +1,8 @@
+{
+  "path": "generation-pilot-data.zip",
+  "bytes": 4551536,
+  "sha256": "ab96d35098e78f3b7d25c2307d73c27ba072ab055b9300d311b09de5e84b7169",
+  "files": 2959,
+  "generated_utc": "2026-12-08T07:04:27.444793+00:00",
+  "content": "All raw outputs, generation prompts/token IDs, validation logs, before/after sources, controls, frozen inputs, code, diagnostics, and measured resource records; original model weights remain at their verified server model path."
+}

@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-08T06:56:28.477011+00:00",
+  "phase": "post-run analysis only",
+  "error": "Prompt text equality assertion caused by universal-newline normalization in Path.read_text()",
+  "evidence": {
+    "text_read_mismatches": 96,
+    "raw_byte_mismatches": 0,
+    "raw_prompt_hashes_matching": 288
+  },
+  "fix": "Compare persisted UTF-8 prompt bytes to reconstructed UTF-8 bytes; retain original CRLF.",
+  "pre_fix_analysis_sha256": "88add5c37394a56bf78afe881eaf08c7892d34c96021dd1123593d53a5792e46",
+  "generation_and_validation_rerun": false,
+  "all_frozen_main_sources_unchanged": true,
+  "post_fix_analysis_sha256": "e55aecb307ed2f73e6ed7447e4eaeb4e3c87480a8b203b136a8eec4d2209a63f",
+  "reanalysis_returncode": 0
+}

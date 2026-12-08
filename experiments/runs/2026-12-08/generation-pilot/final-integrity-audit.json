@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "utc": "2026-12-08T06:56:51.977346+00:00",
+  "frozen_files": 12,
+  "draws": 288,
+  "chains": 72,
+  "fresh_controls": 24,
+  "common_initial_pairs": 24,
+  "identical_common_initial_outputs": 24,
+  "all_prompts_and_feedback_reconstructed": true,
+  "no_live_validation_process_groups": true,
+  "work_directory_empty": true,
+  "owned_generator_process_exited": true,
+  "source_and_model_verification": {
+    "passed": true,
+    "full_verification_utc": "2026-12-08T06:31:14.533261+00:00",
+    "checked_utc": "2026-12-08T06:37:21.116937+00:00",
+    "same_manifest_hashes": true,
+    "file_sizes_unchanged": true,
+    "no_file_mtime_after_full_verification": true
+  }
+}

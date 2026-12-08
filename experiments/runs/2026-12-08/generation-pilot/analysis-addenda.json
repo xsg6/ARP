@@ -1,0 +1,16 @@
+[
+  {
+    "utc": "2026-12-08T06:43:58.884884+00:00",
+    "file": "analysis-code/analyze_pilot.py",
+    "change": "Add descriptive observed chain wall and queue accounting from already-recorded chain fields, including prompt construction/diagnostic extraction/persistence.",
+    "scope": "Analysis-only addendum. Primary outcomes, cohort, generation code, budgets and policies unchanged.",
+    "sha256": "068e5afcb8c3d68f4572efdf1ab2233d6d00d7c73d36789f4bd9292e625ee6d9"
+  },
+  {
+    "utc": "2026-12-08T06:45:33.948898+00:00",
+    "file": "analysis-code/analyze_pilot.py",
+    "change": "Report all six preregistered sampling strata descriptively, including single/multi-region breakdown; no stratum is selected by effect.",
+    "scope": "Analysis-only; main generation code, primary metrics, cohort, budgets and policies unchanged.",
+    "sha256": "88add5c37394a56bf78afe881eaf08c7892d34c96021dd1123593d53a5792e46"
+  }
+]

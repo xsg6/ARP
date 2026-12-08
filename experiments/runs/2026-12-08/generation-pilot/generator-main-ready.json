@@ -1,0 +1,70 @@
+{
+  "phase": "main",
+  "utc": "2026-12-08T06:37:24.238289+00:00",
+  "pid": 4176230,
+  "recovery": 0,
+  "load_seconds": 2.6786396987736225,
+  "inventory": [
+    {
+      "index": 0,
+      "uuid": "GPU-3dfa1740-51cc-33f7-9e70-074569e560d8",
+      "name": "NVIDIA GeForce RTX 4090",
+      "free_mib": 3541,
+      "total_mib": 24564
+    },
+    {
+      "index": 1,
+      "uuid": "GPU-699bf5b3-548a-5dd9-fe25-7958574e40b3",
+      "name": "NVIDIA GeForce RTX 4090",
+      "free_mib": 24064,
+      "total_mib": 24564
+    },
+    {
+      "index": 2,
+      "uuid": "GPU-afa01960-1178-03fa-4c26-6b6eb65d11bf",
+      "name": "NVIDIA GeForce RTX 4090",
+      "free_mib": 2131,
+      "total_mib": 24564
+    },
+    {
+      "index": 3,
+      "uuid": "GPU-505566aa-7c8f-73dc-0ef8-326b0a3a3de4",
+      "name": "NVIDIA GeForce RTX 4090",
+      "free_mib": 7599,
+      "total_mib": 24564
+    },
+    {
+      "index": 4,
+      "uuid": "GPU-3e94ac29-3468-af39-afcf-6ec38723ec5f",
+      "name": "NVIDIA GeForce RTX 4090",
+      "free_mib": 7595,
+      "total_mib": 24564
+    },
+    {
+      "index": 5,
+      "uuid": "GPU-f1988c49-df3f-3886-163e-f7df100701bd",
+      "name": "NVIDIA GeForce RTX 4090",
+      "free_mib": 12685,
+      "total_mib": 24564
+    }
+  ],
+  "visible_gpu_uuids": [
+    "GPU-3dfa1740-51cc-33f7-9e70-074569e560d8",
+    "GPU-699bf5b3-548a-5dd9-fe25-7958574e40b3",
+    "GPU-afa01960-1178-03fa-4c26-6b6eb65d11bf",
+    "GPU-505566aa-7c8f-73dc-0ef8-326b0a3a3de4",
+    "GPU-3e94ac29-3468-af39-afcf-6ec38723ec5f",
+    "GPU-f1988c49-df3f-3886-163e-f7df100701bd"
+  ],
+  "physical_gpus_candidate_placement": [
+    1
+  ],
+  "hf_device_map": {
+    "": "1"
+  },
+  "model_dtype": "torch.bfloat16",
+  "allocated_bytes": {
+    "cuda:1": 15231757824
+  },
+  "reserve_mib": 3072
+}

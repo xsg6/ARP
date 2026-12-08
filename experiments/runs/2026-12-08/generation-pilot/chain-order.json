@@ -1,0 +1,362 @@
+[
+  {
+    "defect": "Closure-83",
+    "arm": "marked_resample",
+    "seed": 23
+  },
+  {
+    "defect": "Closure-83",
+    "arm": "legacy_resample",
+    "seed": 11
+  },
+  {
+    "defect": "Mockito-28",
+    "arm": "legacy_resample",
+    "seed": 11
+  },
+  {
+    "defect": "Time-15",
+    "arm": "marked_resample",
+    "seed": 11
+  },
+  {
+    "defect": "Closure-41",
+    "arm": "marked_feedback",
+    "seed": 11
+  },
+  {
+    "defect": "Mockito-6",
+    "arm": "marked_resample",
+    "seed": 11
+  },
+  {
+    "defect": "Mockito-28",
+    "arm": "legacy_resample",
+    "seed": 23
+  },
+  {
+    "defect": "Mockito-12",
+    "arm": "marked_resample",
+    "seed": 23
+  },
+  {
+    "defect": "Closure-46",
+    "arm": "legacy_resample",
+    "seed": 11
+  },
+  {
+    "defect": "Time-12",
+    "arm": "marked_feedback",
+    "seed": 11
+  },
+  {
+    "defect": "Mockito-25",
+    "arm": "marked_resample",
+    "seed": 23
+  },
+  {
+    "defect": "Mockito-12",
+    "arm": "legacy_resample",
+    "seed": 11
+  },
+  {
+    "defect": "Mockito-25",
+    "arm": "legacy_resample",
+    "seed": 11
+  },
+  {
+    "defect": "Closure-41",
+    "arm": "legacy_resample",
+    "seed": 23
+  },
+  {
+    "defect": "Time-12",
+    "arm": "marked_resample",
+    "seed": 23
+  },
+  {
+    "defect": "Mockito-6",
+    "arm": "marked_resample",
+    "seed": 23
+  },
+  {
+    "defect": "Time-11",
+    "arm": "marked_resample",
+    "seed": 23
+  },
+  {
+    "defect": "Time-11",
+    "arm": "legacy_resample",
+    "seed": 23
+  },
+  {
+    "defect": "Closure-46",
+    "arm": "marked_resample",
+    "seed": 23
+  },
+  {
+    "defect": "Mockito-6",
+    "arm": "legacy_resample",
+    "seed": 11
+  },
+  {
+    "defect": "Mockito-12",
+    "arm": "marked_resample",
+    "seed": 11
+  },
+  {
+    "defect": "Closure-115",
+    "arm": "legacy_resample",
+    "seed": 11
+  },
+  {
+    "defect": "Closure-46",
+    "arm": "marked_feedback",
+    "seed": 11
+  },
+  {
+    "defect": "Mockito-25",
+    "arm": "marked_resample",
+    "seed": 11
+  },
+  {
+    "defect": "Time-12",
+    "arm": "legacy_resample",
+    "seed": 23
+  },
+  {
+    "defect": "Mockito-12",
+    "arm": "marked_feedback",
+    "seed": 23
+  },
+  {
+    "defect": "Time-13",
+    "arm": "marked_resample",
+    "seed": 23
+  },
+  {
+    "defect": "Closure-115",
+    "arm": "legacy_resample",
+    "seed": 23
+  },
+  {
+    "defect": "Time-11",
+    "arm": "marked_feedback",
+    "seed": 23
+  },
+  {
+    "defect": "Closure-83",
+    "arm": "legacy_resample",
+    "seed": 23
+  },
+  {
+    "defect": "Time-13",
+    "arm": "marked_feedback",
+    "seed": 23
+  },
+  {
+    "defect": "Mockito-6",
+    "arm": "marked_feedback",
+    "seed": 11
+  },
+  {
+    "defect": "Time-11",
+    "arm": "legacy_resample",
+    "seed": 11
+  },
+  {
+    "defect": "Closure-83",
+    "arm": "marked_feedback",
+    "seed": 23
+  },
+  {
+    "defect": "Closure-46",
+    "arm": "marked_resample",
+    "seed": 11
+  },
+  {
+    "defect": "Time-13",
+    "arm": "legacy_resample",
+    "seed": 11
+  },
+  {
+    "defect": "Mockito-28",
+    "arm": "marked_resample",
+    "seed": 11
+  },
+  {
+    "defect": "Closure-115",
+    "arm": "marked_feedback",
+    "seed": 11
+  },
+  {
+    "defect": "Closure-41",
+    "arm": "marked_resample",
+    "seed": 23
+  },
+  {
+    "defect": "Time-15",
+    "arm": "legacy_resample",
+    "seed": 23
+  },
+  {
+    "defect": "Mockito-28",
+    "arm": "marked_resample",
+    "seed": 23
+  },
+  {
+    "defect": "Closure-115",
+    "arm": "marked_feedback",
+    "seed": 23
+  },
+  {
+    "defect": "Time-13",
+    "arm": "marked_feedback",
+    "seed": 11
+  },
+  {
+    "defect": "Mockito-25",
+    "arm": "marked_feedback",
+    "seed": 23
+  },
+  {
+    "defect": "Time-12",
+    "arm": "marked_feedback",
+    "seed": 23
+  },
+  {
+    "defect": "Time-15",
+    "arm": "marked_feedback",
+    "seed": 23
+  },
+  {
+    "defect": "Mockito-6",
+    "arm": "legacy_resample",
+    "seed": 23
+  },
+  {
+    "defect": "Time-12",
+    "arm": "legacy_resample",
+    "seed": 11
+  },
+  {
+    "defect": "Time-13",
+    "arm": "legacy_resample",
+    "seed": 23
+  },
+  {
+    "defect": "Mockito-25",
+    "arm": "legacy_resample",
+    "seed": 23
+  },
+  {
+    "defect": "Time-15",
+    "arm": "marked_feedback",
+    "seed": 11
+  },
+  {
+    "defect": "Mockito-6",
+    "arm": "marked_feedback",
+    "seed": 23
+  },
+  {
+    "defect": "Time-15",
+    "arm": "legacy_resample",
+    "seed": 11
+  },
+  {
+    "defect": "Closure-115",
+    "arm": "marked_resample",
+    "seed": 23
+  },
+  {
+    "defect": "Closure-41",
+    "arm": "legacy_resample",
+    "seed": 11
+  },
+  {
+    "defect": "Closure-46",
+    "arm": "legacy_resample",
+    "seed": 23
+  },
+  {
+    "defect": "Mockito-12",
+    "arm": "legacy_resample",
+    "seed": 23
+  },
+  {
+    "defect": "Time-12",
+    "arm": "marked_resample",
+    "seed": 11
+  },
+  {
+    "defect": "Time-13",
+    "arm": "marked_resample",
+    "seed": 11
+  },
+  {
+    "defect": "Mockito-25",
+    "arm": "marked_feedback",
+    "seed": 11
+  },
+  {
+    "defect": "Closure-46",
+    "arm": "marked_feedback",
+    "seed": 23
+  },
+  {
+    "defect": "Time-15",
+    "arm": "marked_resample",
+    "seed": 23
+  },
+  {
+    "defect": "Time-11",
+    "arm": "marked_resample",
+    "seed": 11
+  },
+  {
+    "defect": "Mockito-28",
+    "arm": "marked_feedback",
+    "seed": 23
+  },
+  {
+    "defect": "Time-11",
+    "arm": "marked_feedback",
+    "seed": 11
+  },
+  {
+    "defect": "Closure-41",
+    "arm": "marked_feedback",
+    "seed": 23
+  },
+  {
+    "defect": "Closure-83",
+    "arm": "marked_resample",
+    "seed": 11
+  },
+  {
+    "defect": "Mockito-28",
+    "arm": "marked_feedback",
+    "seed": 11
+  },
+  {
+    "defect": "Closure-115",
+    "arm": "marked_resample",
+    "seed": 11
+  },
+  {
+    "defect": "Closure-41",
+    "arm": "marked_resample",
+    "seed": 11
+  },
+  {
+    "defect": "Mockito-12",
+    "arm": "marked_feedback",
+    "seed": 11
+  },
+  {
+    "defect": "Closure-83",
+    "arm": "marked_feedback",
+    "seed": 11
+  }
+]

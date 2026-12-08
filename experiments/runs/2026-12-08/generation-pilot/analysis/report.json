@@ -1,0 +1,1178 @@
+{
+  "complete": true,
+  "scope": "Exploratory development pilot of generation-interface boundaries and observable diagnostic revision; not confirmatory or a novelty claim.",
+  "draws": 288,
+  "chains": 72,
+  "defects": 12,
+  "by_arm": [
+    {
+      "arm": "legacy_resample",
+      "draws": 96,
+      "chains": 24,
+      "defects": 12,
+      "parsed_draws": 77,
+      "parse_status_counts": {
+        "parsed": 77,
+        "no_change": 16,
+        "invalid_json": 3
+      },
+      "validation_status_counts": {
+        "passed": 9,
+        "compile_failed": 48,
+        "null": 19,
+        "tests_failed": 20
+      },
+      "truncated_draws": 1,
+      "within_chain_duplicate_draws": 8,
+      "compilable_draws": 29,
+      "compilable_per_raw_draw": 0.3020833333333333,
+      "compilation_unresolved_draws": 0,
+      "unique_parsed_candidates": 64,
+      "unique_compilable_candidates": 20,
+      "unique_compilable_fraction": 0.3125,
+      "unique_test_passing_candidates": 2,
+      "unique_known_correct_candidates": 2,
+      "unique_known_incorrect_passing": 0,
+      "unique_unknown_passing": 0,
+      "defects_with_test_passing": 2,
+      "defects_with_known_correct": 2,
+      "chains_with_test_passing": 4,
+      "chains_with_known_correct": 4,
+      "generated_tokens": 9465,
+      "input_tokens": 186744,
+      "timing": {
+        "generation_seconds": {
+          "n": 96,
+          "sum": 253.68139274651185,
+          "mean": 2.642514507776165,
+          "median": 0.8173781963996589,
+          "maximum": 14.511595686897635
+        },
+        "validation_seconds": {
+          "n": 96,
+          "sum": 1742.390433378052,
+          "mean": 18.149900347688043,
+          "median": 6.8302958952263,
+          "maximum": 108.07976069813594
+        },
+        "gpu_queue_seconds": {
+          "n": 96,
+          "sum": 430.39325102604926,
+          "mean": 4.483263031521346,
+          "median": 3.246121844742447,
+          "maximum": 17.271992693655193
+        },
+        "cleanup_seconds": {
+          "n": 96,
+          "sum": 7.596598575823009,
+          "mean": 0.07913123516482301,
+          "median": 0.03573453379794955,
+          "maximum": 1.8271207110956311
+        },
+        "parse_seconds": {
+          "n": 96,
+          "sum": 0.022683087270706892,
+          "mean": 0.00023628215906986347,
+          "median": 0.0002322755753993988,
+          "maximum": 0.0006846217438578606
+        }
+      },
+      "observed_chain_wall_seconds": {
+        "n": 24,
+        "sum": 2435.083055549301,
+        "mean": 101.46179398122088,
+        "median": 77.80101868859492,
+        "maximum": 227.54515086999163
+      },
+      "chain_admission_wait_seconds": {
+        "n": 24,
+        "sum": 9057.535315968096,
+        "mean": 377.397304832004,
+        "median": 392.0835129197221,
+        "maximum": 746.0110090309754
+      },
+      "chain_wall_excluding_gpu_queue_seconds": {
+        "n": 24,
+        "sum": 2004.689804523252,
+        "mean": 83.5287418551355,
+        "median": 62.42074855766259,
+        "maximum": 197.11439488874748
+      },
+      "timing_note": "Observed chain wall includes prompt construction, diagnostic extraction, persistence and all other bookkeeping. Subtracting GPU queue time is descriptive, not a causal exclusive-machine speedup."
+    },
+    {
+      "arm": "marked_resample",
+      "draws": 96,
+      "chains": 24,
+      "defects": 12,
+      "parsed_draws": 37,
+      "parse_status_counts": {
+        "no_change": 11,
+        "invalid_region_map": 46,
+        "parsed": 37,
+        "invalid_json": 1,
+        "expected_complete_java_fence": 1
+      },
+      "validation_status_counts": {
+        "null": 59,
+        "tests_failed": 20,
+        "compile_failed": 17
+      },
+      "truncated_draws": 0,
+      "within_chain_duplicate_draws": 3,
+      "compilable_draws": 20,
+      "compilable_per_raw_draw": 0.20833333333333334,
+      "compilation_unresolved_draws": 0,
+      "unique_parsed_candidates": 32,
+      "unique_compilable_candidates": 15,
+      "unique_compilable_fraction": 0.46875,
+      "unique_test_passing_candidates": 0,
+      "unique_known_correct_candidates": 0,
+      "unique_known_incorrect_passing": 0,
+      "unique_unknown_passing": 0,
+      "defects_with_test_passing": 0,
+      "defects_with_known_correct": 0,
+      "chains_with_test_passing": 0,
+      "chains_with_known_correct": 0,
+      "generated_tokens": 9107,
+      "input_tokens": 192496,
+      "timing": {
+        "generation_seconds": {
+          "n": 96,
+          "sum": 249.7903131735511,
+          "mean": 2.6019824288911573,
+          "median": 1.418513438431546,
+          "maximum": 12.667570799123496
+        },
+        "validation_seconds": {
+          "n": 96,
+          "sum": 1032.6540233171545,
+          "mean": 10.756812742887027,
+          "median": 0.0,
+          "maximum": 117.87724871886894
+        },
+        "gpu_queue_seconds": {
+          "n": 96,
+          "sum": 303.1824522865936,
+          "mean": 3.158150544652017,
+          "median": 1.7030179002322257,
+          "maximum": 19.19397534430027
+        },
+        "cleanup_seconds": {
+          "n": 96,
+          "sum": 2.183039180934429,
+          "mean": 0.02273999146806697,
+          "median": 0.0,
+          "maximum": 0.2734469659626484
+        },
+        "parse_seconds": {
+          "n": 96,
+          "sum": 0.018315597902983427,
+          "mean": 0.00019078747815607736,
+          "median": 0.00016088923439383507,
+          "maximum": 0.0005157878622412682
+        }
+      },
+      "observed_chain_wall_seconds": {
+        "n": 24,
+        "sum": 1590.6084916428663,
+        "mean": 66.27535381845276,
+        "median": 51.766661474481225,
+        "maximum": 214.21397572103888
+      },
+      "chain_admission_wait_seconds": {
+        "n": 24,
+        "sum": 10340.186864519026,
+        "mean": 430.8411193549594,
+        "median": 406.77834534971043,
+        "maximum": 874.8394999299198
+      },
+      "chain_wall_excluding_gpu_queue_seconds": {
+        "n": 24,
+        "sum": 1287.4260393562727,
+        "mean": 53.6427516398447,
+        "median": 38.48798026703298,
+        "maximum": 199.17577705625445
+      },
+      "timing_note": "Observed chain wall includes prompt construction, diagnostic extraction, persistence and all other bookkeeping. Subtracting GPU queue time is descriptive, not a causal exclusive-machine speedup."
+    },
+    {
+      "arm": "marked_feedback",
+      "draws": 96,
+      "chains": 24,
+      "defects": 12,
+      "parsed_draws": 43,
+      "parse_status_counts": {
+        "no_change": 13,
+        "parsed": 43,
+        "invalid_region_map": 39,
+        "invalid_json": 1
+      },
+      "validation_status_counts": {
+        "null": 53,
+        "compile_failed": 21,
+        "tests_failed": 20,
+        "passed": 2
+      },
+      "truncated_draws": 1,
+      "within_chain_duplicate_draws": 12,
+      "compilable_draws": 22,
+      "compilable_per_raw_draw": 0.22916666666666666,
+      "compilation_unresolved_draws": 0,
+      "unique_parsed_candidates": 31,
+      "unique_compilable_candidates": 15,
+      "unique_compilable_fraction": 0.4838709677419355,
+      "unique_test_passing_candidates": 2,
+      "unique_known_correct_candidates": 1,
+      "unique_known_incorrect_passing": 0,
+      "unique_unknown_passing": 1,
+      "defects_with_test_passing": 1,
+      "defects_with_known_correct": 1,
+      "chains_with_test_passing": 2,
+      "chains_with_known_correct": 1,
+      "generated_tokens": 9198,
+      "input_tokens": 222628,
+      "timing": {
+        "generation_seconds": {
+          "n": 96,
+          "sum": 243.5698546464555,
+          "mean": 2.537185985900578,
+          "median": 1.7512488407082856,
+          "maximum": 12.763331918045878
+        },
+        "validation_seconds": {
+          "n": 96,
+          "sum": 1045.8106853594072,
+          "mean": 10.893861305827159,
+          "median": 0.0,
+          "maximum": 103.97134804120287
+        },
+        "gpu_queue_seconds": {
+          "n": 96,
+          "sum": 337.8822689978406,
+          "mean": 3.5196069687275062,
+          "median": 2.1819886043667793,
+          "maximum": 18.731488490942866
+        },
+        "cleanup_seconds": {
+          "n": 96,
+          "sum": 3.1978431534953415,
+          "mean": 0.03331086618224314,
+          "median": 0.0,
+          "maximum": 0.43991544330492616
+        },
+        "parse_seconds": {
+          "n": 96,
+          "sum": 0.02265122439712286,
+          "mean": 0.00023595025413669646,
+          "median": 0.00021419348195195198,
+          "maximum": 0.0007200851105153561
+        }
+      },
+      "observed_chain_wall_seconds": {
+        "n": 24,
+        "sum": 1631.7168387454003,
+        "mean": 67.98820161439168,
+        "median": 56.19481505360454,
+        "maximum": 243.22752878023311
+      },
+      "chain_admission_wait_seconds": {
+        "n": 24,
+        "sum": 13706.456339024939,
+        "mean": 571.1023474593725,
+        "median": 559.1067128416616,
+        "maximum": 887.6132336109877
+      },
+      "chain_wall_excluding_gpu_queue_seconds": {
+        "n": 24,
+        "sum": 1293.8345697475597,
+        "mean": 53.90977373948166,
+        "median": 38.247543891426176,
+        "maximum": 213.82495336933061
+      },
+      "timing_note": "Observed chain wall includes prompt construction, diagnostic extraction, persistence and all other bookkeeping. Subtracting GPU queue time is descriptive, not a causal exclusive-machine speedup."
+    }
+  ],
+  "paired": [
+    {
+      "left": "marked_resample",
+      "right": "legacy_resample",
+      "independent_units": "12 reused development defects, averaging two seeds within each defect",
+      "mean_compilable_rate_difference": -0.09375,
+      "defect_wins": 1,
+      "defect_losses": 7,
+      "descriptive_bootstrap_95_interval": [
+        -0.2708333333333333,
+        0.125
+      ],
+      "unique_compilable_candidate_difference": -5,
+      "known_correct_defect_difference": -2
+    },
+    {
+      "left": "marked_feedback",
+      "right": "marked_resample",
+      "independent_units": "12 reused development defects, averaging two seeds within each defect",
+      "mean_compilable_rate_difference": 0.020833333333333332,
+      "defect_wins": 3,
+      "defect_losses": 3,
+      "descriptive_bootstrap_95_interval": [
+        -0.0625,
+        0.11458333333333333
+      ],
+      "unique_compilable_candidate_difference": 0,
+      "known_correct_defect_difference": 1
+    }
+  ],
+  "by_defect": [
+    {
+      "defect": "Closure-41",
+      "project": "Closure",
+      "regions": 2,
+      "arm": "legacy_resample",
+      "draws": 8,
+      "compilable_draws": 0,
+      "compilable_rate": 0,
+      "unique_compilable": 0,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Closure-115",
+      "project": "Closure",
+      "regions": 2,
+      "arm": "legacy_resample",
+      "draws": 8,
+      "compilable_draws": 6,
+      "compilable_rate": 0.75,
+      "unique_compilable": 1,
+      "passing": true,
+      "known_correct": true
+    },
+    {
+      "defect": "Closure-46",
+      "project": "Closure",
+      "regions": 1,
+      "arm": "legacy_resample",
+      "draws": 8,
+      "compilable_draws": 3,
+      "compilable_rate": 0.375,
+      "unique_compilable": 3,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Closure-83",
+      "project": "Closure",
+      "regions": 1,
+      "arm": "legacy_resample",
+      "draws": 8,
+      "compilable_draws": 0,
+      "compilable_rate": 0,
+      "unique_compilable": 0,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Mockito-25",
+      "project": "Mockito",
+      "regions": 5,
+      "arm": "legacy_resample",
+      "draws": 8,
+      "compilable_draws": 0,
+      "compilable_rate": 0,
+      "unique_compilable": 0,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Mockito-6",
+      "project": "Mockito",
+      "regions": 20,
+      "arm": "legacy_resample",
+      "draws": 8,
+      "compilable_draws": 0,
+      "compilable_rate": 0,
+      "unique_compilable": 0,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Mockito-12",
+      "project": "Mockito",
+      "regions": 1,
+      "arm": "legacy_resample",
+      "draws": 8,
+      "compilable_draws": 8,
+      "compilable_rate": 1,
+      "unique_compilable": 7,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Mockito-28",
+      "project": "Mockito",
+      "regions": 1,
+      "arm": "legacy_resample",
+      "draws": 8,
+      "compilable_draws": 4,
+      "compilable_rate": 0.5,
+      "unique_compilable": 3,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Time-12",
+      "project": "Time",
+      "regions": 4,
+      "arm": "legacy_resample",
+      "draws": 8,
+      "compilable_draws": 0,
+      "compilable_rate": 0,
+      "unique_compilable": 0,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Time-13",
+      "project": "Time",
+      "regions": 3,
+      "arm": "legacy_resample",
+      "draws": 8,
+      "compilable_draws": 4,
+      "compilable_rate": 0.5,
+      "unique_compilable": 4,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Time-11",
+      "project": "Time",
+      "regions": 1,
+      "arm": "legacy_resample",
+      "draws": 8,
+      "compilable_draws": 3,
+      "compilable_rate": 0.375,
+      "unique_compilable": 1,
+      "passing": true,
+      "known_correct": true
+    },
+    {
+      "defect": "Time-15",
+      "project": "Time",
+      "regions": 1,
+      "arm": "legacy_resample",
+      "draws": 8,
+      "compilable_draws": 1,
+      "compilable_rate": 0.125,
+      "unique_compilable": 1,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Closure-41",
+      "project": "Closure",
+      "regions": 2,
+      "arm": "marked_resample",
+      "draws": 8,
+      "compilable_draws": 0,
+      "compilable_rate": 0,
+      "unique_compilable": 0,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Closure-115",
+      "project": "Closure",
+      "regions": 2,
+      "arm": "marked_resample",
+      "draws": 8,
+      "compilable_draws": 1,
+      "compilable_rate": 0.125,
+      "unique_compilable": 1,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Closure-46",
+      "project": "Closure",
+      "regions": 1,
+      "arm": "marked_resample",
+      "draws": 8,
+      "compilable_draws": 0,
+      "compilable_rate": 0,
+      "unique_compilable": 0,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Closure-83",
+      "project": "Closure",
+      "regions": 1,
+      "arm": "marked_resample",
+      "draws": 8,
+      "compilable_draws": 7,
+      "compilable_rate": 0.875,
+      "unique_compilable": 4,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Mockito-25",
+      "project": "Mockito",
+      "regions": 5,
+      "arm": "marked_resample",
+      "draws": 8,
+      "compilable_draws": 0,
+      "compilable_rate": 0,
+      "unique_compilable": 0,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Mockito-6",
+      "project": "Mockito",
+      "regions": 20,
+      "arm": "marked_resample",
+      "draws": 8,
+      "compilable_draws": 0,
+      "compilable_rate": 0,
+      "unique_compilable": 0,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Mockito-12",
+      "project": "Mockito",
+      "regions": 1,
+      "arm": "marked_resample",
+      "draws": 8,
+      "compilable_draws": 5,
+      "compilable_rate": 0.625,
+      "unique_compilable": 5,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Mockito-28",
+      "project": "Mockito",
+      "regions": 1,
+      "arm": "marked_resample",
+      "draws": 8,
+      "compilable_draws": 3,
+      "compilable_rate": 0.375,
+      "unique_compilable": 1,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Time-12",
+      "project": "Time",
+      "regions": 4,
+      "arm": "marked_resample",
+      "draws": 8,
+      "compilable_draws": 0,
+      "compilable_rate": 0,
+      "unique_compilable": 0,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Time-13",
+      "project": "Time",
+      "regions": 3,
+      "arm": "marked_resample",
+      "draws": 8,
+      "compilable_draws": 2,
+      "compilable_rate": 0.25,
+      "unique_compilable": 2,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Time-11",
+      "project": "Time",
+      "regions": 1,
+      "arm": "marked_resample",
+      "draws": 8,
+      "compilable_draws": 2,
+      "compilable_rate": 0.25,
+      "unique_compilable": 2,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Time-15",
+      "project": "Time",
+      "regions": 1,
+      "arm": "marked_resample",
+      "draws": 8,
+      "compilable_draws": 0,
+      "compilable_rate": 0,
+      "unique_compilable": 0,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Closure-41",
+      "project": "Closure",
+      "regions": 2,
+      "arm": "marked_feedback",
+      "draws": 8,
+      "compilable_draws": 0,
+      "compilable_rate": 0,
+      "unique_compilable": 0,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Closure-115",
+      "project": "Closure",
+      "regions": 2,
+      "arm": "marked_feedback",
+      "draws": 8,
+      "compilable_draws": 4,
+      "compilable_rate": 0.5,
+      "unique_compilable": 4,
+      "passing": true,
+      "known_correct": true
+    },
+    {
+      "defect": "Closure-46",
+      "project": "Closure",
+      "regions": 1,
+      "arm": "marked_feedback",
+      "draws": 8,
+      "compilable_draws": 0,
+      "compilable_rate": 0,
+      "unique_compilable": 0,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Closure-83",
+      "project": "Closure",
+      "regions": 1,
+      "arm": "marked_feedback",
+      "draws": 8,
+      "compilable_draws": 6,
+      "compilable_rate": 0.75,
+      "unique_compilable": 3,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Mockito-25",
+      "project": "Mockito",
+      "regions": 5,
+      "arm": "marked_feedback",
+      "draws": 8,
+      "compilable_draws": 0,
+      "compilable_rate": 0,
+      "unique_compilable": 0,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Mockito-6",
+      "project": "Mockito",
+      "regions": 20,
+      "arm": "marked_feedback",
+      "draws": 8,
+      "compilable_draws": 0,
+      "compilable_rate": 0,
+      "unique_compilable": 0,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Mockito-12",
+      "project": "Mockito",
+      "regions": 1,
+      "arm": "marked_feedback",
+      "draws": 8,
+      "compilable_draws": 6,
+      "compilable_rate": 0.75,
+      "unique_compilable": 3,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Mockito-28",
+      "project": "Mockito",
+      "regions": 1,
+      "arm": "marked_feedback",
+      "draws": 8,
+      "compilable_draws": 1,
+      "compilable_rate": 0.125,
+      "unique_compilable": 1,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Time-12",
+      "project": "Time",
+      "regions": 4,
+      "arm": "marked_feedback",
+      "draws": 8,
+      "compilable_draws": 0,
+      "compilable_rate": 0,
+      "unique_compilable": 0,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Time-13",
+      "project": "Time",
+      "regions": 3,
+      "arm": "marked_feedback",
+      "draws": 8,
+      "compilable_draws": 4,
+      "compilable_rate": 0.5,
+      "unique_compilable": 3,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Time-11",
+      "project": "Time",
+      "regions": 1,
+      "arm": "marked_feedback",
+      "draws": 8,
+      "compilable_draws": 1,
+      "compilable_rate": 0.125,
+      "unique_compilable": 1,
+      "passing": false,
+      "known_correct": false
+    },
+    {
+      "defect": "Time-15",
+      "project": "Time",
+      "regions": 1,
+      "arm": "marked_feedback",
+      "draws": 8,
+      "compilable_draws": 0,
+      "compilable_rate": 0,
+      "unique_compilable": 0,
+      "passing": false,
+      "known_correct": false
+    }
+  ],
+  "by_sampling_stratum": [
+    {
+      "project": "Closure",
+      "kind": "multi",
+      "defects": [
+        "Closure-41",
+        "Closure-115"
+      ],
+      "arm": "legacy_resample",
+      "draws": 16,
+      "parsed_draws": 10,
+      "compilable_draws": 6,
+      "unique_compilable_candidates": 1,
+      "passing_defects": 1,
+      "known_correct_defects": 1
+    },
+    {
+      "project": "Closure",
+      "kind": "multi",
+      "defects": [
+        "Closure-41",
+        "Closure-115"
+      ],
+      "arm": "marked_resample",
+      "draws": 16,
+      "parsed_draws": 2,
+      "compilable_draws": 1,
+      "unique_compilable_candidates": 1,
+      "passing_defects": 0,
+      "known_correct_defects": 0
+    },
+    {
+      "project": "Closure",
+      "kind": "multi",
+      "defects": [
+        "Closure-41",
+        "Closure-115"
+      ],
+      "arm": "marked_feedback",
+      "draws": 16,
+      "parsed_draws": 8,
+      "compilable_draws": 4,
+      "unique_compilable_candidates": 4,
+      "passing_defects": 1,
+      "known_correct_defects": 1
+    },
+    {
+      "project": "Closure",
+      "kind": "single",
+      "defects": [
+        "Closure-46",
+        "Closure-83"
+      ],
+      "arm": "legacy_resample",
+      "draws": 16,
+      "parsed_draws": 14,
+      "compilable_draws": 3,
+      "unique_compilable_candidates": 3,
+      "passing_defects": 0,
+      "known_correct_defects": 0
+    },
+    {
+      "project": "Closure",
+      "kind": "single",
+      "defects": [
+        "Closure-46",
+        "Closure-83"
+      ],
+      "arm": "marked_resample",
+      "draws": 16,
+      "parsed_draws": 14,
+      "compilable_draws": 7,
+      "unique_compilable_candidates": 4,
+      "passing_defects": 0,
+      "known_correct_defects": 0
+    },
+    {
+      "project": "Closure",
+      "kind": "single",
+      "defects": [
+        "Closure-46",
+        "Closure-83"
+      ],
+      "arm": "marked_feedback",
+      "draws": 16,
+      "parsed_draws": 15,
+      "compilable_draws": 6,
+      "unique_compilable_candidates": 3,
+      "passing_defects": 0,
+      "known_correct_defects": 0
+    },
+    {
+      "project": "Mockito",
+      "kind": "multi",
+      "defects": [
+        "Mockito-25",
+        "Mockito-6"
+      ],
+      "arm": "legacy_resample",
+      "draws": 16,
+      "parsed_draws": 14,
+      "compilable_draws": 0,
+      "unique_compilable_candidates": 0,
+      "passing_defects": 0,
+      "known_correct_defects": 0
+    },
+    {
+      "project": "Mockito",
+      "kind": "multi",
+      "defects": [
+        "Mockito-25",
+        "Mockito-6"
+      ],
+      "arm": "marked_resample",
+      "draws": 16,
+      "parsed_draws": 3,
+      "compilable_draws": 0,
+      "unique_compilable_candidates": 0,
+      "passing_defects": 0,
+      "known_correct_defects": 0
+    },
+    {
+      "project": "Mockito",
+      "kind": "multi",
+      "defects": [
+        "Mockito-25",
+        "Mockito-6"
+      ],
+      "arm": "marked_feedback",
+      "draws": 16,
+      "parsed_draws": 2,
+      "compilable_draws": 0,
+      "unique_compilable_candidates": 0,
+      "passing_defects": 0,
+      "known_correct_defects": 0
+    },
+    {
+      "project": "Mockito",
+      "kind": "single",
+      "defects": [
+        "Mockito-12",
+        "Mockito-28"
+      ],
+      "arm": "legacy_resample",
+      "draws": 16,
+      "parsed_draws": 13,
+      "compilable_draws": 12,
+      "unique_compilable_candidates": 10,
+      "passing_defects": 0,
+      "known_correct_defects": 0
+    },
+    {
+      "project": "Mockito",
+      "kind": "single",
+      "defects": [
+        "Mockito-12",
+        "Mockito-28"
+      ],
+      "arm": "marked_resample",
+      "draws": 16,
+      "parsed_draws": 11,
+      "compilable_draws": 8,
+      "unique_compilable_candidates": 6,
+      "passing_defects": 0,
+      "known_correct_defects": 0
+    },
+    {
+      "project": "Mockito",
+      "kind": "single",
+      "defects": [
+        "Mockito-12",
+        "Mockito-28"
+      ],
+      "arm": "marked_feedback",
+      "draws": 16,
+      "parsed_draws": 11,
+      "compilable_draws": 7,
+      "unique_compilable_candidates": 4,
+      "passing_defects": 0,
+      "known_correct_defects": 0
+    },
+    {
+      "project": "Time",
+      "kind": "multi",
+      "defects": [
+        "Time-12",
+        "Time-13"
+      ],
+      "arm": "legacy_resample",
+      "draws": 16,
+      "parsed_draws": 15,
+      "compilable_draws": 4,
+      "unique_compilable_candidates": 4,
+      "passing_defects": 0,
+      "known_correct_defects": 0
+    },
+    {
+      "project": "Time",
+      "kind": "multi",
+      "defects": [
+        "Time-12",
+        "Time-13"
+      ],
+      "arm": "marked_resample",
+      "draws": 16,
+      "parsed_draws": 3,
+      "compilable_draws": 2,
+      "unique_compilable_candidates": 2,
+      "passing_defects": 0,
+      "known_correct_defects": 0
+    },
+    {
+      "project": "Time",
+      "kind": "multi",
+      "defects": [
+        "Time-12",
+        "Time-13"
+      ],
+      "arm": "marked_feedback",
+      "draws": 16,
+      "parsed_draws": 4,
+      "compilable_draws": 4,
+      "unique_compilable_candidates": 3,
+      "passing_defects": 0,
+      "known_correct_defects": 0
+    },
+    {
+      "project": "Time",
+      "kind": "single",
+      "defects": [
+        "Time-11",
+        "Time-15"
+      ],
+      "arm": "legacy_resample",
+      "draws": 16,
+      "parsed_draws": 11,
+      "compilable_draws": 4,
+      "unique_compilable_candidates": 2,
+      "passing_defects": 1,
+      "known_correct_defects": 1
+    },
+    {
+      "project": "Time",
+      "kind": "single",
+      "defects": [
+        "Time-11",
+        "Time-15"
+      ],
+      "arm": "marked_resample",
+      "draws": 16,
+      "parsed_draws": 4,
+      "compilable_draws": 2,
+      "unique_compilable_candidates": 2,
+      "passing_defects": 0,
+      "known_correct_defects": 0
+    },
+    {
+      "project": "Time",
+      "kind": "single",
+      "defects": [
+        "Time-11",
+        "Time-15"
+      ],
+      "arm": "marked_feedback",
+      "draws": 16,
+      "parsed_draws": 3,
+      "compilable_draws": 1,
+      "unique_compilable_candidates": 1,
+      "passing_defects": 0,
+      "known_correct_defects": 0
+    }
+  ],
+  "anomalies": [],
+  "integrity": {
+    "frozen_files_unchanged": true,
+    "prompts_reconstructed": 288,
+    "raw_outputs_reparsed": 288,
+    "feedback_uses_verified": 71,
+    "within_chain_cache_hits_verified": 23,
+    "common_initial_pairs": [
+      {
+        "defect": "Closure-41",
+        "seed": 11,
+        "identical_raw": true
+      },
+      {
+        "defect": "Closure-41",
+        "seed": 23,
+        "identical_raw": true
+      },
+      {
+        "defect": "Closure-115",
+        "seed": 11,
+        "identical_raw": true
+      },
+      {
+        "defect": "Closure-115",
+        "seed": 23,
+        "identical_raw": true
+      },
+      {
+        "defect": "Closure-46",
+        "seed": 11,
+        "identical_raw": true
+      },
+      {
+        "defect": "Closure-46",
+        "seed": 23,
+        "identical_raw": true
+      },
+      {
+        "defect": "Closure-83",
+        "seed": 11,
+        "identical_raw": true
+      },
+      {
+        "defect": "Closure-83",
+        "seed": 23,
+        "identical_raw": true
+      },
+      {
+        "defect": "Mockito-25",
+        "seed": 11,
+        "identical_raw": true
+      },
+      {
+        "defect": "Mockito-25",
+        "seed": 23,
+        "identical_raw": true
+      },
+      {
+        "defect": "Mockito-6",
+        "seed": 11,
+        "identical_raw": true
+      },
+      {
+        "defect": "Mockito-6",
+        "seed": 23,
+        "identical_raw": true
+      },
+      {
+        "defect": "Mockito-12",
+        "seed": 11,
+        "identical_raw": true
+      },
+      {
+        "defect": "Mockito-12",
+        "seed": 23,
+        "identical_raw": true
+      },
+      {
+        "defect": "Mockito-28",
+        "seed": 11,
+        "identical_raw": true
+      },
+      {
+        "defect": "Mockito-28",
+        "seed": 23,
+        "identical_raw": true
+      },
+      {
+        "defect": "Time-12",
+        "seed": 11,
+        "identical_raw": true
+      },
+      {
+        "defect": "Time-12",
+        "seed": 23,
+        "identical_raw": true
+      },
+      {
+        "defect": "Time-13",
+        "seed": 11,
+        "identical_raw": true
+      },
+      {
+        "defect": "Time-13",
+        "seed": 23,
+        "identical_raw": true
+      },
+      {
+        "defect": "Time-11",
+        "seed": 11,
+        "identical_raw": true
+      },
+      {
+        "defect": "Time-11",
+        "seed": 23,
+        "identical_raw": true
+      },
+      {
+        "defect": "Time-15",
+        "seed": 11,
+        "identical_raw": true
+      },
+      {
+        "defect": "Time-15",
+        "seed": 23,
+        "identical_raw": true
+      }
+    ],
+    "exact_common_initial_outputs": 24,
+    "all_controls_passed": true
+  },
+  "runtime": {
+    "validation_attempts": 134,
+    "infrastructure_attempts": [],
+    "generation_failed_attempts": [],
+    "total_validation_attempt_seconds": 3820.8551420546137
+  },
+  "limitations": [
+    "Exploratory development study, not independent significance evidence.",
+    "Equal proposal/token/validation caps; actual consumed tokens and time differ and are reported.",
+    "Comparisons concern this new matched 12-defect pilot, not the previous 198-defect aggregate failure rate.",
+    "Compile success and test passing do not establish semantic correctness. Unresolved passing proposals remain unknown.",
+    "Reference fixes and historical correctness labels are used only by this post-run analysis.",
+    "All arms retain inherited oracle edit locations and identical allowed edit spans. No whole-method repair intervention is included."
+  ]
+}

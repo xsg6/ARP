@@ -1,0 +1,2646 @@
+{
+  "scope": "Post-hoc diagnostic inventory only; no filtering, correction, policy selection or rerun of proposals.",
+  "summary": [
+    {
+      "arm": "legacy_resample",
+      "invalid_or_unchanged": 19,
+      "parse_counts": {
+        "no_change": 16,
+        "invalid_json": 3
+      },
+      "invalid_map_missing_keys": 0,
+      "invalid_map_extra_keys": 0,
+      "invalid_map_non_string_values": 0,
+      "invalid_map_non_object": 0,
+      "invalid_or_unchanged_truncated": 1,
+      "invalid_or_unchanged_by_defect": {
+        "Closure-41": 6,
+        "Closure-46": 2,
+        "Mockito-25": 2,
+        "Mockito-28": 3,
+        "Time-13": 1,
+        "Time-15": 5
+      }
+    },
+    {
+      "arm": "marked_resample",
+      "invalid_or_unchanged": 59,
+      "parse_counts": {
+        "no_change": 11,
+        "invalid_region_map": 46,
+        "invalid_json": 1,
+        "expected_complete_java_fence": 1
+      },
+      "invalid_map_missing_keys": 46,
+      "invalid_map_extra_keys": 46,
+      "invalid_map_non_string_values": 0,
+      "invalid_map_non_object": 0,
+      "invalid_or_unchanged_truncated": 0,
+      "invalid_or_unchanged_by_defect": {
+        "Closure-115": 7,
+        "Closure-41": 7,
+        "Closure-46": 1,
+        "Closure-83": 1,
+        "Mockito-25": 6,
+        "Mockito-28": 5,
+        "Mockito-6": 7,
+        "Time-11": 4,
+        "Time-12": 7,
+        "Time-13": 6,
+        "Time-15": 8
+      }
+    },
+    {
+      "arm": "marked_feedback",
+      "invalid_or_unchanged": 53,
+      "parse_counts": {
+        "no_change": 13,
+        "invalid_region_map": 39,
+        "invalid_json": 1
+      },
+      "invalid_map_missing_keys": 38,
+      "invalid_map_extra_keys": 39,
+      "invalid_map_non_string_values": 0,
+      "invalid_map_non_object": 0,
+      "invalid_or_unchanged_truncated": 1,
+      "invalid_or_unchanged_by_defect": {
+        "Closure-115": 3,
+        "Closure-41": 5,
+        "Closure-83": 1,
+        "Mockito-25": 8,
+        "Mockito-28": 5,
+        "Mockito-6": 6,
+        "Time-11": 5,
+        "Time-12": 8,
+        "Time-13": 4,
+        "Time-15": 8
+      }
+    }
+  ],
+  "failures": [
+    {
+      "key": "Closure-115-marked_feedback-s11-d0",
+      "defect": "Closure-115",
+      "arm": "marked_feedback",
+      "regions": 2,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 114
+    },
+    {
+      "key": "Closure-115-marked_feedback-s23-d2",
+      "defect": "Closure-115",
+      "arm": "marked_feedback",
+      "regions": 2,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 49,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Closure-115-marked_feedback-s23-d3",
+      "defect": "Closure-115",
+      "arm": "marked_feedback",
+      "regions": 2,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 48,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Closure-115-marked_resample-s11-d0",
+      "defect": "Closure-115",
+      "arm": "marked_resample",
+      "regions": 2,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 114
+    },
+    {
+      "key": "Closure-115-marked_resample-s11-d1",
+      "defect": "Closure-115",
+      "arm": "marked_resample",
+      "regions": 2,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 132,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Closure-115-marked_resample-s11-d2",
+      "defect": "Closure-115",
+      "arm": "marked_resample",
+      "regions": 2,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 123,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Closure-115-marked_resample-s11-d3",
+      "defect": "Closure-115",
+      "arm": "marked_resample",
+      "regions": 2,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 123,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Closure-115-marked_resample-s23-d1",
+      "defect": "Closure-115",
+      "arm": "marked_resample",
+      "regions": 2,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 61,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Closure-115-marked_resample-s23-d2",
+      "defect": "Closure-115",
+      "arm": "marked_resample",
+      "regions": 2,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 49,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Closure-115-marked_resample-s23-d3",
+      "defect": "Closure-115",
+      "arm": "marked_resample",
+      "regions": 2,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 133,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Closure-41-legacy_resample-s11-d0",
+      "defect": "Closure-41",
+      "arm": "legacy_resample",
+      "regions": 2,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 17
+    },
+    {
+      "key": "Closure-41-legacy_resample-s11-d3",
+      "defect": "Closure-41",
+      "arm": "legacy_resample",
+      "regions": 2,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 17
+    },
+    {
+      "key": "Closure-41-legacy_resample-s23-d0",
+      "defect": "Closure-41",
+      "arm": "legacy_resample",
+      "regions": 2,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 17
+    },
+    {
+      "key": "Closure-41-legacy_resample-s23-d1",
+      "defect": "Closure-41",
+      "arm": "legacy_resample",
+      "regions": 2,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 17
+    },
+    {
+      "key": "Closure-41-legacy_resample-s23-d2",
+      "defect": "Closure-41",
+      "arm": "legacy_resample",
+      "regions": 2,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 17
+    },
+    {
+      "key": "Closure-41-legacy_resample-s23-d3",
+      "defect": "Closure-41",
+      "arm": "legacy_resample",
+      "regions": 2,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 17
+    },
+    {
+      "key": "Closure-41-marked_feedback-s11-d1",
+      "defect": "Closure-41",
+      "arm": "marked_feedback",
+      "regions": 2,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 17
+    },
+    {
+      "key": "Closure-41-marked_feedback-s23-d0",
+      "defect": "Closure-41",
+      "arm": "marked_feedback",
+      "regions": 2,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 33,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Closure-41-marked_feedback-s23-d1",
+      "defect": "Closure-41",
+      "arm": "marked_feedback",
+      "regions": 2,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 46,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Closure-41-marked_feedback-s23-d2",
+      "defect": "Closure-41",
+      "arm": "marked_feedback",
+      "regions": 2,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 21,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Closure-41-marked_feedback-s23-d3",
+      "defect": "Closure-41",
+      "arm": "marked_feedback",
+      "regions": 2,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 21,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Closure-41-marked_resample-s11-d1",
+      "defect": "Closure-41",
+      "arm": "marked_resample",
+      "regions": 2,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 26,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Closure-41-marked_resample-s11-d2",
+      "defect": "Closure-41",
+      "arm": "marked_resample",
+      "regions": 2,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 45,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2"
+      ],
+      "extra_keys": [
+        "region-1",
+        "region-2"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Closure-41-marked_resample-s11-d3",
+      "defect": "Closure-41",
+      "arm": "marked_resample",
+      "regions": 2,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 21,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Closure-41-marked_resample-s23-d0",
+      "defect": "Closure-41",
+      "arm": "marked_resample",
+      "regions": 2,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 33,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Closure-41-marked_resample-s23-d1",
+      "defect": "Closure-41",
+      "arm": "marked_resample",
+      "regions": 2,
+      "parse_status": "invalid_json",
+      "truncated": false,
+      "generated_tokens": 80
+    },
+    {
+      "key": "Closure-41-marked_resample-s23-d2",
+      "defect": "Closure-41",
+      "arm": "marked_resample",
+      "regions": 2,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 67,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Closure-41-marked_resample-s23-d3",
+      "defect": "Closure-41",
+      "arm": "marked_resample",
+      "regions": 2,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 21,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Closure-46-legacy_resample-s23-d0",
+      "defect": "Closure-46",
+      "arm": "legacy_resample",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 122
+    },
+    {
+      "key": "Closure-46-legacy_resample-s23-d3",
+      "defect": "Closure-46",
+      "arm": "legacy_resample",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 122
+    },
+    {
+      "key": "Closure-46-marked_resample-s23-d2",
+      "defect": "Closure-46",
+      "arm": "marked_resample",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 126
+    },
+    {
+      "key": "Closure-83-marked_feedback-s23-d2",
+      "defect": "Closure-83",
+      "arm": "marked_feedback",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 13
+    },
+    {
+      "key": "Closure-83-marked_resample-s11-d2",
+      "defect": "Closure-83",
+      "arm": "marked_resample",
+      "regions": 1,
+      "parse_status": "expected_complete_java_fence",
+      "truncated": false,
+      "generated_tokens": 29
+    },
+    {
+      "key": "Mockito-25-legacy_resample-s11-d3",
+      "defect": "Mockito-25",
+      "arm": "legacy_resample",
+      "regions": 5,
+      "parse_status": "invalid_json",
+      "truncated": true,
+      "generated_tokens": 512
+    },
+    {
+      "key": "Mockito-25-legacy_resample-s23-d3",
+      "defect": "Mockito-25",
+      "arm": "legacy_resample",
+      "regions": 5,
+      "parse_status": "invalid_json",
+      "truncated": false,
+      "generated_tokens": 426
+    },
+    {
+      "key": "Mockito-25-marked_feedback-s11-d0",
+      "defect": "Mockito-25",
+      "arm": "marked_feedback",
+      "regions": 5,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 116,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "extra_keys": [
+        "region-1",
+        "region-2",
+        "region-3",
+        "region-4",
+        "region-5"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-25-marked_feedback-s11-d1",
+      "defect": "Mockito-25",
+      "arm": "marked_feedback",
+      "regions": 5,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 133,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "extra_keys": [
+        "region-1",
+        "region-2",
+        "region-3",
+        "region-4",
+        "region-5"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-25-marked_feedback-s11-d2",
+      "defect": "Mockito-25",
+      "arm": "marked_feedback",
+      "regions": 5,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 94,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "extra_keys": [
+        "region-1",
+        "region-2",
+        "region-3",
+        "region-4",
+        "region-5"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-25-marked_feedback-s11-d3",
+      "defect": "Mockito-25",
+      "arm": "marked_feedback",
+      "regions": 5,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 94,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "extra_keys": [
+        "region-1",
+        "region-2",
+        "region-3",
+        "region-4",
+        "region-5"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-25-marked_feedback-s23-d0",
+      "defect": "Mockito-25",
+      "arm": "marked_feedback",
+      "regions": 5,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 82,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Replace Region 3",
+        "Replace Region 4",
+        "Replace Region 5"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-25-marked_feedback-s23-d1",
+      "defect": "Mockito-25",
+      "arm": "marked_feedback",
+      "regions": 5,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 89,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Replace Region 3",
+        "Replace Region 4",
+        "Replace Region 5"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-25-marked_feedback-s23-d2",
+      "defect": "Mockito-25",
+      "arm": "marked_feedback",
+      "regions": 5,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 96,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Replace Region 3",
+        "Replace Region 4",
+        "Replace Region 5"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-25-marked_feedback-s23-d3",
+      "defect": "Mockito-25",
+      "arm": "marked_feedback",
+      "regions": 5,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 82,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Replace Region 3",
+        "Replace Region 4",
+        "Replace Region 5"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-25-marked_resample-s11-d0",
+      "defect": "Mockito-25",
+      "arm": "marked_resample",
+      "regions": 5,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 116,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "extra_keys": [
+        "region-1",
+        "region-2",
+        "region-3",
+        "region-4",
+        "region-5"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-25-marked_resample-s11-d2",
+      "defect": "Mockito-25",
+      "arm": "marked_resample",
+      "regions": 5,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 55,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Region 3",
+        "Region 4",
+        "Region 5"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-25-marked_resample-s11-d3",
+      "defect": "Mockito-25",
+      "arm": "marked_resample",
+      "regions": 5,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 52,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Region 3",
+        "Region 4",
+        "Region 5"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-25-marked_resample-s23-d0",
+      "defect": "Mockito-25",
+      "arm": "marked_resample",
+      "regions": 5,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 82,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Replace Region 3",
+        "Replace Region 4",
+        "Replace Region 5"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-25-marked_resample-s23-d1",
+      "defect": "Mockito-25",
+      "arm": "marked_resample",
+      "regions": 5,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 67,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Region 3",
+        "Region 4",
+        "Region 5"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-25-marked_resample-s23-d2",
+      "defect": "Mockito-25",
+      "arm": "marked_resample",
+      "regions": 5,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 202,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Region 3",
+        "Region 4",
+        "Region 5"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-28-legacy_resample-s23-d0",
+      "defect": "Mockito-28",
+      "arm": "legacy_resample",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 20
+    },
+    {
+      "key": "Mockito-28-legacy_resample-s23-d1",
+      "defect": "Mockito-28",
+      "arm": "legacy_resample",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 20
+    },
+    {
+      "key": "Mockito-28-legacy_resample-s23-d3",
+      "defect": "Mockito-28",
+      "arm": "legacy_resample",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 20
+    },
+    {
+      "key": "Mockito-28-marked_feedback-s11-d0",
+      "defect": "Mockito-28",
+      "arm": "marked_feedback",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 20
+    },
+    {
+      "key": "Mockito-28-marked_feedback-s11-d2",
+      "defect": "Mockito-28",
+      "arm": "marked_feedback",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 20
+    },
+    {
+      "key": "Mockito-28-marked_feedback-s11-d3",
+      "defect": "Mockito-28",
+      "arm": "marked_feedback",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 20
+    },
+    {
+      "key": "Mockito-28-marked_feedback-s23-d1",
+      "defect": "Mockito-28",
+      "arm": "marked_feedback",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 20
+    },
+    {
+      "key": "Mockito-28-marked_feedback-s23-d3",
+      "defect": "Mockito-28",
+      "arm": "marked_feedback",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 20
+    },
+    {
+      "key": "Mockito-28-marked_resample-s11-d0",
+      "defect": "Mockito-28",
+      "arm": "marked_resample",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 20
+    },
+    {
+      "key": "Mockito-28-marked_resample-s11-d3",
+      "defect": "Mockito-28",
+      "arm": "marked_resample",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 20
+    },
+    {
+      "key": "Mockito-28-marked_resample-s23-d1",
+      "defect": "Mockito-28",
+      "arm": "marked_resample",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 20
+    },
+    {
+      "key": "Mockito-28-marked_resample-s23-d2",
+      "defect": "Mockito-28",
+      "arm": "marked_resample",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 22
+    },
+    {
+      "key": "Mockito-28-marked_resample-s23-d3",
+      "defect": "Mockito-28",
+      "arm": "marked_resample",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 20
+    },
+    {
+      "key": "Mockito-6-marked_feedback-s11-d2",
+      "defect": "Mockito-6",
+      "arm": "marked_feedback",
+      "regions": 20,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 383,
+      "output_type": "dict",
+      "missing_keys": [],
+      "extra_keys": [
+        "122",
+        "136",
+        "150",
+        "164",
+        "178",
+        "192",
+        "206"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-6-marked_feedback-s11-d3",
+      "defect": "Mockito-6",
+      "arm": "marked_feedback",
+      "regions": 20,
+      "parse_status": "invalid_json",
+      "truncated": true,
+      "generated_tokens": 512
+    },
+    {
+      "key": "Mockito-6-marked_feedback-s23-d0",
+      "defect": "Mockito-6",
+      "arm": "marked_feedback",
+      "regions": 20,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 300,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "extra_keys": [
+        "region-1",
+        "region-10",
+        "region-11",
+        "region-12",
+        "region-13",
+        "region-14",
+        "region-15",
+        "region-16",
+        "region-17",
+        "region-18",
+        "region-19",
+        "region-2",
+        "region-20",
+        "region-3",
+        "region-4",
+        "region-5",
+        "region-6",
+        "region-7",
+        "region-8",
+        "region-9"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-6-marked_feedback-s23-d1",
+      "defect": "Mockito-6",
+      "arm": "marked_feedback",
+      "regions": 20,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 313,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "extra_keys": [
+        "region-1",
+        "region-10",
+        "region-11",
+        "region-12",
+        "region-13",
+        "region-14",
+        "region-15",
+        "region-16",
+        "region-17",
+        "region-18",
+        "region-19",
+        "region-2",
+        "region-20",
+        "region-3",
+        "region-4",
+        "region-5",
+        "region-6",
+        "region-7",
+        "region-8",
+        "region-9"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-6-marked_feedback-s23-d2",
+      "defect": "Mockito-6",
+      "arm": "marked_feedback",
+      "regions": 20,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 353,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "extra_keys": [
+        "REPLACE_REGION_1",
+        "REPLACE_REGION_10",
+        "REPLACE_REGION_11",
+        "REPLACE_REGION_12",
+        "REPLACE_REGION_13",
+        "REPLACE_REGION_14",
+        "REPLACE_REGION_15",
+        "REPLACE_REGION_16",
+        "REPLACE_REGION_17",
+        "REPLACE_REGION_18",
+        "REPLACE_REGION_19",
+        "REPLACE_REGION_2",
+        "REPLACE_REGION_20",
+        "REPLACE_REGION_3",
+        "REPLACE_REGION_4",
+        "REPLACE_REGION_5",
+        "REPLACE_REGION_6",
+        "REPLACE_REGION_7",
+        "REPLACE_REGION_8",
+        "REPLACE_REGION_9"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-6-marked_feedback-s23-d3",
+      "defect": "Mockito-6",
+      "arm": "marked_feedback",
+      "regions": 20,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 381,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "extra_keys": [
+        "REPLACE_REGION_1",
+        "REPLACE_REGION_10",
+        "REPLACE_REGION_11",
+        "REPLACE_REGION_12",
+        "REPLACE_REGION_13",
+        "REPLACE_REGION_14",
+        "REPLACE_REGION_15",
+        "REPLACE_REGION_16",
+        "REPLACE_REGION_17",
+        "REPLACE_REGION_18",
+        "REPLACE_REGION_19",
+        "REPLACE_REGION_2",
+        "REPLACE_REGION_20",
+        "REPLACE_REGION_3",
+        "REPLACE_REGION_4",
+        "REPLACE_REGION_5",
+        "REPLACE_REGION_6",
+        "REPLACE_REGION_7",
+        "REPLACE_REGION_8",
+        "REPLACE_REGION_9"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-6-marked_resample-s11-d1",
+      "defect": "Mockito-6",
+      "arm": "marked_resample",
+      "regions": 20,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 345,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "extra_keys": [
+        "REPLACE_REGION_1",
+        "REPLACE_REGION_10",
+        "REPLACE_REGION_11",
+        "REPLACE_REGION_12",
+        "REPLACE_REGION_13",
+        "REPLACE_REGION_14",
+        "REPLACE_REGION_15",
+        "REPLACE_REGION_16",
+        "REPLACE_REGION_17",
+        "REPLACE_REGION_18",
+        "REPLACE_REGION_19",
+        "REPLACE_REGION_2",
+        "REPLACE_REGION_20",
+        "REPLACE_REGION_3",
+        "REPLACE_REGION_4",
+        "REPLACE_REGION_5",
+        "REPLACE_REGION_6",
+        "REPLACE_REGION_7",
+        "REPLACE_REGION_8",
+        "REPLACE_REGION_9"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-6-marked_resample-s11-d2",
+      "defect": "Mockito-6",
+      "arm": "marked_resample",
+      "regions": 20,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 325,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "extra_keys": [
+        "Replace Region 1",
+        "Replace Region 10",
+        "Replace Region 11",
+        "Replace Region 12",
+        "Replace Region 13",
+        "Replace Region 14",
+        "Replace Region 15",
+        "Replace Region 16",
+        "Replace Region 17",
+        "Replace Region 18",
+        "Replace Region 19",
+        "Replace Region 2",
+        "Replace Region 20",
+        "Replace Region 3",
+        "Replace Region 4",
+        "Replace Region 5",
+        "Replace Region 6",
+        "Replace Region 7",
+        "Replace Region 8",
+        "Replace Region 9"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-6-marked_resample-s11-d3",
+      "defect": "Mockito-6",
+      "arm": "marked_resample",
+      "regions": 20,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 398,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "extra_keys": [
+        "REPLACE_REGION_1",
+        "REPLACE_REGION_10",
+        "REPLACE_REGION_11",
+        "REPLACE_REGION_12",
+        "REPLACE_REGION_13",
+        "REPLACE_REGION_14",
+        "REPLACE_REGION_15",
+        "REPLACE_REGION_16",
+        "REPLACE_REGION_17",
+        "REPLACE_REGION_18",
+        "REPLACE_REGION_19",
+        "REPLACE_REGION_2",
+        "REPLACE_REGION_20",
+        "REPLACE_REGION_3",
+        "REPLACE_REGION_4",
+        "REPLACE_REGION_5",
+        "REPLACE_REGION_6",
+        "REPLACE_REGION_7",
+        "REPLACE_REGION_8",
+        "REPLACE_REGION_9"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-6-marked_resample-s23-d0",
+      "defect": "Mockito-6",
+      "arm": "marked_resample",
+      "regions": 20,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 300,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "extra_keys": [
+        "region-1",
+        "region-10",
+        "region-11",
+        "region-12",
+        "region-13",
+        "region-14",
+        "region-15",
+        "region-16",
+        "region-17",
+        "region-18",
+        "region-19",
+        "region-2",
+        "region-20",
+        "region-3",
+        "region-4",
+        "region-5",
+        "region-6",
+        "region-7",
+        "region-8",
+        "region-9"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-6-marked_resample-s23-d1",
+      "defect": "Mockito-6",
+      "arm": "marked_resample",
+      "regions": 20,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 366,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "extra_keys": [
+        "REPLACE_REGION_1",
+        "REPLACE_REGION_10",
+        "REPLACE_REGION_11",
+        "REPLACE_REGION_12",
+        "REPLACE_REGION_13",
+        "REPLACE_REGION_14",
+        "REPLACE_REGION_15",
+        "REPLACE_REGION_16",
+        "REPLACE_REGION_17",
+        "REPLACE_REGION_18",
+        "REPLACE_REGION_19",
+        "REPLACE_REGION_2",
+        "REPLACE_REGION_20",
+        "REPLACE_REGION_3",
+        "REPLACE_REGION_4",
+        "REPLACE_REGION_5",
+        "REPLACE_REGION_6",
+        "REPLACE_REGION_7",
+        "REPLACE_REGION_8",
+        "REPLACE_REGION_9"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-6-marked_resample-s23-d2",
+      "defect": "Mockito-6",
+      "arm": "marked_resample",
+      "regions": 20,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 335,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "extra_keys": [
+        "REPLACE_REGION_1",
+        "REPLACE_REGION_10",
+        "REPLACE_REGION_11",
+        "REPLACE_REGION_12",
+        "REPLACE_REGION_13",
+        "REPLACE_REGION_14",
+        "REPLACE_REGION_15",
+        "REPLACE_REGION_16",
+        "REPLACE_REGION_17",
+        "REPLACE_REGION_18",
+        "REPLACE_REGION_19",
+        "REPLACE_REGION_2",
+        "REPLACE_REGION_20",
+        "REPLACE_REGION_3",
+        "REPLACE_REGION_4",
+        "REPLACE_REGION_5",
+        "REPLACE_REGION_6",
+        "REPLACE_REGION_7",
+        "REPLACE_REGION_8",
+        "REPLACE_REGION_9"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Mockito-6-marked_resample-s23-d3",
+      "defect": "Mockito-6",
+      "arm": "marked_resample",
+      "regions": 20,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 470,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "extra_keys": [
+        "REPLACE_REGION_1",
+        "REPLACE_REGION_10",
+        "REPLACE_REGION_11",
+        "REPLACE_REGION_12",
+        "REPLACE_REGION_13",
+        "REPLACE_REGION_14",
+        "REPLACE_REGION_15",
+        "REPLACE_REGION_16",
+        "REPLACE_REGION_17",
+        "REPLACE_REGION_18",
+        "REPLACE_REGION_19",
+        "REPLACE_REGION_2",
+        "REPLACE_REGION_20",
+        "REPLACE_REGION_3",
+        "REPLACE_REGION_4",
+        "REPLACE_REGION_5",
+        "REPLACE_REGION_6",
+        "REPLACE_REGION_7",
+        "REPLACE_REGION_8",
+        "REPLACE_REGION_9"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-11-marked_feedback-s11-d0",
+      "defect": "Time-11",
+      "arm": "marked_feedback",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 31
+    },
+    {
+      "key": "Time-11-marked_feedback-s11-d2",
+      "defect": "Time-11",
+      "arm": "marked_feedback",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 31
+    },
+    {
+      "key": "Time-11-marked_feedback-s11-d3",
+      "defect": "Time-11",
+      "arm": "marked_feedback",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 31
+    },
+    {
+      "key": "Time-11-marked_feedback-s23-d1",
+      "defect": "Time-11",
+      "arm": "marked_feedback",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 28
+    },
+    {
+      "key": "Time-11-marked_feedback-s23-d3",
+      "defect": "Time-11",
+      "arm": "marked_feedback",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 28
+    },
+    {
+      "key": "Time-11-marked_resample-s11-d0",
+      "defect": "Time-11",
+      "arm": "marked_resample",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 31
+    },
+    {
+      "key": "Time-11-marked_resample-s11-d1",
+      "defect": "Time-11",
+      "arm": "marked_resample",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 31
+    },
+    {
+      "key": "Time-11-marked_resample-s23-d1",
+      "defect": "Time-11",
+      "arm": "marked_resample",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 27
+    },
+    {
+      "key": "Time-11-marked_resample-s23-d3",
+      "defect": "Time-11",
+      "arm": "marked_resample",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 27
+    },
+    {
+      "key": "Time-12-marked_feedback-s11-d0",
+      "defect": "Time-12",
+      "arm": "marked_feedback",
+      "regions": 4,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 103,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Region 3",
+        "Region 4"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-12-marked_feedback-s11-d1",
+      "defect": "Time-12",
+      "arm": "marked_feedback",
+      "regions": 4,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 103,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Region 3",
+        "Region 4"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-12-marked_feedback-s11-d2",
+      "defect": "Time-12",
+      "arm": "marked_feedback",
+      "regions": 4,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 177,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Region 3",
+        "Region 4"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-12-marked_feedback-s11-d3",
+      "defect": "Time-12",
+      "arm": "marked_feedback",
+      "regions": 4,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 109,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Region 3",
+        "Region 4"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-12-marked_feedback-s23-d0",
+      "defect": "Time-12",
+      "arm": "marked_feedback",
+      "regions": 4,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 125,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Region 3",
+        "Region 4"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-12-marked_feedback-s23-d1",
+      "defect": "Time-12",
+      "arm": "marked_feedback",
+      "regions": 4,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 125,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Region 3",
+        "Region 4"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-12-marked_feedback-s23-d2",
+      "defect": "Time-12",
+      "arm": "marked_feedback",
+      "regions": 4,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 125,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Region 3",
+        "Region 4"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-12-marked_feedback-s23-d3",
+      "defect": "Time-12",
+      "arm": "marked_feedback",
+      "regions": 4,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 125,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Region 3",
+        "Region 4"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-12-marked_resample-s11-d0",
+      "defect": "Time-12",
+      "arm": "marked_resample",
+      "regions": 4,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 103,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Region 3",
+        "Region 4"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-12-marked_resample-s11-d1",
+      "defect": "Time-12",
+      "arm": "marked_resample",
+      "regions": 4,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 169,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Region 3",
+        "Region 4"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-12-marked_resample-s11-d2",
+      "defect": "Time-12",
+      "arm": "marked_resample",
+      "regions": 4,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 213,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "extra_keys": [
+        "REPLACE_REGION_1",
+        "REPLACE_REGION_2",
+        "REPLACE_REGION_3",
+        "REPLACE_REGION_4"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-12-marked_resample-s11-d3",
+      "defect": "Time-12",
+      "arm": "marked_resample",
+      "regions": 4,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 43,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "extra_keys": [
+        "REPLACE_REGION_1",
+        "REPLACE_REGION_2",
+        "REPLACE_REGION_3",
+        "REPLACE_REGION_4"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-12-marked_resample-s23-d0",
+      "defect": "Time-12",
+      "arm": "marked_resample",
+      "regions": 4,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 125,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Region 3",
+        "Region 4"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-12-marked_resample-s23-d1",
+      "defect": "Time-12",
+      "arm": "marked_resample",
+      "regions": 4,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 208,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "extra_keys": [
+        "REPLACE_REGION_1",
+        "REPLACE_REGION_2",
+        "REPLACE_REGION_3",
+        "REPLACE_REGION_4"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-12-marked_resample-s23-d3",
+      "defect": "Time-12",
+      "arm": "marked_resample",
+      "regions": 4,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 65,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "extra_keys": [
+        "region1",
+        "region2",
+        "region3",
+        "region4"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-13-legacy_resample-s11-d0",
+      "defect": "Time-13",
+      "arm": "legacy_resample",
+      "regions": 3,
+      "parse_status": "invalid_json",
+      "truncated": false,
+      "generated_tokens": 89
+    },
+    {
+      "key": "Time-13-marked_feedback-s11-d0",
+      "defect": "Time-13",
+      "arm": "marked_feedback",
+      "regions": 3,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 63,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Region 3"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-13-marked_feedback-s11-d1",
+      "defect": "Time-13",
+      "arm": "marked_feedback",
+      "regions": 3,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 63,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Region 3"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-13-marked_feedback-s11-d2",
+      "defect": "Time-13",
+      "arm": "marked_feedback",
+      "regions": 3,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 63,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Region 3"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-13-marked_feedback-s11-d3",
+      "defect": "Time-13",
+      "arm": "marked_feedback",
+      "regions": 3,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 63,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Region 3"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-13-marked_resample-s11-d0",
+      "defect": "Time-13",
+      "arm": "marked_resample",
+      "regions": 3,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 63,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Region 3"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-13-marked_resample-s11-d1",
+      "defect": "Time-13",
+      "arm": "marked_resample",
+      "regions": 3,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 432,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3"
+      ],
+      "extra_keys": [
+        "insert-region-2",
+        "insert-region-3",
+        "region-1"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-13-marked_resample-s11-d2",
+      "defect": "Time-13",
+      "arm": "marked_resample",
+      "regions": 3,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 43,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Region 3"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-13-marked_resample-s11-d3",
+      "defect": "Time-13",
+      "arm": "marked_resample",
+      "regions": 3,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 38,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Region 3"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-13-marked_resample-s23-d1",
+      "defect": "Time-13",
+      "arm": "marked_resample",
+      "regions": 3,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 50,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Region 3"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-13-marked_resample-s23-d2",
+      "defect": "Time-13",
+      "arm": "marked_resample",
+      "regions": 3,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 39,
+      "output_type": "dict",
+      "missing_keys": [
+        "1",
+        "2",
+        "3"
+      ],
+      "extra_keys": [
+        "Region 1",
+        "Region 2",
+        "Region 3"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-15-legacy_resample-s11-d1",
+      "defect": "Time-15",
+      "arm": "legacy_resample",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 12
+    },
+    {
+      "key": "Time-15-legacy_resample-s11-d2",
+      "defect": "Time-15",
+      "arm": "legacy_resample",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 12
+    },
+    {
+      "key": "Time-15-legacy_resample-s11-d3",
+      "defect": "Time-15",
+      "arm": "legacy_resample",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 12
+    },
+    {
+      "key": "Time-15-legacy_resample-s23-d0",
+      "defect": "Time-15",
+      "arm": "legacy_resample",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 12
+    },
+    {
+      "key": "Time-15-legacy_resample-s23-d1",
+      "defect": "Time-15",
+      "arm": "legacy_resample",
+      "regions": 1,
+      "parse_status": "no_change",
+      "truncated": false,
+      "generated_tokens": 12
+    },
+    {
+      "key": "Time-15-marked_feedback-s11-d0",
+      "defect": "Time-15",
+      "arm": "marked_feedback",
+      "regions": 1,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 72,
+      "output_type": "dict",
+      "missing_keys": [
+        "1"
+      ],
+      "extra_keys": [
+        "Region 1"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-15-marked_feedback-s11-d1",
+      "defect": "Time-15",
+      "arm": "marked_feedback",
+      "regions": 1,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 222,
+      "output_type": "dict",
+      "missing_keys": [
+        "1"
+      ],
+      "extra_keys": [
+        "Region 1"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-15-marked_feedback-s11-d2",
+      "defect": "Time-15",
+      "arm": "marked_feedback",
+      "regions": 1,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 119,
+      "output_type": "dict",
+      "missing_keys": [
+        "1"
+      ],
+      "extra_keys": [
+        "Region 1"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-15-marked_feedback-s11-d3",
+      "defect": "Time-15",
+      "arm": "marked_feedback",
+      "regions": 1,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 83,
+      "output_type": "dict",
+      "missing_keys": [
+        "1"
+      ],
+      "extra_keys": [
+        "Region 1"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-15-marked_feedback-s23-d0",
+      "defect": "Time-15",
+      "arm": "marked_feedback",
+      "regions": 1,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 42,
+      "output_type": "dict",
+      "missing_keys": [
+        "1"
+      ],
+      "extra_keys": [
+        "Region 1"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-15-marked_feedback-s23-d1",
+      "defect": "Time-15",
+      "arm": "marked_feedback",
+      "regions": 1,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 14,
+      "output_type": "dict",
+      "missing_keys": [
+        "1"
+      ],
+      "extra_keys": [
+        "Region 1"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-15-marked_feedback-s23-d2",
+      "defect": "Time-15",
+      "arm": "marked_feedback",
+      "regions": 1,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 58,
+      "output_type": "dict",
+      "missing_keys": [
+        "1"
+      ],
+      "extra_keys": [
+        "Region 1"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-15-marked_feedback-s23-d3",
+      "defect": "Time-15",
+      "arm": "marked_feedback",
+      "regions": 1,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 60,
+      "output_type": "dict",
+      "missing_keys": [
+        "1"
+      ],
+      "extra_keys": [
+        "Region 1"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-15-marked_resample-s11-d0",
+      "defect": "Time-15",
+      "arm": "marked_resample",
+      "regions": 1,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 72,
+      "output_type": "dict",
+      "missing_keys": [
+        "1"
+      ],
+      "extra_keys": [
+        "Region 1"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-15-marked_resample-s11-d1",
+      "defect": "Time-15",
+      "arm": "marked_resample",
+      "regions": 1,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 86,
+      "output_type": "dict",
+      "missing_keys": [
+        "1"
+      ],
+      "extra_keys": [
+        "Region 1"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-15-marked_resample-s11-d2",
+      "defect": "Time-15",
+      "arm": "marked_resample",
+      "regions": 1,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 80,
+      "output_type": "dict",
+      "missing_keys": [
+        "1"
+      ],
+      "extra_keys": [
+        "Region 1"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-15-marked_resample-s11-d3",
+      "defect": "Time-15",
+      "arm": "marked_resample",
+      "regions": 1,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 36,
+      "output_type": "dict",
+      "missing_keys": [
+        "1"
+      ],
+      "extra_keys": [
+        "Region 1"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-15-marked_resample-s23-d0",
+      "defect": "Time-15",
+      "arm": "marked_resample",
+      "regions": 1,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 42,
+      "output_type": "dict",
+      "missing_keys": [
+        "1"
+      ],
+      "extra_keys": [
+        "Region 1"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-15-marked_resample-s23-d1",
+      "defect": "Time-15",
+      "arm": "marked_resample",
+      "regions": 1,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 55,
+      "output_type": "dict",
+      "missing_keys": [
+        "1"
+      ],
+      "extra_keys": [
+        "Region 1"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-15-marked_resample-s23-d2",
+      "defect": "Time-15",
+      "arm": "marked_resample",
+      "regions": 1,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 58,
+      "output_type": "dict",
+      "missing_keys": [
+        "1"
+      ],
+      "extra_keys": [
+        "REGION_1"
+      ],
+      "non_string_keys": []
+    },
+    {
+      "key": "Time-15-marked_resample-s23-d3",
+      "defect": "Time-15",
+      "arm": "marked_resample",
+      "regions": 1,
+      "parse_status": "invalid_region_map",
+      "truncated": false,
+      "generated_tokens": 86,
+      "output_type": "dict",
+      "missing_keys": [
+        "1"
+      ],
+      "extra_keys": [
+        " Region 1"
+      ],
+      "non_string_keys": []
+    }
+  ],
+  "caveats": [
+    "Missing/extra/non-string categories can overlap within one JSON output.",
+    "A format-valid candidate can still be uncompilable or semantically incorrect.",
+    "This analysis does not establish that a future constrained-output or longer-generation intervention will improve correct repairs."
+  ]
+}
