@@ -1,0 +1,17 @@
+[
+  {
+    "name": "SeAPR, ICSE 2022",
+    "url": "https://lingming.cs.illinois.edu/publications/icse2022b.pdf",
+    "relevance": "Partial original-test progress and similarity-based dynamic prioritization are established. This semantic variant is not a faithful full SeAPR replication or a novelty claim."
+  },
+  {
+    "name": "AccPR",
+    "url": "https://xgdsmileboy.github.io/files/paper/fse21-src.pdf",
+    "relevance": "Neural code representations and adaptive failure-neighbor filtering are established prior work."
+  },
+  {
+    "name": "RePair, ACL Findings 2024",
+    "url": "https://aclanthology.org/2024.findings-acl.973/",
+    "relevance": "Process feedback for iterative repair is prior work in a different generation setting."
+  }
+]

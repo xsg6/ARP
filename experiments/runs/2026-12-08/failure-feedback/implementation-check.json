@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checks": [
+    "test-progress",
+    "unchanged-failures",
+    "class-level-unknown",
+    "incomplete-list-unknown",
+    "diagnostic-locality",
+    "observable-only-update",
+    "soft-format-demotion"
+  ]
+}
