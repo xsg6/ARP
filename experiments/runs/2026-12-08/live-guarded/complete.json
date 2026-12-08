@@ -1,0 +1,92 @@
+{
+  "completed": 1796704443.4881077,
+  "completed_jobs": 108,
+  "expected_jobs": 108,
+  "by_budget_arm": {
+    "120:fusion5_feedback": {
+      "jobs": 18.0,
+      "returned": 12.0,
+      "known_correct": 12.0,
+      "unknown_returned": 0.0,
+      "known_incorrect_returned": 0.0,
+      "budget_timeouts": 6.0,
+      "infrastructure_errors": 0.0,
+      "decision_seconds": 1699.9329818719998,
+      "decision_overshoot_seconds": 0.005128819029778242,
+      "admission_queue_seconds": 14.704176126979291,
+      "cancellation_reap_seconds": 0.6726576243527234,
+      "completed_candidates": 41.0
+    },
+    "120:fusion5_guarded": {
+      "jobs": 18.0,
+      "returned": 14.0,
+      "known_correct": 13.0,
+      "unknown_returned": 0.0,
+      "known_incorrect_returned": 1.0,
+      "budget_timeouts": 4.0,
+      "infrastructure_errors": 0.0,
+      "decision_seconds": 1563.299165666569,
+      "decision_overshoot_seconds": 0.0039526489563286304,
+      "admission_queue_seconds": 20.05393861979246,
+      "cancellation_reap_seconds": 1.3530389466322958,
+      "completed_candidates": 36.0
+    },
+    "120:fusion5_mean": {
+      "jobs": 18.0,
+      "returned": 13.0,
+      "known_correct": 12.0,
+      "unknown_returned": 0.0,
+      "known_incorrect_returned": 1.0,
+      "budget_timeouts": 5.0,
+      "infrastructure_errors": 0.0,
+      "decision_seconds": 1651.025383443106,
+      "decision_overshoot_seconds": 0.003821435384452343,
+      "admission_queue_seconds": 0.0040712300688028336,
+      "cancellation_reap_seconds": 0.3929981174878776,
+      "completed_candidates": 40.0
+    },
+    "240:fusion5_feedback": {
+      "jobs": 18.0,
+      "returned": 16.0,
+      "known_correct": 14.0,
+      "unknown_returned": 1.0,
+      "known_incorrect_returned": 1.0,
+      "budget_timeouts": 2.0,
+      "infrastructure_errors": 0.0,
+      "decision_seconds": 2091.6312015391886,
+      "decision_overshoot_seconds": 0.001463256310671568,
+      "admission_queue_seconds": 23.73865960072726,
+      "cancellation_reap_seconds": 0.7280071517452598,
+      "completed_candidates": 51.0
+    },
+    "240:fusion5_guarded": {
+      "jobs": 18.0,
+      "returned": 15.0,
+      "known_correct": 13.0,
+      "unknown_returned": 1.0,
+      "known_incorrect_returned": 1.0,
+      "budget_timeouts": 3.0,
+      "infrastructure_errors": 0.0,
+      "decision_seconds": 2121.577127511613,
+      "decision_overshoot_seconds": 0.0024056844413280487,
+      "admission_queue_seconds": 9.949438662733883,
+      "cancellation_reap_seconds": 1.1856597107835114,
+      "completed_candidates": 48.0
+    },
+    "240:fusion5_mean": {
+      "jobs": 18.0,
+      "returned": 15.0,
+      "known_correct": 13.0,
+      "unknown_returned": 1.0,
+      "known_incorrect_returned": 1.0,
+      "budget_timeouts": 3.0,
+      "infrastructure_errors": 0.0,
+      "decision_seconds": 2163.783312011976,
+      "decision_overshoot_seconds": 0.002355055883526802,
+      "admission_queue_seconds": 31.63054111134261,
+      "cancellation_reap_seconds": 0.43044929299503565,
+      "completed_candidates": 47.0
+    }
+  },
+  "scope": "Prospective development-cohort live experiment, warm resident models, frozen already-generated candidates; not cold model startup or new candidate generation"
+}

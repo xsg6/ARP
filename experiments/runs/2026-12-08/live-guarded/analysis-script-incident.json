@@ -1,0 +1,7 @@
+{
+  "utc": "2026-12-08T04:35:16.379448+00:00",
+  "scope": "Post-run analysis only; no worker, policy, input or experiment outcome modified",
+  "cause": "Summary job filenames omit the attempt suffix; event keys include it. One explanatory read failed and an observability filter silently selected zero events.",
+  "fix": "Use the job key stored in JSON for membership; remove an unused explanatory read. Assert extracted failure count equals the independent candidate-outcomes event count.",
+  "experiment_rerun": false
+}

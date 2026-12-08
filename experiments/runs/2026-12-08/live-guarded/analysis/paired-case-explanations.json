@@ -1,0 +1,1560 @@
+{
+  "scope": "Post-run explanation, not counterfactual completion-time estimation or causal machine-load isolation.",
+  "comparisons": [
+    {
+      "budget": 120,
+      "left": "fusion5_guarded",
+      "right": "fusion5_mean",
+      "pairs": 18,
+      "same_returned_candidate": 17,
+      "changed_observed_order_prefix": 7,
+      "known_correct_delta": 1,
+      "unknown_label_delta_bounds": [
+        1,
+        1
+      ]
+    },
+    {
+      "budget": 240,
+      "left": "fusion5_guarded",
+      "right": "fusion5_mean",
+      "pairs": 18,
+      "same_returned_candidate": 18,
+      "changed_observed_order_prefix": 7,
+      "known_correct_delta": 0,
+      "unknown_label_delta_bounds": [
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 120,
+      "left": "fusion5_guarded",
+      "right": "fusion5_feedback",
+      "pairs": 18,
+      "same_returned_candidate": 16,
+      "changed_observed_order_prefix": 7,
+      "known_correct_delta": 1,
+      "unknown_label_delta_bounds": [
+        1,
+        1
+      ]
+    },
+    {
+      "budget": 240,
+      "left": "fusion5_guarded",
+      "right": "fusion5_feedback",
+      "pairs": 18,
+      "same_returned_candidate": 17,
+      "changed_observed_order_prefix": 5,
+      "known_correct_delta": -1,
+      "unknown_label_delta_bounds": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "budget": 120,
+      "left": "fusion5_feedback",
+      "right": "fusion5_mean",
+      "pairs": 18,
+      "same_returned_candidate": 17,
+      "changed_observed_order_prefix": 6,
+      "known_correct_delta": 0,
+      "unknown_label_delta_bounds": [
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 240,
+      "left": "fusion5_feedback",
+      "right": "fusion5_mean",
+      "pairs": 18,
+      "same_returned_candidate": 17,
+      "changed_observed_order_prefix": 6,
+      "known_correct_delta": 1,
+      "unknown_label_delta_bounds": [
+        1,
+        1
+      ]
+    }
+  ],
+  "changed_return_cases": [
+    {
+      "defect": "Closure-97",
+      "budget": 120,
+      "left": "fusion5_guarded",
+      "right": "fusion5_mean",
+      "known_correct_delta": 1,
+      "first_observed_order_divergence": 1,
+      "explanation_class": "Observed candidate order changed; inspect full stage traces before attributing all timing differences to it.",
+      "traces": [
+        {
+          "arm": "fusion5_guarded",
+          "returned_id": "498e2a7a921a77605a13bc7959d35ff92931476294590e9582f4f59e61eb137f",
+          "known_correct": 1,
+          "known_incorrect": 0,
+          "unknown": 0,
+          "decision_seconds": 97.59967094426975,
+          "submission_to_decision_seconds": 97.59983372408897,
+          "feature_seconds": 1.6028825831599534,
+          "feedback_preparation_seconds": 0.2929365620948374,
+          "interrupted_stage": null,
+          "attempted_candidates": [
+            {
+              "id": "44229c91fb607833d4205aa1442cb29e738d8c9ac296dd3dcc74b30589e5f3ee",
+              "completed": true,
+              "status": "tests_failed",
+              "completed_seconds": 48.59994518291205,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.0001154160127043724
+                },
+                "checkout": {
+                  "seconds": 3.0662354729138315,
+                  "exit_code": 0,
+                  "pid": 689883
+                },
+                "apply": {
+                  "seconds": 0.0012740390375256538
+                },
+                "compile": {
+                  "seconds": 4.785167244262993,
+                  "exit_code": 0,
+                  "pid": 690103
+                },
+                "test": {
+                  "seconds": 40.74658878799528,
+                  "exit_code": 0,
+                  "pid": 690574
+                }
+              }
+            },
+            {
+              "id": "498e2a7a921a77605a13bc7959d35ff92931476294590e9582f4f59e61eb137f",
+              "completed": true,
+              "status": "passed",
+              "completed_seconds": 46.873777315951884,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.00014612404629588127
+                },
+                "checkout": {
+                  "seconds": 3.2937796521000564,
+                  "exit_code": 0,
+                  "pid": 699423
+                },
+                "apply": {
+                  "seconds": 0.0010258588008582592
+                },
+                "compile": {
+                  "seconds": 5.0094170100055635,
+                  "exit_code": 0,
+                  "pid": 700174
+                },
+                "test": {
+                  "seconds": 38.568762683775276,
+                  "exit_code": 0,
+                  "pid": 700688
+                }
+              }
+            }
+          ]
+        },
+        {
+          "arm": "fusion5_mean",
+          "returned_id": "",
+          "known_correct": 0,
+          "known_incorrect": 0,
+          "unknown": 0,
+          "decision_seconds": 120.00028017908335,
+          "submission_to_decision_seconds": 120.00047688186169,
+          "feature_seconds": 1.3764121057465672,
+          "feedback_preparation_seconds": 0,
+          "interrupted_stage": {
+            "stage": "test",
+            "id": "498e2a7a921a77605a13bc7959d35ff92931476294590e9582f4f59e61eb137f"
+          },
+          "attempted_candidates": [
+            {
+              "id": "44229c91fb607833d4205aa1442cb29e738d8c9ac296dd3dcc74b30589e5f3ee",
+              "completed": true,
+              "status": "tests_failed",
+              "completed_seconds": 48.719144518021494,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.00036144768819212914
+                },
+                "checkout": {
+                  "seconds": 9.643478728830814,
+                  "exit_code": 0,
+                  "pid": 743780
+                },
+                "apply": {
+                  "seconds": 0.32298690686002374
+                },
+                "compile": {
+                  "seconds": 4.378417158965021,
+                  "exit_code": 0,
+                  "pid": 744245
+                },
+                "test": {
+                  "seconds": 34.3729435428977,
+                  "exit_code": 0,
+                  "pid": 744475
+                }
+              }
+            },
+            {
+              "id": "e630eae99cba32b56bf5720dc95c4809e56a5eab3077b1e23a5e911959c78275",
+              "completed": true,
+              "status": "tests_failed",
+              "completed_seconds": 40.17762980610132,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.014529925305396318
+                },
+                "checkout": {
+                  "seconds": 3.3148716976866126,
+                  "exit_code": 0,
+                  "pid": 746453
+                },
+                "apply": {
+                  "seconds": 0.001367832999676466
+                },
+                "compile": {
+                  "seconds": 4.205995826981962,
+                  "exit_code": 0,
+                  "pid": 746629
+                },
+                "test": {
+                  "seconds": 32.640062065795064,
+                  "exit_code": 0,
+                  "pid": 746971
+                }
+              }
+            },
+            {
+              "id": "498e2a7a921a77605a13bc7959d35ff92931476294590e9582f4f59e61eb137f",
+              "completed": false,
+              "status": "censored",
+              "completed_seconds": null,
+              "stages": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "defect": "Closure-97",
+      "budget": 120,
+      "left": "fusion5_guarded",
+      "right": "fusion5_feedback",
+      "known_correct_delta": 1,
+      "first_observed_order_divergence": 1,
+      "explanation_class": "Observed candidate order changed; inspect full stage traces before attributing all timing differences to it.",
+      "traces": [
+        {
+          "arm": "fusion5_guarded",
+          "returned_id": "498e2a7a921a77605a13bc7959d35ff92931476294590e9582f4f59e61eb137f",
+          "known_correct": 1,
+          "known_incorrect": 0,
+          "unknown": 0,
+          "decision_seconds": 97.59967094426975,
+          "submission_to_decision_seconds": 97.59983372408897,
+          "feature_seconds": 1.6028825831599534,
+          "feedback_preparation_seconds": 0.2929365620948374,
+          "interrupted_stage": null,
+          "attempted_candidates": [
+            {
+              "id": "44229c91fb607833d4205aa1442cb29e738d8c9ac296dd3dcc74b30589e5f3ee",
+              "completed": true,
+              "status": "tests_failed",
+              "completed_seconds": 48.59994518291205,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.0001154160127043724
+                },
+                "checkout": {
+                  "seconds": 3.0662354729138315,
+                  "exit_code": 0,
+                  "pid": 689883
+                },
+                "apply": {
+                  "seconds": 0.0012740390375256538
+                },
+                "compile": {
+                  "seconds": 4.785167244262993,
+                  "exit_code": 0,
+                  "pid": 690103
+                },
+                "test": {
+                  "seconds": 40.74658878799528,
+                  "exit_code": 0,
+                  "pid": 690574
+                }
+              }
+            },
+            {
+              "id": "498e2a7a921a77605a13bc7959d35ff92931476294590e9582f4f59e61eb137f",
+              "completed": true,
+              "status": "passed",
+              "completed_seconds": 46.873777315951884,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.00014612404629588127
+                },
+                "checkout": {
+                  "seconds": 3.2937796521000564,
+                  "exit_code": 0,
+                  "pid": 699423
+                },
+                "apply": {
+                  "seconds": 0.0010258588008582592
+                },
+                "compile": {
+                  "seconds": 5.0094170100055635,
+                  "exit_code": 0,
+                  "pid": 700174
+                },
+                "test": {
+                  "seconds": 38.568762683775276,
+                  "exit_code": 0,
+                  "pid": 700688
+                }
+              }
+            }
+          ]
+        },
+        {
+          "arm": "fusion5_feedback",
+          "returned_id": "",
+          "known_correct": 0,
+          "known_incorrect": 0,
+          "unknown": 0,
+          "decision_seconds": 120.00077752303332,
+          "submission_to_decision_seconds": 120.0011846292764,
+          "feature_seconds": 1.6961726541630924,
+          "feedback_preparation_seconds": 0.07044406561180949,
+          "interrupted_stage": {
+            "stage": "test",
+            "id": "498e2a7a921a77605a13bc7959d35ff92931476294590e9582f4f59e61eb137f"
+          },
+          "attempted_candidates": [
+            {
+              "id": "44229c91fb607833d4205aa1442cb29e738d8c9ac296dd3dcc74b30589e5f3ee",
+              "completed": true,
+              "status": "tests_failed",
+              "completed_seconds": 46.335255675949156,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.009067556820809841
+                },
+                "checkout": {
+                  "seconds": 3.2923205429688096,
+                  "exit_code": 0,
+                  "pid": 619212
+                },
+                "apply": {
+                  "seconds": 0.0010051676072180271
+                },
+                "compile": {
+                  "seconds": 4.970189815852791,
+                  "exit_code": 0,
+                  "pid": 619684
+                },
+                "test": {
+                  "seconds": 38.06209650496021,
+                  "exit_code": 0,
+                  "pid": 620646
+                }
+              }
+            },
+            {
+              "id": "e630eae99cba32b56bf5720dc95c4809e56a5eab3077b1e23a5e911959c78275",
+              "completed": true,
+              "status": "tests_failed",
+              "completed_seconds": 47.79011741001159,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.023879345040768385
+                },
+                "checkout": {
+                  "seconds": 2.9819696499034762,
+                  "exit_code": 0,
+                  "pid": 631586
+                },
+                "apply": {
+                  "seconds": 0.0008236151188611984
+                },
+                "compile": {
+                  "seconds": 5.155579639133066,
+                  "exit_code": 0,
+                  "pid": 636347
+                },
+                "test": {
+                  "seconds": 39.62685586186126,
+                  "exit_code": 0,
+                  "pid": 636666
+                }
+              }
+            },
+            {
+              "id": "498e2a7a921a77605a13bc7959d35ff92931476294590e9582f4f59e61eb137f",
+              "completed": false,
+              "status": "censored",
+              "completed_seconds": null,
+              "stages": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "defect": "Mockito-38",
+      "budget": 120,
+      "left": "fusion5_guarded",
+      "right": "fusion5_feedback",
+      "known_correct_delta": 0,
+      "first_observed_order_divergence": 0,
+      "explanation_class": "Observed candidate order changed; inspect full stage traces before attributing all timing differences to it.",
+      "traces": [
+        {
+          "arm": "fusion5_guarded",
+          "returned_id": "07dd62457777d16154a509e658181578e0dc772f2f3b3557f0b4e346eb13271b",
+          "known_correct": 0,
+          "known_incorrect": 1,
+          "unknown": 0,
+          "decision_seconds": 30.455798702780157,
+          "submission_to_decision_seconds": 30.456227025948465,
+          "feature_seconds": 2.208364370279014,
+          "feedback_preparation_seconds": 0.2828466650098562,
+          "interrupted_stage": null,
+          "attempted_candidates": [
+            {
+              "id": "07dd62457777d16154a509e658181578e0dc772f2f3b3557f0b4e346eb13271b",
+              "completed": true,
+              "status": "passed",
+              "completed_seconds": 27.69894907111302,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.01890341006219387
+                },
+                "checkout": {
+                  "seconds": 3.8554920782335103,
+                  "exit_code": 0,
+                  "pid": 573015
+                },
+                "apply": {
+                  "seconds": 0.0006172298453748226
+                },
+                "compile": {
+                  "seconds": 5.135650486219674,
+                  "exit_code": 0,
+                  "pid": 574767
+                },
+                "test": {
+                  "seconds": 18.687625208403915,
+                  "exit_code": 0,
+                  "pid": 575211
+                }
+              }
+            }
+          ]
+        },
+        {
+          "arm": "fusion5_feedback",
+          "returned_id": "",
+          "known_correct": 0,
+          "known_incorrect": 0,
+          "unknown": 0,
+          "decision_seconds": 120.00048646517098,
+          "submission_to_decision_seconds": 120.00068575516343,
+          "feature_seconds": 2.270665501244366,
+          "feedback_preparation_seconds": 0.07417363673448563,
+          "interrupted_stage": {
+            "stage": "compile",
+            "id": "52c9615290f1c963b3b2739ee61cbdfe1d9ac602be95d40ffb15f930e118a7c8"
+          },
+          "attempted_candidates": [
+            {
+              "id": "579465497f82171de0604d142b221c53ce6740e7a552420e0cf0222c7ae01d5f",
+              "completed": true,
+              "status": "tests_failed",
+              "completed_seconds": 27.274352069944143,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.00012542400509119034
+                },
+                "checkout": {
+                  "seconds": 3.95833820104599,
+                  "exit_code": 0,
+                  "pid": 681576
+                },
+                "apply": {
+                  "seconds": 0.0005840938538312912
+                },
+                "compile": {
+                  "seconds": 4.4291390110738575,
+                  "exit_code": 0,
+                  "pid": 681985
+                },
+                "test": {
+                  "seconds": 18.885599812027067,
+                  "exit_code": 0,
+                  "pid": 682370
+                }
+              }
+            },
+            {
+              "id": "da253ec2be3e2b6cc0406ebefc8f7b41c2841975816e3b13c1cd278467dbfb26",
+              "completed": true,
+              "status": "compile_failed",
+              "completed_seconds": 5.565547972917557,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.0001153312623500824
+                },
+                "checkout": {
+                  "seconds": 3.9110858337953687,
+                  "exit_code": 0,
+                  "pid": 690140
+                },
+                "apply": {
+                  "seconds": 0.0006594290025532246
+                },
+                "compile": {
+                  "seconds": 1.6533704409375787,
+                  "exit_code": 1,
+                  "pid": 690522
+                }
+              }
+            },
+            {
+              "id": "05d0e05c485cd7578503fa3bbaa7ab5f3a41b57c151753df7938828701feb63a",
+              "completed": true,
+              "status": "compile_failed",
+              "completed_seconds": 5.217658003326505,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.00020282529294490814
+                },
+                "checkout": {
+                  "seconds": 3.8710797168314457,
+                  "exit_code": 0,
+                  "pid": 690702
+                },
+                "apply": {
+                  "seconds": 0.0005320552736520767
+                },
+                "compile": {
+                  "seconds": 1.3455124166794121,
+                  "exit_code": 1,
+                  "pid": 691032
+                }
+              }
+            },
+            {
+              "id": "0db607923111bf656071182a864133faa19d0da0eac0ef80d8733c0e1193e68c",
+              "completed": true,
+              "status": "tests_failed",
+              "completed_seconds": 28.48288510274142,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.00017158174887299538
+                },
+                "checkout": {
+                  "seconds": 3.8149246680550277,
+                  "exit_code": 0,
+                  "pid": 691090
+                },
+                "apply": {
+                  "seconds": 0.0004890682175755501
+                },
+                "compile": {
+                  "seconds": 4.529015474021435,
+                  "exit_code": 0,
+                  "pid": 691624
+                },
+                "test": {
+                  "seconds": 20.137703978922218,
+                  "exit_code": 0,
+                  "pid": 691952
+                }
+              }
+            },
+            {
+              "id": "9bf65e269485eaebb1ddb66b2f0341d0430369e4fa8df23e0c293ba5634ad464",
+              "completed": true,
+              "status": "compile_failed",
+              "completed_seconds": 5.0224402588792145,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.00014105765148997307
+                },
+                "checkout": {
+                  "seconds": 3.6433489290066063,
+                  "exit_code": 0,
+                  "pid": 698930
+                },
+                "apply": {
+                  "seconds": 0.0005691070109605789
+                },
+                "compile": {
+                  "seconds": 1.3780208309181035,
+                  "exit_code": 1,
+                  "pid": 699177
+                }
+              }
+            },
+            {
+              "id": "3b98d4027253911cc2e38e95dbede395642385a23de74c2e12f13f62a74e749f",
+              "completed": true,
+              "status": "compile_failed",
+              "completed_seconds": 5.162887285929173,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.00037438981235027313
+                },
+                "checkout": {
+                  "seconds": 3.67160672461614,
+                  "exit_code": 0,
+                  "pid": 699229
+                },
+                "apply": {
+                  "seconds": 0.0006058658473193645
+                },
+                "compile": {
+                  "seconds": 1.4899074444547296,
+                  "exit_code": 1,
+                  "pid": 700087
+                }
+              }
+            },
+            {
+              "id": "703d32050c622ce92c3141a39f5e6f6e90d3f8edb9309e50b2849eb0d385e201",
+              "completed": true,
+              "status": "tests_failed",
+              "completed_seconds": 27.342749749310315,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.000189146026968956
+                },
+                "checkout": {
+                  "seconds": 3.8682453129440546,
+                  "exit_code": 0,
+                  "pid": 700251
+                },
+                "apply": {
+                  "seconds": 0.000910548958927393
+                },
+                "compile": {
+                  "seconds": 4.553997677285224,
+                  "exit_code": 0,
+                  "pid": 700602
+                },
+                "test": {
+                  "seconds": 18.91869331104681,
+                  "exit_code": 0,
+                  "pid": 701021
+                }
+              }
+            },
+            {
+              "id": "52c9615290f1c963b3b2739ee61cbdfe1d9ac602be95d40ffb15f930e118a7c8",
+              "completed": false,
+              "status": "censored",
+              "completed_seconds": null,
+              "stages": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "defect": "Closure-31",
+      "budget": 240,
+      "left": "fusion5_guarded",
+      "right": "fusion5_feedback",
+      "known_correct_delta": -1,
+      "first_observed_order_divergence": 3,
+      "explanation_class": "Observed candidate order changed; inspect full stage traces before attributing all timing differences to it.",
+      "traces": [
+        {
+          "arm": "fusion5_guarded",
+          "returned_id": "",
+          "known_correct": 0,
+          "known_incorrect": 0,
+          "unknown": 0,
+          "decision_seconds": 240.00064774183556,
+          "submission_to_decision_seconds": 240.8799301730469,
+          "feature_seconds": 1.6772832670249045,
+          "feedback_preparation_seconds": 0.2777061089873314,
+          "interrupted_stage": {
+            "stage": "test",
+            "id": "4396aa1455e3a251e4da49c0a20c28ac8a5e406fde879122f6e32bd34581890f"
+          },
+          "attempted_candidates": [
+            {
+              "id": "b9530bac5114f84951fa05646ae2013a444508a18dacff3d9bc430c16f73de72",
+              "completed": true,
+              "status": "compile_failed",
+              "completed_seconds": 7.934438086114824,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.0001325099729001522
+                },
+                "checkout": {
+                  "seconds": 3.2315541650168598,
+                  "exit_code": 0,
+                  "pid": 355843
+                },
+                "apply": {
+                  "seconds": 0.0013586091808974743
+                },
+                "compile": {
+                  "seconds": 4.701026167254895,
+                  "exit_code": 1,
+                  "pid": 356916
+                }
+              }
+            },
+            {
+              "id": "0c59b66cf881472f3d59acd310c836d8e8e4520244caf0501357a4f3581a0605",
+              "completed": true,
+              "status": "tests_failed",
+              "completed_seconds": 82.46497279126197,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.00023082317784428596
+                },
+                "checkout": {
+                  "seconds": 3.0462712179869413,
+                  "exit_code": 0,
+                  "pid": 364318
+                },
+                "apply": {
+                  "seconds": 0.0013146339915692806
+                },
+                "compile": {
+                  "seconds": 12.203785257879645,
+                  "exit_code": 0,
+                  "pid": 365666
+                },
+                "test": {
+                  "seconds": 67.2126242890954,
+                  "exit_code": 0,
+                  "pid": 375346
+                }
+              }
+            },
+            {
+              "id": "1c10c091c320290e5575f1da52c17c7d8ab8a3ed22848170abc852d0f6ee3a48",
+              "completed": true,
+              "status": "compile_failed",
+              "completed_seconds": 7.943788330070674,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.025081134866923094
+                },
+                "checkout": {
+                  "seconds": 3.849999689962715,
+                  "exit_code": 0,
+                  "pid": 404293
+                },
+                "apply": {
+                  "seconds": 0.0010080779902637005
+                },
+                "compile": {
+                  "seconds": 4.067303889896721,
+                  "exit_code": 1,
+                  "pid": 405534
+                }
+              }
+            },
+            {
+              "id": "8c0720e7fe7b4bfc7abadf5b2d2661d4b854938d1aaff21d9a03764c2d33c951",
+              "completed": true,
+              "status": "tests_failed",
+              "completed_seconds": 84.2463843380101,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.0007027327083051205
+                },
+                "checkout": {
+                  "seconds": 3.521515818312764,
+                  "exit_code": 0,
+                  "pid": 406659
+                },
+                "apply": {
+                  "seconds": 0.0009273160248994827
+                },
+                "compile": {
+                  "seconds": 12.171472216024995,
+                  "exit_code": 0,
+                  "pid": 413203
+                },
+                "test": {
+                  "seconds": 68.55116879288107,
+                  "exit_code": 0,
+                  "pid": 417360
+                }
+              }
+            },
+            {
+              "id": "88619f2d27225bf20ade0fc1766243ba211fde6f61b3ea5f6c04b757e1063eb9",
+              "completed": true,
+              "status": "compile_failed",
+              "completed_seconds": 9.266040536109358,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.15207019401714206
+                },
+                "checkout": {
+                  "seconds": 4.528948863036931,
+                  "exit_code": 0,
+                  "pid": 438726
+                },
+                "apply": {
+                  "seconds": 0.001003800891339779
+                },
+                "compile": {
+                  "seconds": 4.583553018048406,
+                  "exit_code": 1,
+                  "pid": 440795
+                }
+              }
+            },
+            {
+              "id": "e5ac2d44c59075f467762e949034d8ea60e64ecc46850f8bae0cd96cd1ff06cf",
+              "completed": true,
+              "status": "compile_failed",
+              "completed_seconds": 8.093308838550001,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.0004360848106443882
+                },
+                "checkout": {
+                  "seconds": 2.9763801218941808,
+                  "exit_code": 0,
+                  "pid": 441855
+                },
+                "apply": {
+                  "seconds": 0.001348296646028757
+                },
+                "compile": {
+                  "seconds": 5.1147545906715095,
+                  "exit_code": 1,
+                  "pid": 444856
+                }
+              }
+            },
+            {
+              "id": "4396aa1455e3a251e4da49c0a20c28ac8a5e406fde879122f6e32bd34581890f",
+              "completed": false,
+              "status": "censored",
+              "completed_seconds": null,
+              "stages": null
+            }
+          ]
+        },
+        {
+          "arm": "fusion5_feedback",
+          "returned_id": "4396aa1455e3a251e4da49c0a20c28ac8a5e406fde879122f6e32bd34581890f",
+          "known_correct": 1,
+          "known_incorrect": 0,
+          "unknown": 0,
+          "decision_seconds": 205.49378611007705,
+          "submission_to_decision_seconds": 205.49399895081297,
+          "feature_seconds": 0.9938465473242104,
+          "feedback_preparation_seconds": 0.07936425879597664,
+          "interrupted_stage": null,
+          "attempted_candidates": [
+            {
+              "id": "b9530bac5114f84951fa05646ae2013a444508a18dacff3d9bc430c16f73de72",
+              "completed": true,
+              "status": "compile_failed",
+              "completed_seconds": 16.404188299085945,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.00011901091784238815
+                },
+                "checkout": {
+                  "seconds": 9.673265168908983,
+                  "exit_code": 0,
+                  "pid": 509120
+                },
+                "apply": {
+                  "seconds": 0.0007959487847983837
+                },
+                "compile": {
+                  "seconds": 6.729661444667727,
+                  "exit_code": 1,
+                  "pid": 512440
+                }
+              }
+            },
+            {
+              "id": "0c59b66cf881472f3d59acd310c836d8e8e4520244caf0501357a4f3581a0605",
+              "completed": true,
+              "status": "tests_failed",
+              "completed_seconds": 92.4424992823042,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.00035372329875826836
+                },
+                "checkout": {
+                  "seconds": 10.877379430923611,
+                  "exit_code": 0,
+                  "pid": 514471
+                },
+                "apply": {
+                  "seconds": 0.009003853891044855
+                },
+                "compile": {
+                  "seconds": 11.605886079836637,
+                  "exit_code": 0,
+                  "pid": 524079
+                },
+                "test": {
+                  "seconds": 69.9492091848515,
+                  "exit_code": 0,
+                  "pid": 527490
+                }
+              }
+            },
+            {
+              "id": "1c10c091c320290e5575f1da52c17c7d8ab8a3ed22848170abc852d0f6ee3a48",
+              "completed": true,
+              "status": "compile_failed",
+              "completed_seconds": 8.371301324106753,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.00019183102995157242
+                },
+                "checkout": {
+                  "seconds": 3.7790361689403653,
+                  "exit_code": 0,
+                  "pid": 557505
+                },
+                "apply": {
+                  "seconds": 0.0011918679811060429
+                },
+                "compile": {
+                  "seconds": 4.590462357271463,
+                  "exit_code": 1,
+                  "pid": 559187
+                }
+              }
+            },
+            {
+              "id": "4396aa1455e3a251e4da49c0a20c28ac8a5e406fde879122f6e32bd34581890f",
+              "completed": true,
+              "status": "passed",
+              "completed_seconds": 86.98424600204453,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.000231174286454916
+                },
+                "checkout": {
+                  "seconds": 3.5772638521157205,
+                  "exit_code": 0,
+                  "pid": 561094
+                },
+                "apply": {
+                  "seconds": 0.0009121960029006004
+                },
+                "compile": {
+                  "seconds": 10.819109907839447,
+                  "exit_code": 0,
+                  "pid": 567672
+                },
+                "test": {
+                  "seconds": 72.58606813009828,
+                  "exit_code": 0,
+                  "pid": 571571
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "defect": "Mockito-38",
+      "budget": 120,
+      "left": "fusion5_feedback",
+      "right": "fusion5_mean",
+      "known_correct_delta": 0,
+      "first_observed_order_divergence": 1,
+      "explanation_class": "Observed candidate order changed; inspect full stage traces before attributing all timing differences to it.",
+      "traces": [
+        {
+          "arm": "fusion5_feedback",
+          "returned_id": "",
+          "known_correct": 0,
+          "known_incorrect": 0,
+          "unknown": 0,
+          "decision_seconds": 120.00048646517098,
+          "submission_to_decision_seconds": 120.00068575516343,
+          "feature_seconds": 2.270665501244366,
+          "feedback_preparation_seconds": 0.07417363673448563,
+          "interrupted_stage": {
+            "stage": "compile",
+            "id": "52c9615290f1c963b3b2739ee61cbdfe1d9ac602be95d40ffb15f930e118a7c8"
+          },
+          "attempted_candidates": [
+            {
+              "id": "579465497f82171de0604d142b221c53ce6740e7a552420e0cf0222c7ae01d5f",
+              "completed": true,
+              "status": "tests_failed",
+              "completed_seconds": 27.274352069944143,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.00012542400509119034
+                },
+                "checkout": {
+                  "seconds": 3.95833820104599,
+                  "exit_code": 0,
+                  "pid": 681576
+                },
+                "apply": {
+                  "seconds": 0.0005840938538312912
+                },
+                "compile": {
+                  "seconds": 4.4291390110738575,
+                  "exit_code": 0,
+                  "pid": 681985
+                },
+                "test": {
+                  "seconds": 18.885599812027067,
+                  "exit_code": 0,
+                  "pid": 682370
+                }
+              }
+            },
+            {
+              "id": "da253ec2be3e2b6cc0406ebefc8f7b41c2841975816e3b13c1cd278467dbfb26",
+              "completed": true,
+              "status": "compile_failed",
+              "completed_seconds": 5.565547972917557,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.0001153312623500824
+                },
+                "checkout": {
+                  "seconds": 3.9110858337953687,
+                  "exit_code": 0,
+                  "pid": 690140
+                },
+                "apply": {
+                  "seconds": 0.0006594290025532246
+                },
+                "compile": {
+                  "seconds": 1.6533704409375787,
+                  "exit_code": 1,
+                  "pid": 690522
+                }
+              }
+            },
+            {
+              "id": "05d0e05c485cd7578503fa3bbaa7ab5f3a41b57c151753df7938828701feb63a",
+              "completed": true,
+              "status": "compile_failed",
+              "completed_seconds": 5.217658003326505,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.00020282529294490814
+                },
+                "checkout": {
+                  "seconds": 3.8710797168314457,
+                  "exit_code": 0,
+                  "pid": 690702
+                },
+                "apply": {
+                  "seconds": 0.0005320552736520767
+                },
+                "compile": {
+                  "seconds": 1.3455124166794121,
+                  "exit_code": 1,
+                  "pid": 691032
+                }
+              }
+            },
+            {
+              "id": "0db607923111bf656071182a864133faa19d0da0eac0ef80d8733c0e1193e68c",
+              "completed": true,
+              "status": "tests_failed",
+              "completed_seconds": 28.48288510274142,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.00017158174887299538
+                },
+                "checkout": {
+                  "seconds": 3.8149246680550277,
+                  "exit_code": 0,
+                  "pid": 691090
+                },
+                "apply": {
+                  "seconds": 0.0004890682175755501
+                },
+                "compile": {
+                  "seconds": 4.529015474021435,
+                  "exit_code": 0,
+                  "pid": 691624
+                },
+                "test": {
+                  "seconds": 20.137703978922218,
+                  "exit_code": 0,
+                  "pid": 691952
+                }
+              }
+            },
+            {
+              "id": "9bf65e269485eaebb1ddb66b2f0341d0430369e4fa8df23e0c293ba5634ad464",
+              "completed": true,
+              "status": "compile_failed",
+              "completed_seconds": 5.0224402588792145,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.00014105765148997307
+                },
+                "checkout": {
+                  "seconds": 3.6433489290066063,
+                  "exit_code": 0,
+                  "pid": 698930
+                },
+                "apply": {
+                  "seconds": 0.0005691070109605789
+                },
+                "compile": {
+                  "seconds": 1.3780208309181035,
+                  "exit_code": 1,
+                  "pid": 699177
+                }
+              }
+            },
+            {
+              "id": "3b98d4027253911cc2e38e95dbede395642385a23de74c2e12f13f62a74e749f",
+              "completed": true,
+              "status": "compile_failed",
+              "completed_seconds": 5.162887285929173,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.00037438981235027313
+                },
+                "checkout": {
+                  "seconds": 3.67160672461614,
+                  "exit_code": 0,
+                  "pid": 699229
+                },
+                "apply": {
+                  "seconds": 0.0006058658473193645
+                },
+                "compile": {
+                  "seconds": 1.4899074444547296,
+                  "exit_code": 1,
+                  "pid": 700087
+                }
+              }
+            },
+            {
+              "id": "703d32050c622ce92c3141a39f5e6f6e90d3f8edb9309e50b2849eb0d385e201",
+              "completed": true,
+              "status": "tests_failed",
+              "completed_seconds": 27.342749749310315,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.000189146026968956
+                },
+                "checkout": {
+                  "seconds": 3.8682453129440546,
+                  "exit_code": 0,
+                  "pid": 700251
+                },
+                "apply": {
+                  "seconds": 0.000910548958927393
+                },
+                "compile": {
+                  "seconds": 4.553997677285224,
+                  "exit_code": 0,
+                  "pid": 700602
+                },
+                "test": {
+                  "seconds": 18.91869331104681,
+                  "exit_code": 0,
+                  "pid": 701021
+                }
+              }
+            },
+            {
+              "id": "52c9615290f1c963b3b2739ee61cbdfe1d9ac602be95d40ffb15f930e118a7c8",
+              "completed": false,
+              "status": "censored",
+              "completed_seconds": null,
+              "stages": null
+            }
+          ]
+        },
+        {
+          "arm": "fusion5_mean",
+          "returned_id": "07dd62457777d16154a509e658181578e0dc772f2f3b3557f0b4e346eb13271b",
+          "known_correct": 0,
+          "known_incorrect": 1,
+          "unknown": 0,
+          "decision_seconds": 55.461215424817055,
+          "submission_to_decision_seconds": 55.46153772203252,
+          "feature_seconds": 1.905686933081597,
+          "feedback_preparation_seconds": 0,
+          "interrupted_stage": null,
+          "attempted_candidates": [
+            {
+              "id": "579465497f82171de0604d142b221c53ce6740e7a552420e0cf0222c7ae01d5f",
+              "completed": true,
+              "status": "tests_failed",
+              "completed_seconds": 26.503105951007456,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.00033629918470978737
+                },
+                "checkout": {
+                  "seconds": 3.82967020990327,
+                  "exit_code": 0,
+                  "pid": 665325
+                },
+                "apply": {
+                  "seconds": 0.0005632229149341583
+                },
+                "compile": {
+                  "seconds": 4.268133157864213,
+                  "exit_code": 0,
+                  "pid": 665914
+                },
+                "test": {
+                  "seconds": 18.403727374970913,
+                  "exit_code": 0,
+                  "pid": 666267
+                }
+              }
+            },
+            {
+              "id": "07dd62457777d16154a509e658181578e0dc772f2f3b3557f0b4e346eb13271b",
+              "completed": true,
+              "status": "passed",
+              "completed_seconds": 26.827391784172505,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.00010974286124110222
+                },
+                "checkout": {
+                  "seconds": 3.6072684857062995,
+                  "exit_code": 0,
+                  "pid": 673682
+                },
+                "apply": {
+                  "seconds": 0.0005569988861680031
+                },
+                "compile": {
+                  "seconds": 4.473432314116508,
+                  "exit_code": 0,
+                  "pid": 673975
+                },
+                "test": {
+                  "seconds": 18.745420439634472,
+                  "exit_code": 0,
+                  "pid": 674423
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "defect": "Closure-31",
+      "budget": 240,
+      "left": "fusion5_feedback",
+      "right": "fusion5_mean",
+      "known_correct_delta": 1,
+      "first_observed_order_divergence": 2,
+      "explanation_class": "Observed candidate order changed; inspect full stage traces before attributing all timing differences to it.",
+      "traces": [
+        {
+          "arm": "fusion5_feedback",
+          "returned_id": "4396aa1455e3a251e4da49c0a20c28ac8a5e406fde879122f6e32bd34581890f",
+          "known_correct": 1,
+          "known_incorrect": 0,
+          "unknown": 0,
+          "decision_seconds": 205.49378611007705,
+          "submission_to_decision_seconds": 205.49399895081297,
+          "feature_seconds": 0.9938465473242104,
+          "feedback_preparation_seconds": 0.07936425879597664,
+          "interrupted_stage": null,
+          "attempted_candidates": [
+            {
+              "id": "b9530bac5114f84951fa05646ae2013a444508a18dacff3d9bc430c16f73de72",
+              "completed": true,
+              "status": "compile_failed",
+              "completed_seconds": 16.404188299085945,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.00011901091784238815
+                },
+                "checkout": {
+                  "seconds": 9.673265168908983,
+                  "exit_code": 0,
+                  "pid": 509120
+                },
+                "apply": {
+                  "seconds": 0.0007959487847983837
+                },
+                "compile": {
+                  "seconds": 6.729661444667727,
+                  "exit_code": 1,
+                  "pid": 512440
+                }
+              }
+            },
+            {
+              "id": "0c59b66cf881472f3d59acd310c836d8e8e4520244caf0501357a4f3581a0605",
+              "completed": true,
+              "status": "tests_failed",
+              "completed_seconds": 92.4424992823042,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.00035372329875826836
+                },
+                "checkout": {
+                  "seconds": 10.877379430923611,
+                  "exit_code": 0,
+                  "pid": 514471
+                },
+                "apply": {
+                  "seconds": 0.009003853891044855
+                },
+                "compile": {
+                  "seconds": 11.605886079836637,
+                  "exit_code": 0,
+                  "pid": 524079
+                },
+                "test": {
+                  "seconds": 69.9492091848515,
+                  "exit_code": 0,
+                  "pid": 527490
+                }
+              }
+            },
+            {
+              "id": "1c10c091c320290e5575f1da52c17c7d8ab8a3ed22848170abc852d0f6ee3a48",
+              "completed": true,
+              "status": "compile_failed",
+              "completed_seconds": 8.371301324106753,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.00019183102995157242
+                },
+                "checkout": {
+                  "seconds": 3.7790361689403653,
+                  "exit_code": 0,
+                  "pid": 557505
+                },
+                "apply": {
+                  "seconds": 0.0011918679811060429
+                },
+                "compile": {
+                  "seconds": 4.590462357271463,
+                  "exit_code": 1,
+                  "pid": 559187
+                }
+              }
+            },
+            {
+              "id": "4396aa1455e3a251e4da49c0a20c28ac8a5e406fde879122f6e32bd34581890f",
+              "completed": true,
+              "status": "passed",
+              "completed_seconds": 86.98424600204453,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.000231174286454916
+                },
+                "checkout": {
+                  "seconds": 3.5772638521157205,
+                  "exit_code": 0,
+                  "pid": 561094
+                },
+                "apply": {
+                  "seconds": 0.0009121960029006004
+                },
+                "compile": {
+                  "seconds": 10.819109907839447,
+                  "exit_code": 0,
+                  "pid": 567672
+                },
+                "test": {
+                  "seconds": 72.58606813009828,
+                  "exit_code": 0,
+                  "pid": 571571
+                }
+              }
+            }
+          ]
+        },
+        {
+          "arm": "fusion5_mean",
+          "returned_id": "",
+          "known_correct": 0,
+          "known_incorrect": 0,
+          "unknown": 0,
+          "decision_seconds": 240.00060221878812,
+          "submission_to_decision_seconds": 240.00223691388965,
+          "feature_seconds": 1.718260229099542,
+          "feedback_preparation_seconds": 0,
+          "interrupted_stage": {
+            "stage": "test",
+            "id": "4396aa1455e3a251e4da49c0a20c28ac8a5e406fde879122f6e32bd34581890f"
+          },
+          "attempted_candidates": [
+            {
+              "id": "b9530bac5114f84951fa05646ae2013a444508a18dacff3d9bc430c16f73de72",
+              "completed": true,
+              "status": "compile_failed",
+              "completed_seconds": 8.729505299124867,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.015220722183585167
+                },
+                "checkout": {
+                  "seconds": 4.034161888062954,
+                  "exit_code": 0,
+                  "pid": 168023
+                },
+                "apply": {
+                  "seconds": 0.0014404519461095333
+                },
+                "compile": {
+                  "seconds": 4.678184266667813,
+                  "exit_code": 1,
+                  "pid": 169049
+                }
+              }
+            },
+            {
+              "id": "0c59b66cf881472f3d59acd310c836d8e8e4520244caf0501357a4f3581a0605",
+              "completed": true,
+              "status": "tests_failed",
+              "completed_seconds": 83.8741787597537,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.0007215198129415512
+                },
+                "checkout": {
+                  "seconds": 3.1539908703416586,
+                  "exit_code": 0,
+                  "pid": 170748
+                },
+                "apply": {
+                  "seconds": 0.000914514996111393
+                },
+                "compile": {
+                  "seconds": 11.44523897394538,
+                  "exit_code": 0,
+                  "pid": 171814
+                },
+                "test": {
+                  "seconds": 69.27265847614035,
+                  "exit_code": 0,
+                  "pid": 176065
+                }
+              }
+            },
+            {
+              "id": "8c0720e7fe7b4bfc7abadf5b2d2661d4b854938d1aaff21d9a03764c2d33c951",
+              "completed": true,
+              "status": "tests_failed",
+              "completed_seconds": 87.22523331968114,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.2872522249817848
+                },
+                "checkout": {
+                  "seconds": 10.45704411296174,
+                  "exit_code": 0,
+                  "pid": 212478
+                },
+                "apply": {
+                  "seconds": 0.0058062076568603516
+                },
+                "compile": {
+                  "seconds": 11.28841490112245,
+                  "exit_code": 0,
+                  "pid": 215176
+                },
+                "test": {
+                  "seconds": 65.18609212199226,
+                  "exit_code": 0,
+                  "pid": 219330
+                }
+              }
+            },
+            {
+              "id": "88619f2d27225bf20ade0fc1766243ba211fde6f61b3ea5f6c04b757e1063eb9",
+              "completed": true,
+              "status": "compile_failed",
+              "completed_seconds": 10.833934585098177,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.16520319320261478
+                },
+                "checkout": {
+                  "seconds": 4.927444867324084,
+                  "exit_code": 0,
+                  "pid": 264816
+                },
+                "apply": {
+                  "seconds": 0.004721255972981453
+                },
+                "compile": {
+                  "seconds": 5.736095144879073,
+                  "exit_code": 1,
+                  "pid": 265995
+                }
+              }
+            },
+            {
+              "id": "1c10c091c320290e5575f1da52c17c7d8ab8a3ed22848170abc852d0f6ee3a48",
+              "completed": true,
+              "status": "compile_failed",
+              "completed_seconds": 7.859789269044995,
+              "stages": {
+                "candidate_load": {
+                  "seconds": 0.060846936888992786
+                },
+                "checkout": {
+                  "seconds": 3.3091177004389465,
+                  "exit_code": 0,
+                  "pid": 268151
+                },
+                "apply": {
+                  "seconds": 0.001308751292526722
+                },
+                "compile": {
+                  "seconds": 4.48810605192557,
+                  "exit_code": 1,
+                  "pid": 269277
+                }
+              }
+            },
+            {
+              "id": "4396aa1455e3a251e4da49c0a20c28ac8a5e406fde879122f6e32bd34581890f",
+              "completed": false,
+              "status": "censored",
+              "completed_seconds": null,
+              "stages": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

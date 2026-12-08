@@ -1,0 +1,369 @@
+{
+  "completed_utc": "2026-12-08T04:36:51.697348+00:00",
+  "completed_jobs": 108,
+  "defects": 18,
+  "scope": "Development-only fresh validation round. All same 18 known-repairable development defects; one repetition, not independent confirmation or overall benchmark repair rate.",
+  "physical_gpus": [
+    5,
+    4,
+    3
+  ],
+  "gpu_model": "NVIDIA GeForce RTX 4090",
+  "batch_size": 1,
+  "all_model_weights_on_gpu": true,
+  "boundary": "Starts with already-generated fixed candidates, not LLM candidate generation. End-to-end here means candidate-pool-to-validation-decision.",
+  "results": [
+    {
+      "budget": 120,
+      "arm": "fusion5_feedback",
+      "jobs": 18,
+      "known_correct": 12,
+      "known_incorrect": 0,
+      "unknown": 0,
+      "known_correct_within_submission_budget": 12,
+      "status_counts": {
+        "returned": 12,
+        "budget_timeout": 6
+      },
+      "completed_candidates": 41
+    },
+    {
+      "budget": 120,
+      "arm": "fusion5_guarded",
+      "jobs": 18,
+      "known_correct": 13,
+      "known_incorrect": 1,
+      "unknown": 0,
+      "known_correct_within_submission_budget": 13,
+      "status_counts": {
+        "returned": 14,
+        "budget_timeout": 4
+      },
+      "completed_candidates": 36
+    },
+    {
+      "budget": 120,
+      "arm": "fusion5_mean",
+      "jobs": 18,
+      "known_correct": 12,
+      "known_incorrect": 1,
+      "unknown": 0,
+      "known_correct_within_submission_budget": 12,
+      "status_counts": {
+        "returned": 13,
+        "budget_timeout": 5
+      },
+      "completed_candidates": 40
+    },
+    {
+      "budget": 240,
+      "arm": "fusion5_feedback",
+      "jobs": 18,
+      "known_correct": 14,
+      "known_incorrect": 1,
+      "unknown": 1,
+      "known_correct_within_submission_budget": 14,
+      "status_counts": {
+        "returned": 16,
+        "budget_timeout": 2
+      },
+      "completed_candidates": 51
+    },
+    {
+      "budget": 240,
+      "arm": "fusion5_guarded",
+      "jobs": 18,
+      "known_correct": 13,
+      "known_incorrect": 1,
+      "unknown": 1,
+      "known_correct_within_submission_budget": 13,
+      "status_counts": {
+        "returned": 15,
+        "budget_timeout": 3
+      },
+      "completed_candidates": 48
+    },
+    {
+      "budget": 240,
+      "arm": "fusion5_mean",
+      "jobs": 18,
+      "known_correct": 13,
+      "known_incorrect": 1,
+      "unknown": 1,
+      "known_correct_within_submission_budget": 13,
+      "status_counts": {
+        "returned": 15,
+        "budget_timeout": 3
+      },
+      "completed_candidates": 47
+    }
+  ],
+  "paired_correctness": [
+    {
+      "budget": 120,
+      "left": "fusion5_feedback",
+      "right": "fusion5_mean",
+      "n": 18,
+      "count_difference": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "paired_bootstrap_95_count_interval": [
+        0.0,
+        0.0
+      ],
+      "limitation": "Development-cohort descriptive bootstrap; not a new confirmatory test after model selection"
+    },
+    {
+      "budget": 120,
+      "left": "fusion5_guarded",
+      "right": "fusion5_mean",
+      "n": 18,
+      "count_difference": 1.0,
+      "wins": 1,
+      "losses": 0,
+      "paired_bootstrap_95_count_interval": [
+        0.0,
+        3.0
+      ],
+      "limitation": "Development-cohort descriptive bootstrap; not a new confirmatory test after model selection"
+    },
+    {
+      "budget": 120,
+      "left": "fusion5_guarded",
+      "right": "fusion5_feedback",
+      "n": 18,
+      "count_difference": 1.0,
+      "wins": 1,
+      "losses": 0,
+      "paired_bootstrap_95_count_interval": [
+        0.0,
+        3.0
+      ],
+      "limitation": "Development-cohort descriptive bootstrap; not a new confirmatory test after model selection"
+    },
+    {
+      "budget": 240,
+      "left": "fusion5_feedback",
+      "right": "fusion5_mean",
+      "n": 18,
+      "count_difference": 1.0,
+      "wins": 1,
+      "losses": 0,
+      "paired_bootstrap_95_count_interval": [
+        0.0,
+        3.0
+      ],
+      "limitation": "Development-cohort descriptive bootstrap; not a new confirmatory test after model selection"
+    },
+    {
+      "budget": 240,
+      "left": "fusion5_guarded",
+      "right": "fusion5_mean",
+      "n": 18,
+      "count_difference": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "paired_bootstrap_95_count_interval": [
+        0.0,
+        0.0
+      ],
+      "limitation": "Development-cohort descriptive bootstrap; not a new confirmatory test after model selection"
+    },
+    {
+      "budget": 240,
+      "left": "fusion5_guarded",
+      "right": "fusion5_feedback",
+      "n": 18,
+      "count_difference": -1.0,
+      "wins": 0,
+      "losses": 1,
+      "paired_bootstrap_95_count_interval": [
+        -3.0,
+        0.0
+      ],
+      "limitation": "Development-cohort descriptive bootstrap; not a new confirmatory test after model selection"
+    }
+  ],
+  "paired_order_and_unknown_sensitivity": [
+    {
+      "budget": 120,
+      "left": "fusion5_guarded",
+      "right": "fusion5_mean",
+      "pairs": 18,
+      "same_returned_candidate": 17,
+      "changed_observed_order_prefix": 7,
+      "known_correct_delta": 1,
+      "unknown_label_delta_bounds": [
+        1,
+        1
+      ]
+    },
+    {
+      "budget": 240,
+      "left": "fusion5_guarded",
+      "right": "fusion5_mean",
+      "pairs": 18,
+      "same_returned_candidate": 18,
+      "changed_observed_order_prefix": 7,
+      "known_correct_delta": 0,
+      "unknown_label_delta_bounds": [
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 120,
+      "left": "fusion5_guarded",
+      "right": "fusion5_feedback",
+      "pairs": 18,
+      "same_returned_candidate": 16,
+      "changed_observed_order_prefix": 7,
+      "known_correct_delta": 1,
+      "unknown_label_delta_bounds": [
+        1,
+        1
+      ]
+    },
+    {
+      "budget": 240,
+      "left": "fusion5_guarded",
+      "right": "fusion5_feedback",
+      "pairs": 18,
+      "same_returned_candidate": 17,
+      "changed_observed_order_prefix": 5,
+      "known_correct_delta": -1,
+      "unknown_label_delta_bounds": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "budget": 120,
+      "left": "fusion5_feedback",
+      "right": "fusion5_mean",
+      "pairs": 18,
+      "same_returned_candidate": 17,
+      "changed_observed_order_prefix": 6,
+      "known_correct_delta": 0,
+      "unknown_label_delta_bounds": [
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 240,
+      "left": "fusion5_feedback",
+      "right": "fusion5_mean",
+      "pairs": 18,
+      "same_returned_candidate": 17,
+      "changed_observed_order_prefix": 6,
+      "known_correct_delta": 1,
+      "unknown_label_delta_bounds": [
+        1,
+        1
+      ]
+    }
+  ],
+  "findings": [
+    "At the primary 240-second budget, guarded feedback with online costs ties mean (13 known repairs each) and loses one to simple feedback (14). The tested combination does not establish a stable improvement.",
+    "At 120 seconds the guarded combination returns 13 known-correct patches, versus 12 for mean and simple feedback. The one-defect descriptive bootstrap interval is [0,3], not independent significance.",
+    "Closure-97 at 120 seconds: the combined proposal promotes the correct patch from the third observed position to the second and returns it at 97.5997 seconds. Mean and simple feedback begin it third and time out. No forced fallback occurred before this success, so it is not evidence for the fallback component itself.",
+    "Closure-31 at 240 seconds: after three attempts, the combined proposal recommends the correct patch, but the mandatory fallback chooses the mean-baseline patch instead. That actual validation takes 84.2464 seconds and fails tests. The correct patch is eventually started seventh and censored at the deadline. Simple feedback starts it fourth and returns at 205.4938 seconds; mean starts it sixth and times out.",
+    "The fallback therefore has a concrete harmful scheduling case. Its conditional rank bound is not a guarantee of finite-budget repair quality or elapsed-time safety.",
+    "The 240-second guarded and mean arms return identical candidates for all 18 defects. All three arms return the same unknown-correctness patch for Closure-115 and a known-incorrect test-passing patch for Mockito-38.",
+    "At 120 seconds mean and guarded both return a known-incorrect patch for Mockito-38. Simple feedback times out there instead. This is not an extra correct repair.",
+    "Simple feedback retains its single Closure-31 gain at 240 seconds in another live development round. Reuse of the same defects does not make this an independent confirmation.",
+    "The historical full-path cost audit shows poor calibration and weak candidate-specific ranking signal; local combined-policy gains do not establish general cost-predictor accuracy.",
+    "114 completed compilation-failure events contain compiler diagnostics; all 64 completed test-failure events list the failing test names. These are available inputs for future failure-specific research, not a newly evaluated method.",
+    "11 of 4828 historical development candidates contain JSON wrappers or Markdown fences and failed compilation. They remain in the frozen candidate pool; no post-outcome filtering was performed."
+  ],
+  "actual_mean_seconds": [
+    {
+      "budget": 120,
+      "arm": "fusion5_feedback",
+      "decision": 94.4407212151111,
+      "feature": 1.7865674620908167,
+      "feedback_and_cost_preparation": 0.07675281637865636
+    },
+    {
+      "budget": 120,
+      "arm": "fusion5_guarded",
+      "decision": 86.84995364814273,
+      "feature": 1.796506795540659,
+      "feedback_and_cost_preparation": 0.3081799361906532
+    },
+    {
+      "budget": 120,
+      "arm": "fusion5_mean",
+      "decision": 91.72363241350588,
+      "feature": 1.9028655709957496,
+      "feedback_and_cost_preparation": 0.0
+    },
+    {
+      "budget": 240,
+      "arm": "fusion5_feedback",
+      "decision": 116.20173341884382,
+      "feature": 1.9231411036000483,
+      "feedback_and_cost_preparation": 0.07277297562298675
+    },
+    {
+      "budget": 240,
+      "arm": "fusion5_guarded",
+      "decision": 117.86539597286739,
+      "feature": 1.679462783349057,
+      "feedback_and_cost_preparation": 0.27105187099530464
+    },
+    {
+      "budget": 240,
+      "arm": "fusion5_mean",
+      "decision": 120.21018400066532,
+      "feature": 1.788967126644113,
+      "feedback_and_cost_preparation": 0.0
+    }
+  ],
+  "timing_limitations": [
+    "Decision means include both deadline timeouts and early returns, including incorrect/unknown returns; they are not time-to-correct means.",
+    "This is a shared machine with one repetition per cell. Do not infer causal throughput or hardware speedup from cross-round latency differences.",
+    "Models are warm and candidates pre-generated. Queue and cleanup are recorded separately; strict submission-budget correct counts agree in this round."
+  ],
+  "quality_checks": {
+    "choices_verified": 286,
+    "forced_fallbacks": 12,
+    "deviations": 19,
+    "completed_execution_attempts": 108,
+    "feature_failures": [],
+    "feature_recoveries": [],
+    "infrastructure_attempts": [],
+    "anomalies": [],
+    "input_integrity": true,
+    "fresh_repeated_score_max_absolute_difference": 0.0,
+    "orphan_job_processes": [],
+    "work_directory_empty": true,
+    "owned_feature_service_stopped": true
+  },
+  "analysis_incident": {
+    "utc": "2026-12-08T04:35:16.379448+00:00",
+    "scope": "Post-run analysis only; no worker, policy, input or experiment outcome modified",
+    "cause": "Summary job filenames omit the attempt suffix; event keys include it. One explanatory read failed and an observability filter silently selected zero events.",
+    "fix": "Use the job key stored in JSON for membership; remove an unused explanatory read. Assert extracted failure count equals the independent candidate-outcomes event count.",
+    "experiment_rerun": false
+  },
+  "research_decision": "Do not present the guarded combination as an established second innovation. Prioritize failure-specific observable evidence and appropriate project-history cost baselines, with simple format/syntax controls and an untouched confirmation cohort after freezing the method. Across-defect budget allocation is a separate proposed problem, not a completed replacement contribution.",
+  "sources": [
+    {
+      "name": "SeAPR",
+      "url": "https://arxiv.org/abs/2104.04611",
+      "relevance": "Patch-execution feedback for adaptive prioritization is prior work."
+    },
+    {
+      "name": "AccPR",
+      "url": "https://xgdsmileboy.github.io/files/paper/fse21-src.pdf",
+      "relevance": "Neural representations and adaptive failure-neighbor filtering are prior work."
+    },
+    {
+      "name": "RePair",
+      "url": "https://aclanthology.org/2024.findings-acl.973/",
+      "relevance": "Process feedback for iterative repair-policy optimization is prior work; it is a different setting from this fixed-pool scheduler."
+    }
+  ]
+}

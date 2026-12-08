@@ -37,6 +37,8 @@ def main(root):
     names=['protocol.json','implementation-check.json','parity.json','gpu-1-ready.json','execution-settings.json',
         'main-launch.json','main-exit.json','github-preregistration.json','complete.json','fresh-tensor-inventory.json',
         'analysis/report.json','analysis/paired-outcomes.json','analysis/feedback-trace-audit.json','round-conclusion.json',
+        'analysis/final-integrity-audit.json','analysis/feedback-observability.json','analysis/paired-case-explanations.json',
+        'analysis/cost-scale-decomposition.json','final-audit-exit.json','analysis-script-incident.json','placement-adjustment.json',
         'gpu-inventory-at-launch.json','resource-sampler-launch.json','runtime-environment.json',
         'input-integrity-audit.json','process-audit.json','gpu-service-stop.json','cost-model.json']
     names.extend(p.name for p in sorted(root.glob('gpu-*-ready.json')) if p.name not in names)

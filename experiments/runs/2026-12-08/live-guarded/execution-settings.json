@@ -1,0 +1,20 @@
+{
+  "protocol_sha256": "3563a8a8a67c793b2da6b93bc48a4901e9706d68d2c988ee92c2e94a7901a174",
+  "code": {
+    "live_e2e_package.py": "5dfa457c2fe01c9ab8b7ff0b533eb9b7ffbb28dd822d460635a6161d993bb61d",
+    "live_e2e_worker.py": "d9608577640e444fa936d1ec9d03fa201aeaa744d694eee1f4c7e3127d55751b",
+    "guarded_scheduler.py": "7990a490aba0dfd7a29efdd528fe5b712071a945e74c3b939dc7378df8ba6f63",
+    "live_e2e_final_audit.py": "8d88412bff7a59fc34ed5846fa08e958c09f8d5042e5055b15fd558d5389996f",
+    "live_e2e_parity.py": "c0ef1d0bd6d31f6b318324fa3a2937b3b48dc7b26ec3aa99fc18de26d53e5c96",
+    "live_e2e_run.py": "cd552d042380d587cc4ffebf9dee6901ab2fe9896591e21dd1feae4361e0c99e",
+    "live_e2e_features.py": "e03bae689e175552a05c248446809c5915563c05fe75dfd3831d90bd2c8fe966",
+    "live_feedback.py": "6fe170e427e92581e9b2e20c5ce8d5437ff93af692331a8f4b7499c6c66ded28"
+  },
+  "dependencies": {
+    "/home/keyan/TYY/thesis-experiments/full-analysis-code/full_suite.py": "4fca440255c456c1861204a64e78598572fd8783cf178ee6a8636679c5349c08",
+    "/home/keyan/TYY/thesis-experiments/full-analysis-code/public_pilot.py": "47d9e6acb3eb9e9adf1343f15fcb12caa444579a616fd25e5e4f488c2ae1e500",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/code/optimization_encode.py": "3597aa64f441e53f972044173c70db0aad5d3fdfe8c051594fefc52d322e1b16",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/code/optimization_score_hardneg.py": "123123730d6480bc02e00c50ce807309c440407b953c860569910f55aa7fe3c7"
+  },
+  "java_options": "-Djava.awt.headless=true -Xmx2g -XX:ParallelGCThreads=2 -XX:ConcGCThreads=1"
+}

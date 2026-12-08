@@ -1,0 +1,36 @@
+{
+  "utc": "2026-12-08T04:32:35.037921+00:00",
+  "scope": "Post-run explanatory historical diagnostic; no new policy or active model changes.",
+  "eligible_defects": 139,
+  "eligible_candidates": 929,
+  "components": {
+    "between_projects": 0.19240614917942475,
+    "between_defects_within_project": 0.1464130517095756,
+    "within_defects": 0.003217802717855971
+  },
+  "variance_fractions": {
+    "between_projects": 0.562530215007321,
+    "between_defects_within_project": 0.4280620230139353,
+    "within_defects": 0.0094077619787436
+  },
+  "project_log_mean_cost": {
+    "Closure": {
+      "geometric_mean_seconds": 105.45767063402316,
+      "defects": 96
+    },
+    "Mockito": {
+      "geometric_mean_seconds": 79.67431266970982,
+      "defects": 23
+    },
+    "Time": {
+      "geometric_mean_seconds": 29.633054201034692,
+      "defects": 20
+    }
+  },
+  "limitations": [
+    "Equal defect weighting and equal candidate weighting within a defect. Completed compile-and-test paths only; compile failures and censored validations excluded.",
+    "Between-project differences do not justify using future evaluation-project outcomes to fit or calibrate a held-project predictor.",
+    "This decomposition does not establish causal hardware effects or a useful candidate-ranking feature."
+  ],
+  "manifest_sha256": "b930540d8d2518f5b5dd2f7b4926172615e861d79fd9bb0fdb300ee296124b52"
+}
