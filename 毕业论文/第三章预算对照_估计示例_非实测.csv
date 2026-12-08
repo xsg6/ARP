@@ -1,0 +1,6 @@
+﻿data_kind,source,method,assumed_repairable_defects,assumed_candidates_per_defect,K,retained_at_K,time_budget_seconds_per_defect,retained_at_time_budget,assumed_matched_retained,estimated_total_hours
+synthetic_illustration,人工设定，非实测,生成概率,100,50,20,83,600,77,95,18.6
+synthetic_illustration,人工设定，非实测,ODS 概率排序,100,50,20,85,600,79,95,19.4
+synthetic_illustration,人工设定，非实测,熵差排序,100,50,20,87,600,82,95,17.9
+synthetic_illustration,人工设定，非实测,最终状态融合,100,50,20,88,600,83,95,17.5
+synthetic_illustration,人工设定，非实测,多前缀语义,100,50,20,90,600,84,95,17.2
