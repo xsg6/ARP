@@ -1,0 +1,7 @@
+{
+  "utc": "2026-12-08T03:52:12.537137+00:00",
+  "replay_jobs": 9504,
+  "defects": 198,
+  "policies": 12,
+  "scope": "Development only, historical validation durations with measured selector CPU charged; not fresh real end-to-end timing or independent significance."
+}

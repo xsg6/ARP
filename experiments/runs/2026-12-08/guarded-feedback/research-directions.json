@@ -1,0 +1,56 @@
+{
+  "status": "Research hypotheses, not established novelty or a replacement of the frozen live policy.",
+  "diagnosis": "The present within-defect candidate scheduler lacks reliable candidate-specific cost signal. The main observed cost variation is at the defect level.",
+  "directions": [
+    {
+      "priority": 1,
+      "name": "Failure-specific evidence before semantic propagation",
+      "work": "Capture per-test outcomes and compiler error categories for selected actions, then test whether those observations predict outcomes of remaining candidates on development-only folds.",
+      "comparison": "Faithful SeAPR where required test-level data exist; simple mean and bounded semantic feedback; no hard pruning without auditing missed correct patches.",
+      "boundary": "Feedback plus similarity alone is established prior work. A distinct mechanism and independent evaluation are required."
+    },
+    {
+      "priority": 2,
+      "name": "Separate new-project and existing-project timing regimes",
+      "work": "Report held-project generalization separately from held-defect prediction using historical bugs from the same project. Require useful within-defect ranking before using cost to change candidate order.",
+      "comparison": "Project-median and current-candidate stage measurements, calibrated only on training/calibration defects.",
+      "boundary": "A common cost multiplier across all remaining candidates cannot by itself improve their ranking."
+    },
+    {
+      "priority": 3,
+      "name": "Study allocation across defects under a shared budget",
+      "work": "Treat cross-defect allocation as an explicitly new problem; freeze arrivals, available information, fairness limits and total CPU/GPU/elapsed budget before evaluation.",
+      "comparison": "Equal per-defect budgets, round robin, shortest predicted full validation, and a fixed success-score policy.",
+      "boundary": "Hold the entire evaluation batch out of all training and calibration. Per-defect leave-one-out predictions trained on other bugs in the same evaluation batch would leak future batch outcomes. No novelty claim is currently made."
+    }
+  ],
+  "evaluation_requirements": [
+    "Keep every current development round in the record, including null and negative results; do not relabel reused defects as independent test data.",
+    "Freeze one mechanism, parameters, primary metric, budgets, and stopping rule before touching an untouched confirmation cohort.",
+    "Use defect-level paired inference and uncertainty intervals. Repeated budgets, policies, candidates, and timings are not independent defect samples.",
+    "Record unknown correctness separately; test-passing is not synonymous with semantically correct.",
+    "For timing replication, use balanced repetitions and record queue, encoding, prediction, validation, cleanup, cold-start and generation boundaries explicitly."
+  ],
+  "sources": [
+    {
+      "name": "SeAPR",
+      "url": "https://lingming.cs.illinois.edu/publications/icse2022b.pdf",
+      "relevance": "Observed validation feedback for patch prioritization is established prior work."
+    },
+    {
+      "name": "AccPR",
+      "url": "https://xgdsmileboy.github.io/files/paper/fse21-src.pdf",
+      "relevance": "Neural representations plus failure-neighbor filtering already exist; this round does not establish novelty."
+    },
+    {
+      "name": "Contextual Conservative Interleaving Bandits, ICML 2023",
+      "url": "https://proceedings.mlr.press/v202/takemura23a.html",
+      "relevance": "Interleaving against baseline actions is established. Our simple rank guard does not satisfy or inherit that work's reward-safety theorem."
+    },
+    {
+      "name": "Conservative Contextual Bandits: Beyond Linear Representations, ICLR 2025",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/dbca58f35bddc6e4003b2dd80e42f838-Abstract-Conference.html",
+      "relevance": "Baseline safety has explicit modeling assumptions; do not describe our empirical guard as a proven conservative contextual bandit."
+    }
+  ]
+}

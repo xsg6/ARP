@@ -1,0 +1,785 @@
+[
+  {
+    "policy": "bonus",
+    "baseline": "mean",
+    "budget": 60,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "bonus",
+    "baseline": "mean",
+    "budget": 120,
+    "delta": 2,
+    "wins": 2,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      2,
+      2
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      5.0
+    ],
+    "changed_defects": {
+      "Closure-11": 1,
+      "Closure-97": 1
+    }
+  },
+  {
+    "policy": "bonus",
+    "baseline": "mean",
+    "budget": 240,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      -1,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "bonus",
+    "baseline": "mean",
+    "budget": 480,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "feedback",
+    "baseline": "mean",
+    "budget": 60,
+    "delta": 1,
+    "wins": 1,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      1,
+      1
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      3.0
+    ],
+    "changed_defects": {
+      "Mockito-34": 1
+    }
+  },
+  {
+    "policy": "feedback",
+    "baseline": "mean",
+    "budget": 120,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "feedback",
+    "baseline": "mean",
+    "budget": 240,
+    "delta": 1,
+    "wins": 1,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      1
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      3.0
+    ],
+    "changed_defects": {
+      "Closure-31": 1
+    }
+  },
+  {
+    "policy": "feedback",
+    "baseline": "mean",
+    "budget": 480,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "consensus_feedback",
+    "baseline": "mean",
+    "budget": 60,
+    "delta": 1,
+    "wins": 1,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      1,
+      1
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      3.0
+    ],
+    "changed_defects": {
+      "Mockito-34": 1
+    }
+  },
+  {
+    "policy": "consensus_feedback",
+    "baseline": "mean",
+    "budget": 120,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "consensus_feedback",
+    "baseline": "mean",
+    "budget": 240,
+    "delta": 1,
+    "wins": 1,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      1
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      3.0
+    ],
+    "changed_defects": {
+      "Closure-31": 1
+    }
+  },
+  {
+    "policy": "consensus_feedback",
+    "baseline": "mean",
+    "budget": 480,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "guard_feedback",
+    "baseline": "mean",
+    "budget": 60,
+    "delta": 1,
+    "wins": 1,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      1,
+      1
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      3.0
+    ],
+    "changed_defects": {
+      "Mockito-34": 1
+    }
+  },
+  {
+    "policy": "guard_feedback",
+    "baseline": "mean",
+    "budget": 120,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "guard_feedback",
+    "baseline": "mean",
+    "budget": 240,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      -1,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "guard_feedback",
+    "baseline": "mean",
+    "budget": 480,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "deadline_static",
+    "baseline": "mean",
+    "budget": 60,
+    "delta": 1,
+    "wins": 1,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      1,
+      1
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      3.0
+    ],
+    "changed_defects": {
+      "Mockito-29": 1
+    }
+  },
+  {
+    "policy": "deadline_static",
+    "baseline": "mean",
+    "budget": 120,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "deadline_static",
+    "baseline": "mean",
+    "budget": 240,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "deadline_static",
+    "baseline": "mean",
+    "budget": 480,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "deadline_online",
+    "baseline": "mean",
+    "budget": 60,
+    "delta": 1,
+    "wins": 1,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      1,
+      1
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      3.0
+    ],
+    "changed_defects": {
+      "Mockito-29": 1
+    }
+  },
+  {
+    "policy": "deadline_online",
+    "baseline": "mean",
+    "budget": 120,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "deadline_online",
+    "baseline": "mean",
+    "budget": 240,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "deadline_online",
+    "baseline": "mean",
+    "budget": 480,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "feedback_deadline_static",
+    "baseline": "mean",
+    "budget": 60,
+    "delta": 1,
+    "wins": 1,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      1,
+      1
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      3.0
+    ],
+    "changed_defects": {
+      "Mockito-29": 1
+    }
+  },
+  {
+    "policy": "feedback_deadline_static",
+    "baseline": "mean",
+    "budget": 120,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "feedback_deadline_static",
+    "baseline": "mean",
+    "budget": 240,
+    "delta": 1,
+    "wins": 1,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      1
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      3.0
+    ],
+    "changed_defects": {
+      "Closure-31": 1
+    }
+  },
+  {
+    "policy": "feedback_deadline_static",
+    "baseline": "mean",
+    "budget": 480,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "feedback_deadline_online",
+    "baseline": "mean",
+    "budget": 60,
+    "delta": 1,
+    "wins": 1,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      1,
+      1
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      3.0
+    ],
+    "changed_defects": {
+      "Mockito-29": 1
+    }
+  },
+  {
+    "policy": "feedback_deadline_online",
+    "baseline": "mean",
+    "budget": 120,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "feedback_deadline_online",
+    "baseline": "mean",
+    "budget": 240,
+    "delta": 1,
+    "wins": 1,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      1
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      3.0
+    ],
+    "changed_defects": {
+      "Closure-31": 1
+    }
+  },
+  {
+    "policy": "feedback_deadline_online",
+    "baseline": "mean",
+    "budget": 480,
+    "delta": 1,
+    "wins": 1,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      1,
+      1
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      3.0
+    ],
+    "changed_defects": {
+      "Closure-86": 1
+    }
+  },
+  {
+    "policy": "guard_feedback_deadline_online",
+    "baseline": "mean",
+    "budget": 60,
+    "delta": 1,
+    "wins": 1,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      1,
+      1
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      3.0
+    ],
+    "changed_defects": {
+      "Mockito-29": 1
+    }
+  },
+  {
+    "policy": "guard_feedback_deadline_online",
+    "baseline": "mean",
+    "budget": 120,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "guard_feedback_deadline_online",
+    "baseline": "mean",
+    "budget": 240,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      -1,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "guard_feedback_deadline_online",
+    "baseline": "mean",
+    "budget": 480,
+    "delta": 1,
+    "wins": 1,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      1,
+      1
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      3.0
+    ],
+    "changed_defects": {
+      "Closure-86": 1
+    }
+  },
+  {
+    "policy": "consensus_guard_feedback_deadline_online",
+    "baseline": "mean",
+    "budget": 60,
+    "delta": 1,
+    "wins": 1,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      1,
+      1
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      3.0
+    ],
+    "changed_defects": {
+      "Mockito-29": 1
+    }
+  },
+  {
+    "policy": "consensus_guard_feedback_deadline_online",
+    "baseline": "mean",
+    "budget": 120,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "consensus_guard_feedback_deadline_online",
+    "baseline": "mean",
+    "budget": 240,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      -1,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "consensus_guard_feedback_deadline_online",
+    "baseline": "mean",
+    "budget": 480,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "guard_deadline_online",
+    "baseline": "mean",
+    "budget": 60,
+    "delta": 1,
+    "wins": 1,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      1,
+      1
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      3.0
+    ],
+    "changed_defects": {
+      "Mockito-29": 1
+    }
+  },
+  {
+    "policy": "guard_deadline_online",
+    "baseline": "mean",
+    "budget": 120,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "guard_deadline_online",
+    "baseline": "mean",
+    "budget": 240,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  },
+  {
+    "policy": "guard_deadline_online",
+    "baseline": "mean",
+    "budget": 480,
+    "delta": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown_delta_bounds": [
+      0,
+      0
+    ],
+    "descriptive_bootstrap_interval": [
+      0.0,
+      0.0
+    ],
+    "changed_defects": {}
+  }
+]

@@ -1,0 +1,2349 @@
+{
+  "utc": "2026-12-08T04:09:59.984678+00:00",
+  "scope": "Post-replay exploratory diagnostic, fixed simple history baseline, no repair-policy selection or modifications.",
+  "historical_structure": {
+    "compiled_candidates": 929,
+    "defects": 139,
+    "between_defect_log_variance": 0.3388192008890004,
+    "within_defect_log_variance": 0.003217802717855971,
+    "between_defect_variance_fraction": 0.9905922380212564,
+    "within_defect_runtime_cv": {
+      "n": 100,
+      "median": 0.060166079974185306,
+      "q10": 0.029704343351648912,
+      "q90": 0.09439784707278696
+    },
+    "within_defect_frozen_prediction_spearman": {
+      "n": 90,
+      "median": 0.008333333333333333,
+      "q10": -0.5314285714285716,
+      "q90": 0.49999999999999994
+    }
+  },
+  "history_regime_comparison": [
+    {
+      "project": "all",
+      "defects": 139,
+      "candidate_rows": 929,
+      "history_mae": 29.3491936769916,
+      "frozen_lopo_mae": 66.89532649171807,
+      "history_coverage90": 0.8843360476454002,
+      "frozen_lopo_coverage90": 0.529283976993178
+    },
+    {
+      "project": "Closure",
+      "defects": 96,
+      "candidate_rows": 660,
+      "history_mae": 27.70861801374043,
+      "frozen_lopo_mae": 67.44442477396113,
+      "history_coverage90": 0.8952253764753766,
+      "frozen_lopo_coverage90": 0.6210198822863296
+    },
+    {
+      "project": "Mockito",
+      "defects": 23,
+      "candidate_rows": 153,
+      "history_mae": 57.59613513192208,
+      "frozen_lopo_mae": 63.766103995396804,
+      "history_coverage90": 0.8633540372670809,
+      "frozen_lopo_coverage90": 0.5848940914158306
+    },
+    {
+      "project": "Time",
+      "defects": 20,
+      "candidate_rows": 116,
+      "history_mae": 4.739974187427137,
+      "frozen_lopo_mae": 67.85826060772087,
+      "history_coverage90": 0.8561965811965813,
+      "frozen_lopo_coverage90": 0.025
+    }
+  ],
+  "history_per_defect": [
+    {
+      "defect": "Closure-1",
+      "project": "Closure",
+      "n": 8,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.631892219198
+      ],
+      "history_mae": 19.103202450411686,
+      "frozen_lopo_mae": 98.20867524197158,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-10",
+      "project": "Closure",
+      "n": 6,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919808
+      ],
+      "history_mae": 37.935576890820776,
+      "frozen_lopo_mae": 90.9924247091238,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.8333333333333334
+    },
+    {
+      "defect": "Closure-100",
+      "project": "Closure",
+      "n": 2,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        57.33884585910262,
+        173.63189221919805
+      ],
+      "history_mae": 57.52479238010173,
+      "frozen_lopo_mae": 24.284872298119097,
+      "history_coverage90": 0.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-101",
+      "project": "Closure",
+      "n": 18,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        57.040675484405185,
+        173.631892219198
+      ],
+      "history_mae": 56.324145922710045,
+      "frozen_lopo_mae": 21.317411101754352,
+      "history_coverage90": 0.3888888888888889,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-102",
+      "project": "Closure",
+      "n": 7,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.81460570710568,
+        173.631892219198
+      ],
+      "history_mae": 47.021466752716755,
+      "frozen_lopo_mae": 21.04982903008928,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-103",
+      "project": "Closure",
+      "n": 2,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919805
+      ],
+      "history_mae": 47.96371474250381,
+      "frozen_lopo_mae": 22.816675303928612,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-106",
+      "project": "Closure",
+      "n": 7,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        57.33884585910262,
+        173.631892219198
+      ],
+      "history_mae": 67.0624987684619,
+      "frozen_lopo_mae": 3.66312512709613,
+      "history_coverage90": 0.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-107",
+      "project": "Closure",
+      "n": 4,
+      "other_training_defects": 95,
+      "history_median": 111.42638433944387,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919797
+      ],
+      "history_mae": 7.1510489972496885,
+      "frozen_lopo_mae": 92.00966617008051,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-109",
+      "project": "Closure",
+      "n": 1,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919797
+      ],
+      "history_mae": 10.816594280450431,
+      "frozen_lopo_mae": 56.81531481767223,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-11",
+      "project": "Closure",
+      "n": 3,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.631892219198
+      ],
+      "history_mae": 6.0521535820565004,
+      "frozen_lopo_mae": 60.963171016989556,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-111",
+      "project": "Closure",
+      "n": 2,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        171.75644205199782
+      ],
+      "history_mae": 55.351077697853384,
+      "frozen_lopo_mae": 127.95454427364086,
+      "history_coverage90": 0.5,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-112",
+      "project": "Closure",
+      "n": 9,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919808
+      ],
+      "history_mae": 21.901838788341454,
+      "frozen_lopo_mae": 92.50191686396205,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-114",
+      "project": "Closure",
+      "n": 4,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        169.72213585148148
+      ],
+      "history_mae": 99.88476397659053,
+      "frozen_lopo_mae": 179.3242637658119,
+      "history_coverage90": 0.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-115",
+      "project": "Closure",
+      "n": 6,
+      "other_training_defects": 95,
+      "history_median": 111.72734028238624,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919797
+      ],
+      "history_mae": 4.783996632167448,
+      "frozen_lopo_mae": 79.11875262442554,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.16666666666666666
+    },
+    {
+      "defect": "Closure-116",
+      "project": "Closure",
+      "n": 11,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919808
+      ],
+      "history_mae": 21.906554593090558,
+      "frozen_lopo_mae": 98.32750562140983,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-117",
+      "project": "Closure",
+      "n": 3,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919797
+      ],
+      "history_mae": 26.308411097301928,
+      "frozen_lopo_mae": 91.91717520340588,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.3333333333333333
+    },
+    {
+      "defect": "Closure-118",
+      "project": "Closure",
+      "n": 1,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        169.72213585148148
+      ],
+      "history_mae": 84.79940320566186,
+      "frozen_lopo_mae": 146.21693383043737,
+      "history_coverage90": 0.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-119",
+      "project": "Closure",
+      "n": 2,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        171.75644205199782
+      ],
+      "history_mae": 62.15304278527276,
+      "frozen_lopo_mae": 136.78211974705627,
+      "history_coverage90": 0.5,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-120",
+      "project": "Closure",
+      "n": 13,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.6318922191981
+      ],
+      "history_mae": 14.054177615366344,
+      "frozen_lopo_mae": 75.27849646768641,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.9230769230769231
+    },
+    {
+      "defect": "Closure-122",
+      "project": "Closure",
+      "n": 4,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        169.72213585148148
+      ],
+      "history_mae": 84.20821961065178,
+      "frozen_lopo_mae": 144.53893584442253,
+      "history_coverage90": 0.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-123",
+      "project": "Closure",
+      "n": 2,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919797
+      ],
+      "history_mae": 19.32979890532681,
+      "frozen_lopo_mae": 67.85848073469514,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-124",
+      "project": "Closure",
+      "n": 14,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        170.7016410870768
+      ],
+      "history_mae": 67.9216372438722,
+      "frozen_lopo_mae": 139.53639522049008,
+      "history_coverage90": 0.21428571428571427,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-125",
+      "project": "Closure",
+      "n": 10,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919785
+      ],
+      "history_mae": 40.41097982284502,
+      "frozen_lopo_mae": 99.7402646154757,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.5
+    },
+    {
+      "defect": "Closure-126",
+      "project": "Closure",
+      "n": 16,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.631892219198
+      ],
+      "history_mae": 28.511325264206448,
+      "frozen_lopo_mae": 101.08995198399538,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-127",
+      "project": "Closure",
+      "n": 1,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456565,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919797
+      ],
+      "history_mae": 5.381044257368629,
+      "frozen_lopo_mae": 65.74392421890171,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-128",
+      "project": "Closure",
+      "n": 8,
+      "other_training_defects": 95,
+      "history_median": 111.26753907684862,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919797
+      ],
+      "history_mae": 8.21568087713091,
+      "frozen_lopo_mae": 67.59371688682887,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-129",
+      "project": "Closure",
+      "n": 15,
+      "other_training_defects": 95,
+      "history_median": 111.2684635719052,
+      "history_interval90": [
+        56.81460570710568,
+        173.631892219198
+      ],
+      "history_mae": 9.744050589879013,
+      "frozen_lopo_mae": 77.67829597209285,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.4666666666666667
+    },
+    {
+      "defect": "Closure-13",
+      "project": "Closure",
+      "n": 1,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.631892219198
+      ],
+      "history_mae": 37.04893847988808,
+      "frozen_lopo_mae": 108.98195127787264,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-132",
+      "project": "Closure",
+      "n": 1,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.631892219198
+      ],
+      "history_mae": 58.00518683498615,
+      "frozen_lopo_mae": 134.68040430692878,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-133",
+      "project": "Closure",
+      "n": 16,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.631892219198
+      ],
+      "history_mae": 42.90221893636283,
+      "frozen_lopo_mae": 110.12288833666597,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-14",
+      "project": "Closure",
+      "n": 18,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919808
+      ],
+      "history_mae": 18.87226692299248,
+      "frozen_lopo_mae": 80.19217448122458,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.7777777777777778
+    },
+    {
+      "defect": "Closure-15",
+      "project": "Closure",
+      "n": 7,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.6318922191979
+      ],
+      "history_mae": 14.953096501477555,
+      "frozen_lopo_mae": 96.10165445008127,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-17",
+      "project": "Closure",
+      "n": 1,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.631892219198
+      ],
+      "history_mae": 20.235110119133083,
+      "frozen_lopo_mae": 86.0752490555648,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-19",
+      "project": "Closure",
+      "n": 3,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.81460570710568,
+        173.631892219198
+      ],
+      "history_mae": 23.082815543063976,
+      "frozen_lopo_mae": 29.321669134258528,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-2",
+      "project": "Closure",
+      "n": 5,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919805
+      ],
+      "history_mae": 47.90337527995818,
+      "frozen_lopo_mae": 108.37995254123241,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-23",
+      "project": "Closure",
+      "n": 2,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919805
+      ],
+      "history_mae": 22.21434079313812,
+      "frozen_lopo_mae": 52.44136571424113,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-26",
+      "project": "Closure",
+      "n": 11,
+      "other_training_defects": 95,
+      "history_median": 111.30607721972761,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919805
+      ],
+      "history_mae": 16.916620545312238,
+      "frozen_lopo_mae": 81.13838016165535,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.5454545454545454
+    },
+    {
+      "defect": "Closure-29",
+      "project": "Closure",
+      "n": 5,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.631892219198
+      ],
+      "history_mae": 19.513091446327802,
+      "frozen_lopo_mae": 98.36111318114199,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-31",
+      "project": "Closure",
+      "n": 4,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.81460570710568,
+        173.631892219198
+      ],
+      "history_mae": 19.419262223231357,
+      "frozen_lopo_mae": 29.167216770882927,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-33",
+      "project": "Closure",
+      "n": 2,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919797
+      ],
+      "history_mae": 17.030476158865554,
+      "frozen_lopo_mae": 74.3187351399655,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-34",
+      "project": "Closure",
+      "n": 3,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919797
+      ],
+      "history_mae": 14.609369899915047,
+      "frozen_lopo_mae": 81.45212080726655,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.3333333333333333
+    },
+    {
+      "defect": "Closure-36",
+      "project": "Closure",
+      "n": 16,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.631892219198
+      ],
+      "history_mae": 34.53616816361557,
+      "frozen_lopo_mae": 113.72528669628774,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-37",
+      "project": "Closure",
+      "n": 1,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456565,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919797
+      ],
+      "history_mae": 9.638828512217586,
+      "frozen_lopo_mae": 52.15229050260115,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-38",
+      "project": "Closure",
+      "n": 1,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919797
+      ],
+      "history_mae": 5.621406037042675,
+      "frozen_lopo_mae": 65.3289732256761,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-39",
+      "project": "Closure",
+      "n": 1,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456565,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919797
+      ],
+      "history_mae": 9.444844541541968,
+      "frozen_lopo_mae": 52.9278829807152,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-40",
+      "project": "Closure",
+      "n": 11,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919808
+      ],
+      "history_mae": 14.82132406175026,
+      "frozen_lopo_mae": 86.74939746459019,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.18181818181818182
+    },
+    {
+      "defect": "Closure-42",
+      "project": "Closure",
+      "n": 6,
+      "other_training_defects": 95,
+      "history_median": 112.16551203382983,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919797
+      ],
+      "history_mae": 6.132309861154226,
+      "frozen_lopo_mae": 47.71888335288849,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-43",
+      "project": "Closure",
+      "n": 4,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919797
+      ],
+      "history_mae": 16.246482698627574,
+      "frozen_lopo_mae": 80.55067167183375,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.75
+    },
+    {
+      "defect": "Closure-44",
+      "project": "Closure",
+      "n": 9,
+      "other_training_defects": 95,
+      "history_median": 112.20136266407512,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919805
+      ],
+      "history_mae": 9.845322437994868,
+      "frozen_lopo_mae": 49.06827930689799,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-45",
+      "project": "Closure",
+      "n": 2,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919805
+      ],
+      "history_mae": 18.540911605983723,
+      "frozen_lopo_mae": 64.21537067009935,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-46",
+      "project": "Closure",
+      "n": 19,
+      "other_training_defects": 95,
+      "history_median": 112.23910016959647,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919808
+      ],
+      "history_mae": 12.509308687987726,
+      "frozen_lopo_mae": 64.8951123618623,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.2631578947368421
+    },
+    {
+      "defect": "Closure-47",
+      "project": "Closure",
+      "n": 3,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.81460570710568,
+        173.631892219198
+      ],
+      "history_mae": 16.590023105124384,
+      "frozen_lopo_mae": 49.225927736037555,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-49",
+      "project": "Closure",
+      "n": 19,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456568,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919805
+      ],
+      "history_mae": 12.010659790656836,
+      "frozen_lopo_mae": 61.50337413750633,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-5",
+      "project": "Closure",
+      "n": 9,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919805
+      ],
+      "history_mae": 13.38955647570074,
+      "frozen_lopo_mae": 96.23489686704387,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-50",
+      "project": "Closure",
+      "n": 2,
+      "other_training_defects": 95,
+      "history_median": 112.2488657942758,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919797
+      ],
+      "history_mae": 3.8976563116320477,
+      "frozen_lopo_mae": 77.7507289430648,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-51",
+      "project": "Closure",
+      "n": 2,
+      "other_training_defects": 95,
+      "history_median": 111.72734028238625,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919797
+      ],
+      "history_mae": 12.214471214916557,
+      "frozen_lopo_mae": 75.94909136767507,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.5
+    },
+    {
+      "defect": "Closure-52",
+      "project": "Closure",
+      "n": 8,
+      "other_training_defects": 95,
+      "history_median": 111.26753907684862,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919797
+      ],
+      "history_mae": 8.672123582777534,
+      "frozen_lopo_mae": 66.02183775249347,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-53",
+      "project": "Closure",
+      "n": 7,
+      "other_training_defects": 95,
+      "history_median": 111.26952013768415,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919797
+      ],
+      "history_mae": 12.89015457949354,
+      "frozen_lopo_mae": 92.9520530245853,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-55",
+      "project": "Closure",
+      "n": 5,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.81460570710568,
+        173.631892219198
+      ],
+      "history_mae": 25.32399565850546,
+      "frozen_lopo_mae": 51.00311522732517,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-56",
+      "project": "Closure",
+      "n": 5,
+      "other_training_defects": 95,
+      "history_median": 111.86451875220807,
+      "history_interval90": [
+        56.81460570710568,
+        173.631892219198
+      ],
+      "history_mae": 6.792783301021549,
+      "frozen_lopo_mae": 59.07680771828747,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-57",
+      "project": "Closure",
+      "n": 1,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.631892219198
+      ],
+      "history_mae": 22.32661530949065,
+      "frozen_lopo_mae": 78.5458949158068,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-58",
+      "project": "Closure",
+      "n": 14,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919788
+      ],
+      "history_mae": 18.658134117404757,
+      "frozen_lopo_mae": 89.27422815367257,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.07142857142857142
+    },
+    {
+      "defect": "Closure-59",
+      "project": "Closure",
+      "n": 1,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456565,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919797
+      ],
+      "history_mae": 12.6264229094905,
+      "frozen_lopo_mae": 36.90312023137419,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-6",
+      "project": "Closure",
+      "n": 5,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        172.88811099133108
+      ],
+      "history_mae": 40.22718548361102,
+      "frozen_lopo_mae": 106.47861016612728,
+      "history_coverage90": 0.8,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-60",
+      "project": "Closure",
+      "n": 8,
+      "other_training_defects": 95,
+      "history_median": 111.26753907684862,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919797
+      ],
+      "history_mae": 7.29855494513173,
+      "frozen_lopo_mae": 69.2025112866715,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-61",
+      "project": "Closure",
+      "n": 13,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456568,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919805
+      ],
+      "history_mae": 17.322119403280375,
+      "frozen_lopo_mae": 52.22456934989004,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-65",
+      "project": "Closure",
+      "n": 12,
+      "other_training_defects": 95,
+      "history_median": 111.44850781555724,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919797
+      ],
+      "history_mae": 9.346406296033095,
+      "frozen_lopo_mae": 66.3249255237285,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-66",
+      "project": "Closure",
+      "n": 13,
+      "other_training_defects": 95,
+      "history_median": 111.56905743259188,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919808
+      ],
+      "history_mae": 6.937573899486613,
+      "frozen_lopo_mae": 50.730805082373344,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-68",
+      "project": "Closure",
+      "n": 6,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919805
+      ],
+      "history_mae": 35.056212788073715,
+      "frozen_lopo_mae": 36.49658535476715,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-69",
+      "project": "Closure",
+      "n": 9,
+      "other_training_defects": 95,
+      "history_median": 111.80355054339839,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919805
+      ],
+      "history_mae": 5.229448488618017,
+      "frozen_lopo_mae": 65.4735508001078,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-7",
+      "project": "Closure",
+      "n": 12,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919797
+      ],
+      "history_mae": 10.482042579671505,
+      "frozen_lopo_mae": 65.6858345140602,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-72",
+      "project": "Closure",
+      "n": 1,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919805
+      ],
+      "history_mae": 22.896388865478087,
+      "frozen_lopo_mae": 58.18866197428576,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-73",
+      "project": "Closure",
+      "n": 9,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.81460570710568,
+        173.631892219198
+      ],
+      "history_mae": 37.361816054560414,
+      "frozen_lopo_mae": 26.402009205469305,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-74",
+      "project": "Closure",
+      "n": 3,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.81460570710568,
+        173.631892219198
+      ],
+      "history_mae": 15.547981956910093,
+      "frozen_lopo_mae": 63.67534021520976,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.3333333333333333
+    },
+    {
+      "defect": "Closure-75",
+      "project": "Closure",
+      "n": 10,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.81460570710568,
+        173.631892219198
+      ],
+      "history_mae": 10.80073437670407,
+      "frozen_lopo_mae": 51.01600830432364,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-77",
+      "project": "Closure",
+      "n": 7,
+      "other_training_defects": 95,
+      "history_median": 112.02129414629015,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919805
+      ],
+      "history_mae": 9.684835057297763,
+      "frozen_lopo_mae": 61.7873655814488,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.7142857142857143
+    },
+    {
+      "defect": "Closure-78",
+      "project": "Closure",
+      "n": 9,
+      "other_training_defects": 95,
+      "history_median": 111.26599825175431,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919805
+      ],
+      "history_mae": 12.210865932502639,
+      "frozen_lopo_mae": 80.01208891477815,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.3333333333333333
+    },
+    {
+      "defect": "Closure-79",
+      "project": "Closure",
+      "n": 3,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.81460570710568,
+        173.631892219198
+      ],
+      "history_mae": 29.376765973181524,
+      "frozen_lopo_mae": 41.013644167424616,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-80",
+      "project": "Closure",
+      "n": 3,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919805
+      ],
+      "history_mae": 44.79857525564581,
+      "frozen_lopo_mae": 11.954727779784422,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-81",
+      "project": "Closure",
+      "n": 8,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919805
+      ],
+      "history_mae": 31.512355917419058,
+      "frozen_lopo_mae": 35.43419344759037,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-82",
+      "project": "Closure",
+      "n": 5,
+      "other_training_defects": 95,
+      "history_median": 112.1388756918517,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919805
+      ],
+      "history_mae": 13.129539230006618,
+      "frozen_lopo_mae": 39.85373121713597,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-83",
+      "project": "Closure",
+      "n": 1,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919805
+      ],
+      "history_mae": 38.8953013144729,
+      "frozen_lopo_mae": 45.64783431777978,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-86",
+      "project": "Closure",
+      "n": 7,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.81460570710568,
+        173.631892219198
+      ],
+      "history_mae": 39.967910749108945,
+      "frozen_lopo_mae": 18.701076236809,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-87",
+      "project": "Closure",
+      "n": 20,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456568,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919805
+      ],
+      "history_mae": 38.45523972756392,
+      "frozen_lopo_mae": 38.305530765079496,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-88",
+      "project": "Closure",
+      "n": 5,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919805
+      ],
+      "history_mae": 46.06426329019641,
+      "frozen_lopo_mae": 27.782437169857637,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-9",
+      "project": "Closure",
+      "n": 5,
+      "other_training_defects": 95,
+      "history_median": 111.24896318171284,
+      "history_interval90": [
+        56.81460570710568,
+        173.631892219198
+      ],
+      "history_mae": 12.250870432200667,
+      "frozen_lopo_mae": 92.85888526144169,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Closure-90",
+      "project": "Closure",
+      "n": 1,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919805
+      ],
+      "history_mae": 54.900584189157684,
+      "frozen_lopo_mae": 6.1484527901939146,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-91",
+      "project": "Closure",
+      "n": 2,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919805
+      ],
+      "history_mae": 27.669313936663542,
+      "frozen_lopo_mae": 55.98652516565234,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.5
+    },
+    {
+      "defect": "Closure-92",
+      "project": "Closure",
+      "n": 6,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        57.309202442697895,
+        173.63189221919805
+      ],
+      "history_mae": 54.63556959271904,
+      "frozen_lopo_mae": 25.355777223324775,
+      "history_coverage90": 0.3333333333333333,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-93",
+      "project": "Closure",
+      "n": 11,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919805
+      ],
+      "history_mae": 15.51499072599894,
+      "frozen_lopo_mae": 65.94075131286041,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.09090909090909091
+    },
+    {
+      "defect": "Closure-94",
+      "project": "Closure",
+      "n": 4,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        57.33884585910262,
+        173.63189221919805
+      ],
+      "history_mae": 57.16308596758799,
+      "frozen_lopo_mae": 4.602452508063296,
+      "history_coverage90": 0.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-95",
+      "project": "Closure",
+      "n": 19,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.81460570710568,
+        173.631892219198
+      ],
+      "history_mae": 47.2212029483857,
+      "frozen_lopo_mae": 24.57845020208093,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-96",
+      "project": "Closure",
+      "n": 3,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919805
+      ],
+      "history_mae": 45.64141924735009,
+      "frozen_lopo_mae": 18.325851330081687,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-97",
+      "project": "Closure",
+      "n": 14,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456568,
+      "history_interval90": [
+        56.81460570710568,
+        173.63189221919808
+      ],
+      "history_mae": 30.440143025283607,
+      "frozen_lopo_mae": 47.76076353022673,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-98",
+      "project": "Closure",
+      "n": 13,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        57.29096034029499,
+        173.631892219198
+      ],
+      "history_mae": 52.62187255873221,
+      "frozen_lopo_mae": 26.674786662489623,
+      "history_coverage90": 0.5384615384615384,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Closure-99",
+      "project": "Closure",
+      "n": 9,
+      "other_training_defects": 95,
+      "history_median": 112.27306392456566,
+      "history_interval90": [
+        56.9787351011048,
+        173.631892219198
+      ],
+      "history_mae": 52.10928873085371,
+      "frozen_lopo_mae": 28.209102580278977,
+      "history_coverage90": 0.6666666666666666,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Mockito-1",
+      "project": "Mockito",
+      "n": 12,
+      "other_training_defects": 22,
+      "history_median": 57.82715627125516,
+      "history_interval90": [
+        37.11672156583518,
+        184.31661298852413
+      ],
+      "history_mae": 211.07319902010363,
+      "frozen_lopo_mae": 186.69032225194613,
+      "history_coverage90": 0.0,
+      "frozen_lopo_coverage90": 0.08333333333333333
+    },
+    {
+      "defect": "Mockito-11",
+      "project": "Mockito",
+      "n": 2,
+      "other_training_defects": 22,
+      "history_median": 57.82715627125516,
+      "history_interval90": [
+        37.11672156583518,
+        216.74720972171053
+      ],
+      "history_mae": 102.64668656938657,
+      "frozen_lopo_mae": 61.274984141803685,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Mockito-12",
+      "project": "Mockito",
+      "n": 26,
+      "other_training_defects": 22,
+      "history_median": 65.06093660369518,
+      "history_interval90": [
+        37.11672156583518,
+        216.74720972171053
+      ],
+      "history_mae": 15.587802621052411,
+      "frozen_lopo_mae": 59.96978557506473,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.7692307692307693
+    },
+    {
+      "defect": "Mockito-14",
+      "project": "Mockito",
+      "n": 14,
+      "other_training_defects": 22,
+      "history_median": 65.06093660369535,
+      "history_interval90": [
+        37.11672156583518,
+        216.74720972171053
+      ],
+      "history_mae": 15.967800343010241,
+      "frozen_lopo_mae": 2.988943201865083,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Mockito-15",
+      "project": "Mockito",
+      "n": 4,
+      "other_training_defects": 22,
+      "history_median": 65.06093660369538,
+      "history_interval90": [
+        37.11672156583518,
+        216.74720972171053
+      ],
+      "history_mae": 21.623836722108763,
+      "frozen_lopo_mae": 26.86872384651889,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Mockito-2",
+      "project": "Mockito",
+      "n": 6,
+      "other_training_defects": 22,
+      "history_median": 57.82715627125516,
+      "history_interval90": [
+        37.11672156583518,
+        216.74720972171053
+      ],
+      "history_mae": 106.5052998096087,
+      "frozen_lopo_mae": 84.8878675404083,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Mockito-20",
+      "project": "Mockito",
+      "n": 1,
+      "other_training_defects": 22,
+      "history_median": 57.82715627125516,
+      "history_interval90": [
+        37.11672156583518,
+        216.74720972171053
+      ],
+      "history_mae": 128.2213487458131,
+      "frozen_lopo_mae": 133.06890477363464,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Mockito-21",
+      "project": "Mockito",
+      "n": 1,
+      "other_training_defects": 22,
+      "history_median": 57.82715627125516,
+      "history_interval90": [
+        37.11672156583518,
+        216.74720972171053
+      ],
+      "history_mae": 119.56188860309258,
+      "frozen_lopo_mae": 105.87714099953183,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Mockito-22",
+      "project": "Mockito",
+      "n": 2,
+      "other_training_defects": 22,
+      "history_median": 57.82715627125516,
+      "history_interval90": [
+        37.11672156583518,
+        216.74720972171053
+      ],
+      "history_mae": 57.14101236133784,
+      "frozen_lopo_mae": 23.780927591209696,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Mockito-24",
+      "project": "Mockito",
+      "n": 4,
+      "other_training_defects": 22,
+      "history_median": 57.82715627125516,
+      "history_interval90": [
+        37.11672156583518,
+        216.74720972171053
+      ],
+      "history_mae": 23.655840116734097,
+      "frozen_lopo_mae": 4.705794662942601,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Mockito-26",
+      "project": "Mockito",
+      "n": 8,
+      "other_training_defects": 22,
+      "history_median": 57.82715627125516,
+      "history_interval90": [
+        37.11672156583518,
+        216.74720972171053
+      ],
+      "history_mae": 15.344693410333193,
+      "frozen_lopo_mae": 22.652308680021164,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Mockito-28",
+      "project": "Mockito",
+      "n": 14,
+      "other_training_defects": 22,
+      "history_median": 65.06093660369544,
+      "history_interval90": [
+        37.26944156689569,
+        216.74720972171053
+      ],
+      "history_mae": 26.111441025743545,
+      "frozen_lopo_mae": 57.22082522061367,
+      "history_coverage90": 0.8571428571428571,
+      "frozen_lopo_coverage90": 0.2857142857142857
+    },
+    {
+      "defect": "Mockito-29",
+      "project": "Mockito",
+      "n": 7,
+      "other_training_defects": 22,
+      "history_median": 65.06093660369538,
+      "history_interval90": [
+        37.11672156583518,
+        216.74720972171053
+      ],
+      "history_mae": 18.69891690675724,
+      "frozen_lopo_mae": 58.012511599648406,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.7142857142857143
+    },
+    {
+      "defect": "Mockito-31",
+      "project": "Mockito",
+      "n": 4,
+      "other_training_defects": 22,
+      "history_median": 65.06093660369538,
+      "history_interval90": [
+        37.11672156583518,
+        216.74720972171053
+      ],
+      "history_mae": 21.430178674985882,
+      "frozen_lopo_mae": 18.264336394062752,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Mockito-32",
+      "project": "Mockito",
+      "n": 1,
+      "other_training_defects": 22,
+      "history_median": 65.06093660369538,
+      "history_interval90": [
+        37.11672156583518,
+        216.74720972171053
+      ],
+      "history_mae": 7.154456911608804,
+      "frozen_lopo_mae": 1.8513848859092121,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Mockito-33",
+      "project": "Mockito",
+      "n": 10,
+      "other_training_defects": 22,
+      "history_median": 65.06093660369548,
+      "history_interval90": [
+        37.23193512045379,
+        216.74720972171053
+      ],
+      "history_mae": 27.161549762497053,
+      "frozen_lopo_mae": 53.63208571611405,
+      "history_coverage90": 0.9,
+      "frozen_lopo_coverage90": 0.6
+    },
+    {
+      "defect": "Mockito-34",
+      "project": "Mockito",
+      "n": 4,
+      "other_training_defects": 22,
+      "history_median": 65.06093660369544,
+      "history_interval90": [
+        37.11672156583518,
+        216.74720972171053
+      ],
+      "history_mae": 13.234508547932194,
+      "frozen_lopo_mae": 40.46778668782845,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Mockito-36",
+      "project": "Mockito",
+      "n": 9,
+      "other_training_defects": 22,
+      "history_median": 58.532034078147646,
+      "history_interval90": [
+        37.11672156583518,
+        216.74720972171053
+      ],
+      "history_mae": 5.568492844804336,
+      "frozen_lopo_mae": 16.091120647178894,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 1.0
+    },
+    {
+      "defect": "Mockito-37",
+      "project": "Mockito",
+      "n": 2,
+      "other_training_defects": 22,
+      "history_median": 65.06093660369544,
+      "history_interval90": [
+        37.11672156583518,
+        216.74720972171053
+      ],
+      "history_mae": 22.194172741612704,
+      "frozen_lopo_mae": 73.09778942212307,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Mockito-38",
+      "project": "Mockito",
+      "n": 10,
+      "other_training_defects": 22,
+      "history_median": 65.06093660369548,
+      "history_interval90": [
+        37.972075392026454,
+        216.74720972171053
+      ],
+      "history_mae": 31.882679802691893,
+      "frozen_lopo_mae": 79.47243792146007,
+      "history_coverage90": 0.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Mockito-4",
+      "project": "Mockito",
+      "n": 1,
+      "other_training_defects": 22,
+      "history_median": 57.82715627125516,
+      "history_interval90": [
+        37.11672156583518,
+        216.74720972171053
+      ],
+      "history_mae": 80.03404870868609,
+      "frozen_lopo_mae": 84.84377562191071,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Mockito-6",
+      "project": "Mockito",
+      "n": 1,
+      "other_training_defects": 22,
+      "history_median": 57.82715627125516,
+      "history_interval90": [
+        37.11672156583518,
+        216.74720972171053
+      ],
+      "history_mae": 108.4467709852098,
+      "frozen_lopo_mae": 132.96789956454,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Mockito-9",
+      "project": "Mockito",
+      "n": 10,
+      "other_training_defects": 22,
+      "history_median": 57.82715627125516,
+      "history_interval90": [
+        37.11672156583518,
+        185.1825590027962
+      ],
+      "history_mae": 145.46448279909737,
+      "frozen_lopo_mae": 137.93273494779035,
+      "history_coverage90": 0.1,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Time-1",
+      "project": "Time",
+      "n": 1,
+      "other_training_defects": 19,
+      "history_median": 29.508841214617455,
+      "history_interval90": [
+        22.845710812496126,
+        39.17372068334373
+      ],
+      "history_mae": 5.556325363079345,
+      "frozen_lopo_mae": 59.68228940277838,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Time-11",
+      "project": "Time",
+      "n": 4,
+      "other_training_defects": 19,
+      "history_median": 29.508841214617455,
+      "history_interval90": [
+        22.845710812496126,
+        35.98264586813751
+      ],
+      "history_mae": 10.83471416562356,
+      "frozen_lopo_mae": 38.69117022101987,
+      "history_coverage90": 0.0,
+      "frozen_lopo_coverage90": 0.5
+    },
+    {
+      "defect": "Time-13",
+      "project": "Time",
+      "n": 5,
+      "other_training_defects": 19,
+      "history_median": 29.508841214617455,
+      "history_interval90": [
+        22.845710812496126,
+        39.173720683343724
+      ],
+      "history_mae": 3.6922095487735036,
+      "frozen_lopo_mae": 61.74987902461491,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Time-14",
+      "project": "Time",
+      "n": 4,
+      "other_training_defects": 19,
+      "history_median": 29.508841214617455,
+      "history_interval90": [
+        22.845710812496126,
+        39.17372068334373
+      ],
+      "history_mae": 4.426592354746795,
+      "frozen_lopo_mae": 62.71290548631551,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Time-15",
+      "project": "Time",
+      "n": 5,
+      "other_training_defects": 19,
+      "history_median": 29.508841214617455,
+      "history_interval90": [
+        22.845710812496126,
+        39.17372068334372
+      ],
+      "history_mae": 2.15036994758088,
+      "frozen_lopo_mae": 92.26908064802147,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Time-16",
+      "project": "Time",
+      "n": 1,
+      "other_training_defects": 19,
+      "history_median": 30.030507755291183,
+      "history_interval90": [
+        22.845710812496126,
+        39.173720683343724
+      ],
+      "history_mae": 3.9271948782843538,
+      "frozen_lopo_mae": 67.56927975788147,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Time-17",
+      "project": "Time",
+      "n": 16,
+      "other_training_defects": 19,
+      "history_median": 29.969703547249082,
+      "history_interval90": [
+        22.845710812496126,
+        39.17372068334373
+      ],
+      "history_mae": 3.1627175227258704,
+      "frozen_lopo_mae": 62.62778247142347,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Time-18",
+      "project": "Time",
+      "n": 8,
+      "other_training_defects": 19,
+      "history_median": 30.03050775529119,
+      "history_interval90": [
+        22.845710812496126,
+        39.17372068334373
+      ],
+      "history_mae": 3.1269963184022416,
+      "frozen_lopo_mae": 62.86072942252456,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Time-19",
+      "project": "Time",
+      "n": 1,
+      "other_training_defects": 19,
+      "history_median": 29.508841214617455,
+      "history_interval90": [
+        22.845710812496126,
+        39.17372068334373
+      ],
+      "history_mae": 6.422136069359517,
+      "frozen_lopo_mae": 64.31733177545456,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Time-2",
+      "project": "Time",
+      "n": 2,
+      "other_training_defects": 19,
+      "history_median": 30.03050775529119,
+      "history_interval90": [
+        22.845710812496126,
+        39.17372068334373
+      ],
+      "history_mae": 2.828712815477054,
+      "frozen_lopo_mae": 73.10282972178729,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Time-20",
+      "project": "Time",
+      "n": 2,
+      "other_training_defects": 19,
+      "history_median": 30.03050775529119,
+      "history_interval90": [
+        23.42250676832369,
+        39.17372068334373
+      ],
+      "history_mae": 7.23623207613128,
+      "frozen_lopo_mae": 66.13786755241304,
+      "history_coverage90": 0.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Time-22",
+      "project": "Time",
+      "n": 16,
+      "other_training_defects": 19,
+      "history_median": 29.94795163758681,
+      "history_interval90": [
+        22.845710812496126,
+        39.17372068334373
+      ],
+      "history_mae": 4.001458711129089,
+      "frozen_lopo_mae": 68.88485833080988,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Time-23",
+      "project": "Time",
+      "n": 13,
+      "other_training_defects": 19,
+      "history_median": 30.03050775529118,
+      "history_interval90": [
+        22.84253871662853,
+        39.17372068334372
+      ],
+      "history_mae": 5.893155823251266,
+      "frozen_lopo_mae": 68.24956451113157,
+      "history_coverage90": 0.8461538461538461,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Time-24",
+      "project": "Time",
+      "n": 6,
+      "other_training_defects": 19,
+      "history_median": 29.91130163582663,
+      "history_interval90": [
+        22.845710812496126,
+        39.17372068334373
+      ],
+      "history_mae": 3.020755943480052,
+      "frozen_lopo_mae": 95.66074598492452,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Time-25",
+      "project": "Time",
+      "n": 9,
+      "other_training_defects": 19,
+      "history_median": 30.03050775529119,
+      "history_interval90": [
+        22.84637104509255,
+        39.17372068334373
+      ],
+      "history_mae": 6.317697790742393,
+      "frozen_lopo_mae": 109.95620774620566,
+      "history_coverage90": 0.7777777777777778,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Time-27",
+      "project": "Time",
+      "n": 6,
+      "other_training_defects": 19,
+      "history_median": 29.546457300033783,
+      "history_interval90": [
+        22.845710812496126,
+        39.173720683343724
+      ],
+      "history_mae": 0.8863329556296335,
+      "frozen_lopo_mae": 55.84261052477506,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Time-3",
+      "project": "Time",
+      "n": 3,
+      "other_training_defects": 19,
+      "history_median": 30.030507755291183,
+      "history_interval90": [
+        22.845710812496126,
+        39.173720683343724
+      ],
+      "history_mae": 4.9714426179222455,
+      "frozen_lopo_mae": 70.86138154780537,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Time-4",
+      "project": "Time",
+      "n": 1,
+      "other_training_defects": 19,
+      "history_median": 29.508841214617455,
+      "history_interval90": [
+        22.845710812496126,
+        39.17372068334373
+      ],
+      "history_mae": 4.875922293486333,
+      "frozen_lopo_mae": 53.41607183654699,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Time-6",
+      "project": "Time",
+      "n": 4,
+      "other_training_defects": 19,
+      "history_median": 29.508841214617455,
+      "history_interval90": [
+        22.845710812496126,
+        37.222268658131426
+      ],
+      "history_mae": 8.317028685091323,
+      "frozen_lopo_mae": 62.43557469081547,
+      "history_coverage90": 0.5,
+      "frozen_lopo_coverage90": 0.0
+    },
+    {
+      "defect": "Time-7",
+      "project": "Time",
+      "n": 9,
+      "other_training_defects": 19,
+      "history_median": 29.533918604895007,
+      "history_interval90": [
+        22.845710812496126,
+        39.173720683343724
+      ],
+      "history_mae": 3.1514878676259994,
+      "frozen_lopo_mae": 60.137051497168095,
+      "history_coverage90": 1.0,
+      "frozen_lopo_coverage90": 0.0
+    }
+  ],
+  "repeated_live_candidates": {
+    "n": 84,
+    "runtime_cv": {
+      "n": 84,
+      "median": 0.0813669726100972,
+      "q10": 0.03388017383733666,
+      "q90": 0.3541221295956318
+    },
+    "eligible_multi_candidate_defects": [
+      {
+        "defect": "Closure-100",
+        "repeated_candidates": 2,
+        "within_candidate_log_variance": 0.011478702167036517,
+        "between_candidate_log_variance": 0.005021145056968442,
+        "within_candidate_variance_fraction": 0.6956853606702866
+      },
+      {
+        "defect": "Closure-124",
+        "repeated_candidates": 2,
+        "within_candidate_log_variance": 0.0013691800271167422,
+        "between_candidate_log_variance": 0.00011445708171126273,
+        "within_candidate_variance_fraction": 0.9228537214186576
+      },
+      {
+        "defect": "Closure-55",
+        "repeated_candidates": 2,
+        "within_candidate_log_variance": 0.002752219432952543,
+        "between_candidate_log_variance": 5.0071967200814694e-05,
+        "within_candidate_variance_fraction": 0.9821317771599076
+      },
+      {
+        "defect": "Closure-58",
+        "repeated_candidates": 3,
+        "within_candidate_log_variance": 0.0026325928117586564,
+        "between_candidate_log_variance": 0.0010535177180923097,
+        "within_candidate_variance_fraction": 0.714192586044102
+      },
+      {
+        "defect": "Closure-69",
+        "repeated_candidates": 3,
+        "within_candidate_log_variance": 0.0072203491206638245,
+        "between_candidate_log_variance": 0.0012191840321387375,
+        "within_candidate_variance_fraction": 0.8555389249541753
+      },
+      {
+        "defect": "Closure-99",
+        "repeated_candidates": 2,
+        "within_candidate_log_variance": 0.005010153198366523,
+        "between_candidate_log_variance": 0.00011536000744841483,
+        "within_candidate_variance_fraction": 0.9774929840552282
+      },
+      {
+        "defect": "Mockito-12",
+        "repeated_candidates": 6,
+        "within_candidate_log_variance": 0.007573578121802613,
+        "between_candidate_log_variance": 0.0012747483116847126,
+        "within_candidate_variance_fraction": 0.8559333992403007
+      },
+      {
+        "defect": "Mockito-22",
+        "repeated_candidates": 2,
+        "within_candidate_log_variance": 0.007209510275691254,
+        "between_candidate_log_variance": 0.0005371564619004422,
+        "within_candidate_variance_fraction": 0.9306596656218834
+      },
+      {
+        "defect": "Mockito-34",
+        "repeated_candidates": 3,
+        "within_candidate_log_variance": 0.010070779966362643,
+        "between_candidate_log_variance": 0.0011094051031068284,
+        "within_candidate_variance_fraction": 0.900770416928396
+      },
+      {
+        "defect": "Time-14",
+        "repeated_candidates": 4,
+        "within_candidate_log_variance": 0.10315066885487426,
+        "between_candidate_log_variance": 0.026713710179712254,
+        "within_candidate_variance_fraction": 0.7942953227181901
+      },
+      {
+        "defect": "Time-23",
+        "repeated_candidates": 7,
+        "within_candidate_log_variance": 0.12669902079916015,
+        "between_candidate_log_variance": 0.056109380854671195,
+        "within_candidate_variance_fraction": 0.6930700102016059
+      },
+      {
+        "defect": "Time-25",
+        "repeated_candidates": 5,
+        "within_candidate_log_variance": 0.12352986856384504,
+        "between_candidate_log_variance": 0.03144388200325112,
+        "within_candidate_variance_fraction": 0.7971018841049637
+      },
+      {
+        "defect": "Closure-11",
+        "repeated_candidates": 2,
+        "within_candidate_log_variance": 0.0026898497121419828,
+        "between_candidate_log_variance": 0.00038400079061949946,
+        "within_candidate_variance_fraction": 0.8750749946119627
+      },
+      {
+        "defect": "Closure-19",
+        "repeated_candidates": 2,
+        "within_candidate_log_variance": 0.002381756366114279,
+        "between_candidate_log_variance": 8.903566180585758e-06,
+        "within_candidate_variance_fraction": 0.9962756868677517
+      },
+      {
+        "defect": "Closure-31",
+        "repeated_candidates": 2,
+        "within_candidate_log_variance": 0.004935617506822875,
+        "between_candidate_log_variance": 2.0612383517488795e-05,
+        "within_candidate_variance_fraction": 0.9958411163377101
+      },
+      {
+        "defect": "Closure-52",
+        "repeated_candidates": 2,
+        "within_candidate_log_variance": 0.00228229255097653,
+        "between_candidate_log_variance": 0.0007161053597783627,
+        "within_candidate_variance_fraction": 0.7611706714409788
+      },
+      {
+        "defect": "Closure-77",
+        "repeated_candidates": 2,
+        "within_candidate_log_variance": 0.0022256382365178073,
+        "between_candidate_log_variance": 8.777223178729095e-05,
+        "within_candidate_variance_fraction": 0.9620593781389791
+      },
+      {
+        "defect": "Closure-86",
+        "repeated_candidates": 5,
+        "within_candidate_log_variance": 0.001934831595066765,
+        "between_candidate_log_variance": 6.359789920090385e-05,
+        "within_candidate_variance_fraction": 0.9681760605598901
+      },
+      {
+        "defect": "Closure-93",
+        "repeated_candidates": 3,
+        "within_candidate_log_variance": 0.009359734271158559,
+        "between_candidate_log_variance": 0.003552319173943092,
+        "within_candidate_variance_fraction": 0.724883482782461
+      },
+      {
+        "defect": "Closure-97",
+        "repeated_candidates": 5,
+        "within_candidate_log_variance": 0.008558869997954155,
+        "between_candidate_log_variance": 0.0009995374757181907,
+        "within_candidate_variance_fraction": 0.8954284509766597
+      },
+      {
+        "defect": "Mockito-26",
+        "repeated_candidates": 2,
+        "within_candidate_log_variance": 0.004758271655196673,
+        "between_candidate_log_variance": 0.0001090195636291211,
+        "within_candidate_variance_fraction": 0.9776015942486751
+      },
+      {
+        "defect": "Mockito-29",
+        "repeated_candidates": 3,
+        "within_candidate_log_variance": 0.007230595492188487,
+        "between_candidate_log_variance": 0.0006329355583019647,
+        "within_candidate_variance_fraction": 0.91951000711538
+      },
+      {
+        "defect": "Mockito-38",
+        "repeated_candidates": 2,
+        "within_candidate_log_variance": 0.013277515589277897,
+        "between_candidate_log_variance": 0.000802554532319899,
+        "within_candidate_variance_fraction": 0.9430006721991505
+      },
+      {
+        "defect": "Time-11",
+        "repeated_candidates": 2,
+        "within_candidate_log_variance": 0.07765472760614307,
+        "between_candidate_log_variance": 0.004518890603970375,
+        "within_candidate_variance_fraction": 0.9450080122745014
+      }
+    ],
+    "sources": [
+      {
+        "path": "/home/keyan/TYY/thesis-experiments/live-e2e-20261207/analysis/candidate-outcomes.json",
+        "sha256": "842075244c750a1a10984daa6dd426cbd9e16595026ff9ef82a3bddd79474a5c"
+      },
+      {
+        "path": "/home/keyan/TYY/thesis-experiments/live-e2e-repairable-20261207/analysis/candidate-outcomes.json",
+        "sha256": "0b946b32158b95d7eb418d50e16d0155d8f4e79c1302d1c5c846f39e928f5d72"
+      },
+      {
+        "path": "/home/keyan/TYY/thesis-experiments/live-feedback-20261208/analysis/candidate-outcomes.json",
+        "sha256": "0935f06c467a1b170d12e48ac5c80bbe95161f44213845a91d6b520b8ae19396"
+      }
+    ]
+  },
+  "limitations": [
+    "The history baseline has access to OTHER defects in the same repository; frozen LOPO deliberately has none. This is an information-availability comparison, not an equal-information model improvement.",
+    "The history median and interval are constant across candidates of one defect, so multiplying every candidate score by their common completion probability cannot improve within-defect ordering.",
+    "Only completed compilation-plus-test paths are evaluated; compile failures and censored paths are excluded.",
+    "Empirical 5%-95% history envelopes have no formal conformal guarantee.",
+    "Repeated live timings combine earlier rounds with different load/cache conditions and selected executed candidates. They are not a controlled repeatability experiment or a representative sample of the full pool.",
+    "No outcomes from the currently running guarded live round enter this diagnostic."
+  ]
+}

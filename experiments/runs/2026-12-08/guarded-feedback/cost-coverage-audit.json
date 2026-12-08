@@ -1,0 +1,213 @@
+{
+  "utc": "2026-12-08T04:01:47.326364+00:00",
+  "scope": "Post-replay exploratory audit of frozen held-project cost predictions; no policy/model modifications.",
+  "population": "Only candidates with completed compilation and tests. This conditional audit does not estimate unconditional patch success probability.",
+  "censored_rows_excluded": 1,
+  "reports": [
+    {
+      "project": "all",
+      "n": 929,
+      "median_actual_over_predicted": 2.1736533010404218,
+      "fraction_actual_above_predicted_median": 0.7545748116254036,
+      "coverage": [
+        {
+          "nominal": 0.5,
+          "observed": 0.09580193756727665
+        },
+        {
+          "nominal": 0.8,
+          "observed": 0.31646932185145316
+        },
+        {
+          "nominal": 0.9,
+          "observed": 0.5446716899892358
+        },
+        {
+          "nominal": 0.95,
+          "observed": 0.7061356297093649
+        }
+      ],
+      "by_budget": [
+        {
+          "budget": 60,
+          "mean_predicted_completion": 0.5667226801742037,
+          "observed_completion": 0.2884822389666308,
+          "brier": 0.5016919677759213
+        },
+        {
+          "budget": 120,
+          "mean_predicted_completion": 0.874466332933158,
+          "observed_completion": 0.6803013993541442,
+          "brier": 0.30695694376673466
+        },
+        {
+          "budget": 240,
+          "mean_predicted_completion": 0.9883247661340588,
+          "observed_completion": 0.9860064585575888,
+          "brier": 0.013841952884214493
+        },
+        {
+          "budget": 480,
+          "mean_predicted_completion": 0.9997002250866616,
+          "observed_completion": 1.0,
+          "brier": 4.884747633136528e-07
+        }
+      ]
+    },
+    {
+      "project": "Closure",
+      "n": 660,
+      "median_actual_over_predicted": 2.5212623216608074,
+      "fraction_actual_above_predicted_median": 0.9954545454545455,
+      "coverage": [
+        {
+          "nominal": 0.5,
+          "observed": 0.08181818181818182
+        },
+        {
+          "nominal": 0.8,
+          "observed": 0.36363636363636365
+        },
+        {
+          "nominal": 0.9,
+          "observed": 0.6212121212121212
+        },
+        {
+          "nominal": 0.95,
+          "observed": 0.8090909090909091
+        }
+      ],
+      "by_budget": [
+        {
+          "budget": 60,
+          "mean_predicted_completion": 0.7087479081540536,
+          "observed_completion": 0.07424242424242425,
+          "brier": 0.4746893982259032
+        },
+        {
+          "budget": 120,
+          "mean_predicted_completion": 0.9427799368931019,
+          "observed_completion": 0.6015151515151516,
+          "brier": 0.35755841850217257
+        },
+        {
+          "budget": 240,
+          "mean_predicted_completion": 0.9954661884516953,
+          "observed_completion": 1.0,
+          "brier": 4.443640989748443e-05
+        },
+        {
+          "budget": 480,
+          "mean_predicted_completion": 0.9998656246469074,
+          "observed_completion": 1.0,
+          "brier": 6.239345916757735e-08
+        }
+      ]
+    },
+    {
+      "project": "Mockito",
+      "n": 153,
+      "median_actual_over_predicted": 0.6470853035800361,
+      "fraction_actual_above_predicted_median": 0.2875816993464052,
+      "coverage": [
+        {
+          "nominal": 0.5,
+          "observed": 0.22875816993464052
+        },
+        {
+          "nominal": 0.8,
+          "observed": 0.35294117647058826
+        },
+        {
+          "nominal": 0.9,
+          "observed": 0.6143790849673203
+        },
+        {
+          "nominal": 0.95,
+          "observed": 0.7712418300653595
+        }
+      ],
+      "by_budget": [
+        {
+          "budget": 60,
+          "mean_predicted_completion": 0.28000875764316857,
+          "observed_completion": 0.673202614379085,
+          "brier": 0.43149326017631895
+        },
+        {
+          "budget": 120,
+          "mean_predicted_completion": 0.7251943148894835,
+          "observed_completion": 0.7777777777777778,
+          "brier": 0.2346588671799194
+        },
+        {
+          "budget": 240,
+          "mean_predicted_completion": 0.9653967402919129,
+          "observed_completion": 0.9150326797385621,
+          "brier": 0.08309923337383508
+        },
+        {
+          "budget": 480,
+          "mean_predicted_completion": 0.9989143593269144,
+          "observed_completion": 1.0,
+          "brier": 2.566083723846883e-06
+        }
+      ]
+    },
+    {
+      "project": "Time",
+      "n": 116,
+      "median_actual_over_predicted": 0.28684324324431454,
+      "fraction_actual_above_predicted_median": 0.0,
+      "coverage": [
+        {
+          "nominal": 0.5,
+          "observed": 0.0
+        },
+        {
+          "nominal": 0.8,
+          "observed": 0.0
+        },
+        {
+          "nominal": 0.9,
+          "observed": 0.017241379310344827
+        },
+        {
+          "nominal": 0.95,
+          "observed": 0.034482758620689655
+        }
+      ],
+      "by_budget": [
+        {
+          "budget": 60,
+          "mean_predicted_completion": 0.13681388431685335,
+          "observed_completion": 1.0,
+          "brier": 0.7479169519634302
+        },
+        {
+          "budget": 120,
+          "mean_predicted_completion": 0.6826701273048752,
+          "observed_completion": 1.0,
+          "brier": 0.11441067128737048
+        },
+        {
+          "budget": 240,
+          "mean_predicted_completion": 0.9779338111703361,
+          "observed_completion": 1.0,
+          "brier": 0.0009970990750530746
+        },
+        {
+          "budget": 480,
+          "mean_predicted_completion": 0.999795688461482,
+          "observed_completion": 1.0,
+          "brier": 1.7243588206214913e-07
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Right-censored rows excluded; intervals are uncalibrated log-residual approximations, not distribution-free guarantees.",
+    "Statistics describe the historical timing collection, not current live-machine latency. All candidate rows share 198 inspected development defects.",
+    "No additional policy search or recalibration is performed using this report."
+  ]
+}

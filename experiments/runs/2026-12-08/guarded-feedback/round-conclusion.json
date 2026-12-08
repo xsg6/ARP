@@ -1,0 +1,213 @@
+{
+  "scope": "Development mechanism study. Same 198 inspected defects, not an independent confirmation experiment.",
+  "replay_jobs": 9504,
+  "budgets": [
+    60,
+    120,
+    240,
+    480
+  ],
+  "known_correct_curves": {
+    "mean": [
+      1,
+      8,
+      13,
+      15
+    ],
+    "bonus": [
+      1,
+      10,
+      13,
+      15
+    ],
+    "feedback": [
+      2,
+      8,
+      14,
+      15
+    ],
+    "consensus_feedback": [
+      2,
+      8,
+      14,
+      15
+    ],
+    "guard_feedback": [
+      2,
+      8,
+      13,
+      15
+    ],
+    "deadline_static": [
+      2,
+      8,
+      13,
+      15
+    ],
+    "deadline_online": [
+      2,
+      8,
+      13,
+      15
+    ],
+    "feedback_deadline_static": [
+      2,
+      8,
+      14,
+      15
+    ],
+    "feedback_deadline_online": [
+      2,
+      8,
+      14,
+      16
+    ],
+    "guard_feedback_deadline_online": [
+      2,
+      8,
+      13,
+      16
+    ],
+    "consensus_guard_feedback_deadline_online": [
+      2,
+      8,
+      13,
+      15
+    ],
+    "guard_deadline_online": [
+      2,
+      8,
+      13,
+      15
+    ]
+  },
+  "primary": "guard_feedback_deadline_online versus mean at 240 seconds",
+  "primary_and_secondary_budgets": [
+    {
+      "policy": "guard_feedback_deadline_online",
+      "baseline": "mean",
+      "budget": 60,
+      "delta": 1,
+      "wins": 1,
+      "losses": 0,
+      "unknown_delta_bounds": [
+        1,
+        1
+      ],
+      "descriptive_bootstrap_interval": [
+        0.0,
+        3.0
+      ],
+      "changed_defects": {
+        "Mockito-29": 1
+      }
+    },
+    {
+      "policy": "guard_feedback_deadline_online",
+      "baseline": "mean",
+      "budget": 120,
+      "delta": 0,
+      "wins": 0,
+      "losses": 0,
+      "unknown_delta_bounds": [
+        0,
+        0
+      ],
+      "descriptive_bootstrap_interval": [
+        0.0,
+        0.0
+      ],
+      "changed_defects": {}
+    },
+    {
+      "policy": "guard_feedback_deadline_online",
+      "baseline": "mean",
+      "budget": 240,
+      "delta": 0,
+      "wins": 0,
+      "losses": 0,
+      "unknown_delta_bounds": [
+        -1,
+        0
+      ],
+      "descriptive_bootstrap_interval": [
+        0.0,
+        0.0
+      ],
+      "changed_defects": {}
+    },
+    {
+      "policy": "guard_feedback_deadline_online",
+      "baseline": "mean",
+      "budget": 480,
+      "delta": 1,
+      "wins": 1,
+      "losses": 0,
+      "unknown_delta_bounds": [
+        1,
+        1
+      ],
+      "descriptive_bootstrap_interval": [
+        0.0,
+        3.0
+      ],
+      "changed_defects": {
+        "Closure-86": 1
+      }
+    }
+  ],
+  "interpretation": [
+    "The primary 240-second comparison ties on known-correct repairs. Unknown-label difference bounds are [-1,0], so noninferiority on all true repairs is not established.",
+    "The guarded combination gains one known repair at 60 and 480 seconds, but no gain at 120 or 240. These are descriptive, dependent comparisons.",
+    "The guard removes the simple-feedback gain at 240 seconds. Limiting consecutive deviations can also prevent a useful scheduling change.",
+    "Encoder agreement does not improve the simple-feedback known-correct curve, and loses the combined-policy 480-second gain.",
+    "An unguarded feedback-plus-online-cost variant gains one at 480 seconds, but was not substituted for the preregistered live arm after seeing results.",
+    "The guard has a conditional attempt-order bound only. It does not guarantee wall-clock performance, finite-budget recall, or correct early returns."
+  ],
+  "cost_diagnostics": {
+    "population": "Only candidates with completed compilation and tests. This conditional audit does not estimate unconditional patch success probability.",
+    "candidate_weighted_coverage90": 0.5446716899892358,
+    "structure": {
+      "compiled_candidates": 929,
+      "defects": 139,
+      "between_defect_log_variance": 0.3388192008890004,
+      "within_defect_log_variance": 0.003217802717855971,
+      "between_defect_variance_fraction": 0.9905922380212564,
+      "within_defect_runtime_cv": {
+        "n": 100,
+        "median": 0.060166079974185306,
+        "q10": 0.029704343351648912,
+        "q90": 0.09439784707278696
+      },
+      "within_defect_frozen_prediction_spearman": {
+        "n": 90,
+        "median": 0.008333333333333333,
+        "q10": -0.5314285714285716,
+        "q90": 0.49999999999999994
+      }
+    },
+    "history_regime_comparison": {
+      "project": "all",
+      "defects": 139,
+      "candidate_rows": 929,
+      "history_mae": 29.3491936769916,
+      "frozen_lopo_mae": 66.89532649171807,
+      "history_coverage90": 0.8843360476454002,
+      "frozen_lopo_coverage90": 0.529283976993178
+    }
+  },
+  "cost_interpretation": [
+    "The frozen cross-project cost distribution is poorly calibrated; its nominal 90% interval covers only 54.5% of the 929 completed compile-and-test paths.",
+    "With equal defect weights, 99.1% of log-cost variation is between defects. Median within-defect runtime CV is 6.0%; median within-defect predicted-versus-actual Spearman correlation is approximately zero.",
+    "A same-project, leave-one-whole-defect-out history baseline has lower macro MAE, but it uses additional same-project history unavailable to the leave-project-out model. This is a different information regime, not an equal-information model win.",
+    "The history baseline assigns the same cost to every candidate in a defect, so improved absolute cost prediction alone cannot rerank its candidates.",
+    "Completed-path findings exclude compile failures and censored validations. Cross-round repeated timings reflect changing load and caches and are not controlled repeatability measurements."
+  ],
+  "limitations": [
+    "One deterministic within-defect scheduling policy per variant, not an independently validated algorithm.",
+    "The correct-rank guard does not prevent wrong test-passing early returns.",
+    "Repeated budgets and policies share defects; 9504 replays do not represent 9504 independent samples.",
+    "No claim of theoretical conservative-bandit safety or novelty. Related baseline-fallback/interleaving literature has different assumptions."
+  ],
+  "live_followup": "The original fixed 108 fresh live jobs use mean, simple feedback, and guarded feedback with online costs, irrespective of these diagnostic outcomes."
+}
