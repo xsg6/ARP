@@ -1,0 +1,47 @@
+{
+  "created_utc": "2026-12-08T02:32:09.263504+00:00",
+  "scope": "Development mechanism diagnostic only; no confirmatory holdout claims",
+  "models": "Frozen hard-fusion5 original 3 outer folds and 5 seeds; no retraining or density search",
+  "development_projects": [
+    "Closure",
+    "Mockito",
+    "Time"
+  ],
+  "budgets": [
+    60,
+    120,
+    240,
+    480
+  ],
+  "policies": [
+    "generation",
+    "mean",
+    "bonus",
+    "penalty",
+    "shuffled_bonus",
+    "meta_mean",
+    "meta_mean_u",
+    "feedback_lexical",
+    "feedback_semantic",
+    "feedback_stage",
+    "deadline",
+    "feedback_stage_deadline"
+  ],
+  "uncertainty_reward": "fixed +/-0.5 * remaining/budget * ensemble standard deviation; one deterministic within-defect shuffle control",
+  "meta_calibration": "Same existing outer-fold base scorer; each meta model fits only that fold separate calibration defects. L2=0.01, mean coefficient nonnegative, log-disagreement coefficient unconstrained. Compare mean-only with mean+disagreement.",
+  "feedback": "Only completed compile_failed/tests_failed observations are allowed. Similarity demotion p*exp(-log(2)*(max compile-neighbor affinity + max test-neighbor affinity)); bounded, no hard candidate removal.",
+  "semantic_kernel": "Equal-weight normalized centered blocks: UniXcoder edit-difference + each decoder five-prefix mean; positive cosine squared within defect",
+  "lexical_kernel": "Within-defect TF-IDF Java token cosine; no correctness labels used",
+  "stage_mapping": "Compilation failure uses lexical neighborhood; test failure uses frozen semantic neighborhood; compare both single-kernel controls",
+  "deadline_factor": "Previously frozen development LOPO stage-model full-success-path completion CDF; no live result used to predict unexecuted candidate cost",
+  "return_rule": "first test-passing candidate, unknown correctness retained",
+  "selection": "None: report every fixed policy/budget, all negative results and same-defect contrasts",
+  "timing": "Historical measured candidate and feature times. Kernel preparation charged. Python selector time separately measured but not charged; meta/cost inference overhead not charged. No fresh live end-to-end claim.",
+  "novelty": "Exploratory design only. Online failure/similarity feedback is prior art (SeAPR); this diagnostic is not a faithful SeAPR reproduction. Independent novelty and effectiveness remain unproven.",
+  "code_sha256": "b362a3703c66602d19cb3d05ef37d375fddd25d2a592af1a093507375eeb89be",
+  "dependencies": {
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/code/optimization_evaluate.py": "345e8e2e35147288f5350f8cf178bb792b71935001250991e29b8ceec88ea2ac",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/code/optimization_diagnostics.py": "2062986319b07c3a3200fd2f1c2d4c259f4d9f93d565ef25d4f5b90bf0f260a0",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/code/optimization_score_hardneg.py": "123123730d6480bc02e00c50ce807309c440407b953c860569910f55aa7fe3c7"
+  }
+}

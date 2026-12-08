@@ -1,0 +1,13 @@
+[
+  {
+    "title": "Towards Boosting Patch Execution On-the-Fly",
+    "year": 2022,
+    "url": "https://lingming.cs.illinois.edu/publications/icse2022b.pdf",
+    "relevance": "SeAPR updates priorities using observed test behavior and similarity of modified elements; required related-work comparison. Full per-test matrix is needed for faithful high/low quality classification."
+  },
+  {
+    "title": "Abstain and Validate: A Dual-LLM Policy for Reducing Noise in Agentic Program Repair",
+    "url": "https://arxiv.org/abs/2510.03217",
+    "relevance": "Risk and abstention are existing research directions; simply renaming uncertainty as risk is not an established novelty contribution."
+  }
+]

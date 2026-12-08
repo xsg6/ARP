@@ -1,0 +1,30 @@
+{
+  "observed_utc": "2026-12-08T02:31:19.562594+00:00",
+  "previously_inspected_projects": [
+    "Chart",
+    "Closure",
+    "Lang",
+    "Math",
+    "Mockito",
+    "Time"
+  ],
+  "evidence": [
+    "redesign-20261207/protocol.json states exploratory on previously inspected projects",
+    "optimization-20261207/protocol.json explicitly says Chart/Lang/Math cannot be new confirmatory holdout"
+  ],
+  "installed_other_projects": [
+    "Cli",
+    "Codec",
+    "Collections",
+    "Compress",
+    "Csv",
+    "Gson",
+    "JacksonCore",
+    "JacksonDatabind",
+    "JacksonXml",
+    "Jsoup",
+    "JxPath"
+  ],
+  "scope": "Availability audit only: no new-project candidate outcomes or labels opened. Availability does not establish an adequate independent sample.",
+  "independent_confirmation_requirement": "Freeze architecture, policy and candidate generation before inspecting outcomes on previously unused defects/projects; preserve all selected cases and report new-pool correctness coverage."
+}
