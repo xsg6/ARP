@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-08T05:04:11.358662+00:00",
+  "old_pid": 1257907,
+  "new_pid": 1272060,
+  "old_gpus": [
+    5,
+    4,
+    3
+  ],
+  "new_gpus": [
+    1
+  ],
+  "reason": "GPU 1 had become fully free (24054 MiB) in the launch inventory; select it immediately before any main experiment rather than occupy three partially used cards.",
+  "pre_main": true
+}

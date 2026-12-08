@@ -1,0 +1,41 @@
+{
+  "pid": 1272060,
+  "physical_gpu": 1,
+  "startup_seconds": 75.5913264430128,
+  "model_loads": [
+    {
+      "model": "unixcoder-base",
+      "load_seconds": 0.7581920409575105,
+      "gpu_caps": {
+        "0": 22127181824
+      },
+      "placement": {
+        "": 0
+      }
+    },
+    {
+      "model": "Qwen2.5-Coder-1.5B",
+      "load_seconds": 6.144312939140946,
+      "gpu_caps": {
+        "0": 21619671040
+      },
+      "placement": {
+        "": 0
+      }
+    },
+    {
+      "model": "Qwen2.5-Coder-7B",
+      "load_seconds": 58.98513354361057,
+      "gpu_caps": {
+        "0": 18476040192
+      },
+      "placement": {
+        "": 0
+      }
+    }
+  ],
+  "visible_physical_gpus": "1",
+  "cuda_name": "NVIDIA GeForce RTX 4090",
+  "allocated_bytes": 17795119104,
+  "batch": 1
+}

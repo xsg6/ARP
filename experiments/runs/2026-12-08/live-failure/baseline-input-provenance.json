@@ -1,0 +1,2332 @@
+{
+  "source": "/home/keyan/TYY/thesis-experiments/failure-feedback-20261208/buggy-baselines.json",
+  "source_sha256": "7987fef9fec4b363b1b9d2e6f4df999c652e76f63f098f7140da7434431b37c8",
+  "scope": "Original buggy-program test failure sets, known before candidate repair validation. No candidate outcomes or timings are exposed to the policy.",
+  "timing": "Explicitly given-baseline boundary. Historical collection is not counted as new live time or silently replaced by a new measurement.",
+  "baselines": {
+    "Closure-1": {
+      "failure_count": 8,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CommandLineRunnerTest::testSimpleModeLeavesUnusedParams",
+        "com.google.javascript.jscomp.CommandLineRunnerTest::testForwardDeclareDroppedTypes",
+        "com.google.javascript.jscomp.CommandLineRunnerTest::testDebugFlag1",
+        "com.google.javascript.jscomp.IntegrationTest::testIssue787",
+        "com.google.javascript.jscomp.RemoveUnusedVarsTest::testRemoveGlobal1",
+        "com.google.javascript.jscomp.RemoveUnusedVarsTest::testRemoveGlobal2",
+        "com.google.javascript.jscomp.RemoveUnusedVarsTest::testRemoveGlobal3",
+        "com.google.javascript.jscomp.RemoveUnusedVarsTest::testIssue168b"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-1-b/attempt-01/test.log",
+      "sha256": "0fbb16cfb61be0173df5bba3cc5a5127a8bef2bf8de0586b1a8a31d274dbfc0a"
+    },
+    "Closure-10": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.PeepholeFoldConstantsTest::testIssue821"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-10-b/attempt-01/test.log",
+      "sha256": "4d89b95d4a7c0624271e4664e196d2991deca81df77fa2290dd0fe84e212f7dc"
+    },
+    "Closure-100": {
+      "failure_count": 9,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CheckGlobalThisTest::testStaticFunction6",
+        "com.google.javascript.jscomp.CheckGlobalThisTest::testStaticFunction7",
+        "com.google.javascript.jscomp.CheckGlobalThisTest::testStaticFunction8",
+        "com.google.javascript.jscomp.CheckGlobalThisTest::testGlobalThis7",
+        "com.google.javascript.jscomp.CheckGlobalThisTest::testStaticMethod2",
+        "com.google.javascript.jscomp.CheckGlobalThisTest::testStaticMethod3",
+        "com.google.javascript.jscomp.CheckGlobalThisTest::testInnerFunction1",
+        "com.google.javascript.jscomp.CheckGlobalThisTest::testInnerFunction2",
+        "com.google.javascript.jscomp.CheckGlobalThisTest::testInnerFunction3"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-100-b/attempt-01/test.log",
+      "sha256": "77a02c8e00740a824fb3f57976830e8592221819a61175fdba42db1862583f95"
+    },
+    "Closure-101": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CommandLineRunnerTest::testProcessClosurePrimitives"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-101-b/attempt-01/test.log",
+      "sha256": "6a429b92f71d0d6a8a3c837aa89fb731d2028194331c4eccd67b0d6aa7aa57ad"
+    },
+    "Closure-102": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CompilerRunnerTest::testIssue115"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-102-b/attempt-01/test.log",
+      "sha256": "1dd5045b1c107f233fb707e6d84399b9d9f11b9527c344aea5070ce9f119dcc3"
+    },
+    "Closure-103": {
+      "failure_count": 3,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CheckUnreachableCodeTest::testInstanceOfThrowsException",
+        "com.google.javascript.jscomp.ControlFlowAnalysisTest::testInstanceOf",
+        "com.google.javascript.jscomp.DisambiguatePropertiesTest::testSupertypeReferenceOfSubtypeProperty"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-103-b/attempt-01/test.log",
+      "sha256": "dd7ae8794940eb817e60d86fd2aa298932220a72bf8e895179af2727dfadbd61"
+    },
+    "Closure-104": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.rhino.jstype.UnionTypeTest::testGreatestSubtypeUnionTypes5"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-104-b/attempt-01/test.log",
+      "sha256": "3e2d37a62c7e36af489ead7d9ab483e0df10425395089dc90f8e82b67e246793"
+    },
+    "Closure-105": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.FoldConstantsTest::testStringJoinAdd"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-105-b/attempt-01/test.log",
+      "sha256": "c137676160abab7ec2ebb5eb3216afc7a5a0e9ccab7e13723c7c5c0f7423fb9d"
+    },
+    "Closure-106": {
+      "failure_count": 4,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CheckSideEffectsTest::testJSDocComments",
+        "com.google.javascript.jscomp.CollapsePropertiesTest::testTwinReferenceCancelsChildCollapsing",
+        "com.google.javascript.jscomp.CollapsePropertiesTest::testCrashInNestedAssign",
+        "com.google.javascript.jscomp.CollapsePropertiesTest::testCrashInCommaOperator"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-106-b/attempt-01/test.log",
+      "sha256": "4fd8512c0eb60ca11b8f5ee9094aac9fc36aa2ea8d45306bc30f138ba6a7f12c"
+    },
+    "Closure-107": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CommandLineRunnerTest::testGetMsgWiringNoWarnings"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-107-b/attempt-01/test.log",
+      "sha256": "0da33fb35b92d3a8ce598311c5241716795b23a1a640a551b4d4b1137f0c1330"
+    },
+    "Closure-108": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.ScopedAliasesTest::testIssue1144"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-108-b/attempt-01/test.log",
+      "sha256": "33cc76676bad072c6605dbe18c9f2b6baf7f835d712f91428a963e8783dca7d8"
+    },
+    "Closure-109": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.parsing.JsDocInfoParserTest::testStructuralConstructor2",
+        "com.google.javascript.jscomp.parsing.JsDocInfoParserTest::testStructuralConstructor3"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-109-b/attempt-01/test.log",
+      "sha256": "a312b44c6639bd54f4f202170eedbd485736618ad67fc3461ef0081f0dc2513d"
+    },
+    "Closure-11": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.TypeCheckTest::testGetprop4",
+        "com.google.javascript.jscomp.TypeCheckTest::testIssue810"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-11-b/attempt-01/test.log",
+      "sha256": "28a42df56550e7fb675ecba79db21a3c9b646dc1678868647526710ae77a27fd"
+    },
+    "Closure-110": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.ScopedAliasesTest::testHoistedFunctionDeclaration",
+        "com.google.javascript.jscomp.ScopedAliasesTest::testFunctionDeclaration"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-110-b/attempt-01/test.log",
+      "sha256": "30eaf4a0421e20ada5c485131c5570bd93f52da3aaa1f46177f79e4069ccf08a"
+    },
+    "Closure-111": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.ClosureReverseAbstractInterpreterTest::testGoogIsArray2"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-111-b/attempt-01/test.log",
+      "sha256": "245c92db0a2801f30862c4b8408f2ab51f37a5291a921e2cb406c10e78024891"
+    },
+    "Closure-112": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.TypeCheckTest::testIssue1058",
+        "com.google.javascript.jscomp.TypeCheckTest::testTemplatized11"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-112-b/attempt-01/test.log",
+      "sha256": "907dc306bde74cb7d985bc3561780df1a07190aca3a9446a98d3ae4f52d584e8"
+    },
+    "Closure-113": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.VarCheckTest::testNoUndeclaredVarWhenUsingClosurePass"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-113-b/attempt-01/test.log",
+      "sha256": "626dc7b5c57d033846e4f356e709fac7f74e4e6c6dd062eebf28d1cf6085585a"
+    },
+    "Closure-114": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.NameAnalyzerTest::testAssignWithCall"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-114-b/attempt-01/test.log",
+      "sha256": "a20e62f9703f15d216140b37bcc9b7ee8f2cf41b28c00e800e04148727c671f3"
+    },
+    "Closure-115": {
+      "failure_count": 5,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.InlineFunctionsTest::testBug4944818",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testDoubleInlining1",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testNoInlineIfParametersModified8",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testNoInlineIfParametersModified9",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testInlineFunctions6"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-115-b/attempt-01/test.log",
+      "sha256": "35a5e42318af5ad2e0063a47c57aec011b7298cdbeec39ef00a3cb26d9e4a8b2"
+    },
+    "Closure-116": {
+      "failure_count": 8,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.FunctionInjectorTest::testIssue1101a",
+        "com.google.javascript.jscomp.FunctionInjectorTest::testIssue1101b",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testBug4944818",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testDoubleInlining2",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testIssue1101",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testInlineIfParametersModified8",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testInlineIfParametersModified9",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testInlineFunctions6"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-116-b/attempt-01/test.log",
+      "sha256": "2b39ade42631b7bb656215ded67448469a35c5041e8c6cc8b5b9c4c126e67243"
+    },
+    "Closure-117": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.TypeCheckTest::testIssue1047"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-117-b/attempt-01/test.log",
+      "sha256": "c34153aebb9cf0285c9621ddac03bbd04e6418fc2fcf53c2c44b0887dd6b3a5e"
+    },
+    "Closure-118": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.DisambiguatePropertiesTest::testOneType4",
+        "com.google.javascript.jscomp.DisambiguatePropertiesTest::testTwoTypes4"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-118-b/attempt-01/test.log",
+      "sha256": "7887b89d32985c5a46635644c7bbc84057bb031dd067a83e52783ed7ce8f6092"
+    },
+    "Closure-119": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CheckGlobalNamesTest::testGlobalCatch"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-119-b/attempt-01/test.log",
+      "sha256": "ede9e574d58e377aeff0a654edc8e635fb7ed84b347bc6f0086ffd123c2032ff"
+    },
+    "Closure-12": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.FlowSensitiveInlineVariablesTest::testIssue794b"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-12-b/attempt-01/test.log",
+      "sha256": "66f43c962cca48e189ef429408bcafdba6166cb90d4f7ef714966bb36ecd1778"
+    },
+    "Closure-120": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.InlineVariablesTest::testExternalIssue1053"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-120-b/attempt-01/test.log",
+      "sha256": "eb1b99aaef2da08dcb6781324d2112c2dc7692b9d7a6f23e4529e28a7b862c6f"
+    },
+    "Closure-121": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.InlineVariablesTest::testExternalIssue1053"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-121-b/attempt-01/test.log",
+      "sha256": "eb1b99aaef2da08dcb6781324d2112c2dc7692b9d7a6f23e4529e28a7b862c6f"
+    },
+    "Closure-122": {
+      "failure_count": 3,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.parsing.ParserTest::testSuspiciousBlockCommentWarning3",
+        "com.google.javascript.jscomp.parsing.ParserTest::testSuspiciousBlockCommentWarning4",
+        "com.google.javascript.jscomp.parsing.ParserTest::testSuspiciousBlockCommentWarning5"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-122-b/attempt-01/test.log",
+      "sha256": "eaf4d99c24f4f9c25767ad6c8f4e6690b839efe944aacd60f9196b43256dba59"
+    },
+    "Closure-123": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CodePrinterTest::testPrintInOperatorInForLoop"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-123-b/attempt-01/test.log",
+      "sha256": "0176b935e9537ed0d32e5acfd4834d16f89741e2d274637d75005f7a9b14d83f"
+    },
+    "Closure-124": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.ExploitAssignsTest::testIssue1017"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-124-b/attempt-01/test.log",
+      "sha256": "35f63294bc8a31857713636364cb9eac661563e5186f635f4365e51d5339b541"
+    },
+    "Closure-125": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.TypeCheckTest::testIssue1002"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-125-b/attempt-01/test.log",
+      "sha256": "fca0c1b3e217a7551b620ab86ed23dbd15f19c7b97710fd1d93f3d75d16eec5f"
+    },
+    "Closure-126": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.MinimizeExitPointsTest::testDontRemoveBreakInTryFinally",
+        "com.google.javascript.jscomp.MinimizeExitPointsTest::testFunctionReturnOptimization"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-126-b/attempt-01/test.log",
+      "sha256": "01ae30ee2047d0381b81d3d8a6dc5e9f55bbbcd23fbf0488a1c576e10e4e8017"
+    },
+    "Closure-127": {
+      "failure_count": 6,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.UnreachableCodeEliminationTest::testIssue4177428_return",
+        "com.google.javascript.jscomp.UnreachableCodeEliminationTest::testDontRemoveBreakInTryFinally",
+        "com.google.javascript.jscomp.UnreachableCodeEliminationTest::testIssue4177428_continue",
+        "com.google.javascript.jscomp.UnreachableCodeEliminationTest::testDontRemoveBreakInTryFinallySwitch",
+        "com.google.javascript.jscomp.UnreachableCodeEliminationTest::testIssue4177428a",
+        "com.google.javascript.jscomp.UnreachableCodeEliminationTest::testIssue4177428c"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-127-b/attempt-01/test.log",
+      "sha256": "8de5c10a871a33b62c4f57f9ea3e5128a463d8bb4440f717b5fc4c68f6fd95d8"
+    },
+    "Closure-128": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CodePrinterTest::testIssue942"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-128-b/attempt-01/test.log",
+      "sha256": "3901571c8a1c7f1ecae6c8c7c3a19dcb31b16663cadbbbf3e3bd2abbad56c39d"
+    },
+    "Closure-129": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.IntegrationTest::testIssue937"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-129-b/attempt-01/test.log",
+      "sha256": "6c076ffdb72b8a67c2ccc0efc54be76c1a370eadd5eb2e25872500a756049a36"
+    },
+    "Closure-13": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.IntegrationTest::testIssue787"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-13-b/attempt-01/test.log",
+      "sha256": "b4e1484f6ec91ba8e8e08d83e13f3edc31e2eecc6185140f2ff9e8d2da171b2b"
+    },
+    "Closure-130": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CollapsePropertiesTest::testIssue931"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-130-b/attempt-01/test.log",
+      "sha256": "4b41967403ed21e4f613d85d687c197dfbe28b3d6b09819425679059a2ab415b"
+    },
+    "Closure-131": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.ConvertToDottedPropertiesTest::testQuotedProps",
+        "com.google.javascript.jscomp.ConvertToDottedPropertiesTest::testDoNotConvert"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-131-b/attempt-01/test.log",
+      "sha256": "be7f8705ab79f3d9838823b93aa40a68ca186ec36bb98ec4c276435db54e5341"
+    },
+    "Closure-132": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.PeepholeSubstituteAlternateSyntaxTest::testIssue925"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-132-b/attempt-01/test.log",
+      "sha256": "f130ba41c802af2ec6c7038a9c836f99aa02c015fa25dbacb577ef98d1d3e7ee"
+    },
+    "Closure-133": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.parsing.JsDocInfoParserTest::testTextExtents"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-133-b/attempt-01/test.log",
+      "sha256": "65bc0d9a350575c13deb7d3ad1550ab4b8122d646af557f77f1cc3bc7ee743fa"
+    },
+    "Closure-14": {
+      "failure_count": 3,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CheckMissingReturnTest::testIssue779",
+        "com.google.javascript.jscomp.ControlFlowAnalysisTest::testDeepNestedFinally",
+        "com.google.javascript.jscomp.ControlFlowAnalysisTest::testDeepNestedBreakwithFinally"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-14-b/attempt-01/test.log",
+      "sha256": "ff130370f936eef05012e08416c0b31516a2180fc34ce2cab27b975969eabd7a"
+    },
+    "Closure-15": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.FlowSensitiveInlineVariablesTest::testSimpleForIn"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-15-b/attempt-01/test.log",
+      "sha256": "fbd888c685f405b2855f7729b834be8f7f021b3a697a3612ea15206823801134"
+    },
+    "Closure-16": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.IntegrationTest::testIssue772",
+        "com.google.javascript.jscomp.ScopedAliasesTest::testIssue772"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-16-b/attempt-01/test.log",
+      "sha256": "941acac4363b20a7b9fe84c2c1fc6644e0c26230b3ee75acf7eb7f4bac2acc07"
+    },
+    "Closure-17": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.TypeCheckTest::testIssue688"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-17-b/attempt-01/test.log",
+      "sha256": "10082828625de4fa3d8ce45ac5e341162a40353d76738b75a8e20ab54543efcf"
+    },
+    "Closure-18": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.IntegrationTest::testDependencySorting"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-18-b/attempt-01/test.log",
+      "sha256": "cdcad1301e8ef7314bc22e8a9596b4ed5f1b4158b90a1357b6355966dca8c968"
+    },
+    "Closure-19": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.TypeInferenceTest::testNoThisInference"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-19-b/attempt-01/test.log",
+      "sha256": "aac7008b382880472dc9acf7f59aa1b38bd15bc588ffe3ddf7d627e984bd4d15"
+    },
+    "Closure-2": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.TypeCheckTest::testBadInterfaceExtendsNonExistentInterfaces"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-2-b/attempt-01/test.log",
+      "sha256": "7fd9776a75a4b2fb67fff388b2ec4bba976d13b8c4547b763f1d039d27c32512"
+    },
+    "Closure-20": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.PeepholeSubstituteAlternateSyntaxTest::testSimpleFunctionCall"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-20-b/attempt-01/test.log",
+      "sha256": "5dd1d65b3f4c969b0b14460f1c465e94dbc7663a7ae6c030a2061ffd433ec196"
+    },
+    "Closure-21": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CheckSideEffectsTest::testUselessCode"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-21-b/attempt-01/test.log",
+      "sha256": "0f0b2759a6704d1742127e6447f1364de1c627b59eb2a9ce53b8af386041446f"
+    },
+    "Closure-22": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CheckSideEffectsTest::testUselessCode"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-22-b/attempt-01/test.log",
+      "sha256": "0f0b2759a6704d1742127e6447f1364de1c627b59eb2a9ce53b8af386041446f"
+    },
+    "Closure-23": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.PeepholeFoldConstantsTest::testFoldGetElem"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-23-b/attempt-01/test.log",
+      "sha256": "1c6f0412ddc8d1b4ee3e62a1ea4a140efe6b9e9eae2217af8c836ec956fb724e"
+    },
+    "Closure-24": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.ScopedAliasesTest::testNonAliasLocal"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-24-b/attempt-01/test.log",
+      "sha256": "c66c1ee071ecc9d4626e16f3f2f52d868fc51a10ebb73385dde84eccd334a980"
+    },
+    "Closure-25": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.TypeInferenceTest::testBackwardsInferenceNew"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-25-b/attempt-01/test.log",
+      "sha256": "c8f2ae963319bc69f75207a96ae4c530f3f71951120ee82c8cf20455de9ce313"
+    },
+    "Closure-26": {
+      "failure_count": 7,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CommandLineRunnerTest::testTransformAMDAndProcessCJS",
+        "com.google.javascript.jscomp.CommandLineRunnerTest::testProcessCJS",
+        "com.google.javascript.jscomp.ProcessCommonJSModulesTest::testExports",
+        "com.google.javascript.jscomp.ProcessCommonJSModulesTest::testModuleName",
+        "com.google.javascript.jscomp.ProcessCommonJSModulesTest::testDash",
+        "com.google.javascript.jscomp.ProcessCommonJSModulesTest::testVarRenaming",
+        "com.google.javascript.jscomp.ProcessCommonJSModulesTest::testWithoutExports"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-26-b/attempt-01/test.log",
+      "sha256": "ebe7ba1b4b694d0fea3f1f2412c57829419295b32aee22bda49a2f73067dfa3f"
+    },
+    "Closure-27": {
+      "failure_count": 3,
+      "failed_test_ids": [
+        "com.google.javascript.rhino.IRTest::testIssue727_1",
+        "com.google.javascript.rhino.IRTest::testIssue727_2",
+        "com.google.javascript.rhino.IRTest::testIssue727_3"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-27-b/attempt-01/test.log",
+      "sha256": "1a21e2d22ac1d289f92b51fb8d02fbd40d52b57f54642e1b20d2b1bc41c0c1d1"
+    },
+    "Closure-28": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.InlineCostEstimatorTest::testCost",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testIssue728"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-28-b/attempt-01/test.log",
+      "sha256": "4cadb284346db411a6eae39ea96c919dfe17e1aaf45c1b40c75792ea7dbd176a"
+    },
+    "Closure-29": {
+      "failure_count": 5,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.InlineObjectLiteralsTest::testObject10",
+        "com.google.javascript.jscomp.InlineObjectLiteralsTest::testObject12",
+        "com.google.javascript.jscomp.InlineObjectLiteralsTest::testObject22",
+        "com.google.javascript.jscomp.InlineObjectLiteralsTest::testIssue724",
+        "com.google.javascript.jscomp.IntegrationTest::testIssue724"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-29-b/attempt-01/test.log",
+      "sha256": "f3f2e109de4e5cd5e0babc64193ffd307aa8327dfd93a8199b3bb961514153d6"
+    },
+    "Closure-3": {
+      "failure_count": 3,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.FlowSensitiveInlineVariablesTest::testDoNotInlineCatchExpression1a",
+        "com.google.javascript.jscomp.FlowSensitiveInlineVariablesTest::testDoNotInlineCatchExpression1",
+        "com.google.javascript.jscomp.FlowSensitiveInlineVariablesTest::testDoNotInlineCatchExpression3"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-3-b/attempt-01/test.log",
+      "sha256": "120078db9345aaff5314f63dc58e558c461aadd3709070e6f73f9cd2fdb230c2"
+    },
+    "Closure-30": {
+      "failure_count": 3,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.FlowSensitiveInlineVariablesTest::testInlineAcrossSideEffect1",
+        "com.google.javascript.jscomp.FlowSensitiveInlineVariablesTest::testCanInlineAcrossNoSideEffect",
+        "com.google.javascript.jscomp.FlowSensitiveInlineVariablesTest::testIssue698"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-30-b/attempt-01/test.log",
+      "sha256": "a1781ad2bec24085ed444c3d558ba00c7d827d1ca76a38efca7ed661ae0053e8"
+    },
+    "Closure-31": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CommandLineRunnerTest::testDependencySortingWhitespaceMode"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-31-b/attempt-01/test.log",
+      "sha256": "8705ca6e00fb397442b42880e10afd81d0194a6109f5e6ea1e9f0b9aecdbd7b8"
+    },
+    "Closure-32": {
+      "failure_count": 4,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.IntegrationTest::testIssue701",
+        "com.google.javascript.jscomp.parsing.JsDocInfoParserTest::testParseLicense",
+        "com.google.javascript.jscomp.parsing.JsDocInfoParserTest::testParsePreserve",
+        "com.google.javascript.jscomp.parsing.JsDocInfoParserTest::testParseLicenseAscii"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-32-b/attempt-01/test.log",
+      "sha256": "166100aa339e59bf25469ff3a6b1d67ced190a2dd7bb6f0acb89a49fa23db486"
+    },
+    "Closure-33": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.TypeCheckTest::testIssue700"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-33-b/attempt-01/test.log",
+      "sha256": "fe90828f613fc284db969d65e41f1c12b97185d0b74fe751881d921382a759ca"
+    },
+    "Closure-34": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CodePrinterTest::testManyAdds"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-34-b/attempt-01/test.log",
+      "sha256": "580153c8471b8cab46586dd7960e1246ad42ee82fc970ecf9894254d2e54ac55"
+    },
+    "Closure-35": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.TypeCheckTest::testIssue669"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-35-b/attempt-01/test.log",
+      "sha256": "cc3b1f6522c01c2f4a33ef538aa8663bea02303f012cd8e869020853542db704"
+    },
+    "Closure-36": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.IntegrationTest::testSingletonGetter1"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-36-b/attempt-01/test.log",
+      "sha256": "c7f922dcf8a2c2157a62ebfc495195c05e58db938ae67e7d93f707010919de2d"
+    },
+    "Closure-37": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.IntegrationTest::testIncompleteFunction"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-37-b/attempt-01/test.log",
+      "sha256": "cc91c679383a73160e9aa98b1af540a0528a7d87e97b5d02503d43a1305f417e"
+    },
+    "Closure-38": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CodePrinterTest::testMinusNegativeZero"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-38-b/attempt-01/test.log",
+      "sha256": "05493684dab015ed1cbb50b517b43e3114c66e427d7f4a4383ee86b9265e230c"
+    },
+    "Closure-39": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "com.google.javascript.rhino.jstype.RecordTypeTest::testRecursiveRecord",
+        "com.google.javascript.rhino.jstype.RecordTypeTest::testLongToString"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-39-b/attempt-01/test.log",
+      "sha256": "7f146e48f6cf7ed790e54089f13a50b16738ef04efa1f12f5a8ee563712d5d1d"
+    },
+    "Closure-4": {
+      "failure_count": 3,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.TypeCheckTest::testImplementsExtendsLoop",
+        "com.google.javascript.jscomp.TypeCheckTest::testImplementsLoop",
+        "com.google.javascript.jscomp.TypeCheckTest::testConversionFromInterfaceToRecursiveConstructor"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-4-b/attempt-01/test.log",
+      "sha256": "5fe866856a7468a6cb9286a5f686598fb8512c6bbdb5045c4953fb71fd9be665"
+    },
+    "Closure-40": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.IntegrationTest::testIssue284",
+        "com.google.javascript.jscomp.NameAnalyzerTest::testIssue284"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-40-b/attempt-01/test.log",
+      "sha256": "6ea770c1b52305be7d6e8fd12346723abc538a9bd9cae9c0aef9ee6fc79a838f"
+    },
+    "Closure-41": {
+      "failure_count": 3,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.LooseTypeCheckTest::testMethodInference6",
+        "com.google.javascript.jscomp.TypeCheckTest::testIssue368",
+        "com.google.javascript.jscomp.TypeCheckTest::testMethodInference6"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-41-b/attempt-01/test.log",
+      "sha256": "d566e2cbfdca9e5ecfd4c2f75bf45870bbcc4819f3e39e152a4944e8f2215f30"
+    },
+    "Closure-42": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.parsing.ParserTest::testForEach"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-42-b/attempt-01/test.log",
+      "sha256": "a1ec7843607fa98ff400f9721c519e9443593d8912306f3fe3911eec78695d81"
+    },
+    "Closure-43": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.TypeCheckTest::testLends10",
+        "com.google.javascript.jscomp.TypeCheckTest::testLends11"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-43-b/attempt-01/test.log",
+      "sha256": "76f5a019285e98fdf7ba902f158a2b1613faa46efa23f85af818c4c4ff19eb1c"
+    },
+    "Closure-44": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CodePrinterTest::testIssue620"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-44-b/attempt-01/test.log",
+      "sha256": "9149c0b9bbe9f0126c4b8836458dc493936a270cc31bead99ec821790a63c099"
+    },
+    "Closure-45": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.RemoveUnusedVarsTest::testIssue618_1"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-45-b/attempt-01/test.log",
+      "sha256": "16e82a819a0166c2dfba7d59b9e4df44061c4e701fb8a92ba87c1006cade3543"
+    },
+    "Closure-46": {
+      "failure_count": 3,
+      "failed_test_ids": [
+        "com.google.javascript.rhino.jstype.JSTypeTest::testRecordTypeLeastSuperType2",
+        "com.google.javascript.rhino.jstype.JSTypeTest::testRecordTypeLeastSuperType3",
+        "com.google.javascript.rhino.jstype.RecordTypeTest::testSupAndInf"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-46-b/attempt-01/test.log",
+      "sha256": "ca70005121b401c8451cb567b2affb2985aaf1c4a0c308f06618bde10d1cbc6d"
+    },
+    "Closure-47": {
+      "failure_count": 16,
+      "failed_test_ids": [
+        "com.google.debugging.sourcemap.SourceMapGeneratorV3Test::testParseSourceMetaMap",
+        "com.google.debugging.sourcemap.SourceMapGeneratorV3Test::testGoldenOutput0a",
+        "com.google.debugging.sourcemap.SourceMapGeneratorV3Test::testMultilineMapping",
+        "com.google.debugging.sourcemap.SourceMapGeneratorV3Test::testMultiFunctionMapping",
+        "com.google.debugging.sourcemap.SourceMapGeneratorV3Test::testLiteralMappingsGoldenOutput",
+        "com.google.debugging.sourcemap.SourceMapGeneratorV3Test::testMultilineMapping2",
+        "com.google.debugging.sourcemap.SourceMapGeneratorV3Test::testBasicMappingGoldenOutput",
+        "com.google.debugging.sourcemap.SourceMapGeneratorV3Test::testSourceMapMerging",
+        "com.google.debugging.sourcemap.SourceMapGeneratorV3Test::testLiteralMappings",
+        "com.google.debugging.sourcemap.SourceMapGeneratorV3Test::testBasicMapping1",
+        "com.google.debugging.sourcemap.SourceMapGeneratorV3Test::testBasicMapping2",
+        "com.google.debugging.sourcemap.SourceMapGeneratorV3Test::testGoldenOutput1",
+        "com.google.debugging.sourcemap.SourceMapGeneratorV3Test::testGoldenOutput2",
+        "com.google.debugging.sourcemap.SourceMapGeneratorV3Test::testGoldenOutput3",
+        "com.google.debugging.sourcemap.SourceMapGeneratorV3Test::testGoldenOutput4",
+        "com.google.debugging.sourcemap.SourceMapGeneratorV3Test::testGoldenOutput5"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-47-b/attempt-01/test.log",
+      "sha256": "ca81a10a6f1858ae688c4c937d0237c43362d5fa034dd42fb58e1e76b0f3750a"
+    },
+    "Closure-48": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.TypeCheckTest::testIssue586"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-48-b/attempt-01/test.log",
+      "sha256": "6d93bd408a2a84d7fcb5d5b87a19c71e72e62118999982aa58842f6cbfbdce19"
+    },
+    "Closure-49": {
+      "failure_count": 66,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.FunctionInjectorTest::testInline19b",
+        "com.google.javascript.jscomp.FunctionInjectorTest::testInlineIntoLoop",
+        "com.google.javascript.jscomp.FunctionInjectorTest::testInline13",
+        "com.google.javascript.jscomp.FunctionInjectorTest::testInline14",
+        "com.google.javascript.jscomp.FunctionInjectorTest::testInline15",
+        "com.google.javascript.jscomp.FunctionInjectorTest::testInline16",
+        "com.google.javascript.jscomp.FunctionInjectorTest::testInline17",
+        "com.google.javascript.jscomp.FunctionInjectorTest::testInline18",
+        "com.google.javascript.jscomp.FunctionInjectorTest::testInline19",
+        "com.google.javascript.jscomp.FunctionInjectorTest::testBug1897706",
+        "com.google.javascript.jscomp.FunctionInjectorTest::testInlineFunctionWithInnerFunction5",
+        "com.google.javascript.jscomp.FunctionToBlockMutatorTest::testMutateWithParameters3",
+        "com.google.javascript.jscomp.FunctionToBlockMutatorTest::testMutateCallInLoopVars1",
+        "com.google.javascript.jscomp.FunctionToBlockMutatorTest::testMutateInitializeUninitializedVars1",
+        "com.google.javascript.jscomp.FunctionToBlockMutatorTest::testMutateInitializeUninitializedVars2",
+        "com.google.javascript.jscomp.FunctionToBlockMutatorTest::testMutateFunctionDefinition",
+        "com.google.javascript.jscomp.FunctionToBlockMutatorTest::testMutate8",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testLoopWithFunctionWithFunction",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testShadowVariables16",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testShadowVariables18",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testCostBasedInlining11",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testMixedModeInliningCosting3",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testInlineNeverMutateConstants",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testInlineWithThis7",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testAnonymous1",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testAnonymous3",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testShadowVariables1",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testShadowVariables3",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testShadowVariables6",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testShadowVariables7",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testFunctionExpressionCallInlining11b",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testComplexInlineNoResultNoParamCall3",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testCostBasedInlining9",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testMethodWithFunctionWithFunction",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testFunctionExpressionYCombinator",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testComplexInlineVars7",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testComplexFunctionWithFunctionDefinition2a",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testComplexInline7",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testFunctionExpressionOmega",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testInlineFunctions15b",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testInlineFunctions15d",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testInlineFunctions16a",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testBug4944818",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testComplexSample",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testNoInlineIfParametersModified1",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testNoInlineIfParametersModified2",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testNoInlineIfParametersModified3",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testNoInlineIfParametersModified4",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testNoInlineIfParametersModified5",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testNoInlineIfParametersModified6",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testNoInlineIfParametersModified7",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testIssue423",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testComplexFunctionWithFunctionDefinition2",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testComplexFunctionWithFunctionDefinition3",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testDecomposeFunctionExpressionInCall",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testInlineNeverOverrideNewValues",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testInlineBlockMutableArgs1",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testInlineBlockMutableArgs2",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testInlineBlockMutableArgs3",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testInlineBlockMutableArgs4",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testInlineFunctions10",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testInlineFunctions13",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testInlineFunctions22",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testInlineFunctions23",
+        "com.google.javascript.jscomp.InlineFunctionsTest::testInlineFunctions9",
+        "com.google.javascript.jscomp.MakeDeclaredNamesUniqueTest::testMakeLocalNamesUniqueWithContext5"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-49-b/attempt-01/test.log",
+      "sha256": "270fc262a9ea65b1b18bd0a5439b169469a9075a63fcfb815e5233c0b68f7fd1"
+    },
+    "Closure-5": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.InlineObjectLiteralsTest::testNoInlineDeletedProperties"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-5-b/attempt-01/test.log",
+      "sha256": "cb8df7273241fe18af3d7c8764791a305660c264c38e08d605d1c465c1067502"
+    },
+    "Closure-50": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.PeepholeReplaceKnownMethodsTest::testStringJoinAdd",
+        "com.google.javascript.jscomp.PeepholeReplaceKnownMethodsTest::testNoStringJoin"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-50-b/attempt-01/test.log",
+      "sha256": "fb77e456fdb0ada7f0ae5b402de55fa16f4dd7aec3044b9c815b61108cc96b1d"
+    },
+    "Closure-51": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CodePrinterTest::testIssue582"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-51-b/attempt-01/test.log",
+      "sha256": "c47aab374eed960a5d7eed3b54de4e80fde06c9944ecea00f90f4b0158a6379c"
+    },
+    "Closure-52": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CodePrinterTest::testNumericKeys"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-52-b/attempt-01/test.log",
+      "sha256": "baa3b9e6e754ce60566483b9a903a86fbce0862a914ce32da261935bf9fa1ace"
+    },
+    "Closure-53": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.InlineObjectLiteralsTest::testBug545"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-53-b/attempt-01/test.log",
+      "sha256": "3b71aebf81f1289ea121f31eb9574e9e26eb3e45d7055245f1dc40f4bf3a17de"
+    },
+    "Closure-54": {
+      "failure_count": 3,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.TypeCheckTest::testIssue537a",
+        "com.google.javascript.jscomp.TypeCheckTest::testIssue537b",
+        "com.google.javascript.jscomp.TypedScopeCreatorTest::testPropertyOnUnknownSuperClass2"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-54-b/attempt-01/test.log",
+      "sha256": "eb0715fd2cb96b8ad2c3de1c83d08423846e631f4fed7a14d121781fc4ca5d61"
+    },
+    "Closure-55": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.FunctionRewriterTest::testIssue538"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-55-b/attempt-01/test.log",
+      "sha256": "d61391ec3805a11b738e023303ef06d2f6b13509045bcb2331d330b7cfcecc11"
+    },
+    "Closure-56": {
+      "failure_count": 3,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.JSCompilerSourceExcerptProviderTest::testExceptNoNewLine",
+        "com.google.javascript.jscomp.JsMessageExtractorTest::testSyntaxError1",
+        "com.google.javascript.jscomp.JsMessageExtractorTest::testSyntaxError2"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-56-b/attempt-01/test.log",
+      "sha256": "220136578532d1e21adb004b3397306b766f4e796b8e841b89d6b564e56cd2fe"
+    },
+    "Closure-57": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.ClosureCodingConventionTest::testRequire"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-57-b/attempt-01/test.log",
+      "sha256": "40c6d43f1742593aa2f4a0716fe1f7101f2dd6cca0cd1541c54be7623bb73416"
+    },
+    "Closure-58": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.LiveVariableAnalysisTest::testExpressionInForIn"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-58-b/attempt-01/test.log",
+      "sha256": "d3487a3972423df641fdf7b0fb948668089034e5c88b07d9497fd939cc3bf997"
+    },
+    "Closure-59": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CommandLineRunnerTest::testCheckGlobalThisOff"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-59-b/attempt-01/test.log",
+      "sha256": "a4d1b4be9718f7fd2fca3b77b950588a296064ecc42cebe026d5aa975099f7ca"
+    },
+    "Closure-6": {
+      "failure_count": 3,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.LooseTypeCheckTest::testTypeRedefinition",
+        "com.google.javascript.jscomp.TypeCheckTest::testIssue635b",
+        "com.google.javascript.jscomp.TypeCheckTest::testTypeRedefinition"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-6-b/attempt-01/test.log",
+      "sha256": "228794e2a333bc64aa1e4847ecf3259dbc94cd39bb2201aa82b006502ca056b6"
+    },
+    "Closure-60": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CommandLineRunnerTest::testIssue504",
+        "com.google.javascript.jscomp.NodeUtilTest::testGetBooleanValue"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-60-b/attempt-01/test.log",
+      "sha256": "526ec0d0264fd62f95226615f69591fcd7bba23f37d0249b1af85261ee5dacea"
+    },
+    "Closure-61": {
+      "failure_count": 3,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.PeepholeRemoveDeadCodeTest::testCall1",
+        "com.google.javascript.jscomp.PeepholeRemoveDeadCodeTest::testCall2",
+        "com.google.javascript.jscomp.PeepholeRemoveDeadCodeTest::testRemoveUselessOps"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-61-b/attempt-01/test.log",
+      "sha256": "a057217990b8d44f223248931d0d18f31e4a2297e5844589083f735557a408fc"
+    },
+    "Closure-62": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.LightweightMessageFormatterTest::testFormatErrorSpaceEndOfLine1",
+        "com.google.javascript.jscomp.LightweightMessageFormatterTest::testFormatErrorSpaceEndOfLine2"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-62-b/attempt-01/test.log",
+      "sha256": "0c6c6a17138c5e79eee6afad159fe0f4d33c3a6e11b435a97430f5843f8f5bac"
+    },
+    "Closure-63": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.LightweightMessageFormatterTest::testFormatErrorSpaceEndOfLine1",
+        "com.google.javascript.jscomp.LightweightMessageFormatterTest::testFormatErrorSpaceEndOfLine2"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-63-b/attempt-01/test.log",
+      "sha256": "0c6c6a17138c5e79eee6afad159fe0f4d33c3a6e11b435a97430f5843f8f5bac"
+    },
+    "Closure-64": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CommandLineRunnerTest::testES5StrictUseStrictMultipleInputs"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-64-b/attempt-01/test.log",
+      "sha256": "c33f99f8caf8a6dc4a8a8d8b41a8864154972c3c9237e6c9f43d70f9c80877aa"
+    },
+    "Closure-65": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CodePrinterTest::testZero"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-65-b/attempt-01/test.log",
+      "sha256": "93263ed15bbdd8b3ba76b588cfa75852c5b5740e141d95e178e390a9bb4fe3d1"
+    },
+    "Closure-66": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.TypeCheckTest::testGetTypedPercent5",
+        "com.google.javascript.jscomp.TypeCheckTest::testGetTypedPercent6"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-66-b/attempt-01/test.log",
+      "sha256": "8fa8c13fdc69df4c5775c2c0da5f6f22620f3f096b363d8ca6462829df5ac337"
+    },
+    "Closure-67": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.RemoveUnusedPrototypePropertiesTest::testAliasing7"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-67-b/attempt-01/test.log",
+      "sha256": "35f0131a4935260e9cb75a955f723747a6c421d963a50b073b1bc3ee8eba97a3"
+    },
+    "Closure-68": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.parsing.JsDocInfoParserTest::testIssue477"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-68-b/attempt-01/test.log",
+      "sha256": "0d9711d9000882be949b6409d3b89b2fcd479f439e0efd8fe7d31c8a35fcdacf"
+    },
+    "Closure-69": {
+      "failure_count": 3,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.TypeCheckTest::testThisTypeOfFunction2",
+        "com.google.javascript.jscomp.TypeCheckTest::testThisTypeOfFunction3",
+        "com.google.javascript.jscomp.TypeCheckTest::testThisTypeOfFunction4"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-69-b/attempt-01/test.log",
+      "sha256": "e8e39ac8f8c3b9d7f7052114873a6dbbde0e4a483210994a368831b676a43e0e"
+    },
+    "Closure-7": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.ClosureReverseAbstractInterpreterTest::testGoogIsFunction2",
+        "com.google.javascript.jscomp.SemanticReverseAbstractInterpreterTest::testTypeof3"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-7-b/attempt-01/test.log",
+      "sha256": "a1cd1959ea71fa50ad1830a81fd8cb480d89482aa0e6c6484e32d87381b0c48e"
+    },
+    "Closure-70": {
+      "failure_count": 5,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.LooseTypeCheckTest::testDuplicateLocalVarDecl",
+        "com.google.javascript.jscomp.LooseTypeCheckTest::testFunctionArguments13",
+        "com.google.javascript.jscomp.TypeCheckTest::testScoping12",
+        "com.google.javascript.jscomp.TypeCheckTest::testDuplicateLocalVarDecl",
+        "com.google.javascript.jscomp.TypeCheckTest::testFunctionArguments13"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-70-b/attempt-01/test.log",
+      "sha256": "cc6b9c73a9474ae568c282db0f6365721c783c0d4b5b536710294034e8b8b6c1"
+    },
+    "Closure-71": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CheckAccessControlsTest::testNoPrivateAccessForProperties6",
+        "com.google.javascript.jscomp.CheckAccessControlsTest::testNoPrivateAccessForProperties8"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-71-b/attempt-01/test.log",
+      "sha256": "84f9967bf16d8ee31a266ad660268b5d6044138f413fdb099734aac5b28645d4"
+    },
+    "Closure-72": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.InlineFunctionsTest::testInlineFunctions31"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-72-b/attempt-01/test.log",
+      "sha256": "9ea9f0ccb960f9d8254072f3b19285578dcf3dbc7b5b7745af65e7883ad75161"
+    },
+    "Closure-73": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CodePrinterTest::testUnicode"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-73-b/attempt-01/test.log",
+      "sha256": "c78eaaf71e7e59d1ecaedda9ade87b2d84e5ff1449b8e5a5e6442b600615dd54"
+    },
+    "Closure-74": {
+      "failure_count": 3,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.PeepholeFoldConstantsTest::testFoldComparison3",
+        "com.google.javascript.jscomp.PeepholeFoldConstantsTest::testInvertibleOperators",
+        "com.google.javascript.jscomp.PeepholeFoldConstantsTest::testCommutativeOperators"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-74-b/attempt-01/test.log",
+      "sha256": "28b2d973fcd6200dff838f283e6a8f6fd04bced6faaa98d2c86d4a85a7d95093"
+    },
+    "Closure-75": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.PeepholeFoldConstantsTest::testIEString"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-75-b/attempt-01/test.log",
+      "sha256": "3ee832054ebcf6000327dc5a74aa95a412b1ccf620d28115f1773f8fd9de097f"
+    },
+    "Closure-76": {
+      "failure_count": 4,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.DeadAssignmentsEliminationTest::testInExpression2",
+        "com.google.javascript.jscomp.DeadAssignmentsEliminationTest::testIssue384b",
+        "com.google.javascript.jscomp.DeadAssignmentsEliminationTest::testIssue384c",
+        "com.google.javascript.jscomp.DeadAssignmentsEliminationTest::testIssue384d"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-76-b/attempt-01/test.log",
+      "sha256": "eea4dcbd1cfb164b99ecfec84bfccfb6609e230ee9e76eb14e9ec5a21ed89c97"
+    },
+    "Closure-77": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CodePrinterTest::testZero"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-77-b/attempt-01/test.log",
+      "sha256": "93263ed15bbdd8b3ba76b588cfa75852c5b5740e141d95e178e390a9bb4fe3d1"
+    },
+    "Closure-78": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.PeepholeFoldConstantsTest::testFoldArithmetic"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-78-b/attempt-01/test.log",
+      "sha256": "4c15a8e39134e589a09b408d4e5eadbf74bb0b27e79659aac515aa8272c83588"
+    },
+    "Closure-79": {
+      "failure_count": 5,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.NormalizeTest::testIssue",
+        "com.google.javascript.jscomp.VarCheckTest::testPropReferenceInExterns1",
+        "com.google.javascript.jscomp.VarCheckTest::testPropReferenceInExterns3",
+        "com.google.javascript.jscomp.VarCheckTest::testVarReferenceInExterns",
+        "com.google.javascript.jscomp.VarCheckTest::testCallInExterns"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-79-b/attempt-01/test.log",
+      "sha256": "b94a44f979d53dbb19f235da889b21ba8c1fe19ce24633004fdea9d339853e0b"
+    },
+    "Closure-8": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CollapseVariableDeclarationsTest::testIssue820"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-8-b/attempt-01/test.log",
+      "sha256": "a99652f464dd7c1ff73ee3cfc90c732cfec59554d4be037a45efdd1d425c8839"
+    },
+    "Closure-80": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.NodeUtilTest::testIsBooleanResult",
+        "com.google.javascript.jscomp.NodeUtilTest::testLocalValue1"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-80-b/attempt-01/test.log",
+      "sha256": "36dbbf9142b32705f030c52c78f15a17a6bf7d59fe379edd5bd36fc88f2a29bd"
+    },
+    "Closure-81": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.parsing.ParserTest::testUnnamedFunctionStatement"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-81-b/attempt-01/test.log",
+      "sha256": "7516c3d47def4d826d569995c4ff798d74693f7b1de26c462b93b9f7497fbda8"
+    },
+    "Closure-82": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.TypeCheckTest::testIssue301",
+        "com.google.javascript.rhino.jstype.FunctionTypeTest::testEmptyFunctionTypes"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-82-b/attempt-01/test.log",
+      "sha256": "3d211e3dbd728d48e08c8c6eab13b5f5c2c166a630f54b52bd3994ff5eff25b2"
+    },
+    "Closure-83": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CommandLineRunnerTest::testVersionFlag2"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-83-b/attempt-01/test.log",
+      "sha256": "cc56c666034b0550bef387bf1830f7fce82f685d88f19f2e521e54d9adf525ef"
+    },
+    "Closure-84": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.parsing.ParserTest::testDestructuringAssignForbidden4"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-84-b/attempt-01/test.log",
+      "sha256": "c8d1b499ba835d67a04856362d1ae1dda2c3a21876f651d6585fe2b794b277db"
+    },
+    "Closure-85": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.UnreachableCodeEliminationTest::testCascadedRemovalOfUnlessUnconditonalJumps",
+        "com.google.javascript.jscomp.UnreachableCodeEliminationTest::testIssue311"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-85-b/attempt-01/test.log",
+      "sha256": "2825e009d2a39416746bbfc05ae5e2e3cd4f7be487eb8ac9a781b48b50b1254f"
+    },
+    "Closure-86": {
+      "failure_count": 7,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.NodeUtilTest::testLocalValue1",
+        "com.google.javascript.jscomp.PureFunctionIdentifierTest::testLocalizedSideEffects8",
+        "com.google.javascript.jscomp.PureFunctionIdentifierTest::testLocalizedSideEffects9",
+        "com.google.javascript.jscomp.PureFunctionIdentifierTest::testAnnotationInExterns_new4",
+        "com.google.javascript.jscomp.PureFunctionIdentifierTest::testAnnotationInExterns_new6",
+        "com.google.javascript.jscomp.PureFunctionIdentifierTest::testIssue303b",
+        "com.google.javascript.jscomp.PureFunctionIdentifierTest::testIssue303"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-86-b/attempt-01/test.log",
+      "sha256": "e89a1e5f88958535f87e7929f5e9e6b1e4167596fd596823bcc09579dc4b369b"
+    },
+    "Closure-87": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.PeepholeSubstituteAlternateSyntaxTest::testIssue291"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-87-b/attempt-01/test.log",
+      "sha256": "3b58539f224de33b334fba92c31a3054cadb970373e1e6bc57b5ccf37236ed44"
+    },
+    "Closure-88": {
+      "failure_count": 7,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CommandLineRunnerTest::testIssue297",
+        "com.google.javascript.jscomp.DeadAssignmentsEliminationTest::testIssue297a",
+        "com.google.javascript.jscomp.DeadAssignmentsEliminationTest::testIssue297b",
+        "com.google.javascript.jscomp.DeadAssignmentsEliminationTest::testIssue297c",
+        "com.google.javascript.jscomp.DeadAssignmentsEliminationTest::testIssue297d",
+        "com.google.javascript.jscomp.DeadAssignmentsEliminationTest::testIssue297e",
+        "com.google.javascript.jscomp.DeadAssignmentsEliminationTest::testIssue297f"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-88-b/attempt-01/test.log",
+      "sha256": "07a8211a872af3b1db48ba85d7e1c5d6194aac4f9148589dca40af9408fc818c"
+    },
+    "Closure-89": {
+      "failure_count": 8,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CollapsePropertiesTest::testAddPropertyToChildOfUncollapsibleFunctionInLocalScope",
+        "com.google.javascript.jscomp.CollapsePropertiesTest::testAliasCreatedForFunctionDepth1_1",
+        "com.google.javascript.jscomp.CollapsePropertiesTest::testAliasCreatedForFunctionDepth1_2",
+        "com.google.javascript.jscomp.CollapsePropertiesTest::testAliasCreatedForFunctionDepth1_3",
+        "com.google.javascript.jscomp.CollapsePropertiesTest::testAddPropertyToUncollapsibleNamedCtorInLocalScopeDepth1",
+        "com.google.javascript.jscomp.CollapsePropertiesTest::testAddPropertyToUncollapsibleFunctionInLocalScopeDepth1",
+        "com.google.javascript.jscomp.CollapsePropertiesTest::testAddPropertyToUncollapsibleFunctionInLocalScopeDepth2",
+        "com.google.javascript.jscomp.CollapsePropertiesTest::testAliasCreatedForFunctionDepth2"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-89-b/attempt-01/test.log",
+      "sha256": "fb454ad1f31eac5daaaa1cdec76eaa410c0e7481d3ad0db904c5d56c12aa3df8"
+    },
+    "Closure-9": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.ProcessCommonJSModulesTest::testGuessModuleName"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-9-b/attempt-01/test.log",
+      "sha256": "b2951082aec2e1639ca621437bc030e44058deaf49e4d8d51286465a9aa3e02e"
+    },
+    "Closure-90": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.TypeCheckTest::testBackwardsTypedefUse8",
+        "com.google.javascript.jscomp.TypeCheckTest::testBackwardsTypedefUse9"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-90-b/attempt-01/test.log",
+      "sha256": "7e292c163749b3bda700c18ff056381734fbdee28c5ea3dba8268479e6f35707"
+    },
+    "Closure-91": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CheckGlobalThisTest::testLendsAnnotation3"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-91-b/attempt-01/test.log",
+      "sha256": "2cbdececa21594a0b2b5c15388c6085691bdebd6132e2e3b521897681b4a48d4"
+    },
+    "Closure-92": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.ProcessClosurePrimitivesTest::testProvideInIndependentModules4"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-92-b/attempt-01/test.log",
+      "sha256": "046f0af18fe665303e46bd8e29c70f91807ea0252425543dc667dad4c499d97c"
+    },
+    "Closure-93": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.ProcessClosurePrimitivesTest::testProvideInIndependentModules4"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-93-b/attempt-01/test.log",
+      "sha256": "046f0af18fe665303e46bd8e29c70f91807ea0252425543dc667dad4c499d97c"
+    },
+    "Closure-94": {
+      "failure_count": 3,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.NodeUtilTest::testValidDefine",
+        "com.google.javascript.jscomp.ProcessDefinesTest::testOverridingString1",
+        "com.google.javascript.jscomp.ProcessDefinesTest::testOverridingString3"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-94-b/attempt-01/test.log",
+      "sha256": "a7d57cb6f31835a70561cd961eae3a0c9c1816174569be88603f86298c7bb4fb"
+    },
+    "Closure-95": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.TypeCheckTest::testQualifiedNameInference5",
+        "com.google.javascript.jscomp.TypedScopeCreatorTest::testGlobalQualifiedNameInLocalScope"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-95-b/attempt-01/test.log",
+      "sha256": "b18e3ad6fe0c4416844daea22b40bcac729a8651dc8ab11089390be1f164e3b5"
+    },
+    "Closure-96": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.TypeCheckTest::testFunctionArguments16"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-96-b/attempt-01/test.log",
+      "sha256": "ac6e0f992fecb73ac98160c00bd6285234ea15a261feb60e00dcd2290f2d521a"
+    },
+    "Closure-97": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.PeepholeFoldConstantsTest::testFoldBitShifts"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-97-b/attempt-01/test.log",
+      "sha256": "c1e793a98338f85078e5b81bc0bdd2b727e8f0f234d06c7756790077d488c69e"
+    },
+    "Closure-98": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.InlineVariablesTest::testNoInlineAliasesInLoop"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-98-b/attempt-01/test.log",
+      "sha256": "f0ade2fdb5f6b96782d92219553c6ad1e35535e751396935f949cf60354d85e3"
+    },
+    "Closure-99": {
+      "failure_count": 3,
+      "failed_test_ids": [
+        "com.google.javascript.jscomp.CheckGlobalThisTest::testPropertyOfMethod",
+        "com.google.javascript.jscomp.CheckGlobalThisTest::testMethod4",
+        "com.google.javascript.jscomp.CheckGlobalThisTest::testInterface1"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Closure-99-b/attempt-01/test.log",
+      "sha256": "bf0c1cd1c1a489fd2cfd96621572e0a990b83786a9054b10bc822a5295cf1ff2"
+    },
+    "Mockito-1": {
+      "failure_count": 26,
+      "failed_test_ids": [
+        "org.mockito.internal.invocation.InvocationMatcherTest::should_capture_arguments_when_args_count_does_NOT_match",
+        "org.mockito.internal.util.reflection.FieldInitializerTest::can_instantiate_class_with_parameterized_constructor",
+        "org.mockito.internal.util.reflection.ParameterizedConstructorInstantiatorTest::should_report_failure_if_constructor_throws_exception",
+        "org.mockito.internal.util.reflection.ParameterizedConstructorInstantiatorTest::should_fail_if_an_argument_instance_type_do_not_match_wanted_type",
+        "org.mockito.internal.util.reflection.ParameterizedConstructorInstantiatorTest::should_instantiate_type_with_vararg_constructor",
+        "org.mockito.internal.util.reflection.ParameterizedConstructorInstantiatorTest::should_instantiate_type_if_resolver_provide_matching_types",
+        "org.mockitousage.basicapi.ResetTest::shouldRemoveAllStubbing",
+        "org.mockitousage.basicapi.UsingVarargsTest::shouldVerifyWithNullVarArgArray",
+        "org.mockitousage.basicapi.UsingVarargsTest::shouldVerifyWithAnyObject",
+        "org.mockitousage.basicapi.UsingVarargsTest::shouldStubBooleanVarargs",
+        "org.mockitousage.basicapi.UsingVarargsTest::shouldMatchEasilyEmptyVararg",
+        "org.mockitousage.basicapi.UsingVarargsTest::shouldVerifyBooleanVarargs",
+        "org.mockitousage.basicapi.UsingVarargsTest::shouldStubCorrectlyWhenMixedVarargsUsed",
+        "org.mockitousage.basicapi.UsingVarargsTest::shouldStubStringVarargs",
+        "org.mockitousage.basicapi.UsingVarargsTest::shouldStubCorrectlyWhenDoubleStringAndMixedVarargsUsed",
+        "org.mockitousage.basicapi.UsingVarargsTest::shouldVerifyStringVarargs",
+        "org.mockitousage.basicapi.UsingVarargsTest::shouldVerifyObjectVarargs",
+        "org.mockitousage.bugs.VarargsErrorWhenCallingRealMethodTest::shouldNotThrowAnyException",
+        "org.mockitousage.bugs.varargs.VarargsAndAnyObjectPicksUpExtraInvocationsTest::shouldVerifyCorrectlyWithAnyVarargs",
+        "org.mockitousage.bugs.varargs.VarargsAndAnyObjectPicksUpExtraInvocationsTest::shouldVerifyCorrectlyNumberOfInvocationsUsingAnyVarargAndEqualArgument",
+        "org.mockitousage.bugs.varargs.VarargsNotPlayingWithAnyObjectTest::shouldStubUsingAnyVarargs",
+        "org.mockitousage.matchers.VerificationAndStubbingUsingMatchersTest::shouldVerifyUsingMatchers",
+        "org.mockitousage.stubbing.BasicStubbingTest::test_stub_only_not_verifiable",
+        "org.mockitousage.stubbing.BasicStubbingTest::should_evaluate_latest_stubbing_first",
+        "org.mockitousage.stubbing.DeprecatedStubbingTest::shouldEvaluateLatestStubbingFirst",
+        "org.mockitousage.verification.VerificationInOrderMixedWithOrdiraryVerificationTest::shouldUseEqualsToVerifyMethodVarargs"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-1-b/attempt-01/test.log",
+      "sha256": "639003c720db4412b25971d6c3c5e3494f9e38e12b3b0c2cd58b3411a5df1763"
+    },
+    "Mockito-10": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.mockitousage.bugs.DeepStubsWronglyReportsSerializationProblemsTest::should_not_raise_a_mockito_exception_about_serialization_when_accessing_deep_stub"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-10-b/attempt-01/test.log",
+      "sha256": "0d41eb2fc433fee077030c1b97ea13b228b9ff8661b9840a02cdf380764b5e0b"
+    },
+    "Mockito-11": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "org.mockito.internal.creation.DelegatingMethodTest::equals_should_return_true_when_equal",
+        "org.mockito.internal.creation.DelegatingMethodTest::equals_should_return_true_when_self"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-11-b/attempt-01/test.log",
+      "sha256": "3b764fc883f11203efa315e15cfe980bd30e3aec2b2a7fa1f7bea4d355a034d9"
+    },
+    "Mockito-12": {
+      "failure_count": 10,
+      "failed_test_ids": [
+        "org.mockito.internal.util.reflection.GenericMasterTest::shouldDealWithNestedGenerics",
+        "org.mockitousage.annotation.CaptorAnnotationBasicTest::shouldUseAnnotatedCaptor",
+        "org.mockitousage.annotation.CaptorAnnotationBasicTest::shouldUseCaptorInOrdinaryWay",
+        "org.mockitousage.annotation.CaptorAnnotationBasicTest::shouldCaptureGenericList",
+        "org.mockitousage.annotation.CaptorAnnotationBasicTest::shouldUseGenericlessAnnotatedCaptor",
+        "org.mockitousage.annotation.CaptorAnnotationTest::shouldScreamWhenWrongTypeForCaptor",
+        "org.mockitousage.annotation.CaptorAnnotationTest::testNormalUsage",
+        "org.mockitousage.annotation.CaptorAnnotationTest::shouldScreamWhenMoreThanOneMockitoAnnotaton",
+        "org.mockitousage.annotation.CaptorAnnotationTest::shouldScreamWhenInitializingCaptorsForNullClass",
+        "org.mockitousage.annotation.CaptorAnnotationTest::shouldLookForAnnotatedCaptorsInSuperClasses"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-12-b/attempt-01/test.log",
+      "sha256": "84bde63bb767bf45becf3a6aa914a45be30a0d499985388cab03d6c88d4a265f"
+    },
+    "Mockito-13": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.mockitousage.bugs.VerifyingWithAnExtraCallToADifferentMockTest::shouldAllowVerifyingWhenOtherMockCallIsInTheSameLine"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-13-b/attempt-01/test.log",
+      "sha256": "730614ac28aec2d304db755f97e0733ecb02276335c1a9f62ad475b093eaf531"
+    },
+    "Mockito-14": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.mockitousage.bugs.VerifyingWithAnExtraCallToADifferentMockTest::shouldAllowVerifyingWhenOtherMockCallIsInTheSameLine"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-14-b/attempt-01/test.log",
+      "sha256": "730614ac28aec2d304db755f97e0733ecb02276335c1a9f62ad475b093eaf531"
+    },
+    "Mockito-15": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.mockitousage.bugs.InjectMocksShouldTryPropertySettersFirstBeforeFieldAccessTest::shouldInjectUsingPropertySetterIfAvailable"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-15-b/attempt-01/test.log",
+      "sha256": "2bc4dab7cd67ca717e602729bfa380651b4601e62f121cb4b8640ca5f8431f58"
+    },
+    "Mockito-16": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.mockitousage.bugs.StubbingMocksThatAreConfiguredToReturnMocksTest::shouldAllowStubbingMocksConfiguredWithRETURNS_MOCKS"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-16-b/attempt-01/test.log",
+      "sha256": "84871e48055bcfa8d9fe6153460e4f936e43d391368263527627b3b5185b23e7"
+    },
+    "Mockito-17": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.mockitousage.basicapi.MocksSerializationTest::shouldBeSerializeAndHaveExtraInterfaces"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-17-b/attempt-01/test.log",
+      "sha256": "c221fb8ba6d1704cbf23d5d02f5958fd5eefdad2af09497917338586d2c9b4d7"
+    },
+    "Mockito-18": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.mockito.internal.stubbing.defaultanswers.ReturnsEmptyValuesTest::should_return_empty_iterable"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-18-b/attempt-01/test.log",
+      "sha256": "20f67f15d3c63788a6f630d9ee84e4f5b3ee1b427ee0dea6733e574b687f6ee1"
+    },
+    "Mockito-19": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.mockitousage.annotation.MockInjectionUsingSetterOrPropertyTest::shouldInsertFieldWithCorrectNameWhenMultipleTypesAvailable"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-19-b/attempt-01/test.log",
+      "sha256": "4000b68001a0a06859e60193a86b5a76422fc7c2ea16020bc4489c4742a2ed7c"
+    },
+    "Mockito-2": {
+      "failure_count": 3,
+      "failed_test_ids": [
+        "org.mockito.internal.util.TimerTest::should_throw_friendly_reminder_exception_when_duration_is_negative",
+        "org.mockito.verification.NegativeDurationTest::should_throw_exception_when_duration_is_negative_for_timeout_method",
+        "org.mockito.verification.NegativeDurationTest::should_throw_exception_when_duration_is_negative_for_after_method"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-2-b/attempt-01/test.log",
+      "sha256": "5b90e735d5082eda92f526dcec1f26a734083d165580f584021087f8fcae0f48"
+    },
+    "Mockito-20": {
+      "failure_count": 8,
+      "failed_test_ids": [
+        "org.mockitousage.annotation.SpyAnnotationTest::should_spy_inner_class",
+        "org.mockitousage.annotation.SpyAnnotationTest::should_report_when_constructor_is_explosive",
+        "org.mockitousage.constructor.CreatingMocksWithConstructorTest::can_spy_abstract_classes",
+        "org.mockitousage.constructor.CreatingMocksWithConstructorTest::exception_message_when_constructor_not_found",
+        "org.mockitousage.constructor.CreatingMocksWithConstructorTest::can_create_mock_with_constructor",
+        "org.mockitousage.constructor.CreatingMocksWithConstructorTest::can_mock_inner_classes",
+        "org.mockitousage.constructor.CreatingMocksWithConstructorTest::mocking_inner_classes_with_wrong_outer_instance",
+        "org.mockitousage.constructor.CreatingMocksWithConstructorTest::can_mock_abstract_classes"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-20-b/attempt-01/test.log",
+      "sha256": "df8da40d2b4665c9efe739cfc3b4a5748780caf4a0aeac5dcddddef0e6077e80"
+    },
+    "Mockito-21": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.mockito.internal.creation.instance.ConstructorInstantiatorTest::creates_instances_of_inner_classes"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-21-b/attempt-01/test.log",
+      "sha256": "38ee8f2cf3cb97fe3e13bb7635a497446bbab798d85ec62f103d192a27baefff"
+    },
+    "Mockito-22": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.mockito.internal.matchers.EqualityTest::shouldKnowIfObjectsAreEqual"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-22-b/attempt-01/test.log",
+      "sha256": "666147a4f9d8fa2b952084d18a30ec17f653cf9a3ba4877dfd8a02b732f5ff17"
+    },
+    "Mockito-23": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.mockitousage.stubbing.DeepStubsSerializableTest::should_serialize_and_deserialize_mock_created_by_deep_stubs"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-23-b/attempt-01/test.log",
+      "sha256": "82f3bc4ecfee901addcbf810e858bc71954d60bd823d328501323754616f9751"
+    },
+    "Mockito-24": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "org.mockito.internal.stubbing.defaultanswers.ReturnsEmptyValuesTest::should_return_zero_if_mock_is_compared_to_itself",
+        "org.mockitousage.bugs.ShouldMocksCompareToBeConsistentWithEqualsTest::should_compare_to_be_consistent_with_equals_when_comparing_the_same_reference"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-24-b/attempt-01/test.log",
+      "sha256": "1b8726fc10b0a30ac51ef5cfe70e6026d52e237db0f491cd567e66e3a7d2a411"
+    },
+    "Mockito-25": {
+      "failure_count": 6,
+      "failed_test_ids": [
+        "org.mockito.internal.stubbing.defaultanswers.ReturnsGenericDeepStubsTest::will_return_default_value_on_non_mockable_nested_generic",
+        "org.mockito.internal.stubbing.defaultanswers.ReturnsGenericDeepStubsTest::can_create_mock_from_multiple_type_variable_bounds_when_return_type_of_parameterized_method_is_a_typevar_that_is_referencing_a_typevar_on_class",
+        "org.mockito.internal.stubbing.defaultanswers.ReturnsGenericDeepStubsTest::can_create_mock_from_return_types_declared_with_a_bounded_wildcard",
+        "org.mockito.internal.stubbing.defaultanswers.ReturnsGenericDeepStubsTest::can_create_mock_from_multiple_type_variable_bounds_when_return_type_of_parameterized_method_is_a_parameterizedtype_that_is_referencing_a_typevar_on_class",
+        "org.mockito.internal.stubbing.defaultanswers.ReturnsGenericDeepStubsTest::generic_deep_mock_frenzy__look_at_these_chained_calls",
+        "org.mockito.internal.stubbing.defaultanswers.ReturnsGenericDeepStubsTest::can_create_mock_from_multiple_type_variable_bounds_when_method_return_type_is_referencing_a_typevar_on_class"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-25-b/attempt-01/test.log",
+      "sha256": "80714d7a5d1d2e53a65d0eda0869cd40732b56594ac1d6374decd3cbf60b9be0"
+    },
+    "Mockito-26": {
+      "failure_count": 4,
+      "failed_test_ids": [
+        "org.mockito.internal.progress.HandyReturnValuesTest::should_default_values_for_primitive",
+        "org.mockito.internal.stubbing.defaultanswers.ReturnsEmptyValuesTest::should_return_primitive",
+        "org.mockito.internal.stubbing.defaultanswers.ReturnsMocksTest::should_return_the_usual_default_values_for_primitives",
+        "org.mockito.internal.stubbing.defaultanswers.ReturnsSmartNullsTest::should_return_the_usual_default_values_for_primitives"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-26-b/attempt-01/test.log",
+      "sha256": "827cfda1f384bdd3a949166b69771c70836fe80cf6e9475a1608bd3cd3e7da39"
+    },
+    "Mockito-27": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.mockitousage.bugs.ListenersLostOnResetMockTest::listener"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-27-b/attempt-01/test.log",
+      "sha256": "3dfd1c7beea080349b6e11bf69b753488b4e65bd4623bdee9ec6c14f88a70f75"
+    },
+    "Mockito-28": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.mockitousage.bugs.InjectionByTypeShouldFirstLookForExactTypeThenAncestorTest::mock_should_be_injected_once_and_in_the_best_matching_type"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-28-b/attempt-01/test.log",
+      "sha256": "962d9663f379c14740c3d0823fd32fdc20c43c96da71487a73d397ca33b763d6"
+    },
+    "Mockito-29": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.mockitousage.bugs.NPEWithCertainMatchersTest::shouldNotThrowNPEWhenNullPassedToSame"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-29-b/attempt-01/test.log",
+      "sha256": "a38ea5f0d92723fa4183ad94fb421242908e386a88b262c0864019e58ba47cce"
+    },
+    "Mockito-3": {
+      "failure_count": 9,
+      "failed_test_ids": [
+        "org.mockito.internal.invocation.InvocationMatcherTest::should_capture_varargs_as_vararg",
+        "org.mockitousage.bugs.varargs.VarargsAndAnyObjectPicksUpExtraInvocationsTest::shouldVerifyCorrectlyNumberOfInvocationsWithVarargs",
+        "org.mockitousage.bugs.varargs.VarargsNotPlayingWithAnyObjectTest::shouldMatchAnyVararg",
+        "org.mockitousage.matchers.CapturingArgumentsTest::should_capture_all_vararg",
+        "org.mockitousage.matchers.CapturingArgumentsTest::captures_correctly_when_captor_used_multiple_times",
+        "org.mockitousage.matchers.CapturingArgumentsTest::should_capture_vararg",
+        "org.mockitousage.matchers.CapturingArgumentsTest::captures_correctly_when_captor_used_on_pure_vararg_method",
+        "org.mockitousage.matchers.CapturingArgumentsTest::should_capture_byte_vararg_by_creating_captor_with_primitive_wrapper",
+        "org.mockitousage.matchers.CapturingArgumentsTest::should_capture_byte_vararg_by_creating_captor_with_primitive"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-3-b/attempt-01/test.log",
+      "sha256": "98d8ab6e8f7ed9cee7d964cfb07a1269a5bc34d2c46e8b128058192b9f4c98c0"
+    },
+    "Mockito-30": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.mockito.internal.stubbing.defaultanswers.ReturnsSmartNullsTest::shouldPrintTheParametersOnSmartNullPointerExceptionMessage"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-30-b/attempt-01/test.log",
+      "sha256": "a718755fd55d6817e21891cf6afdfca4305f267598fe4c41fc4b774ebf53455a"
+    },
+    "Mockito-31": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.mockito.internal.stubbing.defaultanswers.ReturnsSmartNullsTest::shouldPrintTheParametersWhenCallingAMethodWithArgs"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-31-b/attempt-01/test.log",
+      "sha256": "8c7694a7447106674b70903c119308124aad61f88d1b1e65ead7a318508cc228"
+    },
+    "Mockito-32": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.mockitousage.bugs.SpyShouldHaveNiceNameTest::shouldPrintNiceName"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-32-b/attempt-01/test.log",
+      "sha256": "c93182b7c7ba65bcf7feb56ea947ba1217730cc6157d4b433213e9ec730d87f2"
+    },
+    "Mockito-33": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "org.mockitousage.bugs.InheritedGenericsPolimorphicCallTest::shouldStubbingWork",
+        "org.mockitousage.bugs.InheritedGenericsPolimorphicCallTest::shouldVerificationWorks"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-33-b/attempt-01/test.log",
+      "sha256": "b50aad7f11dbd3ebf1a083d4746bba69f37a1bbd699506a92602057852ab106c"
+    },
+    "Mockito-34": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "org.mockito.internal.invocation.InvocationMatcherTest::shouldMatchCaptureArgumentsWhenArgsCountDoesNOTMatch",
+        "org.mockitousage.basicapi.UsingVarargsTest::shouldMatchEasilyEmptyVararg"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-34-b/attempt-01/test.log",
+      "sha256": "92066e21a1446b4ff626d971c6d08d07c4bcd7f68d64d5fa6a9e43979db95ac2"
+    },
+    "Mockito-35": {
+      "failure_count": 4,
+      "failed_test_ids": [
+        "org.mockitousage.bugs.NPEWithCertainMatchersTest::shouldNotThrowNPEWhenIntPassed",
+        "org.mockitousage.bugs.NPEWithCertainMatchersTest::shouldNotThrowNPEWhenIntegerPassed",
+        "org.mockitousage.bugs.NPEWithCertainMatchersTest::shouldNotThrowNPEWhenIntegerPassedToEq",
+        "org.mockitousage.bugs.NPEWithCertainMatchersTest::shouldNotThrowNPEWhenIntegerPassedToSame"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-35-b/attempt-01/test.log",
+      "sha256": "e751b12b3cddfa5aa5a47c24dc083bb8341e654ac1bcfb1e6b95dbe31f855d4f"
+    },
+    "Mockito-36": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "org.mockito.internal.invocation.InvocationTest::shouldScreamWhenCallingRealMethodOnInterface",
+        "org.mockitousage.spies.SpyingOnInterfacesTest::shouldFailInRuntimeWhenCallingRealMethodOnInterface"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-36-b/attempt-01/test.log",
+      "sha256": "8618e0f67b34251c46cd9ff71db33b2c342971b5dac8fbbf8890c18136abbafb"
+    },
+    "Mockito-37": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "org.mockito.internal.stubbing.answers.AnswersValidatorTest::shouldFailWhenCallingRealMethodOnIterface",
+        "org.mockitousage.spies.SpyingOnInterfacesTest::shouldFailFastWhenCallingRealMethodOnInterface"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-37-b/attempt-01/test.log",
+      "sha256": "b32f68c38cc58f462f937f268932169f5f06aac6d8656e5160163252db017d78"
+    },
+    "Mockito-38": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "org.mockito.internal.verification.argumentmatching.ArgumentMatchingToolTest::shouldWorkFineWhenGivenArgIsNull",
+        "org.mockitousage.bugs.ActualInvocationHasNullArgumentNPEBugTest::shouldAllowPassingNullArgument"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-38-b/attempt-01/test.log",
+      "sha256": "30e79b32a5719db19e350987614cd3802c9a16537e76fb1761bfe8c5f46cab04"
+    },
+    "Mockito-4": {
+      "failure_count": 4,
+      "failed_test_ids": [
+        "org.mockito.exceptions.ReporterTest::can_use_print_mock_name_even_when_mock_bogus_default_answer_and_when_reporting_no_more_interaction_wanted_in_order",
+        "org.mockito.exceptions.ReporterTest::can_use_print_mock_name_even_when_mock_bogus_default_answer_and_when_reporting_injection_failure",
+        "org.mockito.exceptions.ReporterTest::can_use_mock_name_even_when_mock_bogus_default_answer_and_when_reporting_no_more_interaction_wanted",
+        "org.mockitousage.bugs.ClassCastExOnVerifyZeroInteractionsTest::should_not_throw_a_ClassCastException"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-4-b/attempt-01/test.log",
+      "sha256": "06a6c9c9ec9ddb882b28d25e5a457c1b7e3ef5c1e6584d585268b051f47b8e01"
+    },
+    "Mockito-5": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.mockitointegration.NoJUnitDependenciesTest::pure_mockito_should_not_depend_JUnit"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-5-b/attempt-01/test.log",
+      "sha256": "bdfc0501b0b885db5cbb45cc274b82f0b96e674784dd9662fc712fa88c4eb06e"
+    },
+    "Mockito-6": {
+      "failure_count": 7,
+      "failed_test_ids": [
+        "org.mockitousage.matchers.AnyXMatchersAcceptNullsTest::shouldNotAcceptNullInAllAnyPrimitiveWrapperMatchers",
+        "org.mockitousage.matchers.AnyXMatchersAcceptNullsTest::shouldNotAcceptNullInAnyXMatchers",
+        "org.mockitousage.matchers.MatchersTest::anyStringMatcher",
+        "org.mockitousage.matchers.NewMatchersTest::shouldAllowAnyCollection",
+        "org.mockitousage.matchers.NewMatchersTest::shouldAllowAnyList",
+        "org.mockitousage.matchers.NewMatchersTest::shouldAllowAnyMap",
+        "org.mockitousage.matchers.NewMatchersTest::shouldAllowAnySet"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-6-b/attempt-01/test.log",
+      "sha256": "94723fdead08821b8a7bc7c9ed8d3882bbcf6c2e3c87757711199f5e5bc4c720"
+    },
+    "Mockito-7": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.mockitousage.bugs.deepstubs.DeepStubFailingWhenGenricNestedAsRawTypeTest::discoverDeepMockingOfGenerics"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-7-b/attempt-01/test.log",
+      "sha256": "031e59917b9ce5884c609b9546cfef0bff6ba54c1f89d170ac84b9480a7e468e"
+    },
+    "Mockito-8": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.mockito.internal.util.reflection.GenericMetadataSupportTest::typeVariable_of_self_type"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-8-b/attempt-01/test.log",
+      "sha256": "2c956f9acfafd65357132e4a1e6855ab4a0e06b163bbd1e01fd912f07ea069b8"
+    },
+    "Mockito-9": {
+      "failure_count": 3,
+      "failed_test_ids": [
+        "org.mockitousage.constructor.CreatingMocksWithConstructorTest::abstractMethodStubbed",
+        "org.mockitousage.constructor.CreatingMocksWithConstructorTest::testCallsRealInterfaceMethod",
+        "org.mockitousage.constructor.CreatingMocksWithConstructorTest::abstractMethodReturnsDefault"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Mockito-9-b/attempt-01/test.log",
+      "sha256": "a2f53037f2b7c0f797c6df85b088c2ba66033baf5fd713d5c89c046086375a0c"
+    },
+    "Time-1": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.joda.time.TestPartial_Constructors::testConstructorEx7_TypeArray_intArray"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-1-b/attempt-01/test.log",
+      "sha256": "5bf875ab8a909d01876857284d85a25b7f5354b22ec130d438ecff4bade23054"
+    },
+    "Time-10": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "org.joda.time.TestDays::testFactory_daysBetween_RPartial_MonthDay",
+        "org.joda.time.TestMonths::testFactory_monthsBetween_RPartial_MonthDay"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-10-b/attempt-01/test.log",
+      "sha256": "cbf1f8c8233054f1f3dcc927b6177239bc464eb5fe8c37a5eb7a5bf9fbc6c62a"
+    },
+    "Time-11": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.joda.time.tz.TestCompiler::testDateTimeZoneBuilder"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-11-b/attempt-01/test.log",
+      "sha256": "0aed70f347fe02675a1e7513b5723b199b02be3238f1dadacd7c135a8a3d3962"
+    },
+    "Time-12": {
+      "failure_count": 8,
+      "failed_test_ids": [
+        "org.joda.time.TestLocalDateTime_Constructors::testFactory_fromDateFields_beforeYearZero1",
+        "org.joda.time.TestLocalDateTime_Constructors::testFactory_fromDateFields_beforeYearZero3",
+        "org.joda.time.TestLocalDateTime_Constructors::testFactory_fromCalendarFields_beforeYearZero1",
+        "org.joda.time.TestLocalDateTime_Constructors::testFactory_fromCalendarFields_beforeYearZero3",
+        "org.joda.time.TestLocalDate_Constructors::testFactory_fromDateFields_beforeYearZero1",
+        "org.joda.time.TestLocalDate_Constructors::testFactory_fromDateFields_beforeYearZero3",
+        "org.joda.time.TestLocalDate_Constructors::testFactory_fromCalendarFields_beforeYearZero1",
+        "org.joda.time.TestLocalDate_Constructors::testFactory_fromCalendarFields_beforeYearZero3"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-12-b/attempt-01/test.log",
+      "sha256": "2499d21acbb6821a447d861ee95f4fb1b54fed795391e4eba39714393732f40b"
+    },
+    "Time-13": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.joda.time.format.TestISOPeriodFormat::testFormatStandard_negative"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-13-b/attempt-01/test.log",
+      "sha256": "91eb33727c39983bd96ad99a74aae2b2eb1613e9d77ea446a1f5e9dad2e011e3"
+    },
+    "Time-14": {
+      "failure_count": 8,
+      "failed_test_ids": [
+        "org.joda.time.TestMonthDay_Basics::testPlusMonths_int_negativeFromLeap",
+        "org.joda.time.TestMonthDay_Basics::testMinusDays_int_negativeFromLeap",
+        "org.joda.time.TestMonthDay_Basics::testPlusMonths_int_fromLeap",
+        "org.joda.time.TestMonthDay_Basics::testPlusMonths_int_negativeEndOfMonthAdjust",
+        "org.joda.time.TestMonthDay_Basics::testMinusMonths_int_endOfMonthAdjust",
+        "org.joda.time.TestMonthDay_Basics::testMinusMonths_int_negativeFromLeap",
+        "org.joda.time.TestMonthDay_Basics::testMinusMonths_int_fromLeap",
+        "org.joda.time.TestMonthDay_Basics::testPlusDays_int_fromLeap"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-14-b/attempt-01/test.log",
+      "sha256": "65e275111f873c975cdc69bab1fbf871e829bcbbdfcbb258a45e14bbb3653c77"
+    },
+    "Time-15": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.joda.time.field.TestFieldUtils::testSafeMultiplyLongInt"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-15-b/attempt-01/test.log",
+      "sha256": "ab91bd6fe900dc72aa9d17a75fec0a8bb7d1ce0d77322d894b08ed27c3a8d67d"
+    },
+    "Time-16": {
+      "failure_count": 7,
+      "failed_test_ids": [
+        "org.joda.time.format.TestDateTimeFormatter::testParseInto_monthOnly_baseStartYear",
+        "org.joda.time.format.TestDateTimeFormatter::testParseInto_monthOnly_parseStartYear",
+        "org.joda.time.format.TestDateTimeFormatter::testParseInto_monthOnly_baseEndYear",
+        "org.joda.time.format.TestDateTimeFormatter::testParseInto_monthOnly",
+        "org.joda.time.format.TestDateTimeFormatter::testParseInto_monthDay_withDefaultYear_feb29",
+        "org.joda.time.format.TestDateTimeFormatter::testParseInto_monthDay_feb29",
+        "org.joda.time.format.TestDateTimeFormatter::testParseInto_monthOnly_parseEndYear"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-16-b/attempt-01/test.log",
+      "sha256": "ac30c05ff4a955c2ceba01e8adfb811d8479b5d59a7cecd93b2e49c5622de06d"
+    },
+    "Time-17": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.joda.time.TestDateTimeZoneCutover::testBug3476684_adjustOffset"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-17-b/attempt-01/test.log",
+      "sha256": "8d5fb106fcb651d023e5f643cf35e45baeb8261d5c76c6d0a5069ab736569604"
+    },
+    "Time-18": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.joda.time.chrono.TestGJChronology::testLeapYearRulesConstruction"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-18-b/attempt-01/test.log",
+      "sha256": "a791310ba478c42c0e516baea6a187d5dc3397ff6f3f7427aaf7276f13adcb1d"
+    },
+    "Time-19": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.joda.time.TestDateTimeZoneCutover::testDateTimeCreation_london"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-19-b/attempt-01/test.log",
+      "sha256": "7dcc6edbd21488c499c19804932a87495f8e38617c071537eeed283f5f302ddd"
+    },
+    "Time-2": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.joda.time.TestPartial_Basics::testWith_baseAndArgHaveNoRange"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-2-b/attempt-01/test.log",
+      "sha256": "7f95319705426256b6989795c4de1b5938267e36634f097cea008094f53f7426"
+    },
+    "Time-20": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.joda.time.format.TestDateTimeFormatterBuilder::test_printParseZoneDawsonCreek"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-20-b/attempt-01/test.log",
+      "sha256": "1eb7feb694b17ca277a2a4bab30e6aafdb23065944b4337ac53e9b393195ade2"
+    },
+    "Time-21": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "org.joda.time.TestDateTimeZone::testGetName_berlin",
+        "org.joda.time.TestDateTimeZone::testGetShortName_berlin"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-21-b/attempt-01/test.log",
+      "sha256": "202ca6638e59ad22729ebd84939333057cda346a016dac4a98c2ecabfaa84a97"
+    },
+    "Time-22": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "org.joda.time.TestDuration_Basics::testToPeriod_fixedZone",
+        "org.joda.time.TestPeriod_Constructors::testConstructor_long_fixedZone"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-22-b/attempt-01/test.log",
+      "sha256": "6786b119ab55151bf14d1edb8b9eb1274b073a6fd89f360318460f42d00aa7ad"
+    },
+    "Time-23": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.joda.time.TestDateTimeZone::testForID_String_old"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-23-b/attempt-01/test.log",
+      "sha256": "d6d67b81eea2a7c439474a8ae04db9799974f84fba4d645b11571f1805fd6208"
+    },
+    "Time-24": {
+      "failure_count": 7,
+      "failed_test_ids": [
+        "org.joda.time.format.TestDateTimeFormatter::testParseLocalDate_weekyear_month_week_2010",
+        "org.joda.time.format.TestDateTimeFormatter::testParseLocalDate_weekyear_month_week_2011",
+        "org.joda.time.format.TestDateTimeFormatter::testParseLocalDate_weekyear_month_week_2012",
+        "org.joda.time.format.TestDateTimeFormatter::testParseLocalDate_year_month_week_2010",
+        "org.joda.time.format.TestDateTimeFormatter::testParseLocalDate_year_month_week_2011",
+        "org.joda.time.format.TestDateTimeFormatter::testParseLocalDate_year_month_week_2012",
+        "org.joda.time.format.TestDateTimeFormatter::testParseLocalDate_year_month_week_2016"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-24-b/attempt-01/test.log",
+      "sha256": "6e52b044fcf24092582304053417a624b7c3482878f8949f7d32a96a09a8c569"
+    },
+    "Time-25": {
+      "failure_count": 3,
+      "failed_test_ids": [
+        "org.joda.time.TestDateTimeZoneCutover::test_DateTime_constructor_Moscow_Autumn",
+        "org.joda.time.TestDateTimeZoneCutover::test_getOffsetFromLocal_Moscow_Autumn_overlap_mins",
+        "org.joda.time.TestDateTimeZoneCutover::test_getOffsetFromLocal_Moscow_Autumn"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-25-b/attempt-01/test.log",
+      "sha256": "d12e0fa2158a7e064ec4efd296f5134714ae631d0c6dc95e0c84eadd02df4696"
+    },
+    "Time-26": {
+      "failure_count": 8,
+      "failed_test_ids": [
+        "org.joda.time.TestDateTimeZoneCutover::testWithSecondOfMinuteInDstChange",
+        "org.joda.time.TestDateTimeZoneCutover::testWithMinuteOfHourInDstChange",
+        "org.joda.time.TestDateTimeZoneCutover::testWithMinuteOfHourInDstChange_mockZone",
+        "org.joda.time.TestDateTimeZoneCutover::testBug2182444_usCentral",
+        "org.joda.time.TestDateTimeZoneCutover::testWithMillisOfSecondInDstChange_Paris_summer",
+        "org.joda.time.TestDateTimeZoneCutover::testWithHourOfDayInDstChange",
+        "org.joda.time.TestDateTimeZoneCutover::testWithMillisOfSecondInDstChange_NewYork_winter",
+        "org.joda.time.TestDateTimeZoneCutover::testBug2182444_ausNSW"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-26-b/attempt-01/test.log",
+      "sha256": "99f6bbc4f0e8403863e7a588fe50a76276568c42fbf26e0a06da9fc083a80e47"
+    },
+    "Time-27": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.joda.time.format.TestPeriodFormatterBuilder::testBug2495455"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-27-b/attempt-01/test.log",
+      "sha256": "2910b578be9a8604c7d765c2b2b85472a3a3ebef330b0f3d47fbbf8422c07cf0"
+    },
+    "Time-3": {
+      "failure_count": 5,
+      "failed_test_ids": [
+        "org.joda.time.TestMutableDateTime_Adds::testAddYears_int_dstOverlapWinter_addZero",
+        "org.joda.time.TestMutableDateTime_Adds::testAddDays_int_dstOverlapWinter_addZero",
+        "org.joda.time.TestMutableDateTime_Adds::testAddWeeks_int_dstOverlapWinter_addZero",
+        "org.joda.time.TestMutableDateTime_Adds::testAdd_DurationFieldType_int_dstOverlapWinter_addZero",
+        "org.joda.time.TestMutableDateTime_Adds::testAddMonths_int_dstOverlapWinter_addZero"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-3-b/attempt-01/test.log",
+      "sha256": "b3f37617297196957fc451ab36d8db22ddbd7dfd8e640a5819db8c5fe54db71a"
+    },
+    "Time-4": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.joda.time.TestPartial_Basics::testWith3"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-4-b/attempt-01/test.log",
+      "sha256": "48ce57d6027805aa5d351256f082c53f2888ed5aa8a0a72e121143968bec0a71"
+    },
+    "Time-5": {
+      "failure_count": 3,
+      "failed_test_ids": [
+        "org.joda.time.TestPeriod_Basics::testNormalizedStandard_periodType_months1",
+        "org.joda.time.TestPeriod_Basics::testNormalizedStandard_periodType_months2",
+        "org.joda.time.TestPeriod_Basics::testNormalizedStandard_periodType_monthsWeeks"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-5-b/attempt-01/test.log",
+      "sha256": "04acf27c590ca4bf0e0c99c7d05a4a3b442c1860c074a2242756d30363432a0d"
+    },
+    "Time-6": {
+      "failure_count": 5,
+      "failed_test_ids": [
+        "org.joda.time.chrono.TestGJDate::test_cutoverPreZero",
+        "org.joda.time.chrono.TestGJDate::test_plusWeekyears_positiveToNegative_crossCutover",
+        "org.joda.time.chrono.TestGJDate::test_plusYears_positiveToZero_crossCutover",
+        "org.joda.time.chrono.TestGJDate::test_plusYears_positiveToNegative_crossCutover",
+        "org.joda.time.chrono.TestGJDate::test_plusWeekyears_positiveToZero_crossCutover"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-6-b/attempt-01/test.log",
+      "sha256": "d76c0ecc7b29330875538b94453dfbf6f09cf329df4f3908331556e4dd1636f7"
+    },
+    "Time-7": {
+      "failure_count": 2,
+      "failed_test_ids": [
+        "org.joda.time.format.TestDateTimeFormatter::testParseInto_monthDay_feb29_newYork_startOfYear",
+        "org.joda.time.format.TestDateTimeFormatter::testParseInto_monthDay_feb29_tokyo_endOfYear"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-7-b/attempt-01/test.log",
+      "sha256": "47979eff28312ac5a779de45e1283e19d086700b40dc191f0e48a8e18ddfbcba"
+    },
+    "Time-8": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.joda.time.TestDateTimeZone::testForOffsetHoursMinutes_int_int"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-8-b/attempt-01/test.log",
+      "sha256": "a195e207bd62b9f7b8a7beda206af8666a503696eae931eb27043930f0f75de9"
+    },
+    "Time-9": {
+      "failure_count": 1,
+      "failed_test_ids": [
+        "org.joda.time.TestDateTimeZone::testForOffsetHoursMinutes_int_int"
+      ],
+      "complete": true,
+      "method_level": true,
+      "source": "/home/keyan/TYY/thesis-experiments/full-suite-01/controls/Time-9-b/attempt-01/test.log",
+      "sha256": "a195e207bd62b9f7b8a7beda206af8666a503696eae931eb27043930f0f75de9"
+    }
+  }
+}

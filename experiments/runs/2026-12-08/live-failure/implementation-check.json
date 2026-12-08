@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checks": [
+    "test-progress",
+    "unchanged-failures",
+    "class-level-unknown",
+    "incomplete-list-unknown",
+    "diagnostic-locality",
+    "observable-only-update",
+    "soft-format-demotion"
+  ],
+  "coarse_control_equivalence_checks": 22,
+  "fresh_kernel": true,
+  "synthetic_outcomes_only": true
+}
