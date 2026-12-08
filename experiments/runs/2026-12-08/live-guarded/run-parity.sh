@@ -1,0 +1,7 @@
+#!/bin/bash
+set -euo pipefail
+source /home/keyan/TYY/env.sh
+export OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 TOKENIZERS_PARALLELISM=false
+export PYTHONPATH=/home/keyan/TYY/thesis-experiments/live-guarded-20261208/code:/home/keyan/TYY/thesis-experiments/optimization-20261207/code:/home/keyan/TYY/thesis-experiments/full-analysis-code
+cd /home/keyan/TYY/thesis-experiments/live-guarded-20261208
+/home/keyan/TYY/.venv/bin/python -u code/live_e2e_parity.py /home/keyan/TYY/thesis-experiments/live-guarded-20261208 /home/keyan/TYY/thesis-experiments/redesign-20261207 /home/keyan/TYY/thesis-experiments/optimization-20261207

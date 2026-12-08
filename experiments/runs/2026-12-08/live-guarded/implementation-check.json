@@ -1,0 +1,5 @@
+{
+  "passed": true,
+  "synthetic_steps": 11,
+  "scope": "Fresh preflight features, real metadata and exported cost model; synthetic compile failures only. Checks interfaces and no consecutive deviations, not efficacy."
+}

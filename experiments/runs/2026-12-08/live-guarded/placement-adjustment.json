@@ -1,0 +1,6 @@
+{
+  "utc": "2026-12-08T04:00:45.925801+00:00",
+  "reason": "Pre-main automatic balancing left space on the largest device while offloading seven 7B layers. Change to sequential placement and 2.5GiB margin; preserve earlier preflight records and repeat parity.",
+  "main_jobs_started": false,
+  "old_pid": 80700
+}
