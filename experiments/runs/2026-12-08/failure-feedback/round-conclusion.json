@@ -1,0 +1,251 @@
+{
+  "scope": "Original 198 inspected development defects, 4828 fixed candidates. No independent confirmation cohort.",
+  "replay_jobs": 5544,
+  "budgets": [
+    60,
+    120,
+    240,
+    480
+  ],
+  "known_correct_curves": {
+    "mean": [
+      1,
+      8,
+      13,
+      15
+    ],
+    "format": [
+      1,
+      9,
+      13,
+      15
+    ],
+    "feedback": [
+      2,
+      8,
+      14,
+      15
+    ],
+    "format_feedback": [
+      2,
+      9,
+      14,
+      15
+    ],
+    "format_localcompile": [
+      1,
+      9,
+      14,
+      15
+    ],
+    "format_testprogress": [
+      2,
+      9,
+      14,
+      15
+    ],
+    "format_typed": [
+      1,
+      9,
+      14,
+      15
+    ]
+  },
+  "primary_comparison": [
+    {
+      "policy": "format_typed",
+      "baseline": "format_feedback",
+      "budget": 60,
+      "delta": -1,
+      "wins": 0,
+      "losses": 1,
+      "unknown_delta_bounds": [
+        -1,
+        -1
+      ],
+      "descriptive_bootstrap_interval": [
+        -3.0,
+        0.0
+      ],
+      "changed_defects": {
+        "Mockito-34": -1
+      }
+    },
+    {
+      "policy": "format_typed",
+      "baseline": "format_feedback",
+      "budget": 120,
+      "delta": 0,
+      "wins": 0,
+      "losses": 0,
+      "unknown_delta_bounds": [
+        0,
+        0
+      ],
+      "descriptive_bootstrap_interval": [
+        0.0,
+        0.0
+      ],
+      "changed_defects": {}
+    },
+    {
+      "policy": "format_typed",
+      "baseline": "format_feedback",
+      "budget": 240,
+      "delta": 0,
+      "wins": 0,
+      "losses": 0,
+      "unknown_delta_bounds": [
+        0,
+        0
+      ],
+      "descriptive_bootstrap_interval": [
+        0.0,
+        0.0
+      ],
+      "changed_defects": {}
+    },
+    {
+      "policy": "format_typed",
+      "baseline": "format_feedback",
+      "budget": 480,
+      "delta": 0,
+      "wins": 0,
+      "losses": 0,
+      "unknown_delta_bounds": [
+        0,
+        0
+      ],
+      "descriptive_bootstrap_interval": [
+        0.0,
+        0.0
+      ],
+      "changed_defects": {}
+    }
+  ],
+  "findings": [
+    "The primary 240-second typed-feedback comparison ties format plus coarse feedback on all returned candidate IDs, not just known-correct counts.",
+    "The same is true at 120 and 480 seconds. At 60 seconds typed/local-compilation feedback loses Mockito-34, so it does not dominate the coarse control.",
+    "Simple soft format demotion gains Closure-11 at 120 seconds in the historical replay. This gain also appears in the combined controls and must not be attributed to finer failure feedback.",
+    "Typed feedback changes the observed candidate-order prefix for 158 of 198 defects at 240 seconds, with 28 observed partial-progress events and 738 local-compilation updates affecting remaining candidates. It is exercised but produces no additional returned repair in the primary comparison.",
+    "Retrospective exact error-line transfer has 16230 compilation-failure targets among 16834 directed edges, but also 603 test-failing compiled targets and one test timeout. It is an imperfect predictor, not verified failure equivalence or a safe hard filter.",
+    "The frozen development pool contains 43 known-correct candidates across only 18 defects. Pure reordering cannot exceed 18 known-correct repaired defects on these labels; unknown candidates prevent claiming the other defects are truly unrepairable.",
+    "Mean ordering encounters an unknown test-passing candidate before known-correct candidates on Closure-115, and a known-incorrect test-passing candidate first on Mockito-38. The first-passing stopping rule can block later correct repairs.",
+    "The fixed four live arms are retained despite the null replay result. No winner substitution or outcome-based parameter search is performed."
+  ],
+  "mechanism_activation": [
+    {
+      "policy": "format_typed",
+      "budget": 60,
+      "completed_observations": 754,
+      "progress_events": 2,
+      "unique_progress_candidates": 2,
+      "local_compile_anchor_events": 346,
+      "local_compile_events_affecting_remaining": 181,
+      "changed_order_prefixes_vs_format_feedback": 122,
+      "changed_returned_candidates_vs_format_feedback": 1
+    },
+    {
+      "policy": "format_typed",
+      "budget": 120,
+      "completed_observations": 1483,
+      "progress_events": 9,
+      "unique_progress_candidates": 9,
+      "local_compile_anchor_events": 680,
+      "local_compile_events_affecting_remaining": 367,
+      "changed_order_prefixes_vs_format_feedback": 136,
+      "changed_returned_candidates_vs_format_feedback": 0
+    },
+    {
+      "policy": "format_typed",
+      "budget": 240,
+      "completed_observations": 2564,
+      "progress_events": 28,
+      "unique_progress_candidates": 28,
+      "local_compile_anchor_events": 1255,
+      "local_compile_events_affecting_remaining": 738,
+      "changed_order_prefixes_vs_format_feedback": 158,
+      "changed_returned_candidates_vs_format_feedback": 0
+    },
+    {
+      "policy": "format_typed",
+      "budget": 480,
+      "completed_observations": 3447,
+      "progress_events": 58,
+      "unique_progress_candidates": 58,
+      "local_compile_anchor_events": 1690,
+      "local_compile_events_affecting_remaining": 1001,
+      "changed_order_prefixes_vs_format_feedback": 168,
+      "changed_returned_candidates_vs_format_feedback": 0
+    }
+  ],
+  "support_summary": {
+    "utc": "2026-12-08T05:15:24.689776+00:00",
+    "scope": "Post-replay evaluation-only pool-support and timing bounds. Correctness labels are not scheduler inputs.",
+    "defects": 198,
+    "candidates": 4828,
+    "known_correct_candidates": 43,
+    "defects_with_known_correct_candidate": 18,
+    "defects_without_known_correct_candidate": 180,
+    "defects_with_unknown_candidate": 12,
+    "defects_with_unknown_test_passing_candidate": 10,
+    "known_repairable_defects_blocked_by_first_noncorrect_passing": [
+      "Closure-115",
+      "Mockito-38"
+    ],
+    "hindsight_budget_eligible_known_repairs": [
+      {
+        "budget": 60,
+        "defects": 5
+      },
+      {
+        "budget": 120,
+        "defects": 17
+      },
+      {
+        "budget": 240,
+        "defects": 18
+      },
+      {
+        "budget": 480,
+        "defects": 18
+      }
+    ]
+  },
+  "limitations": [
+    "Bounded demotions and promotions are heuristics, not calibrated correctness probabilities or a safety guarantee.",
+    "Test progress is an observable intermediate outcome, not semantic correctness. A candidate can improve old tests and introduce other failures.",
+    "Exact diagnostic-line matching is an intentionally simple lexical control, not verified semantic equivalence.",
+    "Class initialization failures and incomplete test-name lists do not establish that absent original tests passed.",
+    "Repeated policies and budgets reuse defects; no independent significance or novelty claim.",
+    "An initial discovery command previewed one existing held-out Math-52 metadata row. No held-out outcomes are used in this experiment; that preview is disclosed in the availability record.",
+    "Transfer edges are retrospective associations on inspected development candidates; correlated edges and repeated budgets are not independent samples.",
+    "Source-local line identity does not prove the same compiler outcome in another candidate context. Correct candidates can share such lines; no hard pruning is justified.",
+    "Local compilation feedback changes both the affinity function (binary line match versus semantic kernel) and its support. This study does not separately identify a pure localization effect.",
+    "Progress on original failing tests is prior-art intermediate quality, not semantic correctness; compilation/test outcomes of unselected candidates are never passed to a live scheduler.",
+    "Identical targeted source regions across candidates are not a verified full AST modification matrix. This is not claimed as a faithful SeAPR implementation."
+  ],
+  "next_research_hypotheses": [
+    "Investigate generation/validation feedback that creates additional compilable and correct candidates, with generation costs and verification recorded under an equal total budget. This changes the fixed-pool problem and requires its own frozen protocol and prior-art comparison.",
+    "Investigate whether stronger correctness evidence after an initially test-passing patch avoids early overfitting returns. More tests or model judgment are not automatic correctness oracles and must be validated independently.",
+    "Retain format-only and coarse-feedback controls; do not relabel improvements from basic output handling as a new learned scheduling contribution.",
+    "Freeze any final mechanism before evaluation on genuinely uninspected defects. All results here remain development evidence."
+  ],
+  "sources": [
+    {
+      "name": "SeAPR, ICSE 2022",
+      "url": "https://lingming.cs.illinois.edu/publications/icse2022b.pdf",
+      "relevance": "Partial original-test progress and similarity-based dynamic prioritization are established. This semantic variant is not a faithful full SeAPR replication or a novelty claim."
+    },
+    {
+      "name": "AccPR",
+      "url": "https://xgdsmileboy.github.io/files/paper/fse21-src.pdf",
+      "relevance": "Neural code representations and adaptive failure-neighbor filtering are established prior work."
+    },
+    {
+      "name": "RePair, ACL Findings 2024",
+      "url": "https://aclanthology.org/2024.findings-acl.973/",
+      "relevance": "Process feedback for iterative repair is prior work in a different generation setting."
+    }
+  ]
+}

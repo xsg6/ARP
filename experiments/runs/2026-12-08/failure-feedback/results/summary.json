@@ -1,0 +1,282 @@
+[
+  {
+    "policy": "mean",
+    "budget": 60,
+    "known_correct": 1,
+    "known_incorrect": 0,
+    "unknown": 0,
+    "elapsed": 11875.376391036436,
+    "started": 975,
+    "selector_cpu_seconds": 0.22388188587501645
+  },
+  {
+    "policy": "mean",
+    "budget": 120,
+    "known_correct": 8,
+    "known_incorrect": 1,
+    "unknown": 0,
+    "elapsed": 23113.366143986583,
+    "started": 1708,
+    "selector_cpu_seconds": 0.27285006968304515
+  },
+  {
+    "policy": "mean",
+    "budget": 240,
+    "known_correct": 13,
+    "known_incorrect": 2,
+    "unknown": 2,
+    "elapsed": 41312.91062933346,
+    "started": 2717,
+    "selector_cpu_seconds": 0.26027384493499994
+  },
+  {
+    "policy": "mean",
+    "budget": 480,
+    "known_correct": 15,
+    "known_incorrect": 2,
+    "unknown": 4,
+    "elapsed": 63619.88993763691,
+    "started": 3510,
+    "selector_cpu_seconds": 0.35019470611587167
+  },
+  {
+    "policy": "format",
+    "budget": 60,
+    "known_correct": 1,
+    "known_incorrect": 0,
+    "unknown": 0,
+    "elapsed": 11875.376512526069,
+    "started": 974,
+    "selector_cpu_seconds": 0.27014098269864917
+  },
+  {
+    "policy": "format",
+    "budget": 120,
+    "known_correct": 9,
+    "known_incorrect": 1,
+    "unknown": 0,
+    "elapsed": 23109.247696197126,
+    "started": 1707,
+    "selector_cpu_seconds": 0.28352725598961115
+  },
+  {
+    "policy": "format",
+    "budget": 240,
+    "known_correct": 13,
+    "known_incorrect": 2,
+    "unknown": 2,
+    "elapsed": 41303.32051757956,
+    "started": 2716,
+    "selector_cpu_seconds": 0.30262387404218316
+  },
+  {
+    "policy": "format",
+    "budget": 480,
+    "known_correct": 15,
+    "known_incorrect": 2,
+    "unknown": 4,
+    "elapsed": 63610.27943857806,
+    "started": 3508,
+    "selector_cpu_seconds": 0.30686160922050476
+  },
+  {
+    "policy": "feedback",
+    "budget": 60,
+    "known_correct": 2,
+    "known_incorrect": 0,
+    "unknown": 0,
+    "elapsed": 11873.495085448027,
+    "started": 967,
+    "selector_cpu_seconds": 0.27805880457162857
+  },
+  {
+    "policy": "feedback",
+    "budget": 120,
+    "known_correct": 8,
+    "known_incorrect": 0,
+    "unknown": 0,
+    "elapsed": 23151.774403923657,
+    "started": 1708,
+    "selector_cpu_seconds": 0.28029771987348795
+  },
+  {
+    "policy": "feedback",
+    "budget": 240,
+    "known_correct": 14,
+    "known_incorrect": 2,
+    "unknown": 1,
+    "elapsed": 41381.50617255177,
+    "started": 2731,
+    "selector_cpu_seconds": 0.27947458159178495
+  },
+  {
+    "policy": "feedback",
+    "budget": 480,
+    "known_correct": 15,
+    "known_incorrect": 2,
+    "unknown": 4,
+    "elapsed": 63792.16557438159,
+    "started": 3560,
+    "selector_cpu_seconds": 0.3307906095869839
+  },
+  {
+    "policy": "format_feedback",
+    "budget": 60,
+    "known_correct": 2,
+    "known_incorrect": 0,
+    "unknown": 0,
+    "elapsed": 11873.495039281901,
+    "started": 966,
+    "selector_cpu_seconds": 0.2610973818227649
+  },
+  {
+    "policy": "format_feedback",
+    "budget": 120,
+    "known_correct": 9,
+    "known_incorrect": 0,
+    "unknown": 0,
+    "elapsed": 23147.658986104652,
+    "started": 1707,
+    "selector_cpu_seconds": 0.26244158390909433
+  },
+  {
+    "policy": "format_feedback",
+    "budget": 240,
+    "known_correct": 14,
+    "known_incorrect": 2,
+    "unknown": 1,
+    "elapsed": 41371.90777505003,
+    "started": 2730,
+    "selector_cpu_seconds": 0.2827467913739383
+  },
+  {
+    "policy": "format_feedback",
+    "budget": 480,
+    "known_correct": 15,
+    "known_incorrect": 2,
+    "unknown": 4,
+    "elapsed": 63782.56129376497,
+    "started": 3558,
+    "selector_cpu_seconds": 0.31795397959649563
+  },
+  {
+    "policy": "format_localcompile",
+    "budget": 60,
+    "known_correct": 1,
+    "known_incorrect": 0,
+    "unknown": 0,
+    "elapsed": 11875.379587551113,
+    "started": 950,
+    "selector_cpu_seconds": 0.28758953930810094
+  },
+  {
+    "policy": "format_localcompile",
+    "budget": 120,
+    "known_correct": 9,
+    "known_incorrect": 0,
+    "unknown": 0,
+    "elapsed": 23160.083079528995,
+    "started": 1658,
+    "selector_cpu_seconds": 0.3125294824130833
+  },
+  {
+    "policy": "format_localcompile",
+    "budget": 240,
+    "known_correct": 14,
+    "known_incorrect": 1,
+    "unknown": 1,
+    "elapsed": 41449.695893658325,
+    "started": 2707,
+    "selector_cpu_seconds": 0.31786636589094996
+  },
+  {
+    "policy": "format_localcompile",
+    "budget": 480,
+    "known_correct": 15,
+    "known_incorrect": 2,
+    "unknown": 4,
+    "elapsed": 63689.02079078369,
+    "started": 3531,
+    "selector_cpu_seconds": 0.3720004567876458
+  },
+  {
+    "policy": "format_testprogress",
+    "budget": 60,
+    "known_correct": 2,
+    "known_incorrect": 0,
+    "unknown": 0,
+    "elapsed": 11873.495004679076,
+    "started": 966,
+    "selector_cpu_seconds": 0.23868918512016535
+  },
+  {
+    "policy": "format_testprogress",
+    "budget": 120,
+    "known_correct": 9,
+    "known_incorrect": 0,
+    "unknown": 0,
+    "elapsed": 23147.660924334545,
+    "started": 1704,
+    "selector_cpu_seconds": 0.29438376193866134
+  },
+  {
+    "policy": "format_testprogress",
+    "budget": 240,
+    "known_correct": 14,
+    "known_incorrect": 2,
+    "unknown": 1,
+    "elapsed": 41295.073200796265,
+    "started": 2714,
+    "selector_cpu_seconds": 0.28022942459210753
+  },
+  {
+    "policy": "format_testprogress",
+    "budget": 480,
+    "known_correct": 15,
+    "known_incorrect": 2,
+    "unknown": 4,
+    "elapsed": 63705.734317434486,
+    "started": 3544,
+    "selector_cpu_seconds": 0.3326347591355443
+  },
+  {
+    "policy": "format_typed",
+    "budget": 60,
+    "known_correct": 1,
+    "known_incorrect": 0,
+    "unknown": 0,
+    "elapsed": 11875.37938816566,
+    "started": 950,
+    "selector_cpu_seconds": 0.28773386497050524
+  },
+  {
+    "policy": "format_typed",
+    "budget": 120,
+    "known_correct": 9,
+    "known_incorrect": 0,
+    "unknown": 0,
+    "elapsed": 23160.08497522818,
+    "started": 1659,
+    "selector_cpu_seconds": 0.3164836368523538
+  },
+  {
+    "policy": "format_typed",
+    "budget": 240,
+    "known_correct": 14,
+    "known_incorrect": 2,
+    "unknown": 1,
+    "elapsed": 41389.44970794348,
+    "started": 2692,
+    "selector_cpu_seconds": 0.33575300965458155
+  },
+  {
+    "policy": "format_typed",
+    "budget": 480,
+    "known_correct": 15,
+    "known_incorrect": 2,
+    "unknown": 4,
+    "elapsed": 63618.46119536087,
+    "started": 3517,
+    "selector_cpu_seconds": 0.39479996357113123
+  }
+]
