@@ -1,0 +1,108 @@
+{
+  "checked_beijing": "2026-12-08T21:56:49.905942+08:00",
+  "launch": {
+    "pid": 2973676,
+    "utc": "2026-12-08T13:55:56.822012+00:00",
+    "preregistration_commit": "3d3f94019ce7bd5732db4f26ea5969175ec919bb",
+    "root": "/home/keyan/TYY/thesis-experiments/reviewer-response-20261208",
+    "neural_heads": 520,
+    "compass_heads": 10,
+    "contrastive_pretrains": 5,
+    "cold_timing_defects": 18,
+    "cold_timing_repetitions": 2,
+    "mode": "detached_background",
+    "recovery_commit": "cccf4cfc708b423fc836fcb297f27ca94d648605",
+    "resumed": true
+  },
+  "status": {
+    "phase": "controlled_training_and_external_inputs",
+    "pid": 2973676,
+    "utc": "2026-12-08T13:55:57.052450+00:00",
+    "planned_neural_heads": 520
+  },
+  "stages": {
+    "training": {
+      "pid": 2973691,
+      "command": [
+        "/home/keyan/TYY/.venv/bin/python",
+        "train.py"
+      ],
+      "attempt": 1,
+      "utc": "2026-12-08T13:55:57.057607+00:00",
+      "log": "/home/keyan/TYY/thesis-experiments/reviewer-response-20261208/logs/training-attempt1.log",
+      "alive": true,
+      "recent_log": "dit_large-10-mean-rank\", \"seed\": 11, \"done\": true}\n{\"variant\": \"primary-full-edit_large-10-mean-rank\", \"seed\": 23, \"done\": true}\n{\"variant\": \"primary-full-edit_large-10-mean-rank\", \"seed\": 37, \"done\": true}\n{\"variant\": \"primary-full-edit_large-10-mean-rank\", \"seed\": 53, \"done\": true}\n{\"variant\": \"primary-full-edit_large-10-mean-rank\", \"seed\": 71, \"done\": true}\n{\"variant\": \"primary-full-edit_large-10-attention-rank\", \"seed\": 11, \"done\": true}\n{\"variant\": \"primary-full-edit_large-10-attention-rank\", \"seed\": 23, \"done\": true}\n{\"variant\": \"primary-full-edit_large-10-attention-rank\", \"seed\": 37, \"done\": true}\n{\"variant\": \"primary-full-edit_large-10-attention-rank\", \"seed\": 53, \"done\": true}\n{\"variant\": \"primary-full-edit_large-10-attention-rank\", \"seed\": 71, \"done\": true}\n{\"variant\": \"primary-full-edit_large-10-attention-no_rank\", \"seed\": 11, \"done\": true}\n{\"variant\": \"primary-full-edit_large-10-attention-no_rank\", \"seed\": 23, \"done\": true}\n{\"variant\": \"primary-full-edit_large-10-attention-no_rank\", \"seed\": 37, \"done\": true}\n{\"variant\": \"primary-full-edit_large-10-attention-no_rank\", \"seed\": 53, \"done\": true}\n{\"variant\": \"primary-full-edit_large-10-attention-no_rank\", \"seed\": 71, \"done\": true}\n{\"variant\": \"primary-full-fusion-1-mean-rank\", \"seed\": 11, \"done\": true}\n{\"variant\": \"primary-full-fusion-1-mean-rank\", \"seed\": 23, \"done\": true}\n{\"variant\": \"primary-full-fusion-1-mean-rank\", \"seed\": 37, \"done\": true}\n{\"variant\": \"primary-full-fusion-1-mean-rank\", \"seed\": 53, \"done\": true}\n"
+    },
+    "test-inputs": {
+      "pid": 2973692,
+      "command": [
+        "/home/keyan/TYY/.venv/bin/python",
+        "external_inputs.py"
+      ],
+      "attempt": 1,
+      "utc": "2026-12-08T13:55:57.057871+00:00",
+      "log": "/home/keyan/TYY/thesis-experiments/reviewer-response-20261208/logs/test-inputs-attempt1.log",
+      "alive": true,
+      "recent_log": ": \"Chart-1\", \"test_sources\": 1, \"errors\": []}\n{\"defect\": \"Chart-13\", \"test_sources\": 1, \"errors\": []}\n{\"defect\": \"Chart-12\", \"test_sources\": 1, \"errors\": []}\n{\"defect\": \"Chart-14\", \"test_sources\": 2, \"errors\": []}\n{\"defect\": \"Chart-17\", \"test_sources\": 1, \"errors\": []}\n{\"defect\": \"Chart-15\", \"test_sources\": 1, \"errors\": []}\n{\"defect\": \"Chart-16\", \"test_sources\": 2, \"errors\": []}\n{\"defect\": \"Chart-19\", \"test_sources\": 2, \"errors\": []}\n{\"defect\": \"Chart-18\", \"test_sources\": 1, \"errors\": []}\n{\"defect\": \"Chart-2\", \"test_sources\": 2, \"errors\": []}\n{\"defect\": \"Chart-21\", \"test_sources\": 1, \"errors\": []}\n{\"defect\": \"Chart-20\", \"test_sources\": 1, \"errors\": []}\n{\"defect\": \"Chart-22\", \"test_sources\": 2, \"errors\": []}\n{\"defect\": \"Chart-23\", \"test_sources\": 1, \"errors\": []}\n{\"defect\": \"Chart-24\", \"test_sources\": 1, \"errors\": []}\n{\"defect\": \"Chart-25\", \"test_sources\": 2, \"errors\": []}\n{\"defect\": \"Chart-3\", \"test_sources\": 1, \"errors\": []}\n{\"defect\": \"Chart-26\", \"test_sources\": 2, \"errors\": []}\n{\"defect\": \"Chart-4\", \"test_sources\": 2, \"errors\": []}\n{\"defect\": \"Chart-5\", \"test_sources\": 1, \"errors\": []}\n{\"defect\": \"Chart-6\", \"test_sources\": 2, \"errors\": []}\n{\"defect\": \"Chart-7\", \"test_sources\": 1, \"errors\": []}\n{\"defect\": \"Chart-8\", \"test_sources\": 1, \"errors\": []}\n{\"defect\": \"Chart-9\", \"test_sources\": 1, \"errors\": []}\n{\"defect\": \"Closure-1\", \"test_sources\": 1, \"errors\": []}\n{\"defect\": \"Closure-100\", \"test_sources\": 1, \"errors\": []}\n{\"defect\": \"Closure-10\", \"test_sources\": 1, \"errors\": []}\n"
+    },
+    "download": {
+      "pid": 2938011,
+      "command": [
+        "/home/keyan/TYY/.venv/bin/python",
+        "download.py"
+      ],
+      "attempt": 1,
+      "utc": "2026-12-08T13:49:37.713190+00:00",
+      "log": "/home/keyan/TYY/thesis-experiments/reviewer-response-20261208/logs/download-attempt1.log",
+      "alive": false,
+      "recent_log": "{\"file\": \"config.json\", \"verified\": true}\n{\"file\": \"model.safetensors\", \"verified\": true}\n{\"file\": \"tokenizer.json\", \"verified\": true}\n{\"file\": \"tokenizer_config.json\", \"verified\": true}\n{\"file\": \"vocab.txt\", \"verified\": true}\n"
+    }
+  },
+  "saved_head_predictions": 124,
+  "training_runtime": {
+    "placement": {
+      "device": "cuda",
+      "selected": {
+        "index": 5,
+        "uuid": "GPU-f1988c49-df3f-3886-163e-f7df100701bd",
+        "free": 13271
+      },
+      "inventory": [
+        {
+          "index": 0,
+          "uuid": "GPU-3dfa1740-51cc-33f7-9e70-074569e560d8",
+          "free": 3541
+        },
+        {
+          "index": 1,
+          "uuid": "GPU-699bf5b3-548a-5dd9-fe25-7958574e40b3",
+          "free": 961
+        },
+        {
+          "index": 2,
+          "uuid": "GPU-afa01960-1178-03fa-4c26-6b6eb65d11bf",
+          "free": 2131
+        },
+        {
+          "index": 3,
+          "uuid": "GPU-505566aa-7c8f-73dc-0ef8-326b0a3a3de4",
+          "free": 7599
+        },
+        {
+          "index": 4,
+          "uuid": "GPU-3e94ac29-3468-af39-afcf-6ec38723ec5f",
+          "free": 7595
+        },
+        {
+          "index": 5,
+          "uuid": "GPU-f1988c49-df3f-3886-163e-f7df100701bd",
+          "free": 13271
+        }
+      ]
+    },
+    "pid": 2973691,
+    "utc": "2026-12-08T13:56:14.147832+00:00"
+  },
+  "test_source_records": 29,
+  "test_source_supported": 29
+}
