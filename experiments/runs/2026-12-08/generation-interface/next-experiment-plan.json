@@ -1,0 +1,63 @@
+{
+  "status": "prepared_not_launched",
+  "scope": "Prospective development follow-up; this file records a plan, not a completed experiment or frozen runnable main protocol.",
+  "previous_run": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208",
+  "previous_commit": "ac140d50fbf5a95eaad773a47f8d19370c388a1c",
+  "decision_zh": "先解决已定位的输出协议缺陷，随后把生成质量与创新点二的候选排序/验证决策分开评价。本次接口修正属于工程修复，不能单独作为论文创新。",
+  "completed_now": {
+    "prompt_only_module": "interface_fix.py",
+    "synthetic_interface_checks": 38,
+    "all_checks_passed": true,
+    "old_frozen_files_verified_unchanged": 12,
+    "model_generation_performed": false,
+    "new_repair_effectiveness_result": false
+  },
+  "proposed_arms": [
+    {"name":"legacy_resample","change":"Original frozen prompt and independent sampling, freshly rerun as the contemporaneous control."},
+    {"name":"schema_resample","change":"Original prompt plus explicit JSON numeric keys and a placeholder template where JSON is required; single nonempty-region Java format unchanged."},
+    {"name":"marked_schema_resample","change":"Marked boundary prompt with the same explicit output contract; independent sampling."},
+    {"name":"marked_schema_feedback","change":"Same initial prompt as marked_schema_resample, with selected previous parser/compiler/test feedback; parser feedback names actual missing/extra keys and invalid value types."}
+  ],
+  "planned_primary_comparisons": [
+    "schema_resample vs legacy_resample: isolate explicit JSON output contract",
+    "marked_schema_resample vs schema_resample: evaluate boundary-prompt package under the common contract",
+    "marked_schema_feedback vs marked_schema_resample: evaluate observable diagnostic revision against independent resampling"
+  ],
+  "fixed_design_to_carry_forward": {
+    "defects": ["Closure-41","Closure-115","Closure-46","Closure-83","Mockito-25","Mockito-6","Mockito-12","Mockito-28","Time-12","Time-13","Time-11","Time-15"],
+    "replicate_seeds": [11,23],
+    "draws_per_chain": 4,
+    "maximum_draws": 384,
+    "model": "Qwen2.5-Coder-7B-Instruct",
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "top_k": 0,
+    "max_new_tokens": 512,
+    "batch_size": 1,
+    "max_prompt_tokens": 16384,
+    "per_chain_output_cap": 2048,
+    "per_chain_input_cap": 65536,
+    "per_candidate_validation_seconds": 300,
+    "per_chain_validation_seconds": 900,
+    "parser_and_allowed_edit_spans": "Unchanged; no relabeling or retrospective key repair of previous outcomes.",
+    "baseline": "Fresh contemporaneous rerun; previous 288 draws remain separately reported development evidence."
+  },
+  "before_launch": [
+    "Integrate the prospective prompt module in a new isolated run directory; do not overwrite the completed pilot.",
+    "Check tokenizer input lengths and use synthetic model-generation checks to assess actual format compliance; current 38 checks validate software contract consistency only.",
+    "Perform fresh buggy/fixed controls, recheck source/model hashes and deadline cleanup, then freeze all code, prompts and budgets before cohort generation.",
+    "Select a currently suitable GPU from inventory; preserve failed OOM attempts, re-inventory and retry identical requests without touching other users' processes."
+  ],
+  "decision_metrics_zh": [
+    "按每 96 次原始生成计算格式失败、无修改、可编译产出，并报告去重后的可编译候选数。",
+    "分别统计测试通过的缺陷数、已知正确的缺陷数和正确性未知候选；测试通过不自动等于正确。",
+    "同时记录生成、诊断处理、验证、排队及整体耗时；不能把跳过失败输出导致的短耗时称作有效修复加速。",
+    "以缺陷为分析单位，保留所有失败和负结果；不将 384 次相关生成当作 384 个独立样本。"
+  ],
+  "next_decision_zh": [
+    "若格式错误减少但可编译候选仍不足，下一步单独研究编辑粒度或类型/接口上下文，避免同时调整多种参数。",
+    "若候选质量改善，冻结同一候选池，再比较创新点二与简单排序/反馈基线在相同验证预算下的正确修复数和耗时，区分生成器改进与调度方法贡献。",
+    "若创新点二在公平对照中仍无稳定收益，应收缩或修改方法主张；不通过剔除难例、只报条件编译率或反复调参来制造优势。",
+    "仅在开发方案确定后进行未参与调参缺陷的独立评估；本轮仍不能作为独立显著性证明。"
+  ]
+}
