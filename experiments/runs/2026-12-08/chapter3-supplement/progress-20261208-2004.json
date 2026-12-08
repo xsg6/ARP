@@ -1,0 +1,721 @@
+{
+  "checked_utc": "2026-12-08T12:04:38.734653+00:00",
+  "checked_beijing": "2026-12-08T20:04:38.734653+08:00",
+  "pipeline": {
+    "phase": "fresh_instruct_and_deepseek_features",
+    "pid": 3639725,
+    "utc": "2026-12-08T11:37:50.886559+00:00"
+  },
+  "features": {
+    "Qwen2.5-Coder-1.5B-Instruct": {
+      "completed_defects": 395,
+      "total_defects": 395,
+      "completed_candidates": 9321,
+      "total_candidates": 9321,
+      "unsupported": 0,
+      "oom_retries": 0,
+      "last_checkpoint_utc": "2026-12-08T11:49:52.058625+00:00",
+      "placement": {
+        "pid": 3785061,
+        "inventory": [
+          {
+            "index": 0,
+            "uuid": "GPU-3dfa1740-51cc-33f7-9e70-074569e560d8",
+            "free": 3541
+          },
+          {
+            "index": 1,
+            "uuid": "GPU-699bf5b3-548a-5dd9-fe25-7958574e40b3",
+            "free": 21341
+          },
+          {
+            "index": 2,
+            "uuid": "GPU-afa01960-1178-03fa-4c26-6b6eb65d11bf",
+            "free": 2131
+          },
+          {
+            "index": 3,
+            "uuid": "GPU-505566aa-7c8f-73dc-0ef8-326b0a3a3de4",
+            "free": 7599
+          },
+          {
+            "index": 4,
+            "uuid": "GPU-3e94ac29-3468-af39-afcf-6ec38723ec5f",
+            "free": 7595
+          },
+          {
+            "index": 5,
+            "uuid": "GPU-f1988c49-df3f-3886-163e-f7df100701bd",
+            "free": 10633
+          }
+        ],
+        "placement": {
+          "": "1"
+        },
+        "seconds": 28.837259895168245,
+        "recovery": 0,
+        "utc": "2026-12-08T11:41:40.769938+00:00"
+      }
+    },
+    "Qwen2.5-Coder-7B-Instruct": {
+      "completed_defects": 97,
+      "total_defects": 395,
+      "completed_candidates": 2630,
+      "total_candidates": 9321,
+      "unsupported": 0,
+      "oom_retries": 0,
+      "last_checkpoint_utc": "2026-12-08T12:04:20.128980+00:00",
+      "placement": {
+        "pid": 3785061,
+        "inventory": [
+          {
+            "index": 0,
+            "uuid": "GPU-3dfa1740-51cc-33f7-9e70-074569e560d8",
+            "free": 3541
+          },
+          {
+            "index": 1,
+            "uuid": "GPU-699bf5b3-548a-5dd9-fe25-7958574e40b3",
+            "free": 17915
+          },
+          {
+            "index": 2,
+            "uuid": "GPU-afa01960-1178-03fa-4c26-6b6eb65d11bf",
+            "free": 2131
+          },
+          {
+            "index": 3,
+            "uuid": "GPU-505566aa-7c8f-73dc-0ef8-326b0a3a3de4",
+            "free": 7599
+          },
+          {
+            "index": 4,
+            "uuid": "GPU-3e94ac29-3468-af39-afcf-6ec38723ec5f",
+            "free": 7595
+          },
+          {
+            "index": 5,
+            "uuid": "GPU-f1988c49-df3f-3886-163e-f7df100701bd",
+            "free": 10625
+          }
+        ],
+        "placement": {
+          "model.embed_tokens": "1",
+          "model.layers.0": "1",
+          "model.layers.1": "1",
+          "model.layers.2": "1",
+          "model.layers.3": "1",
+          "model.layers.4": "1",
+          "model.layers.5": "1",
+          "model.layers.6": "1",
+          "model.layers.7": "1",
+          "model.layers.8": "1",
+          "model.layers.9": "1",
+          "model.layers.10": "1",
+          "model.layers.11": "1",
+          "model.layers.12": "1",
+          "model.layers.13": "3",
+          "model.layers.14": "3",
+          "model.layers.15": "3",
+          "model.layers.16": "3",
+          "model.layers.17": "3",
+          "model.layers.18": "3",
+          "model.layers.19": "4",
+          "model.layers.20": "4",
+          "model.layers.21": "4",
+          "model.layers.22": "4",
+          "model.layers.23": "4",
+          "model.layers.24": "4",
+          "model.layers.25": "5",
+          "model.layers.26": "5",
+          "model.layers.27": "5",
+          "model.norm": "5",
+          "model.rotary_emb": "5",
+          "lm_head": "5"
+        },
+        "seconds": 108.56184430420399,
+        "recovery": 0,
+        "utc": "2026-12-08T11:51:45.639024+00:00"
+      }
+    }
+  },
+  "ods": {
+    "completed_candidates": 681,
+    "total_candidates": 9321,
+    "supported": 635,
+    "errors": {
+      "ValueError('Coming returned no feature families for the patch')": 35,
+      "TimeoutError('Coming feature deadline 120 seconds')": 11
+    },
+    "finished_defects": 32
+  },
+  "base": {
+    "status": "completed",
+    "completed_heads": 50,
+    "planned_neural_heads_total": 105,
+    "results": [
+      {
+        "variant": "diff",
+        "ensemble": {
+          "passing_known_auc": 0.4471264367816092,
+          "passing_known_count": 73,
+          "unsupported_candidates": 0,
+          "defects": 197,
+          "known_repairable": 23,
+          "mrr": 0.2650712109302572,
+          "hits": {
+            "1": 2,
+            "3": 6,
+            "5": 9,
+            "10": 17,
+            "20": 21,
+            "30": 22,
+            "50": 23
+          }
+        },
+        "mrr_seed_minmax": [
+          0.2502735263755394,
+          0.27037659395303154
+        ],
+        "development_selected_goals": [
+          {
+            "development_goal": 0.9,
+            "selected_k": 20,
+            "development_goal_reached": true,
+            "target_hits": 21,
+            "target_denominator": 23
+          },
+          {
+            "development_goal": 0.95,
+            "selected_k": 20,
+            "development_goal_reached": true,
+            "target_hits": 21,
+            "target_denominator": 23
+          },
+          {
+            "development_goal": 0.99,
+            "selected_k": 20,
+            "development_goal_reached": true,
+            "target_hits": 21,
+            "target_denominator": 23
+          }
+        ]
+      },
+      {
+        "variant": "edit_small",
+        "ensemble": {
+          "passing_known_auc": 0.2770114942528736,
+          "passing_known_count": 73,
+          "unsupported_candidates": 0,
+          "defects": 197,
+          "known_repairable": 23,
+          "mrr": 0.2679981853894897,
+          "hits": {
+            "1": 2,
+            "3": 7,
+            "5": 9,
+            "10": 16,
+            "20": 22,
+            "30": 23,
+            "50": 23
+          }
+        },
+        "mrr_seed_minmax": [
+          0.24957542457542453,
+          0.27663335540022194
+        ],
+        "development_selected_goals": [
+          {
+            "development_goal": 0.9,
+            "selected_k": 3,
+            "development_goal_reached": true,
+            "target_hits": 7,
+            "target_denominator": 23
+          },
+          {
+            "development_goal": 0.95,
+            "selected_k": 3,
+            "development_goal_reached": true,
+            "target_hits": 7,
+            "target_denominator": 23
+          },
+          {
+            "development_goal": 0.99,
+            "selected_k": 3,
+            "development_goal_reached": true,
+            "target_hits": 7,
+            "target_denominator": 23
+          }
+        ]
+      },
+      {
+        "variant": "edit_large",
+        "ensemble": {
+          "passing_known_auc": 0.2333333333333333,
+          "passing_known_count": 73,
+          "unsupported_candidates": 0,
+          "defects": 197,
+          "known_repairable": 23,
+          "mrr": 0.24838225145130513,
+          "hits": {
+            "1": 1,
+            "3": 8,
+            "5": 11,
+            "10": 18,
+            "20": 21,
+            "30": 23,
+            "50": 23
+          }
+        },
+        "mrr_seed_minmax": [
+          0.2171239767147695,
+          0.3286052892830386
+        ],
+        "development_selected_goals": [
+          {
+            "development_goal": 0.9,
+            "selected_k": 3,
+            "development_goal_reached": true,
+            "target_hits": 8,
+            "target_denominator": 23
+          },
+          {
+            "development_goal": 0.95,
+            "selected_k": 3,
+            "development_goal_reached": true,
+            "target_hits": 8,
+            "target_denominator": 23
+          },
+          {
+            "development_goal": 0.99,
+            "selected_k": 3,
+            "development_goal_reached": true,
+            "target_hits": 8,
+            "target_denominator": 23
+          }
+        ]
+      },
+      {
+        "variant": "large",
+        "ensemble": {
+          "passing_known_auc": 0.24022988505747125,
+          "passing_known_count": 73,
+          "unsupported_candidates": 0,
+          "defects": 197,
+          "known_repairable": 23,
+          "mrr": 0.22748071652330518,
+          "hits": {
+            "1": 1,
+            "3": 7,
+            "5": 11,
+            "10": 14,
+            "20": 21,
+            "30": 23,
+            "50": 23
+          }
+        },
+        "mrr_seed_minmax": [
+          0.23023590504408917,
+          0.3341723874904653
+        ],
+        "development_selected_goals": [
+          {
+            "development_goal": 0.9,
+            "selected_k": 3,
+            "development_goal_reached": true,
+            "target_hits": 7,
+            "target_denominator": 23
+          },
+          {
+            "development_goal": 0.95,
+            "selected_k": 3,
+            "development_goal_reached": true,
+            "target_hits": 7,
+            "target_denominator": 23
+          },
+          {
+            "development_goal": 0.99,
+            "selected_k": 3,
+            "development_goal_reached": true,
+            "target_hits": 7,
+            "target_denominator": 23
+          }
+        ]
+      },
+      {
+        "variant": "fusion",
+        "ensemble": {
+          "passing_known_auc": 0.12873563218390804,
+          "passing_known_count": 73,
+          "unsupported_candidates": 0,
+          "defects": 197,
+          "known_repairable": 23,
+          "mrr": 0.30962121402624837,
+          "hits": {
+            "1": 1,
+            "3": 11,
+            "5": 14,
+            "10": 19,
+            "20": 22,
+            "30": 23,
+            "50": 23
+          }
+        },
+        "mrr_seed_minmax": [
+          0.26704921250957053,
+          0.30962121402624837
+        ],
+        "development_selected_goals": [
+          {
+            "development_goal": 0.9,
+            "selected_k": 5,
+            "development_goal_reached": true,
+            "target_hits": 14,
+            "target_denominator": 23
+          },
+          {
+            "development_goal": 0.95,
+            "selected_k": 5,
+            "development_goal_reached": true,
+            "target_hits": 14,
+            "target_denominator": 23
+          },
+          {
+            "development_goal": 0.99,
+            "selected_k": 5,
+            "development_goal_reached": true,
+            "target_hits": 14,
+            "target_denominator": 23
+          }
+        ]
+      },
+      {
+        "variant": "mean",
+        "ensemble": {
+          "passing_known_auc": 0.33448275862068966,
+          "passing_known_count": 73,
+          "unsupported_candidates": 0,
+          "defects": 197,
+          "known_repairable": 23,
+          "mrr": 0.27763285906675206,
+          "hits": {
+            "1": 2,
+            "3": 7,
+            "5": 13,
+            "10": 16,
+            "20": 19,
+            "30": 23,
+            "50": 23
+          }
+        },
+        "mrr_seed_minmax": [
+          0.2521285223152757,
+          0.27848059513660534
+        ],
+        "development_selected_goals": [
+          {
+            "development_goal": 0.9,
+            "selected_k": 3,
+            "development_goal_reached": true,
+            "target_hits": 7,
+            "target_denominator": 23
+          },
+          {
+            "development_goal": 0.95,
+            "selected_k": 3,
+            "development_goal_reached": true,
+            "target_hits": 7,
+            "target_denominator": 23
+          },
+          {
+            "development_goal": 0.99,
+            "selected_k": 3,
+            "development_goal_reached": true,
+            "target_hits": 7,
+            "target_denominator": 23
+          }
+        ]
+      },
+      {
+        "variant": "last",
+        "ensemble": {
+          "passing_known_auc": 0.6413793103448275,
+          "passing_known_count": 73,
+          "unsupported_candidates": 0,
+          "defects": 197,
+          "known_repairable": 23,
+          "mrr": 0.29889719544451,
+          "hits": {
+            "1": 2,
+            "3": 9,
+            "5": 15,
+            "10": 20,
+            "20": 23,
+            "30": 23,
+            "50": 23
+          }
+        },
+        "mrr_seed_minmax": [
+          0.2549362464532597,
+          0.31188451006225937
+        ],
+        "development_selected_goals": [
+          {
+            "development_goal": 0.9,
+            "selected_k": 3,
+            "development_goal_reached": true,
+            "target_hits": 9,
+            "target_denominator": 23
+          },
+          {
+            "development_goal": 0.95,
+            "selected_k": 3,
+            "development_goal_reached": true,
+            "target_hits": 9,
+            "target_denominator": 23
+          },
+          {
+            "development_goal": 0.99,
+            "selected_k": 3,
+            "development_goal_reached": true,
+            "target_hits": 9,
+            "target_denominator": 23
+          }
+        ]
+      },
+      {
+        "variant": "no_rank",
+        "ensemble": {
+          "passing_known_auc": 0.5873563218390804,
+          "passing_known_count": 73,
+          "unsupported_candidates": 0,
+          "defects": 197,
+          "known_repairable": 23,
+          "mrr": 0.27981837003576127,
+          "hits": {
+            "1": 1,
+            "3": 11,
+            "5": 13,
+            "10": 17,
+            "20": 23,
+            "30": 23,
+            "50": 23
+          }
+        },
+        "mrr_seed_minmax": [
+          0.21560985223556112,
+          0.3015287081015981
+        ],
+        "development_selected_goals": [
+          {
+            "development_goal": 0.9,
+            "selected_k": 10,
+            "development_goal_reached": true,
+            "target_hits": 17,
+            "target_denominator": 23
+          },
+          {
+            "development_goal": 0.95,
+            "selected_k": 10,
+            "development_goal_reached": true,
+            "target_hits": 17,
+            "target_denominator": 23
+          },
+          {
+            "development_goal": 0.99,
+            "selected_k": 10,
+            "development_goal_reached": true,
+            "target_hits": 17,
+            "target_denominator": 23
+          }
+        ]
+      },
+      {
+        "variant": "equal_edit_large",
+        "ensemble": {
+          "passing_known_auc": 0.33218390804597697,
+          "passing_known_count": 73,
+          "unsupported_candidates": 0,
+          "defects": 197,
+          "known_repairable": 23,
+          "mrr": 0.2860394436481392,
+          "hits": {
+            "1": 2,
+            "3": 9,
+            "5": 11,
+            "10": 17,
+            "20": 21,
+            "30": 23,
+            "50": 23
+          }
+        },
+        "mrr_seed_minmax": [
+          0.21988056819864593,
+          0.3290105453346201
+        ],
+        "development_selected_goals": [
+          {
+            "development_goal": 0.9,
+            "selected_k": 5,
+            "development_goal_reached": true,
+            "target_hits": 11,
+            "target_denominator": 23
+          },
+          {
+            "development_goal": 0.95,
+            "selected_k": 5,
+            "development_goal_reached": true,
+            "target_hits": 11,
+            "target_denominator": 23
+          },
+          {
+            "development_goal": 0.99,
+            "selected_k": 5,
+            "development_goal_reached": true,
+            "target_hits": 11,
+            "target_denominator": 23
+          }
+        ]
+      },
+      {
+        "variant": "equal_fusion",
+        "ensemble": {
+          "passing_known_auc": 0.07126436781609195,
+          "passing_known_count": 73,
+          "unsupported_candidates": 0,
+          "defects": 197,
+          "known_repairable": 23,
+          "mrr": 0.2684241419279782,
+          "hits": {
+            "1": 1,
+            "3": 8,
+            "5": 11,
+            "10": 16,
+            "20": 20,
+            "30": 23,
+            "50": 23
+          }
+        },
+        "mrr_seed_minmax": [
+          0.24132644493897687,
+          0.2699228309147614
+        ],
+        "development_selected_goals": [
+          {
+            "development_goal": 0.9,
+            "selected_k": 5,
+            "development_goal_reached": true,
+            "target_hits": 11,
+            "target_denominator": 23
+          },
+          {
+            "development_goal": 0.95,
+            "selected_k": 5,
+            "development_goal_reached": true,
+            "target_hits": 11,
+            "target_denominator": 23
+          },
+          {
+            "development_goal": 0.99,
+            "selected_k": 5,
+            "development_goal_reached": true,
+            "target_hits": 11,
+            "target_denominator": 23
+          }
+        ]
+      }
+    ],
+    "paired": [
+      {
+        "left": "fusion",
+        "right": "edit_large",
+        "defects": 23,
+        "mean_rr_difference": 0.061238962574943205,
+        "descriptive_bootstrap95": [
+          -0.010876974379548748,
+          0.13235100874133718
+        ],
+        "scope": "Defect-paired descriptive interval on previously inspected target projects; seeds reported separately."
+      },
+      {
+        "left": "fusion",
+        "right": "mean",
+        "defects": 23,
+        "mean_rr_difference": 0.03198835495949625,
+        "descriptive_bootstrap95": [
+          -0.06812444992468636,
+          0.12967894193294507
+        ],
+        "scope": "Defect-paired descriptive interval on previously inspected target projects; seeds reported separately."
+      },
+      {
+        "left": "fusion",
+        "right": "last",
+        "defects": 23,
+        "mean_rr_difference": 0.010724018581738326,
+        "descriptive_bootstrap95": [
+          -0.0629839606427135,
+          0.0758506301471371
+        ],
+        "scope": "Defect-paired descriptive interval on previously inspected target projects; seeds reported separately."
+      },
+      {
+        "left": "fusion",
+        "right": "no_rank",
+        "defects": 23,
+        "mean_rr_difference": 0.029802843990487014,
+        "descriptive_bootstrap95": [
+          -0.022096300438691742,
+          0.0771905740140866
+        ],
+        "scope": "Defect-paired descriptive interval on previously inspected target projects; seeds reported separately."
+      },
+      {
+        "left": "equal_fusion",
+        "right": "equal_edit_large",
+        "defects": 23,
+        "mean_rr_difference": -0.01761530172016105,
+        "descriptive_bootstrap95": [
+          -0.08619260006120619,
+          0.04727972631233502
+        ],
+        "scope": "Defect-paired descriptive interval on previously inspected target projects; seeds reported separately."
+      }
+    ],
+    "scope": "Existing Base feature cache; separate from unfinished Instruct and DeepSeek experiments. Previously inspected target projects remain exploratory."
+  },
+  "active_gpu_processes": "3785061, GPU-699bf5b3-548a-5dd9-fe25-7958574e40b3, 8064 MiB\n3785061, GPU-505566aa-7c8f-73dc-0ef8-326b0a3a3de4, 3904 MiB\n3785061, GPU-3e94ac29-3468-af39-afcf-6ec38723ec5f, 3904 MiB\n3785061, GPU-f1988c49-df3f-3886-163e-f7df100701bd, 3610 MiB",
+  "stage_status": {
+    "features": {
+      "pid": 3785061,
+      "utc": "2026-12-08T11:37:50.997571+00:00",
+      "command": [
+        "/home/keyan/TYY/.venv/bin/python",
+        "extract_features.py"
+      ],
+      "alive": true
+    },
+    "ods": {
+      "pid": 3639761,
+      "utc": "2026-12-08T11:32:14.138368+00:00",
+      "command": [
+        "/home/keyan/TYY/.venv/bin/python",
+        "ods_supplement.py"
+      ],
+      "alive": true
+    }
+  },
+  "interpretation": {
+    "base_results_only": true,
+    "five_seed_probability_ensemble": true,
+    "mrr_denominator_known_repairable_defects": 23,
+    "classification_auc_passing_known_candidates": 73,
+    "fusion_mrr_above_edit_large_but_descriptive_interval_crosses_zero": true,
+    "equal_width_fusion_below_equal_width_edit_large": true,
+    "fusion_passing_known_auc_low": 0.12873563218390804,
+    "validation_retention_calibration_known_repairable_defects": 4,
+    "do_not_claim_stable_advantage_or_independent_significance": true,
+    "ods_failures_retained_with_fallback": true,
+    "remaining_native_methods_and_cold_budget_still_not_started": true
+  }
+}

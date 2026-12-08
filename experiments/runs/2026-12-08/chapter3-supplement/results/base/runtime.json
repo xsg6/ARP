@@ -1,0 +1,13 @@
+{
+  "gpu": {
+    "index": 1,
+    "uuid": "GPU-699bf5b3-548a-5dd9-fe25-7958574e40b3",
+    "free": 21345
+  },
+  "utc": "2026-12-08T11:32:30.636235+00:00",
+  "features": "base",
+  "fit": 28,
+  "validation": 22,
+  "known_label_training_only": true,
+  "cache_sha256": "eb0a2ddd5ebe2c912998d02c1c9858684d33d1c5b4573cfa2c7fe6a1a7f584d8"
+}

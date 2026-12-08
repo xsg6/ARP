@@ -1,0 +1,57 @@
+[
+  {
+    "left": "fusion",
+    "right": "edit_large",
+    "defects": 23,
+    "mean_rr_difference": 0.061238962574943205,
+    "descriptive_bootstrap95": [
+      -0.010876974379548748,
+      0.13235100874133718
+    ],
+    "scope": "Defect-paired descriptive interval on previously inspected target projects; seeds reported separately."
+  },
+  {
+    "left": "fusion",
+    "right": "mean",
+    "defects": 23,
+    "mean_rr_difference": 0.03198835495949625,
+    "descriptive_bootstrap95": [
+      -0.06812444992468636,
+      0.12967894193294507
+    ],
+    "scope": "Defect-paired descriptive interval on previously inspected target projects; seeds reported separately."
+  },
+  {
+    "left": "fusion",
+    "right": "last",
+    "defects": 23,
+    "mean_rr_difference": 0.010724018581738326,
+    "descriptive_bootstrap95": [
+      -0.0629839606427135,
+      0.0758506301471371
+    ],
+    "scope": "Defect-paired descriptive interval on previously inspected target projects; seeds reported separately."
+  },
+  {
+    "left": "fusion",
+    "right": "no_rank",
+    "defects": 23,
+    "mean_rr_difference": 0.029802843990487014,
+    "descriptive_bootstrap95": [
+      -0.022096300438691742,
+      0.0771905740140866
+    ],
+    "scope": "Defect-paired descriptive interval on previously inspected target projects; seeds reported separately."
+  },
+  {
+    "left": "equal_fusion",
+    "right": "equal_edit_large",
+    "defects": 23,
+    "mean_rr_difference": -0.01761530172016105,
+    "descriptive_bootstrap95": [
+      -0.08619260006120619,
+      0.04727972631233502
+    ],
+    "scope": "Defect-paired descriptive interval on previously inspected target projects; seeds reported separately."
+  }
+]
