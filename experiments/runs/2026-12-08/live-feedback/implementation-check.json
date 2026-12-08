@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "kernel_matches_frozen_diagnostic": true,
+  "stage_feedback_check": true,
+  "observed_only_API": true,
+  "maximum_kernel_error": 0.0
+}

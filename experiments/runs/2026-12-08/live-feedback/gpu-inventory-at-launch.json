@@ -1,0 +1,32 @@
+[
+  {
+    "index": 0,
+    "free_mib": 3541,
+    "utilization": 100
+  },
+  {
+    "index": 1,
+    "free_mib": 16163,
+    "utilization": 100
+  },
+  {
+    "index": 2,
+    "free_mib": 2131,
+    "utilization": 0
+  },
+  {
+    "index": 3,
+    "free_mib": 7571,
+    "utilization": 90
+  },
+  {
+    "index": 4,
+    "free_mib": 7595,
+    "utilization": 12
+  },
+  {
+    "index": 5,
+    "free_mib": 13271,
+    "utilization": 0
+  }
+]
