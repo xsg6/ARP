@@ -1,0 +1,42 @@
+[
+  {
+    "issue": 1,
+    "action": "Passing-only versus full-known training; full pool and compile/test/passing strata reports",
+    "stage": "controlled_training"
+  },
+  {
+    "issue": 2,
+    "action": "1/2/5/10 exact positions x pooling x model sources; record active parameters and measured head/feature costs",
+    "stage": "controlled_training"
+  },
+  {
+    "issue": 3,
+    "action": "Audited APOSTLE/ComPass adaptations and existing ODS; report coverage and information privileges",
+    "stage": "external"
+  },
+  {
+    "issue": 4,
+    "action": "Same validation-only patch-retention goals; all-pool offline counts plus fresh cold timing pilot",
+    "stage": "fair_retention_and_live"
+  },
+  {
+    "issue": 5,
+    "action": "Five seeds, six LOPO folds, paired defect intervals and AUC differences",
+    "stage": "analysis"
+  },
+  {
+    "issue": 6,
+    "action": "Feature extractor substitution already measured; do not call it cross-generator. New generation/time-split cohort remains phase two.",
+    "stage": "deferred_explicitly"
+  },
+  {
+    "issue": 7,
+    "action": "Traceable passing-patch positive/negative pairs and ranking regressions with label evidence",
+    "stage": "cases"
+  },
+  {
+    "issue": "reproducibility",
+    "action": "Freeze code/config/splits/upstream hashes before training; save weights, raw scores, timings, exceptions and observed GPU IDs",
+    "stage": "all"
+  }
+]

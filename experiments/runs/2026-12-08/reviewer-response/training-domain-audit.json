@@ -1,0 +1,133 @@
+{
+  "primary": {
+    "passing": {
+      "candidates": 28,
+      "labels": {
+        "0": 3,
+        "1": 25
+      },
+      "pairable_defects": 1
+    },
+    "full": {
+      "candidates": 3810,
+      "labels": {
+        "0": 3785,
+        "1": 25
+      },
+      "pairable_defects": 14
+    }
+  },
+  "lopo-Chart": {
+    "passing": {
+      "candidates": 97,
+      "labels": {
+        "1": 78,
+        "0": 19
+      },
+      "pairable_defects": 2
+    },
+    "full": {
+      "candidates": 6964,
+      "labels": {
+        "0": 6886,
+        "1": 78
+      },
+      "pairable_defects": 29
+    }
+  },
+  "lopo-Closure": {
+    "passing": {
+      "candidates": 75,
+      "labels": {
+        "1": 59,
+        "0": 16
+      },
+      "pairable_defects": 1
+    },
+    "full": {
+      "candidates": 4769,
+      "labels": {
+        "0": 4710,
+        "1": 59
+      },
+      "pairable_defects": 22
+    }
+  },
+  "lopo-Lang": {
+    "passing": {
+      "candidates": 80,
+      "labels": {
+        "1": 76,
+        "0": 4
+      },
+      "pairable_defects": 2
+    },
+    "full": {
+      "candidates": 6301,
+      "labels": {
+        "0": 6225,
+        "1": 76
+      },
+      "pairable_defects": 27
+    }
+  },
+  "lopo-Math": {
+    "passing": {
+      "candidates": 64,
+      "labels": {
+        "0": 19,
+        "1": 45
+      },
+      "pairable_defects": 2
+    },
+    "full": {
+      "candidates": 5445,
+      "labels": {
+        "0": 5400,
+        "1": 45
+      },
+      "pairable_defects": 22
+    }
+  },
+  "lopo-Mockito": {
+    "passing": {
+      "candidates": 86,
+      "labels": {
+        "1": 71,
+        "0": 15
+      },
+      "pairable_defects": 0
+    },
+    "full": {
+      "candidates": 6641,
+      "labels": {
+        "0": 6570,
+        "1": 71
+      },
+      "pairable_defects": 29
+    }
+  },
+  "lopo-Time": {
+    "passing": {
+      "candidates": 101,
+      "labels": {
+        "1": 82,
+        "0": 19
+      },
+      "pairable_defects": 2
+    },
+    "full": {
+      "candidates": 6801,
+      "labels": {
+        "0": 6719,
+        "1": 82
+      },
+      "pairable_defects": 32
+    }
+  },
+  "eligible_case_defects": [
+    "Closure-73",
+    "Mockito-29",
+    "Mockito-38"
+  ]
+}

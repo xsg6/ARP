@@ -1,0 +1,33 @@
+{
+  "utc": "2026-12-08T13:46:07.058448+00:00",
+  "files": {
+    "compass.py": "1b489040ad1f82e1d2feb83182432898e1baaf5e277fba9db37c5a07ca01ad91",
+    "live.py": "8e518fcf81c8d9120f4fe5c1f3ae0de3342f38ad530ccd3a0cad0252d4442df8",
+    "download.py": "95f6af9c71ea7a21b2e7c8a3c15ba1afafe9dd72c4f4844ecf28243708319223",
+    "analyze.py": "1024dcc860a82a6e3bb002ef7c1d9fe7b58b9cd207ace669d2411fb269a48db8",
+    "live_worker.py": "64b86ff0ecac1d71d24414b03c07d5fc9f26836bd97fc3430fd1cfb61dcf6da6",
+    "apostle.py": "0009015500afa9fa905eebfc38fc06162bf9a5ebba72e1bfac128e82241ac8d1",
+    "splits.json": "a324ec84a7bba7d42b992c88824ddf041b99e37c83307011f572e3ee0217d77e",
+    "common.py": "d44da00c89dd76bf990581ed75a1ba54043bf94d21bf5babc3b01f071becb8bb",
+    "response-matrix.json": "46efed7dc691172aae8bb4a8f52be7cd9d91052a81717046d06bfe205a061d2c",
+    "canary.py": "30d57f06524774a0e6f7421137662ceb13f35cf5ef3b6d69340fba8612e5f2ef",
+    "run.sh": "7b27fb1cea44a57ea3e95d70f5b6a07b34df424639e1aeda1c8f5cb9e5a0dcad",
+    "dependency-hashes.json": "4d8ccf2d6e9063261c0d44e6820c236f61b193c86a75cf2a2ab9953534e0a445",
+    "metrics.py": "90a341d9cc62b6789f1aa0ce11e6b6283c4575c7f1e33633f8fef863cfae2d79",
+    "variants.json": "7958692b47784dc2df2a3d00c6df993ce1b81c9f84035fdfa153daca4ed97e5c",
+    "protocol.json": "b1fd769ab185165db05b6dc34a26cc1d511673f50e93a3663c8bb9ce80304170",
+    "features.py": "f141fc32f38c0bcfd93369f0c128f7c7ed91a37042cd4619470932cad5feb5f1",
+    "check.py": "19b504690b703b0815b10bb631b89d5da83102850dc572cc147b76e01d97ef23",
+    "train.py": "f52961b7d77f3d3360e5d8ac72e3c57a0ca959a7732dd94441ff9676dbcf5fdc",
+    "external_inputs.py": "ed04ff8cbcd40b2904a4b58c9da326acf42152230953e1fdb71cf2c458129e12",
+    "compass_model.py": "3e88f42a242c732ac0fc0c59dbe3064a5025fdb5bf98f3a0dd59a54f6ae74338",
+    "prepare.py": "1f62b7367a1b7319fd8342abbb0c3a68dbaf1e9a7335994c6427e556e82b4d63",
+    "pipeline.py": "279c3ecc9895c0a338daae9d556f20b9c4fc5c3f16c00452024a72e809481a1b",
+    "model.py": "f58f0b0e6fee06cbfe8dc562e37512c7ec7217a917768029d41903fbc54d6917",
+    "source/bert-base-uncased-modelscope.json": "57e83cff225348abcb879113adc77dbc239c4bbf2e94353a565817f23e2d3d90",
+    "source/upstream-provenance.json": "1875df511da860675ae64f494b6def39f04fce9abd450f06b73279d4d5c807d7",
+    "manifest.jsonl": "b930540d8d2518f5b5dd2f7b4926172615e861d79fd9bb0fdb300ee296124b52",
+    "training-domain-audit.json": "9a5c6735e437c4c35aea15c1e71ad253d26f594a38a8c9d47b95e7f711910e12",
+    "implementation-check.json": "4691336b7a9132368d576a25e2a89b365a6958540ea29afb51798ec1455a40c1"
+  }
+}

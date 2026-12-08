@@ -1,0 +1,72 @@
+{
+  "checked_utc": "2026-12-08",
+  "sources": [
+    {
+      "name": "apostle_readme",
+      "url": "https://github.com/zel2023/APOSTLE/blob/main/README.md",
+      "git_blob_sha": "66bd85f0d1e5f9b0477d857675972af7b861fe61"
+    },
+    {
+      "name": "apostle_protocol",
+      "url": "https://github.com/zel2023/APOSTLE/blob/main/experiment/README.md",
+      "git_blob_sha": "11088e9e2bd4453c8259ee1991d727341cb9fbeb"
+    },
+    {
+      "name": "apostle_main",
+      "url": "https://github.com/zel2023/APOSTLE/blob/main/experiment/main.py",
+      "git_blob_sha": "ba984ad864b521b02be4b50b4a7c76de868708d5"
+    },
+    {
+      "name": "apostle_config",
+      "url": "https://github.com/zel2023/APOSTLE/blob/main/experiment/config.py",
+      "git_blob_sha": "8dfec0f3ad9a3239acc05dc138f3c87c832b3a9b"
+    },
+    {
+      "name": "apostle_evaluate",
+      "url": "https://github.com/zel2023/APOSTLE/blob/main/experiment/evaluate.py",
+      "git_blob_sha": "1935b816d8d04bbc6f1b8782826b69bf207658c1"
+    },
+    {
+      "name": "apostle_word",
+      "url": "https://github.com/zel2023/APOSTLE/blob/main/representation/word2vector.py",
+      "git_blob_sha": "941dc5c55c254bac2556157210756ca30fd96b14"
+    },
+    {
+      "name": "compass_model",
+      "url": "https://github.com/iSEngLab/ComPass/blob/main/ComPass/Model.py",
+      "git_blob_sha": "24599a1bbf3e560b6cecc10238c429988de088a5"
+    },
+    {
+      "name": "compass_cl",
+      "url": "https://github.com/iSEngLab/ComPass/blob/main/CL_pretrain/Model.py",
+      "git_blob_sha": "3213354ec923acf1bcc7738c79ddbdd40570255d"
+    },
+    {
+      "name": "compass_train",
+      "url": "https://github.com/iSEngLab/ComPass/blob/main/ComPass/train.py",
+      "git_blob_sha": "dfd3f42ff6c6569a773cd8582f9ad33dd47ddb73"
+    },
+    {
+      "name": "compass_shell",
+      "url": "https://github.com/iSEngLab/ComPass/blob/main/RQ1/ComPass.sh",
+      "git_blob_sha": "8b010b2ed40e1ca288ad5e4844f2ed33fe8685b0"
+    },
+    {
+      "name": "compass_config",
+      "url": "https://github.com/iSEngLab/ComPass/blob/main/ComPass/Config.py",
+      "git_blob_sha": "1b3eec04811ff2adefbd740e71ab69e9a4c2431a"
+    },
+    {
+      "name": "compass_pretrainconfig",
+      "url": "https://github.com/iSEngLab/ComPass/blob/main/CL_pretrain/train.sh",
+      "git_blob_sha": "e140f8bc475f09f0106d2c7533f23471833762b0"
+    }
+  ],
+  "notes": [
+    "APOSTLE official experiment/main.py invokes method 2, cutoff 0.8; configuration penalties are 700, 0.2, 0.55, 0.95.",
+    "APOSTLE has historical-test/reference requirements beyond simple code classification; same-pool reference restriction and UniXcoder flag fix are disclosed.",
+    "ComPass official forward uses five 768-dimensional terms plus cosine and Euclidean distance, dropout .5, and a linear binary classifier; declared LSTM is inactive.",
+    "ComPass official train.py loads contrastive weights only if start_epoch>0, while published shells set start_epoch=0; this adapter loads the completed contrastive checkpoint explicitly.",
+    "Both adaptations restrict fitting and unsupervised pretraining to fitting defects. Native paper results are not claimed."
+  ]
+}

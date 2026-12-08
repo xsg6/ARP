@@ -1,0 +1,938 @@
+[
+  {
+    "split": "primary",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "primary-passing-edit_large-1-mean-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 2,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "primary-passing-edit_large-2-mean-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 2,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "primary-passing-edit_large-2-attention-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 5,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "primary-passing-edit_large-5-mean-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 5,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "primary-passing-edit_large-5-attention-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "primary-passing-edit_large-10-mean-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "primary-passing-edit_large-10-attention-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": false,
+    "name": "primary-passing-edit_large-10-attention-no_rank"
+  },
+  {
+    "split": "primary",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "primary-passing-fusion-1-mean-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 2,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "primary-passing-fusion-2-mean-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 2,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "primary-passing-fusion-2-attention-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 5,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "primary-passing-fusion-5-mean-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 5,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "primary-passing-fusion-5-attention-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "primary-passing-fusion-10-mean-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "primary-passing-fusion-10-attention-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": false,
+    "name": "primary-passing-fusion-10-attention-no_rank"
+  },
+  {
+    "split": "primary",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "primary-full-edit_large-1-mean-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 2,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "primary-full-edit_large-2-mean-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 2,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "primary-full-edit_large-2-attention-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 5,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "primary-full-edit_large-5-mean-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 5,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "primary-full-edit_large-5-attention-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "primary-full-edit_large-10-mean-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "primary-full-edit_large-10-attention-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": false,
+    "name": "primary-full-edit_large-10-attention-no_rank"
+  },
+  {
+    "split": "primary",
+    "domain": "full",
+    "source": "fusion",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "primary-full-fusion-1-mean-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "full",
+    "source": "fusion",
+    "k": 2,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "primary-full-fusion-2-mean-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "full",
+    "source": "fusion",
+    "k": 2,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "primary-full-fusion-2-attention-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "full",
+    "source": "fusion",
+    "k": 5,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "primary-full-fusion-5-mean-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "full",
+    "source": "fusion",
+    "k": 5,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "primary-full-fusion-5-attention-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "full",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "primary-full-fusion-10-mean-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "full",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "primary-full-fusion-10-attention-rank"
+  },
+  {
+    "split": "primary",
+    "domain": "full",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": false,
+    "name": "primary-full-fusion-10-attention-no_rank"
+  },
+  {
+    "split": "lopo-Chart",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Chart-passing-edit_large-1-mean-rank"
+  },
+  {
+    "split": "lopo-Chart",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Chart-passing-edit_large-10-mean-rank"
+  },
+  {
+    "split": "lopo-Chart",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "lopo-Chart-passing-edit_large-10-attention-rank"
+  },
+  {
+    "split": "lopo-Chart",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Chart-passing-fusion-1-mean-rank"
+  },
+  {
+    "split": "lopo-Chart",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Chart-passing-fusion-10-mean-rank"
+  },
+  {
+    "split": "lopo-Chart",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "lopo-Chart-passing-fusion-10-attention-rank"
+  },
+  {
+    "split": "lopo-Chart",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Chart-full-edit_large-1-mean-rank"
+  },
+  {
+    "split": "lopo-Chart",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Chart-full-edit_large-10-mean-rank"
+  },
+  {
+    "split": "lopo-Chart",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "lopo-Chart-full-edit_large-10-attention-rank"
+  },
+  {
+    "split": "lopo-Chart",
+    "domain": "full",
+    "source": "fusion",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Chart-full-fusion-1-mean-rank"
+  },
+  {
+    "split": "lopo-Chart",
+    "domain": "full",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Chart-full-fusion-10-mean-rank"
+  },
+  {
+    "split": "lopo-Chart",
+    "domain": "full",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "lopo-Chart-full-fusion-10-attention-rank"
+  },
+  {
+    "split": "lopo-Closure",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Closure-passing-edit_large-1-mean-rank"
+  },
+  {
+    "split": "lopo-Closure",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Closure-passing-edit_large-10-mean-rank"
+  },
+  {
+    "split": "lopo-Closure",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "lopo-Closure-passing-edit_large-10-attention-rank"
+  },
+  {
+    "split": "lopo-Closure",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Closure-passing-fusion-1-mean-rank"
+  },
+  {
+    "split": "lopo-Closure",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Closure-passing-fusion-10-mean-rank"
+  },
+  {
+    "split": "lopo-Closure",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "lopo-Closure-passing-fusion-10-attention-rank"
+  },
+  {
+    "split": "lopo-Closure",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Closure-full-edit_large-1-mean-rank"
+  },
+  {
+    "split": "lopo-Closure",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Closure-full-edit_large-10-mean-rank"
+  },
+  {
+    "split": "lopo-Closure",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "lopo-Closure-full-edit_large-10-attention-rank"
+  },
+  {
+    "split": "lopo-Closure",
+    "domain": "full",
+    "source": "fusion",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Closure-full-fusion-1-mean-rank"
+  },
+  {
+    "split": "lopo-Closure",
+    "domain": "full",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Closure-full-fusion-10-mean-rank"
+  },
+  {
+    "split": "lopo-Closure",
+    "domain": "full",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "lopo-Closure-full-fusion-10-attention-rank"
+  },
+  {
+    "split": "lopo-Lang",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Lang-passing-edit_large-1-mean-rank"
+  },
+  {
+    "split": "lopo-Lang",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Lang-passing-edit_large-10-mean-rank"
+  },
+  {
+    "split": "lopo-Lang",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "lopo-Lang-passing-edit_large-10-attention-rank"
+  },
+  {
+    "split": "lopo-Lang",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Lang-passing-fusion-1-mean-rank"
+  },
+  {
+    "split": "lopo-Lang",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Lang-passing-fusion-10-mean-rank"
+  },
+  {
+    "split": "lopo-Lang",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "lopo-Lang-passing-fusion-10-attention-rank"
+  },
+  {
+    "split": "lopo-Lang",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Lang-full-edit_large-1-mean-rank"
+  },
+  {
+    "split": "lopo-Lang",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Lang-full-edit_large-10-mean-rank"
+  },
+  {
+    "split": "lopo-Lang",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "lopo-Lang-full-edit_large-10-attention-rank"
+  },
+  {
+    "split": "lopo-Lang",
+    "domain": "full",
+    "source": "fusion",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Lang-full-fusion-1-mean-rank"
+  },
+  {
+    "split": "lopo-Lang",
+    "domain": "full",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Lang-full-fusion-10-mean-rank"
+  },
+  {
+    "split": "lopo-Lang",
+    "domain": "full",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "lopo-Lang-full-fusion-10-attention-rank"
+  },
+  {
+    "split": "lopo-Math",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Math-passing-edit_large-1-mean-rank"
+  },
+  {
+    "split": "lopo-Math",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Math-passing-edit_large-10-mean-rank"
+  },
+  {
+    "split": "lopo-Math",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "lopo-Math-passing-edit_large-10-attention-rank"
+  },
+  {
+    "split": "lopo-Math",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Math-passing-fusion-1-mean-rank"
+  },
+  {
+    "split": "lopo-Math",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Math-passing-fusion-10-mean-rank"
+  },
+  {
+    "split": "lopo-Math",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "lopo-Math-passing-fusion-10-attention-rank"
+  },
+  {
+    "split": "lopo-Math",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Math-full-edit_large-1-mean-rank"
+  },
+  {
+    "split": "lopo-Math",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Math-full-edit_large-10-mean-rank"
+  },
+  {
+    "split": "lopo-Math",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "lopo-Math-full-edit_large-10-attention-rank"
+  },
+  {
+    "split": "lopo-Math",
+    "domain": "full",
+    "source": "fusion",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Math-full-fusion-1-mean-rank"
+  },
+  {
+    "split": "lopo-Math",
+    "domain": "full",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Math-full-fusion-10-mean-rank"
+  },
+  {
+    "split": "lopo-Math",
+    "domain": "full",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "lopo-Math-full-fusion-10-attention-rank"
+  },
+  {
+    "split": "lopo-Mockito",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Mockito-passing-edit_large-1-mean-rank"
+  },
+  {
+    "split": "lopo-Mockito",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Mockito-passing-edit_large-10-mean-rank"
+  },
+  {
+    "split": "lopo-Mockito",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "lopo-Mockito-passing-edit_large-10-attention-rank"
+  },
+  {
+    "split": "lopo-Mockito",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Mockito-passing-fusion-1-mean-rank"
+  },
+  {
+    "split": "lopo-Mockito",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Mockito-passing-fusion-10-mean-rank"
+  },
+  {
+    "split": "lopo-Mockito",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "lopo-Mockito-passing-fusion-10-attention-rank"
+  },
+  {
+    "split": "lopo-Mockito",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Mockito-full-edit_large-1-mean-rank"
+  },
+  {
+    "split": "lopo-Mockito",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Mockito-full-edit_large-10-mean-rank"
+  },
+  {
+    "split": "lopo-Mockito",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "lopo-Mockito-full-edit_large-10-attention-rank"
+  },
+  {
+    "split": "lopo-Mockito",
+    "domain": "full",
+    "source": "fusion",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Mockito-full-fusion-1-mean-rank"
+  },
+  {
+    "split": "lopo-Mockito",
+    "domain": "full",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Mockito-full-fusion-10-mean-rank"
+  },
+  {
+    "split": "lopo-Mockito",
+    "domain": "full",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "lopo-Mockito-full-fusion-10-attention-rank"
+  },
+  {
+    "split": "lopo-Time",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Time-passing-edit_large-1-mean-rank"
+  },
+  {
+    "split": "lopo-Time",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Time-passing-edit_large-10-mean-rank"
+  },
+  {
+    "split": "lopo-Time",
+    "domain": "passing",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "lopo-Time-passing-edit_large-10-attention-rank"
+  },
+  {
+    "split": "lopo-Time",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Time-passing-fusion-1-mean-rank"
+  },
+  {
+    "split": "lopo-Time",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Time-passing-fusion-10-mean-rank"
+  },
+  {
+    "split": "lopo-Time",
+    "domain": "passing",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "lopo-Time-passing-fusion-10-attention-rank"
+  },
+  {
+    "split": "lopo-Time",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Time-full-edit_large-1-mean-rank"
+  },
+  {
+    "split": "lopo-Time",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Time-full-edit_large-10-mean-rank"
+  },
+  {
+    "split": "lopo-Time",
+    "domain": "full",
+    "source": "edit_large",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "lopo-Time-full-edit_large-10-attention-rank"
+  },
+  {
+    "split": "lopo-Time",
+    "domain": "full",
+    "source": "fusion",
+    "k": 1,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Time-full-fusion-1-mean-rank"
+  },
+  {
+    "split": "lopo-Time",
+    "domain": "full",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "mean",
+    "ranking": true,
+    "name": "lopo-Time-full-fusion-10-mean-rank"
+  },
+  {
+    "split": "lopo-Time",
+    "domain": "full",
+    "source": "fusion",
+    "k": 10,
+    "pooling": "attention",
+    "ranking": true,
+    "name": "lopo-Time-full-fusion-10-attention-rank"
+  }
+]

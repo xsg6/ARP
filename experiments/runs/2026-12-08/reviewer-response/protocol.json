@@ -1,0 +1,118 @@
+{
+  "created_utc": "2026-12-08T13:45:52.870973+00:00",
+  "purpose": "Address reviewer concerns 1-7 with frozen exploratory supplements; all historical target projects have already been inspected.",
+  "manifest_sha256": "b930540d8d2518f5b5dd2f7b4926172615e861d79fd9bb0fdb300ee296124b52",
+  "candidates": 9321,
+  "defects": 395,
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "variants": 104,
+  "neural_heads": 520,
+  "primary_factors": {
+    "training_domain": [
+      "passing known labels",
+      "full pool known labels"
+    ],
+    "sources": [
+      "encoder+7B",
+      "encoder+1.5B+7B"
+    ],
+    "positions": [
+      1,
+      2,
+      5,
+      10
+    ],
+    "pooling": [
+      "mean",
+      "attention"
+    ]
+  },
+  "sampling": "Exact subsets of the frozen ten-position Instruct cache. For k dividing ten, floor(j*length/k) equals the corresponding original position; no new target-label information.",
+  "training": {
+    "hidden_width": 512,
+    "attention_width": 64,
+    "dropout": 0.2,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "max_updates": 400,
+    "evaluate_every": 20,
+    "patience": 5,
+    "batch_size": 64,
+    "rank_weight": 0.5,
+    "rank_margin": 0.2
+  },
+  "training_control": "Same initialization seeds and maximum optimizer updates. Each batch has equal positive/negative counts; negatives are balanced across available compile-failed, test-failed and passed-known-incorrect strata, then sampled by defect. Validation full-pool known-correct MRR selects the checkpoint; no target selection.",
+  "uncertainty": "Per-seed results and defect-paired bootstrap intervals. Six leave-one-project-out folds reuse already inspected data, so no independent confirmation claim.",
+  "retention": {
+    "goals": [
+      0.9,
+      0.95,
+      0.99
+    ],
+    "primary": "Fraction of known-correct candidate patches retained; report known-repairable-defect coverage separately.",
+    "selection": "Smallest absolute top-K meeting the goal on validation only; K may equal the full largest pool. Report target realized retention, selected candidate counts and unknowns.",
+    "few_clusters": "Primary validation has only four defects with known correct candidates; nominal 90/95/99 goals are not guaranteed out of sample."
+  },
+  "live": {
+    "cohort": [
+      "Chart-25",
+      "Chart-18",
+      "Chart-23",
+      "Chart-22",
+      "Chart-2",
+      "Chart-9",
+      "Lang-10",
+      "Lang-43",
+      "Lang-2",
+      "Lang-52",
+      "Lang-14",
+      "Lang-4",
+      "Math-18",
+      "Math-52",
+      "Math-5",
+      "Math-83",
+      "Math-62",
+      "Math-26"
+    ],
+    "cohort_selection": "Six defects per target project by fixed hash, without labels or historical outcomes.",
+    "repetitions": 2,
+    "goals": [
+      0.9,
+      0.95,
+      0.99
+    ],
+    "methods": [
+      "generation",
+      "primary-passing-fusion-10-attention-rank",
+      "primary-full-fusion-10-attention-rank",
+      "apostle_adapted",
+      "compass_adapted"
+    ],
+    "candidate_timeout_seconds": 180,
+    "job_timeout_seconds": 1800,
+    "total_timeout_hours": 120,
+    "boundary": "Cold process and model load, fresh features and scoring of the full bug pool, all selected-candidate checkout/apply/compile/test, persistence and cleanup. Already generated pool is outside the boundary for every method. Validate all selected candidates, not oracle-stop at the first correct or test-passing patch.",
+    "scope": "18-defect paired timing pilot, two repetitions; no all-197-defect cold-time claim. Repeated equal K policies are executed once and shared across target-goal reports. Interrupted jobs are censored, never credited as success.",
+    "score_parity_tolerance": 0.02,
+    "canary": "Fresh buggy/fixed compile-test controls for one deterministic selected defect per target project; require expected outcomes before cold pilot."
+  },
+  "external": {
+    "apostle": "Same-pool UniXcoder variant: official test-similarity retrieval and patch penalties; reference library restricted to fitting defects. Adapter and historical-reference access disclosed.",
+    "compass": "Same-pool BERT-base contrastive-pretraining and joint fine-tuning adaptation; lexical-token-preserving comment/format augmentation restricted to fitting defects, five seeds. No target code in contrastive corpus.",
+    "ods": "Existing 9321-candidate Coming extraction continues independently; incorporate its scores once available."
+  },
+  "cases": "Export every defect with known-correct and known-incorrect passing candidates, score/rank deltas, exact replacement diffs and label_basis. Select improvement and regression illustrations by a fixed rule; never invent manual annotation or agreement.",
+  "deferred": [
+    "Cross-generator fresh candidate generation and subsequent correctness assessment",
+    "Chronologically newer bugs whose fixes are after a verified generator training cutoff",
+    "Human annotation agreement and original unrecoverable study records",
+    "Native unchanged APOSTLE/ComPass reproduction; this run explicitly uses same-pool adaptations"
+  ],
+  "sampling_cost_note": "All k values reread the same full code; fewer retained positions do not imply fewer decoder forward tokens. Attribute timings to measured model/feature/head stages, not to stored-position count."
+}
