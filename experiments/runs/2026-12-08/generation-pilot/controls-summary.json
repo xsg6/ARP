@@ -1,0 +1,1182 @@
+{
+  "passed": true,
+  "controls": 24,
+  "results": [
+    {
+      "status": "tests_failed",
+      "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Closure-46-b-a1",
+      "failures": 3,
+      "validation_seconds": 88.22517465893179,
+      "cleanup_seconds": 0.10913935396820307,
+      "attempts": [
+        {
+          "key": "control-Closure-46-b-a1",
+          "defect": "Closure-46",
+          "variant": "b",
+          "status": "tests_failed",
+          "failures": 3,
+          "stages": {
+            "checkout": {
+              "seconds": 5.473389226011932,
+              "returncode": 0
+            },
+            "apply": {
+              "seconds": 8.121132850646973e-07,
+              "returncode": 0
+            },
+            "compile": {
+              "seconds": 17.125513098668307,
+              "returncode": 0
+            },
+            "test": {
+              "seconds": 65.51287741865963,
+              "returncode": 0
+            }
+          },
+          "worker_begin": 4155336.749450624,
+          "worker_end": 4155424.863498543,
+          "worker_seconds": 88.11404791893438,
+          "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Closure-46-b-a1",
+          "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/control-Closure-46-b-a1",
+          "supervisor_seconds": 88.22517465893179,
+          "deadline_seconds": 360,
+          "deadline_overshoot_seconds": 0.0,
+          "worker_pid": 3900178,
+          "returncode": 0,
+          "finished_utc": "2026-12-08T06:26:02.141252+00:00",
+          "cleanup_seconds": 0.10913935396820307
+        }
+      ],
+      "defect": "Closure-46",
+      "variant": "b",
+      "expected": "tests_failed"
+    },
+    {
+      "status": "passed",
+      "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Closure-46-f-a1",
+      "failures": 0,
+      "validation_seconds": 90.52937863580883,
+      "cleanup_seconds": 0.9217552333138883,
+      "attempts": [
+        {
+          "key": "control-Closure-46-f-a1",
+          "defect": "Closure-46",
+          "variant": "f",
+          "status": "passed",
+          "failures": 0,
+          "stages": {
+            "checkout": {
+              "seconds": 5.47371177515015,
+              "returncode": 0
+            },
+            "apply": {
+              "seconds": 5.83939254283905e-07,
+              "returncode": 0
+            },
+            "compile": {
+              "seconds": 17.477284983266145,
+              "returncode": 0
+            },
+            "test": {
+              "seconds": 67.30699665984139,
+              "returncode": 0
+            }
+          },
+          "worker_begin": 4155336.75124847,
+          "worker_end": 4155427.158132178,
+          "worker_seconds": 90.40688370773569,
+          "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Closure-46-f-a1",
+          "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/control-Closure-46-f-a1",
+          "supervisor_seconds": 90.52937863580883,
+          "deadline_seconds": 360,
+          "deadline_overshoot_seconds": 0.0,
+          "worker_pid": 3900179,
+          "returncode": 0,
+          "finished_utc": "2026-12-08T06:26:04.445990+00:00",
+          "cleanup_seconds": 0.9217552333138883
+        }
+      ],
+      "defect": "Closure-46",
+      "variant": "f",
+      "expected": "passed"
+    },
+    {
+      "status": "tests_failed",
+      "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Closure-41-b-a1",
+      "failures": 3,
+      "validation_seconds": 93.5556264622137,
+      "cleanup_seconds": 0.20015801396220922,
+      "attempts": [
+        {
+          "key": "control-Closure-41-b-a1",
+          "defect": "Closure-41",
+          "variant": "b",
+          "status": "tests_failed",
+          "failures": 3,
+          "stages": {
+            "checkout": {
+              "seconds": 5.674169423058629,
+              "returncode": 0
+            },
+            "apply": {
+              "seconds": 1.0649673640727997e-06,
+              "returncode": 0
+            },
+            "compile": {
+              "seconds": 17.12123620789498,
+              "returncode": 0
+            },
+            "test": {
+              "seconds": 70.67044884711504,
+              "returncode": 0
+            }
+          },
+          "worker_begin": 4155336.749294269,
+          "worker_end": 4155430.218486512,
+          "worker_seconds": 93.46919224318117,
+          "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Closure-41-b-a1",
+          "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/control-Closure-41-b-a1",
+          "supervisor_seconds": 93.5556264622137,
+          "deadline_seconds": 360,
+          "deadline_overshoot_seconds": 0.0,
+          "worker_pid": 3900174,
+          "returncode": 0,
+          "finished_utc": "2026-12-08T06:26:07.469906+00:00",
+          "cleanup_seconds": 0.20015801396220922
+        }
+      ],
+      "defect": "Closure-41",
+      "variant": "b",
+      "expected": "tests_failed"
+    },
+    {
+      "status": "passed",
+      "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Closure-41-f-a1",
+      "failures": 0,
+      "validation_seconds": 97.1958295982331,
+      "cleanup_seconds": 0.7378078321926296,
+      "attempts": [
+        {
+          "key": "control-Closure-41-f-a1",
+          "defect": "Closure-41",
+          "variant": "f",
+          "status": "passed",
+          "failures": 0,
+          "stages": {
+            "checkout": {
+              "seconds": 5.674043925944716,
+              "returncode": 0
+            },
+            "apply": {
+              "seconds": 8.260831236839294e-07,
+              "returncode": 0
+            },
+            "compile": {
+              "seconds": 17.23716433206573,
+              "returncode": 0
+            },
+            "test": {
+              "seconds": 74.1738653248176,
+              "returncode": 0
+            }
+          },
+          "worker_begin": 4155336.75451117,
+          "worker_end": 4155433.842837446,
+          "worker_seconds": 97.08832627581432,
+          "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Closure-41-f-a1",
+          "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/control-Closure-41-f-a1",
+          "supervisor_seconds": 97.1958295982331,
+          "deadline_seconds": 360,
+          "deadline_overshoot_seconds": 0.0,
+          "worker_pid": 3900176,
+          "returncode": 0,
+          "finished_utc": "2026-12-08T06:26:11.110180+00:00",
+          "cleanup_seconds": 0.7378078321926296
+        }
+      ],
+      "defect": "Closure-41",
+      "variant": "f",
+      "expected": "passed"
+    },
+    {
+      "status": "passed",
+      "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Closure-115-f-a1",
+      "failures": 0,
+      "validation_seconds": 119.59258911293,
+      "cleanup_seconds": 0.38566564209759235,
+      "attempts": [
+        {
+          "key": "control-Closure-115-f-a1",
+          "defect": "Closure-115",
+          "variant": "f",
+          "status": "passed",
+          "failures": 0,
+          "stages": {
+            "checkout": {
+              "seconds": 5.4227103823795915,
+              "returncode": 0
+            },
+            "apply": {
+              "seconds": 7.520429790019989e-07,
+              "returncode": 0
+            },
+            "compile": {
+              "seconds": 16.061874500941485,
+              "returncode": 0
+            },
+            "test": {
+              "seconds": 97.97067116526887,
+              "returncode": 0
+            }
+          },
+          "worker_begin": 4155336.749692999,
+          "worker_end": 4155456.227048417,
+          "worker_seconds": 119.47735541826114,
+          "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Closure-115-f-a1",
+          "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/control-Closure-115-f-a1",
+          "supervisor_seconds": 119.59258911293,
+          "deadline_seconds": 360,
+          "deadline_overshoot_seconds": 0.0,
+          "worker_pid": 3900175,
+          "returncode": 0,
+          "finished_utc": "2026-12-08T06:26:33.506824+00:00",
+          "cleanup_seconds": 0.38566564209759235
+        }
+      ],
+      "defect": "Closure-115",
+      "variant": "f",
+      "expected": "passed"
+    },
+    {
+      "status": "tests_failed",
+      "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Closure-115-b-a1",
+      "failures": 5,
+      "validation_seconds": 130.9172469312325,
+      "cleanup_seconds": 1.613279100973159,
+      "attempts": [
+        {
+          "key": "control-Closure-115-b-a1",
+          "defect": "Closure-115",
+          "variant": "b",
+          "status": "tests_failed",
+          "failures": 5,
+          "stages": {
+            "checkout": {
+              "seconds": 5.372697027865797,
+              "returncode": 0
+            },
+            "apply": {
+              "seconds": 5.508773028850555e-07,
+              "returncode": 0
+            },
+            "compile": {
+              "seconds": 16.173659764695913,
+              "returncode": 0
+            },
+            "test": {
+              "seconds": 109.09785535698757,
+              "returncode": 0
+            }
+          },
+          "worker_begin": 4155336.755622216,
+          "worker_end": 4155467.543397776,
+          "worker_seconds": 130.7877755598165,
+          "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Closure-115-b-a1",
+          "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/control-Closure-115-b-a1",
+          "supervisor_seconds": 130.9172469312325,
+          "deadline_seconds": 360,
+          "deadline_overshoot_seconds": 0.0,
+          "worker_pid": 3900177,
+          "returncode": 0,
+          "finished_utc": "2026-12-08T06:26:44.832839+00:00",
+          "cleanup_seconds": 1.613279100973159
+        }
+      ],
+      "defect": "Closure-115",
+      "variant": "b",
+      "expected": "tests_failed"
+    },
+    {
+      "status": "tests_failed",
+      "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Closure-83-b-a1",
+      "failures": 1,
+      "validation_seconds": 64.4529139669612,
+      "cleanup_seconds": 0.07550446502864361,
+      "attempts": [
+        {
+          "key": "control-Closure-83-b-a1",
+          "defect": "Closure-83",
+          "variant": "b",
+          "status": "tests_failed",
+          "failures": 1,
+          "stages": {
+            "checkout": {
+              "seconds": 5.977347548119724,
+              "returncode": 0
+            },
+            "apply": {
+              "seconds": 5.830079317092896e-07,
+              "returncode": 0
+            },
+            "compile": {
+              "seconds": 7.229679201729596,
+              "returncode": 0
+            },
+            "test": {
+              "seconds": 50.980136685073376,
+              "returncode": 0
+            }
+          },
+          "worker_begin": 4155425.250508021,
+          "worker_end": 4155489.44028485,
+          "worker_seconds": 64.18977682897821,
+          "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Closure-83-b-a1",
+          "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/control-Closure-83-b-a1",
+          "supervisor_seconds": 64.4529139669612,
+          "deadline_seconds": 360,
+          "deadline_overshoot_seconds": 0.0,
+          "worker_pid": 3925014,
+          "returncode": 0,
+          "finished_utc": "2026-12-08T06:27:06.704862+00:00",
+          "cleanup_seconds": 0.07550446502864361
+        }
+      ],
+      "defect": "Closure-83",
+      "variant": "b",
+      "expected": "tests_failed"
+    },
+    {
+      "status": "passed",
+      "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Closure-83-f-a1",
+      "failures": 0,
+      "validation_seconds": 66.3094689110294,
+      "cleanup_seconds": 0.07635283702984452,
+      "attempts": [
+        {
+          "key": "control-Closure-83-f-a1",
+          "defect": "Closure-83",
+          "variant": "f",
+          "status": "passed",
+          "failures": 0,
+          "stages": {
+            "checkout": {
+              "seconds": 5.17381342407316,
+              "returncode": 0
+            },
+            "apply": {
+              "seconds": 5.890615284442902e-07,
+              "returncode": 0
+            },
+            "compile": {
+              "seconds": 7.430563577916473,
+              "returncode": 0
+            },
+            "test": {
+              "seconds": 53.58459645882249,
+              "returncode": 0
+            }
+          },
+          "worker_begin": 4155428.20763881,
+          "worker_end": 4155494.398576601,
+          "worker_seconds": 66.19093779101968,
+          "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Closure-83-f-a1",
+          "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/control-Closure-83-f-a1",
+          "supervisor_seconds": 66.3094689110294,
+          "deadline_seconds": 360,
+          "deadline_overshoot_seconds": 0.0,
+          "worker_pid": 3925554,
+          "returncode": 0,
+          "finished_utc": "2026-12-08T06:27:11.678630+00:00",
+          "cleanup_seconds": 0.07635283702984452
+        }
+      ],
+      "defect": "Closure-83",
+      "variant": "f",
+      "expected": "passed"
+    },
+    {
+      "status": "tests_failed",
+      "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Mockito-25-b-a1",
+      "failures": 6,
+      "validation_seconds": 70.97422987688333,
+      "cleanup_seconds": 0.10296254884451628,
+      "attempts": [
+        {
+          "key": "control-Mockito-25-b-a1",
+          "defect": "Mockito-25",
+          "variant": "b",
+          "status": "tests_failed",
+          "failures": 6,
+          "stages": {
+            "checkout": {
+              "seconds": 8.030835731886327,
+              "returncode": 0
+            },
+            "apply": {
+              "seconds": 1.4319084584712982e-06,
+              "returncode": 0
+            },
+            "compile": {
+              "seconds": 16.901523116976023,
+              "returncode": 0
+            },
+            "test": {
+              "seconds": 45.873422970063984,
+              "returncode": 0
+            }
+          },
+          "worker_begin": 4155430.506479975,
+          "worker_end": 4155501.340029274,
+          "worker_seconds": 70.83354929927737,
+          "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Mockito-25-b-a1",
+          "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/control-Mockito-25-b-a1",
+          "supervisor_seconds": 70.97422987688333,
+          "deadline_seconds": 360,
+          "deadline_overshoot_seconds": 0.0,
+          "worker_pid": 3926036,
+          "returncode": 0,
+          "finished_utc": "2026-12-08T06:27:18.646143+00:00",
+          "cleanup_seconds": 0.10296254884451628
+        }
+      ],
+      "defect": "Mockito-25",
+      "variant": "b",
+      "expected": "tests_failed"
+    },
+    {
+      "status": "passed",
+      "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Mockito-25-f-a1",
+      "failures": 0,
+      "validation_seconds": 68.06251546787098,
+      "cleanup_seconds": 0.08532347530126572,
+      "attempts": [
+        {
+          "key": "control-Mockito-25-f-a1",
+          "defect": "Mockito-25",
+          "variant": "f",
+          "status": "passed",
+          "failures": 0,
+          "stages": {
+            "checkout": {
+              "seconds": 5.726647736039013,
+              "returncode": 0
+            },
+            "apply": {
+              "seconds": 1.0952353477478027e-06,
+              "returncode": 0
+            },
+            "compile": {
+              "seconds": 15.949696022085845,
+              "returncode": 0
+            },
+            "test": {
+              "seconds": 45.86915865400806,
+              "returncode": 0
+            }
+          },
+          "worker_begin": 4155434.70297382,
+          "worker_end": 4155502.642849278,
+          "worker_seconds": 67.93987545836717,
+          "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Mockito-25-f-a1",
+          "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/control-Mockito-25-f-a1",
+          "supervisor_seconds": 68.06251546787098,
+          "deadline_seconds": 360,
+          "deadline_overshoot_seconds": 0.0,
+          "worker_pid": 3927373,
+          "returncode": 0,
+          "finished_utc": "2026-12-08T06:27:19.911916+00:00",
+          "cleanup_seconds": 0.08532347530126572
+        }
+      ],
+      "defect": "Mockito-25",
+      "variant": "f",
+      "expected": "passed"
+    },
+    {
+      "status": "tests_failed",
+      "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Mockito-12-b-a1",
+      "failures": 10,
+      "validation_seconds": 37.856292084325105,
+      "cleanup_seconds": 0.03509686468169093,
+      "attempts": [
+        {
+          "key": "control-Mockito-12-b-a1",
+          "defect": "Mockito-12",
+          "variant": "b",
+          "status": "tests_failed",
+          "failures": 10,
+          "stages": {
+            "checkout": {
+              "seconds": 5.124472818803042,
+              "returncode": 0
+            },
+            "apply": {
+              "seconds": 9.10833477973938e-07,
+              "returncode": 0
+            },
+            "compile": {
+              "seconds": 5.377551922108978,
+              "returncode": 0
+            },
+            "test": {
+              "seconds": 27.02543605817482,
+              "returncode": 0
+            }
+          },
+          "worker_begin": 4155489.852561567,
+          "worker_end": 4155527.38266706,
+          "worker_seconds": 37.53010549303144,
+          "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Mockito-12-b-a1",
+          "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/control-Mockito-12-b-a1",
+          "supervisor_seconds": 37.856292084325105,
+          "deadline_seconds": 360,
+          "deadline_overshoot_seconds": 0.0,
+          "worker_pid": 3961463,
+          "returncode": 0,
+          "finished_utc": "2026-12-08T06:27:44.637946+00:00",
+          "cleanup_seconds": 0.03509686468169093
+        }
+      ],
+      "defect": "Mockito-12",
+      "variant": "b",
+      "expected": "tests_failed"
+    },
+    {
+      "status": "passed",
+      "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Mockito-12-f-a1",
+      "failures": 0,
+      "validation_seconds": 35.641743207816035,
+      "cleanup_seconds": 0.047842495143413544,
+      "attempts": [
+        {
+          "key": "control-Mockito-12-f-a1",
+          "defect": "Mockito-12",
+          "variant": "f",
+          "status": "passed",
+          "failures": 0,
+          "stages": {
+            "checkout": {
+              "seconds": 3.7744218558073044,
+              "returncode": 0
+            },
+            "apply": {
+              "seconds": 8.111819624900818e-07,
+              "returncode": 0
+            },
+            "compile": {
+              "seconds": 5.3763142777606845,
+              "returncode": 0
+            },
+            "test": {
+              "seconds": 26.371203830931336,
+              "returncode": 0
+            }
+          },
+          "worker_begin": 4155494.594265733,
+          "worker_end": 4155530.119103585,
+          "worker_seconds": 35.524837851990014,
+          "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Mockito-12-f-a1",
+          "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/control-Mockito-12-f-a1",
+          "supervisor_seconds": 35.641743207816035,
+          "deadline_seconds": 360,
+          "deadline_overshoot_seconds": 0.0,
+          "worker_pid": 3962390,
+          "returncode": 0,
+          "finished_utc": "2026-12-08T06:27:47.398729+00:00",
+          "cleanup_seconds": 0.047842495143413544
+        }
+      ],
+      "defect": "Mockito-12",
+      "variant": "f",
+      "expected": "passed"
+    },
+    {
+      "status": "tests_failed",
+      "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Mockito-28-b-a1",
+      "failures": 1,
+      "validation_seconds": 38.651419488247484,
+      "cleanup_seconds": 0.06272442964836955,
+      "attempts": [
+        {
+          "key": "control-Mockito-28-b-a1",
+          "defect": "Mockito-28",
+          "variant": "b",
+          "status": "tests_failed",
+          "failures": 1,
+          "stages": {
+            "checkout": {
+              "seconds": 4.02409086516127,
+              "returncode": 0
+            },
+            "apply": {
+              "seconds": 6.039626896381378e-07,
+              "returncode": 0
+            },
+            "compile": {
+              "seconds": 5.427386678755283,
+              "returncode": 0
+            },
+            "test": {
+              "seconds": 29.078004815150052,
+              "returncode": 0
+            }
+          },
+          "worker_begin": 4155501.604778435,
+          "worker_end": 4155540.136140319,
+          "worker_seconds": 38.53136188397184,
+          "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Mockito-28-b-a1",
+          "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/control-Mockito-28-b-a1",
+          "supervisor_seconds": 38.651419488247484,
+          "deadline_seconds": 360,
+          "deadline_overshoot_seconds": 0.0,
+          "worker_pid": 3963781,
+          "returncode": 0,
+          "finished_utc": "2026-12-08T06:27:57.402452+00:00",
+          "cleanup_seconds": 0.06272442964836955
+        }
+      ],
+      "defect": "Mockito-28",
+      "variant": "b",
+      "expected": "tests_failed"
+    },
+    {
+      "status": "passed",
+      "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Mockito-28-f-a1",
+      "failures": 0,
+      "validation_seconds": 38.046232460998,
+      "cleanup_seconds": 0.04101150995120406,
+      "attempts": [
+        {
+          "key": "control-Mockito-28-f-a1",
+          "defect": "Mockito-28",
+          "variant": "f",
+          "status": "passed",
+          "failures": 0,
+          "stages": {
+            "checkout": {
+              "seconds": 4.025490995962173,
+              "returncode": 0
+            },
+            "apply": {
+              "seconds": 8.717179298400879e-07,
+              "returncode": 0
+            },
+            "compile": {
+              "seconds": 5.175585187971592,
+              "returncode": 0
+            },
+            "test": {
+              "seconds": 28.677685289178044,
+              "returncode": 0
+            }
+          },
+          "worker_begin": 4155502.869717301,
+          "worker_end": 4155540.750579869,
+          "worker_seconds": 37.88086256803945,
+          "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Mockito-28-f-a1",
+          "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/control-Mockito-28-f-a1",
+          "supervisor_seconds": 38.046232460998,
+          "deadline_seconds": 360,
+          "deadline_overshoot_seconds": 0.0,
+          "worker_pid": 3963856,
+          "returncode": 0,
+          "finished_utc": "2026-12-08T06:27:58.045295+00:00",
+          "cleanup_seconds": 0.04101150995120406
+        }
+      ],
+      "defect": "Mockito-28",
+      "variant": "f",
+      "expected": "passed"
+    },
+    {
+      "status": "tests_failed",
+      "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Time-12-b-a1",
+      "failures": 8,
+      "validation_seconds": 58.2365059168078,
+      "cleanup_seconds": 0.049413166008889675,
+      "attempts": [
+        {
+          "key": "control-Time-12-b-a1",
+          "defect": "Time-12",
+          "variant": "b",
+          "status": "tests_failed",
+          "failures": 8,
+          "stages": {
+            "checkout": {
+              "seconds": 3.6218675347045064,
+              "returncode": 0
+            },
+            "apply": {
+              "seconds": 7.371418178081512e-07,
+              "returncode": 0
+            },
+            "compile": {
+              "seconds": 6.2770319250412285,
+              "returncode": 0
+            },
+            "test": {
+              "seconds": 48.2228219602257,
+              "returncode": 0
+            }
+          },
+          "worker_begin": 4155527.515639939,
+          "worker_end": 4155585.641781122,
+          "worker_seconds": 58.12614118307829,
+          "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Time-12-b-a1",
+          "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/control-Time-12-b-a1",
+          "supervisor_seconds": 58.2365059168078,
+          "deadline_seconds": 360,
+          "deadline_overshoot_seconds": 0.0,
+          "worker_pid": 3991464,
+          "returncode": 0,
+          "finished_utc": "2026-12-08T06:28:42.911445+00:00",
+          "cleanup_seconds": 0.049413166008889675
+        }
+      ],
+      "defect": "Time-12",
+      "variant": "b",
+      "expected": "tests_failed"
+    },
+    {
+      "status": "passed",
+      "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Time-12-f-a1",
+      "failures": 0,
+      "validation_seconds": 56.47490136325359,
+      "cleanup_seconds": 0.2922146087512374,
+      "attempts": [
+        {
+          "key": "control-Time-12-f-a1",
+          "defect": "Time-12",
+          "variant": "f",
+          "status": "passed",
+          "failures": 0,
+          "stages": {
+            "checkout": {
+              "seconds": 3.772293602116406,
+              "returncode": 0
+            },
+            "apply": {
+              "seconds": 8.051283657550812e-07,
+              "returncode": 0
+            },
+            "compile": {
+              "seconds": 5.776171625126153,
+              "returncode": 0
+            },
+            "test": {
+              "seconds": 46.78322969470173,
+              "returncode": 0
+            }
+          },
+          "worker_begin": 4155530.287450058,
+          "worker_end": 4155586.623459251,
+          "worker_seconds": 56.336009193211794,
+          "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Time-12-f-a1",
+          "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/control-Time-12-f-a1",
+          "supervisor_seconds": 56.47490136325359,
+          "deadline_seconds": 360,
+          "deadline_overshoot_seconds": 0.0,
+          "worker_pid": 3991760,
+          "returncode": 0,
+          "finished_utc": "2026-12-08T06:28:43.923375+00:00",
+          "cleanup_seconds": 0.2922146087512374
+        }
+      ],
+      "defect": "Time-12",
+      "variant": "f",
+      "expected": "passed"
+    },
+    {
+      "status": "passed",
+      "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Time-13-f-a1",
+      "failures": 0,
+      "validation_seconds": 53.42151387128979,
+      "cleanup_seconds": 0.0427603111602366,
+      "attempts": [
+        {
+          "key": "control-Time-13-f-a1",
+          "defect": "Time-13",
+          "variant": "f",
+          "status": "passed",
+          "failures": 0,
+          "stages": {
+            "checkout": {
+              "seconds": 6.277364494279027,
+              "returncode": 0
+            },
+            "apply": {
+              "seconds": 2.775341272354126e-06,
+              "returncode": 0
+            },
+            "compile": {
+              "seconds": 23.813453803304583,
+              "returncode": 0
+            },
+            "test": {
+              "seconds": 22.711216538678855,
+              "returncode": 0
+            }
+          },
+          "worker_begin": 4155540.933396467,
+          "worker_end": 4155594.213109011,
+          "worker_seconds": 53.279712543822825,
+          "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Time-13-f-a1",
+          "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/control-Time-13-f-a1",
+          "supervisor_seconds": 53.42151387128979,
+          "deadline_seconds": 360,
+          "deadline_overshoot_seconds": 0.0,
+          "worker_pid": 3993648,
+          "returncode": 0,
+          "finished_utc": "2026-12-08T06:28:51.509188+00:00",
+          "cleanup_seconds": 0.0427603111602366
+        }
+      ],
+      "defect": "Time-13",
+      "variant": "f",
+      "expected": "passed"
+    },
+    {
+      "status": "tests_failed",
+      "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Time-13-b-a1",
+      "failures": 1,
+      "validation_seconds": 54.1211935239844,
+      "cleanup_seconds": 0.0325190550647676,
+      "attempts": [
+        {
+          "key": "control-Time-13-b-a1",
+          "defect": "Time-13",
+          "variant": "b",
+          "status": "tests_failed",
+          "failures": 1,
+          "stages": {
+            "checkout": {
+              "seconds": 6.2795428996905684,
+              "returncode": 0
+            },
+            "apply": {
+              "seconds": 3.0328519642353058e-06,
+              "returncode": 0
+            },
+            "compile": {
+              "seconds": 22.861467407085,
+              "returncode": 0
+            },
+            "test": {
+              "seconds": 24.363449261989444,
+              "returncode": 0
+            }
+          },
+          "worker_begin": 4155540.31562171,
+          "worker_end": 4155594.300911867,
+          "worker_seconds": 53.98529015714303,
+          "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Time-13-b-a1",
+          "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/control-Time-13-b-a1",
+          "supervisor_seconds": 54.1211935239844,
+          "deadline_seconds": 360,
+          "deadline_overshoot_seconds": 0.0,
+          "worker_pid": 3993609,
+          "returncode": 0,
+          "finished_utc": "2026-12-08T06:28:51.588554+00:00",
+          "cleanup_seconds": 0.0325190550647676
+        }
+      ],
+      "defect": "Time-13",
+      "variant": "b",
+      "expected": "tests_failed"
+    },
+    {
+      "status": "tests_failed",
+      "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Mockito-6-b-a1",
+      "failures": 7,
+      "validation_seconds": 184.2791585563682,
+      "cleanup_seconds": 0.3232915620319545,
+      "attempts": [
+        {
+          "key": "control-Mockito-6-b-a1",
+          "defect": "Mockito-6",
+          "variant": "b",
+          "status": "tests_failed",
+          "failures": 7,
+          "stages": {
+            "checkout": {
+              "seconds": 8.233141228556633,
+              "returncode": 0
+            },
+            "apply": {
+              "seconds": 4.671979695558548e-06,
+              "returncode": 0
+            },
+            "compile": {
+              "seconds": 63.872067792806774,
+              "returncode": 0
+            },
+            "test": {
+              "seconds": 110.35357216093689,
+              "returncode": 0
+            }
+          },
+          "worker_begin": 4155456.73296034,
+          "worker_end": 4155640.89265175,
+          "worker_seconds": 184.15969140967354,
+          "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Mockito-6-b-a1",
+          "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/control-Mockito-6-b-a1",
+          "supervisor_seconds": 184.2791585563682,
+          "deadline_seconds": 360,
+          "deadline_overshoot_seconds": 0.0,
+          "worker_pid": 3932431,
+          "returncode": 0,
+          "finished_utc": "2026-12-08T06:29:38.174052+00:00",
+          "cleanup_seconds": 0.3232915620319545
+        }
+      ],
+      "defect": "Mockito-6",
+      "variant": "b",
+      "expected": "tests_failed"
+    },
+    {
+      "status": "passed",
+      "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Mockito-6-f-a1",
+      "failures": 0,
+      "validation_seconds": 173.13124589063227,
+      "cleanup_seconds": 0.35414201067760587,
+      "attempts": [
+        {
+          "key": "control-Mockito-6-f-a1",
+          "defect": "Mockito-6",
+          "variant": "f",
+          "status": "passed",
+          "failures": 0,
+          "stages": {
+            "checkout": {
+              "seconds": 8.785386003088206,
+              "returncode": 0
+            },
+            "apply": {
+              "seconds": 1.7420388758182526e-06,
+              "returncode": 0
+            },
+            "compile": {
+              "seconds": 57.54624897800386,
+              "returncode": 0
+            },
+            "test": {
+              "seconds": 105.4821025012061,
+              "returncode": 0
+            }
+          },
+          "worker_begin": 4155469.318294847,
+          "worker_end": 4155642.312486189,
+          "worker_seconds": 172.99419134203345,
+          "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Mockito-6-f-a1",
+          "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/control-Mockito-6-f-a1",
+          "supervisor_seconds": 173.13124589063227,
+          "deadline_seconds": 360,
+          "deadline_overshoot_seconds": 0.0,
+          "worker_pid": 3940511,
+          "returncode": 0,
+          "finished_utc": "2026-12-08T06:29:39.579106+00:00",
+          "cleanup_seconds": 0.35414201067760587
+        }
+      ],
+      "defect": "Mockito-6",
+      "variant": "f",
+      "expected": "passed"
+    },
+    {
+      "status": "tests_failed",
+      "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Time-15-b-a1",
+      "failures": 1,
+      "validation_seconds": 188.3551590400748,
+      "cleanup_seconds": 0.035515126306563616,
+      "attempts": [
+        {
+          "key": "control-Time-15-b-a1",
+          "defect": "Time-15",
+          "variant": "b",
+          "status": "tests_failed",
+          "failures": 1,
+          "stages": {
+            "checkout": {
+              "seconds": 5.274251542985439,
+              "returncode": 0
+            },
+            "apply": {
+              "seconds": 6.970949470996857e-07,
+              "returncode": 0
+            },
+            "compile": {
+              "seconds": 23.11186563502997,
+              "returncode": 0
+            },
+            "test": {
+              "seconds": 159.0923167760484,
+              "returncode": 0
+            }
+          },
+          "worker_begin": 4155594.390652877,
+          "worker_end": 4155782.615042586,
+          "worker_seconds": 188.2243897090666,
+          "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Time-15-b-a1",
+          "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/control-Time-15-b-a1",
+          "supervisor_seconds": 188.3551590400748,
+          "deadline_seconds": 360,
+          "deadline_overshoot_seconds": 0.0,
+          "worker_pid": 4008718,
+          "returncode": 0,
+          "finished_utc": "2026-12-08T06:31:59.908524+00:00",
+          "cleanup_seconds": 0.035515126306563616
+        }
+      ],
+      "defect": "Time-15",
+      "variant": "b",
+      "expected": "tests_failed"
+    },
+    {
+      "status": "tests_failed",
+      "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Time-11-b-a1",
+      "failures": 1,
+      "validation_seconds": 202.5242885593325,
+      "cleanup_seconds": 0.05328714428469539,
+      "attempts": [
+        {
+          "key": "control-Time-11-b-a1",
+          "defect": "Time-11",
+          "variant": "b",
+          "status": "tests_failed",
+          "failures": 1,
+          "stages": {
+            "checkout": {
+              "seconds": 8.781750787049532,
+              "returncode": 0
+            },
+            "apply": {
+              "seconds": 7.67875462770462e-07,
+              "returncode": 0
+            },
+            "compile": {
+              "seconds": 25.86518688686192,
+              "returncode": 0
+            },
+            "test": {
+              "seconds": 167.66666296683252,
+              "returncode": 0
+            }
+          },
+          "worker_begin": 4155585.81729383,
+          "worker_end": 4155788.202426836,
+          "worker_seconds": 202.38513300567865,
+          "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Time-11-b-a1",
+          "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/control-Time-11-b-a1",
+          "supervisor_seconds": 202.5242885593325,
+          "deadline_seconds": 360,
+          "deadline_overshoot_seconds": 0.0,
+          "worker_pid": 4007233,
+          "returncode": 0,
+          "finished_utc": "2026-12-08T06:32:05.487083+00:00",
+          "cleanup_seconds": 0.05328714428469539
+        }
+      ],
+      "defect": "Time-11",
+      "variant": "b",
+      "expected": "tests_failed"
+    },
+    {
+      "status": "passed",
+      "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Time-11-f-a1",
+      "failures": 0,
+      "validation_seconds": 205.65125813195482,
+      "cleanup_seconds": 0.032828617841005325,
+      "attempts": [
+        {
+          "key": "control-Time-11-f-a1",
+          "defect": "Time-11",
+          "variant": "f",
+          "status": "passed",
+          "failures": 0,
+          "stages": {
+            "checkout": {
+              "seconds": 7.531460397411138,
+              "returncode": 0
+            },
+            "apply": {
+              "seconds": 9.704381227493286e-07,
+              "returncode": 0
+            },
+            "compile": {
+              "seconds": 26.066486198920757,
+              "returncode": 0
+            },
+            "test": {
+              "seconds": 171.70234680734575,
+              "returncode": 0
+            }
+          },
+          "worker_begin": 4155587.071963332,
+          "worker_end": 4155792.57094132,
+          "worker_seconds": 205.49897798802704,
+          "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Time-11-f-a1",
+          "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/control-Time-11-f-a1",
+          "supervisor_seconds": 205.65125813195482,
+          "deadline_seconds": 360,
+          "deadline_overshoot_seconds": 0.0,
+          "worker_pid": 4007386,
+          "returncode": 0,
+          "finished_utc": "2026-12-08T06:32:09.868587+00:00",
+          "cleanup_seconds": 0.032828617841005325
+        }
+      ],
+      "defect": "Time-11",
+      "variant": "f",
+      "expected": "passed"
+    },
+    {
+      "status": "passed",
+      "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Time-15-f-a1",
+      "failures": 0,
+      "validation_seconds": 204.02490312419832,
+      "cleanup_seconds": 0.029053315054625273,
+      "attempts": [
+        {
+          "key": "control-Time-15-f-a1",
+          "defect": "Time-15",
+          "variant": "f",
+          "status": "passed",
+          "failures": 0,
+          "stages": {
+            "checkout": {
+              "seconds": 5.224820484872907,
+              "returncode": 0
+            },
+            "apply": {
+              "seconds": 1.0509975254535675e-06,
+              "returncode": 0
+            },
+            "compile": {
+              "seconds": 22.91368431271985,
+              "returncode": 0
+            },
+            "test": {
+              "seconds": 175.7453254838474,
+              "returncode": 0
+            }
+          },
+          "worker_begin": 4155594.459620795,
+          "worker_end": 4155798.367821071,
+          "worker_seconds": 203.90820027561858,
+          "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/control-Time-15-f-a1",
+          "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/control-Time-15-f-a1",
+          "supervisor_seconds": 204.02490312419832,
+          "deadline_seconds": 360,
+          "deadline_overshoot_seconds": 0.0,
+          "worker_pid": 4008720,
+          "returncode": 0,
+          "finished_utc": "2026-12-08T06:32:15.647297+00:00",
+          "cleanup_seconds": 0.029053315054625273
+        }
+      ],
+      "defect": "Time-15",
+      "variant": "f",
+      "expected": "passed"
+    }
+  ]
+}

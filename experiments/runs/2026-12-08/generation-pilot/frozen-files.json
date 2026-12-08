@@ -1,0 +1,18 @@
+{
+  "frozen_utc": "2026-12-08T06:34:35.225592+00:00",
+  "files": {
+    "protocol.json": "47565f2da906644c204e4da26c42f6d15b28bfc67b6055940e477228dc1f8ada",
+    "inputs.json": "de5fc223e9560c2393de1ac83f24cec2881980829bba85016074efdce0aeb1a6",
+    "sampling.json": "50b4544028252ea6568cf4773b1ed98f1d32148e3deac2ad5657be5f3923019a",
+    "evaluation/developer-fixes.json": "3e39d76657083f505d725d09c0611618b9e7db3f5986b083a933538ac8f05c57",
+    "evaluation/old-labels.json": "78372493b6cea60b21b3d7da64f121e2270795ad24ea34ded983df267dbc25ca",
+    "code/pilot_common.py": "fc8665295c5e227d64a91d9524dd5d39c4c17ac45767e613561cddb5b8c3813c",
+    "code/pilot_run.py": "c0fca0119e683e3fa3e6571fdbe8eb2705caf29d35e29e455da90be9928eb37b",
+    "code/pilot_validation.py": "948fa4fa9b7a22560eed8cb6805082b2db01226a8b46a8c78ebb546edb0e6cb7",
+    "code/preflight_probe.py": "104f15a38e216056c4fa156de53965e6c0c2125dd7d514aa680147c1d60f5888",
+    "code/prepare_inputs.py": "de1b8888c058a099a3741a3905deb18d4fb0a3a05ff5c41d6b0de41b7d0cad47",
+    "dependencies/full_suite.py": "4fca440255c456c1861204a64e78598572fd8783cf178ee6a8636679c5349c08",
+    "dependencies/public_pilot.py": "47d9e6acb3eb9e9adf1343f15fcb12caa444579a616fd25e5e4f488c2ae1e500"
+  },
+  "scope": "Frozen before any selected-defect generation. Analysis-only scripts may be corrected with an incident record."
+}

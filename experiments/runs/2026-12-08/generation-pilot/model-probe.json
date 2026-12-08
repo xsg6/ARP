@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "short_input_tokens": 44,
+  "long_input_tokens": 12548,
+  "generated_tokens": [
+    32,
+    2
+  ],
+  "long_peak_allocated_bytes": {
+    "cuda:1": 17758015488
+  },
+  "scope": "Synthetic prompts only, no selected defect generated before preregistration"
+}

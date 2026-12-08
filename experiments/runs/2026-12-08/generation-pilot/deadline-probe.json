@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "java_child_pid": 3899971,
+  "java_child_state": "Z",
+  "result": {
+    "key": "deadline-probe",
+    "defect": "probe",
+    "variant": "b",
+    "status": "budget_timeout",
+    "stages": {},
+    "logs": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/logs/deadline-probe",
+    "work": "/home/keyan/TYY/thesis-experiments/generation-pilot-20261208/work/deadline-probe",
+    "supervisor_seconds": 1.0025355401448905,
+    "deadline_seconds": 1.0,
+    "deadline_overshoot_seconds": 0.002535540144890547,
+    "worker_pid": 3899970,
+    "returncode": -9,
+    "finished_utc": "2026-12-08T06:24:33.821194+00:00",
+    "cleanup_seconds": 0.0002522077411413193
+  }
+}
