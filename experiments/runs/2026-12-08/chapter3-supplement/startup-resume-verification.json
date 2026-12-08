@@ -1,0 +1,74 @@
+{
+  "utc": "2026-12-08T11:32:45.754119+00:00",
+  "launch": {
+    "pid": 3639725,
+    "utc": "2026-12-08T11:32:13.886528+00:00",
+    "root": "/home/keyan/TYY/thesis-experiments/chapter3-supplement-20261208",
+    "preregistration_commit": "7339f46a5361260c2e19e467fc198979ec534c79",
+    "planned_neural_heads": 105,
+    "planned_ods_seeds": 5,
+    "mode": "detached_background",
+    "pipeline_log": "logs/pipeline.log",
+    "status_file": "pipeline-status.json",
+    "recovery_commit": "b8b1675a4f377afb542c834c08786d06a432d521",
+    "resumed": true
+  },
+  "status": {
+    "phase": "base_cache_ablation_and_model_download",
+    "pid": 3639725,
+    "utc": "2026-12-08T11:32:14.133038+00:00",
+    "planned_heads": 105
+  },
+  "runner_alive": true,
+  "stages": {
+    "downloads": {
+      "pid": 3639759,
+      "utc": "2026-12-08T11:32:14.138192+00:00",
+      "command": [
+        "/home/keyan/TYY/.venv/bin/python",
+        "download_models.py"
+      ],
+      "alive": true
+    },
+    "base-training": {
+      "pid": 3639760,
+      "utc": "2026-12-08T11:32:14.137989+00:00",
+      "command": [
+        "/home/keyan/TYY/.venv/bin/python",
+        "train_compare.py",
+        "--feature-set",
+        "base"
+      ],
+      "alive": true
+    },
+    "ods": {
+      "pid": 3639761,
+      "utc": "2026-12-08T11:32:14.138368+00:00",
+      "command": [
+        "/home/keyan/TYY/.venv/bin/python",
+        "ods_supplement.py"
+      ],
+      "alive": true
+    }
+  },
+  "base_runtime": {
+    "gpu": {
+      "index": 1,
+      "uuid": "GPU-699bf5b3-548a-5dd9-fe25-7958574e40b3",
+      "free": 21345
+    },
+    "utc": "2026-12-08T11:32:30.636235+00:00",
+    "features": "base",
+    "fit": 28,
+    "validation": 22,
+    "known_label_training_only": true,
+    "cache_sha256": "eb0a2ddd5ebe2c912998d02c1c9858684d33d1c5b4573cfa2c7fe6a1a7f584d8"
+  },
+  "completed_base_variants": [
+    "diff"
+  ],
+  "by_defect_metrics_saved": true,
+  "ods_candidates": 53,
+  "ods_supported": 53,
+  "recent_training_log": "rrent_indent_level)\n  File \"/usr/lib/python3.12/json/encoder.py\", line 406, in _iterencode_dict\n    yield from chunks\n  File \"/usr/lib/python3.12/json/encoder.py\", line 406, in _iterencode_dict\n    yield from chunks\n  File \"/usr/lib/python3.12/json/encoder.py\", line 326, in _iterencode_list\n    yield from chunks\n  File \"/usr/lib/python3.12/json/encoder.py\", line 406, in _iterencode_dict\n    yield from chunks\n  File \"/usr/lib/python3.12/json/encoder.py\", line 439, in _iterencode\n    o = _default(o)\n        ^^^^^^^^^^^\n  File \"/usr/lib/python3.12/json/encoder.py\", line 180, in default\n    raise TypeError(f'Object of type {o.__class__.__name__} '\nTypeError: Object of type int64 is not JSON serializable\n{\"stage\": \"base\", \"variant\": \"diff\", \"seed\": 11, \"done\": true}\n{\"stage\": \"base\", \"variant\": \"diff\", \"seed\": 23, \"done\": true}\n{\"stage\": \"base\", \"variant\": \"diff\", \"seed\": 37, \"done\": true}\n{\"stage\": \"base\", \"variant\": \"diff\", \"seed\": 53, \"done\": true}\n{\"stage\": \"base\", \"variant\": \"diff\", \"seed\": 71, \"done\": true}\n{\"stage\": \"base\", \"variant\": \"edit_small\", \"seed\": 11, \"done\": true}\n{\"stage\": \"base\", \"variant\": \"edit_small\", \"seed\": 23, \"done\": true}\n{\"stage\": \"base\", \"variant\": \"edit_small\", \"seed\": 37, \"done\": true}\n{\"stage\": \"base\", \"variant\": \"edit_small\", \"seed\": 53, \"done\": true}\n"
+}
