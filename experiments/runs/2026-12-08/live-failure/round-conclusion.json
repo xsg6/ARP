@@ -1,0 +1,293 @@
+{
+  "created_utc": "2026-12-08T05:53:09.484860+00:00",
+  "status": "completed_and_audited",
+  "date_beijing": "2026-12-08",
+  "scope": "Development-only live mechanism test of diagnostic-local compilation feedback and partial test progress, with format-only and coarse-feedback controls.",
+  "boundary": "Warm resident models, already-generated fixed candidates, and original buggy-program failure sets supplied as inputs. Candidate-pool-plus-known-baseline to validation decision; no generation or cold-start claim.",
+  "actual_live_jobs": 144,
+  "cohort_defects": 18,
+  "frozen_candidate_count": 263,
+  "physical_gpu": 1,
+  "main_comparison": "fusion5_format_typed versus fusion5_format_feedback at 240 seconds. Report all 4 arms at both 120 and 240 seconds.",
+  "primary_assessment": "Fewer known-correct repairs observed in the preregistered primary development comparison.",
+  "primary_result": {
+    "budget": 240,
+    "left": "fusion5_format_typed",
+    "right": "fusion5_format_feedback",
+    "n": 18,
+    "count_difference": -1.0,
+    "wins": 0,
+    "losses": 1,
+    "paired_bootstrap_95_count_interval": [
+      -3.0,
+      0.0
+    ],
+    "limitation": "Development-cohort descriptive bootstrap; not a new confirmatory test after model selection"
+  },
+  "primary_candidate_and_unknown_label_comparison": {
+    "budget": 240,
+    "left": "fusion5_format_typed",
+    "right": "fusion5_format_feedback",
+    "pairs": 18,
+    "same_returned_candidate": 17,
+    "changed_observed_order_prefix": 5,
+    "known_correct_delta": -1,
+    "unknown_label_delta_bounds": [
+      -1,
+      -1
+    ]
+  },
+  "primary_changed_return_cases": [
+    {
+      "defect": "Closure-31",
+      "budget": 240,
+      "known_correct_delta": -1,
+      "first_observed_order_divergence": 2,
+      "explanation_class": "Observed candidate order changed; inspect full stage traces before attributing all timing differences to it."
+    }
+  ],
+  "paired_loss_mechanism_review": [
+    {
+      "defect": "Time-11",
+      "budget": 120,
+      "traces": [
+        {
+          "arm": "fusion5_format_typed",
+          "correct_candidate_selection_position": 4,
+          "decision_seconds": 120.00038702320307,
+          "feature_seconds": 0.6993097048252821,
+          "interrupted_stage": {
+            "stage": "compile",
+            "id": "384c2128782277ed604eca04414b904afd74c2517094c98ff29314ccc6df86e7"
+          }
+        },
+        {
+          "arm": "fusion5_format_feedback",
+          "correct_candidate_selection_position": 3,
+          "decision_seconds": 93.72414437681437,
+          "feature_seconds": 0.7253258400596678,
+          "interrupted_stage": null
+        }
+      ],
+      "interpretation": "Typed feedback reaches the same known-correct candidate later in its observed selection order. Shared preceding validation durations also differ. The observed loss cannot be attributed wholly to order or overhead, and censored work is not imputed."
+    },
+    {
+      "defect": "Closure-31",
+      "budget": 240,
+      "traces": [
+        {
+          "arm": "fusion5_format_typed",
+          "correct_candidate_selection_position": 5,
+          "decision_seconds": 240.0007893787697,
+          "feature_seconds": 1.1097908550873399,
+          "interrupted_stage": {
+            "stage": "test",
+            "id": "4396aa1455e3a251e4da49c0a20c28ac8a5e406fde879122f6e32bd34581890f"
+          }
+        },
+        {
+          "arm": "fusion5_format_feedback",
+          "correct_candidate_selection_position": 4,
+          "decision_seconds": 211.10821647709236,
+          "feature_seconds": 1.1283109881915152,
+          "interrupted_stage": null
+        }
+      ],
+      "interpretation": "Typed feedback reaches the same known-correct candidate later in its observed selection order. Shared preceding validation durations also differ. The observed loss cannot be attributed wholly to order or overhead, and censored work is not imputed."
+    }
+  ],
+  "all_registered_results": [
+    {
+      "budget": 120,
+      "arm": "fusion5_format",
+      "jobs": 18,
+      "returned": 13,
+      "known_correct": 12,
+      "known_incorrect": 1,
+      "unknown": 0,
+      "correct_upper": 12,
+      "known_correct_within_submission_budget": 12,
+      "status_counts": {
+        "returned": 13,
+        "budget_timeout": 5
+      }
+    },
+    {
+      "budget": 120,
+      "arm": "fusion5_format_feedback",
+      "jobs": 18,
+      "returned": 12,
+      "known_correct": 12,
+      "known_incorrect": 0,
+      "unknown": 0,
+      "correct_upper": 12,
+      "known_correct_within_submission_budget": 12,
+      "status_counts": {
+        "returned": 12,
+        "budget_timeout": 6
+      }
+    },
+    {
+      "budget": 120,
+      "arm": "fusion5_format_typed",
+      "jobs": 18,
+      "returned": 11,
+      "known_correct": 11,
+      "known_incorrect": 0,
+      "unknown": 0,
+      "correct_upper": 11,
+      "known_correct_within_submission_budget": 11,
+      "status_counts": {
+        "returned": 11,
+        "budget_timeout": 7
+      }
+    },
+    {
+      "budget": 120,
+      "arm": "fusion5_mean",
+      "jobs": 18,
+      "returned": 13,
+      "known_correct": 12,
+      "known_incorrect": 1,
+      "unknown": 0,
+      "correct_upper": 12,
+      "known_correct_within_submission_budget": 12,
+      "status_counts": {
+        "returned": 13,
+        "budget_timeout": 5
+      }
+    },
+    {
+      "budget": 240,
+      "arm": "fusion5_format",
+      "jobs": 18,
+      "returned": 15,
+      "known_correct": 13,
+      "known_incorrect": 1,
+      "unknown": 1,
+      "correct_upper": 14,
+      "known_correct_within_submission_budget": 13,
+      "status_counts": {
+        "returned": 15,
+        "budget_timeout": 3
+      }
+    },
+    {
+      "budget": 240,
+      "arm": "fusion5_format_feedback",
+      "jobs": 18,
+      "returned": 16,
+      "known_correct": 14,
+      "known_incorrect": 1,
+      "unknown": 1,
+      "correct_upper": 15,
+      "known_correct_within_submission_budget": 14,
+      "status_counts": {
+        "returned": 16,
+        "budget_timeout": 2
+      }
+    },
+    {
+      "budget": 240,
+      "arm": "fusion5_format_typed",
+      "jobs": 18,
+      "returned": 15,
+      "known_correct": 13,
+      "known_incorrect": 1,
+      "unknown": 1,
+      "correct_upper": 14,
+      "known_correct_within_submission_budget": 13,
+      "status_counts": {
+        "returned": 15,
+        "budget_timeout": 3
+      }
+    },
+    {
+      "budget": 240,
+      "arm": "fusion5_mean",
+      "jobs": 18,
+      "returned": 15,
+      "known_correct": 13,
+      "known_incorrect": 1,
+      "unknown": 1,
+      "correct_upper": 14,
+      "known_correct_within_submission_budget": 13,
+      "status_counts": {
+        "returned": 15,
+        "budget_timeout": 3
+      }
+    }
+  ],
+  "execution": {
+    "status_counts": {
+      "returned": 110,
+      "budget_timeout": 34
+    },
+    "attempts": 144,
+    "infrastructure_error_attempts": 0,
+    "feature_errors": 0,
+    "feature_recovery_requests": 0,
+    "validation_status_anomalies": 0,
+    "choices_verified": 387,
+    "diagnostics_reparsed": 68,
+    "partial_test_progress_events": 5,
+    "local_compile_transfer_events": 5,
+    "feature_service_stopped": true,
+    "all_job_work_directories_removed": true
+  },
+  "frozen_replay_reference": {
+    "root": "/home/keyan/TYY/thesis-experiments/failure-feedback-20261208",
+    "jobs": 5544,
+    "github_commit": "7e0349959ed646922a4fbc0c6df48509acca8e9f",
+    "primary_240_seconds": "Both format plus coarse feedback and format plus typed feedback return 14 known-correct repairs over the 198 development defects; all returned IDs match."
+  },
+  "exploratory_candidate_pool_findings": {
+    "candidates": 4828,
+    "compile_failed": 3898,
+    "compile_failed_fraction": 0.8073736536868269,
+    "diagnostic_families": [
+      {
+        "name": "syntax_or_structure",
+        "candidates": 2801,
+        "defects": 180
+      },
+      {
+        "name": "other_javac_diagnostic",
+        "candidates": 750,
+        "defects": 107
+      },
+      {
+        "name": "unresolved_symbol_or_package",
+        "candidates": 633,
+        "defects": 104
+      },
+      {
+        "name": "declaration_access_or_control_flow",
+        "candidates": 391,
+        "defects": 80
+      },
+      {
+        "name": "type_or_signature",
+        "candidates": 82,
+        "defects": 33
+      }
+    ],
+    "known_correct_candidate_coverage": "43 known-correct candidates across 18 of 198 development defects; absence of a known-correct label is not proof that every remaining candidate is incorrect."
+  },
+  "next_research_direction": [
+    "Improve candidate generation and revise observed failing proposals using explicit region/insertion boundaries and available compiler/test diagnostics.",
+    "First establish marked-span and syntax/format-only controls, generic resampling, and equal generation-token plus validation budgets.",
+    "Measure new known-correct candidate coverage, not just compilability or test passing; improve post-pass correctness evidence.",
+    "Freeze a separate protocol and evaluate on genuinely independent data before a confirmatory superiority or novelty claim."
+  ],
+  "limitations": [
+    "Reused development cases and one live repetition per arm/budget; descriptive intervals are not an independent significance proof.",
+    "The live cohort is selected for known-correct candidate availability. Its repair rate is not the overall 198-defect benchmark repair rate.",
+    "All methods use warm resident encoders, pre-generated candidates and supplied original failing-test sets. Original baseline collection, generation and cold startup are outside the timing boundary.",
+    "Eight CPU validation workers run on a shared host; randomized fixed order does not isolate all load variation. Common-prefix timings are described separately.",
+    "Partial test progress is not semantic correctness, and compiler-line matches are not a safe hard-pruning certificate.",
+    "The typed compilation control changes both localization and affinity scale; its comparison does not isolate localization alone.",
+    "Compiler taxonomy and generation-boundary inspection are exploratory follow-up analyses, not new generation experiments.",
+    "Fresh large tensors remain on the server with SHA256 inventory; scalar results, logs, code and configuration are archived."
+  ]
+}

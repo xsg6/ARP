@@ -1,5 +1,6 @@
 {
   "research_commit": "4ecf5356ee6e06312ca4be2e5bd6f0edb485d54d",
   "selection": "All live arms fixed before replay outcomes",
-  "utc": "2026-12-08T05:08:41.488010+00:00"
+  "utc": "2026-12-08T05:08:41.488010+00:00",
+  "live_commit": "30eb4210cf38c48c843a302c0be7177f3121a973"
 }

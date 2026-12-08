@@ -53,6 +53,7 @@ def analyze(root,previous):
             admission_queue_seconds=r['admission_queue_seconds'],cancellation_reap_seconds=r['cancellation_reap_seconds'],
             event_persistence_seconds=r.get('event_persistence_seconds',0),decision_overshoot_seconds=r['decision_overshoot_seconds'],
             feedback_preparation_seconds=sum(e['seconds'] for e in events if e.get('event')=='feedback_prepared'),
+            feedback_observation_seconds=sum(e['seconds'] for e in events if e.get('event')=='feedback_observed'),
             feature_seconds=feature['seconds'] if feature else 0.,score_seconds=feature.get('scoring_seconds') if feature else 0.,
             stage_seconds={k:sum(v) for k,v in stages.items()},completed_candidates=len(r['attempts']),
             started_candidates=sum(e.get('event')=='candidate_start' for e in events),interrupted_stage=active if r['status']=='budget_timeout' else None,
@@ -69,7 +70,7 @@ def analyze(root,previous):
             status_counts=dict(collections.Counter(r['status'] for r in rs)),
             interruption_stage_counts=dict(collections.Counter((r['interrupted_stage'] or {}).get('stage','outside_validation') for r in rs if r['status']=='budget_timeout')),
             completed_candidates=sum(r['completed_candidates'] for r in rs),started_candidates=sum(r['started_candidates'] for r in rs),
-            timings={key:dist([r[key] for r in rs if r[key] is not None]) for key in ['decision_seconds','submission_to_decision_seconds','admission_queue_seconds','feature_seconds','feedback_preparation_seconds','score_seconds','cancellation_reap_seconds','event_persistence_seconds','decision_overshoot_seconds']},
+            timings={key:dist([r[key] for r in rs if r[key] is not None]) for key in ['decision_seconds','submission_to_decision_seconds','admission_queue_seconds','feature_seconds','feedback_preparation_seconds','feedback_observation_seconds','score_seconds','cancellation_reap_seconds','event_persistence_seconds','decision_overshoot_seconds']},
             completed_stage_time_totals={s:sum(r['stage_seconds'].get(s,0) for r in rs) for s in ('candidate_load','checkout','apply','compile','test')},
             cleanup_seconds=dist([r['cleanup']['seconds'] for r in rs if r['cleanup']])))
     pairs=[];lookup={(r['defect'],r['budget'],r['arm']):r for r in rows}

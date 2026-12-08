@@ -40,7 +40,8 @@ def main(root):
         'analysis/final-integrity-audit.json','analysis/feedback-observability.json','analysis/paired-case-explanations.json',
         'analysis/cost-scale-decomposition.json','final-audit-exit.json','analysis-script-incident.json','placement-adjustment.json',
         'gpu-inventory-at-launch.json','resource-sampler-launch.json','runtime-environment.json',
-        'input-integrity-audit.json','process-audit.json','gpu-service-stop.json','buggy-baselines.json','baseline-input-provenance.json']
+        'input-integrity-audit.json','process-audit.json','gpu-service-stop.json','buggy-baselines.json','baseline-input-provenance.json',
+        'analysis/resource-timing-audit.json','analysis/compiler-diagnostic-summary.json','analysis/generation-boundary-audit.json']
     names.extend(p.name for p in sorted(root.glob('gpu-*-ready.json')) if p.name not in names)
     names.extend(str(p.relative_to(root)) for folder in ('code','analysis-code') for p in sorted((root/folder).glob('*.py')))
     files=[dict(path=n,content=(root/n).read_text()) for n in names if (root/n).exists()]

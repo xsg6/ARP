@@ -1,0 +1,226 @@
+{
+  "scope": "Exploratory post-hoc analysis of the existing 198-defect development pool. No held-out rows or new live outcomes used.",
+  "created_utc": "2026-12-08T05:52:27.753446+00:00",
+  "source_sha256": {
+    "/home/keyan/TYY/thesis-experiments/failure-feedback-20261208/historical-feedback.json": "f5eec2dddd87ebd3583e751f9c6c0b0a8eaa4f6ca08cc2c9e43a08664d519876",
+    "/home/keyan/TYY/thesis-experiments/live-failure-20261208/online-input.jsonl": "09054b8416eb5f2775dbabc7c502fada0ab0f43afeeffe35bd0c0bc8561e105c"
+  },
+  "candidates": 4828,
+  "defects": 198,
+  "compile_failed": 3898,
+  "compile_failed_fraction": 0.8073736536868269,
+  "categories": [
+    {
+      "name": "syntax_or_structure",
+      "candidates": 2801,
+      "defects": 180
+    },
+    {
+      "name": "other_javac_diagnostic",
+      "candidates": 750,
+      "defects": 107
+    },
+    {
+      "name": "unresolved_symbol_or_package",
+      "candidates": 633,
+      "defects": 104
+    },
+    {
+      "name": "declaration_access_or_control_flow",
+      "candidates": 391,
+      "defects": 80
+    },
+    {
+      "name": "type_or_signature",
+      "candidates": 82,
+      "defects": 33
+    }
+  ],
+  "most_common_messages_by_candidate": [
+    {
+      "message": "';' expected",
+      "candidates": 2177
+    },
+    {
+      "message": "class, interface, or enum expected",
+      "candidates": 1700
+    },
+    {
+      "message": "illegal start of type",
+      "candidates": 1337
+    },
+    {
+      "message": "<identifier> expected",
+      "candidates": 1255
+    },
+    {
+      "message": "not a statement",
+      "candidates": 812
+    },
+    {
+      "message": "illegal start of expression",
+      "candidates": 775
+    },
+    {
+      "message": "')' expected",
+      "candidates": 642
+    },
+    {
+      "message": "cannot find symbol",
+      "candidates": 633
+    },
+    {
+      "message": "invalid method declaration; return type required",
+      "candidates": 554
+    },
+    {
+      "message": "reached end of file while parsing",
+      "candidates": 313
+    },
+    {
+      "message": "unreachable statement",
+      "candidates": 124
+    },
+    {
+      "message": "orphaned case",
+      "candidates": 108
+    },
+    {
+      "message": "'(' expected",
+      "candidates": 86
+    },
+    {
+      "message": "missing return statement",
+      "candidates": 68
+    },
+    {
+      "message": "'else' without 'if'",
+      "candidates": 56
+    },
+    {
+      "message": "unclosed character literal",
+      "candidates": 54
+    },
+    {
+      "message": "'try' without 'catch' or 'finally'",
+      "candidates": 49
+    },
+    {
+      "message": "> expected",
+      "candidates": 45
+    },
+    {
+      "message": "'.class' expected",
+      "candidates": 40
+    },
+    {
+      "message": "duplicate case label",
+      "candidates": 29
+    },
+    {
+      "message": "diamond operator is not supported in -source 1.5",
+      "candidates": 22
+    },
+    {
+      "message": "'catch' without 'try'",
+      "candidates": 21
+    },
+    {
+      "message": "unclosed string literal",
+      "candidates": 20
+    },
+    {
+      "message": "enum types must not be local",
+      "candidates": 17
+    },
+    {
+      "message": "incompatible types",
+      "candidates": 16
+    },
+    {
+      "message": "illegal character: \\92",
+      "candidates": 16
+    },
+    {
+      "message": "orphaned default",
+      "candidates": 14
+    },
+    {
+      "message": "variable s is already defined in method getStringNumberValue(String)",
+      "candidates": 14
+    },
+    {
+      "message": "variable offsetAdjusted is already defined in method getOffsetFromLocal(long)",
+      "candidates": 13
+    },
+    {
+      "message": "case, default, or '}' expected",
+      "candidates": 13
+    },
+    {
+      "message": "variable jsDoc is already defined in method shouldTraverse(NodeTraversal,Node,Node)",
+      "candidates": 12
+    },
+    {
+      "message": "variable cur is already defined in method replaceAssignmentExpression(Var,Reference,Map<String,String>)",
+      "candidates": 11
+    },
+    {
+      "message": "variable i is already defined in method replaceAssignmentExpression(Var,Reference,Map<String,String>)",
+      "candidates": 11
+    },
+    {
+      "message": "variable pType is already defined in method shouldTraverse(NodeTraversal,Node,Node)",
+      "candidates": 11
+    },
+    {
+      "message": "duplicate default label",
+      "candidates": 11
+    },
+    {
+      "message": "variable maybeAliased might not have been initialized",
+      "candidates": 9
+    },
+    {
+      "message": "variable instant might not have been initialized",
+      "candidates": 9
+    },
+    {
+      "message": "= expected",
+      "candidates": 9
+    },
+    {
+      "message": "variable lastArg is already defined in method removeUnreferencedFunctionArgs(Scope)",
+      "candidates": 9
+    },
+    {
+      "message": "variable instantAdjusted is already defined in method getOffsetFromLocal(long)",
+      "candidates": 8
+    }
+  ],
+  "status_format_flags": {
+    "tests_failed": {
+      "total": 861,
+      "format_flagged": 0
+    },
+    "compile_failed": {
+      "total": 3898,
+      "format_flagged": 11
+    },
+    "passed": {
+      "total": 68,
+      "format_flagged": 0
+    },
+    "test_timeout": {
+      "total": 1,
+      "format_flagged": 0
+    }
+  },
+  "caveats": [
+    "A candidate can belong to multiple diagnostic families; family counts must not be summed as disjoint categories.",
+    "Messages can be downstream symptoms of an earlier edit; this text taxonomy does not establish root causes.",
+    "A format flag is a soft heuristic and does not prove malformed Java or semantic incorrectness.",
+    "These findings motivate generation/context experiments; they do not prove that a suggested intervention will improve correct repairs.",
+    "No policy, parameters, or budget in the concurrently running frozen live experiment were changed."
+  ]
+}

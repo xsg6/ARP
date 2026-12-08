@@ -1,0 +1,100 @@
+{
+  "jobs": 144,
+  "unique_jobs": true,
+  "no_late_return_accepted": true,
+  "cleanups_removed": 144,
+  "fresh_score_repeat_checks": [
+    {
+      "defect": "Mockito-34",
+      "requests": 8,
+      "max_absolute_score_difference": 0.0
+    },
+    {
+      "defect": "Closure-46",
+      "requests": 8,
+      "max_absolute_score_difference": 0.0
+    },
+    {
+      "defect": "Closure-115",
+      "requests": 8,
+      "max_absolute_score_difference": 0.0
+    },
+    {
+      "defect": "Closure-31",
+      "requests": 8,
+      "max_absolute_score_difference": 0.0
+    },
+    {
+      "defect": "Closure-93",
+      "requests": 8,
+      "max_absolute_score_difference": 0.0
+    },
+    {
+      "defect": "Mockito-26",
+      "requests": 8,
+      "max_absolute_score_difference": 0.0
+    },
+    {
+      "defect": "Closure-126",
+      "requests": 8,
+      "max_absolute_score_difference": 0.0
+    },
+    {
+      "defect": "Closure-11",
+      "requests": 8,
+      "max_absolute_score_difference": 0.0
+    },
+    {
+      "defect": "Closure-73",
+      "requests": 8,
+      "max_absolute_score_difference": 0.0
+    },
+    {
+      "defect": "Mockito-29",
+      "requests": 8,
+      "max_absolute_score_difference": 0.0
+    },
+    {
+      "defect": "Mockito-38",
+      "requests": 8,
+      "max_absolute_score_difference": 0.0
+    },
+    {
+      "defect": "Closure-52",
+      "requests": 8,
+      "max_absolute_score_difference": 0.0
+    },
+    {
+      "defect": "Closure-86",
+      "requests": 8,
+      "max_absolute_score_difference": 0.0
+    },
+    {
+      "defect": "Closure-19",
+      "requests": 8,
+      "max_absolute_score_difference": 0.0
+    },
+    {
+      "defect": "Time-11",
+      "requests": 8,
+      "max_absolute_score_difference": 0.0
+    },
+    {
+      "defect": "Closure-77",
+      "requests": 8,
+      "max_absolute_score_difference": 0.0
+    },
+    {
+      "defect": "Closure-92",
+      "requests": 8,
+      "max_absolute_score_difference": 0.0
+    },
+    {
+      "defect": "Closure-97",
+      "requests": 8,
+      "max_absolute_score_difference": 0.0
+    }
+  ],
+  "source_checks_passed": true,
+  "deadline_overshoots_above_50ms": []
+}

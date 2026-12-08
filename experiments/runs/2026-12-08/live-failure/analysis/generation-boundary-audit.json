@@ -1,0 +1,175 @@
+{
+  "scope": "Post-hoc source and illustrative development-case inspection; no new generation and no live-policy changes.",
+  "created_utc": "2026-12-08T05:31:36.540322+00:00",
+  "generator_source": "/home/keyan/TYY/thesis-experiments/full-analysis-code/full_suite.py",
+  "generator_source_sha256": "4fca440255c456c1861204a64e78598572fd8783cf178ee6a8636679c5349c08",
+  "generator_functions": {
+    "repair_prompt": "def repair_prompt(item):\n    if len(item[\"regions\"]) == 1 and item[\"regions\"][0][\"original\"]:\n        region = item[\"regions\"][0]\n        return (\"Repair the localized buggy Java region. Return exactly one fenced Java code block containing \"\n                \"only the replacement. Use an empty block if the region should be deleted.\\n\"\n                f\"File: {region['file']}\\nContext:\\n{region['context']}\\n\"\n                f\"Region:\\n{region['original']}\\nFailing test and diagnostic:\\n{item['failure']}\")\n    prompt = (\"Repair the localized Java defect using only the marked regions. Return exactly one JSON object \"\n              \"whose keys are the given region numbers and whose values are Java replacement strings. \"\n              \"Supply every region. An empty original marks an insertion point and an empty replacement deletes \"\n              \"the original. Encode newlines within the JSON strings as \\\\n.\\n\")\n    for region in item[\"regions\"]:\n        context = region[\"context\"][:4200]\n        prompt += (f\"\\nRegion {region['id']} in {region['file']}, original lines \"\n                   f\"{region['start'] + 1}..{region['stop']}:\\n{region['original']}\\nContext:\\n{context}\\n\")\n    return prompt + \"\\nFailing test and diagnostic:\\n\" + item[\"failure\"]",
+    "parse_output": "def parse_output(text, item):\n    one = len(item[\"regions\"]) == 1 and item[\"regions\"][0][\"original\"]\n    match = re.fullmatch(r\"\\s*```(?:java|json)?[^\\S\\n]*\\n(.*?)\\n?```\\s*\", text, re.S)\n    if one:\n        if not match:\n            return None, \"expected_complete_java_fence\"\n        replacements = [match[1].strip(\"\\r\\n\")]\n    else:\n        try:\n            result = json.loads(match[1] if match else text)\n        except json.JSONDecodeError:\n            return None, \"invalid_json\"\n        keys = [region[\"id\"] for region in item[\"regions\"]]\n        if not isinstance(result, dict) or result.keys() != set(keys) or any(not isinstance(v, str) for v in result.values()):\n            return None, \"invalid_region_map\"\n        replacements = [result[key].strip(\"\\r\\n\") for key in keys]\n    if any(\"\\x00\" in value for value in replacements):\n        return None, \"invalid_nul\"\n    if all(textwrap.dedent(value) == textwrap.dedent(region[\"original\"])\n           for value, region in zip(replacements, item[\"regions\"], strict=True)):\n        return None, \"no_change\"\n    return replacements, \"parsed\"",
+    "generate_batch": "def generate_batch(model, tokenizer, inputs, count, seed, limit):\n    import torch\n\n    torch.manual_seed(seed)\n    eos = model.generation_config.eos_token_id\n    eos_ids = {eos} if isinstance(eos, int) else set(eos or [tokenizer.eos_token_id])\n    start = time.monotonic()\n    with torch.inference_mode():\n        output = model.generate(**inputs, do_sample=True, temperature=.8, top_p=.95, top_k=0,\n                                max_new_tokens=limit, pad_token_id=tokenizer.eos_token_id,\n                                num_return_sequences=count, output_logits=True, return_dict_in_generate=True)\n        tokens = output.sequences[:, inputs.input_ids.shape[1]:]\n        token_lists = tokens.cpu().tolist()\n        likelihoods = torch.stack([logits.log_softmax(dim=-1).gather(1, tokens[:, step:step + 1].to(logits.device))\n                                   for step, logits in enumerate(output.logits)], dim=1).squeeze(-1).cpu().tolist()\n    seconds = time.monotonic() - start\n    rows = []\n    for sequence, scores in zip(token_lists, likelihoods, strict=True):\n        length = next((index + 1 for index, token in enumerate(sequence) if token in eos_ids), len(sequence))\n        rows.append(dict(raw=tokenizer.decode(sequence[:length], skip_special_tokens=True), generated_tokens=length,\n                         stopped_on_eos=sequence[length - 1] in eos_ids, gen_score=sum(scores[:length]) / length,\n                         generation_batch_seconds=seconds))\n    return rows",
+    "apply_edits": "def apply_edits(repo, item):\n    by_path = defaultdict(list)\n    for region, replacement in zip(item[\"regions\"], item[\"replacements\"], strict=True):\n        by_path[region[\"file\"]].append((region, replacement))\n    changes = []\n    for relative, edits in sorted(by_path.items()):\n        path, encoding, lines = source_file(repo, relative)\n        original = \"\".join(lines).encode(encoding)\n        end = len(lines)\n        for region, replacement in sorted(edits, key=lambda pair: (pair[0][\"start\"], pair[0][\"stop\"]), reverse=True):\n            first, last = region[\"start\"], region[\"stop\"]\n            span = \"\\n\".join(line.rstrip(\"\\r\\n\") for line in lines[first:last])\n            if not 0 <= first <= last <= end or span != region[\"original\"]:\n                raise ValueError(\"source_span_mismatch\")\n            newline = \"\\r\\n\" if (lines and lines[min(first, len(lines) - 1)].endswith(\"\\r\\n\")) else \"\\n\"\n            patch = replacement.splitlines()\n            lines[first:last] = [line + newline for line in patch]\n            end = first\n        changes.append((path, original, \"\".join(lines).encode(encoding)))\n    for path, _, patched in changes:\n        path.write_bytes(patched)\n    return changes"
+  },
+  "example_selection": "First four distinct development defects by sorted candidate ID among compile failures with an expected diagnostic; selected for inspection, not a representative sample.",
+  "examples": [
+    {
+      "id": "001872411bc963ab1354667f410cfa5c1f40cd4205e180b0521870b0b2708bbe",
+      "defect": "Closure-30",
+      "candidate_path": "/home/keyan/TYY/thesis-experiments/full-suite-combined/candidate-spool/001872411bc963ab1354667f410cfa5c1f40cd4205e180b0521870b0b2708bbe.json",
+      "candidate_sha256": "4e15fa6d37d751a04691839526bcb486f39d17537990d229817b485451954c49",
+      "compiler_messages": [
+        "illegal start of type",
+        "';' expected",
+        "invalid method declaration; return type required",
+        "<identifier> expected",
+        "illegal start of type"
+      ],
+      "regions": [
+        {
+          "file": "src/com/google/javascript/jscomp/FlowSensitiveInlineVariables.java",
+          "id": "1",
+          "original": "    (new NodeTraversal(compiler, this)).traverse(root);",
+          "start": 156,
+          "stop": 157
+        },
+        {
+          "file": "src/com/google/javascript/jscomp/MustBeReachingVariableDef.java",
+          "id": "2",
+          "original": "",
+          "start": 70,
+          "stop": 70
+        },
+        {
+          "file": "src/com/google/javascript/jscomp/MustBeReachingVariableDef.java",
+          "id": "3",
+          "original": "        if (n.isName() && jsScope.isDeclared(n.getString(), true)) {\n          Var dep = jsScope.getVar(n.getString());\n            def.depends.add(dep);",
+          "start": 395,
+          "stop": 398
+        },
+        {
+          "file": "src/com/google/javascript/jscomp/MustBeReachingVariableDef.java",
+          "id": "4",
+          "original": "",
+          "start": 429,
+          "stop": 429
+        }
+      ],
+      "replacements": [
+        "",
+        "(new NodeTraversal(compiler, this)).traverse(root);\n(reachingUses = new MaybeReachingVariableUse(cfg, t.getScope(), compiler));\nreachingUses.analyze();\nfor (Candidate c : candidates) {\n  if (c.canInline()) {\n    c.inlineVariable();\n  }\n}",
+        "",
+        ""
+      ],
+      "source_draws": [
+        20
+      ]
+    },
+    {
+      "id": "00224331508276cc5e994778902f4df053e114f1cb1263bdd29839526d2d7e91",
+      "defect": "Closure-50",
+      "candidate_path": "/home/keyan/TYY/thesis-experiments/full-suite-combined/candidate-spool/00224331508276cc5e994778902f4df053e114f1cb1263bdd29839526d2d7e91.json",
+      "candidate_sha256": "a42a15ec38fa57fc45673e439d38b8ddc5fff9fe0c2e9116dd5ac46f562edc81",
+      "compiler_messages": [
+        "illegal start of type",
+        "illegal start of type",
+        "')' expected",
+        "';' expected",
+        "invalid method declaration; return type required"
+      ],
+      "regions": [
+        {
+          "file": "src/com/google/javascript/jscomp/PeepholeReplaceKnownMethods.java",
+          "id": "1",
+          "original": "      if (!NodeUtil.isImmutableValue(right)) {",
+          "start": 375,
+          "stop": 376
+        },
+        {
+          "file": "src/com/google/javascript/jscomp/PeepholeReplaceKnownMethods.java",
+          "id": "2",
+          "original": "      // \",\" is the default, it doesn't need to be explicit",
+          "start": 388,
+          "stop": 389
+        }
+      ],
+      "replacements": [
+        "// Insert default join string\nStringBuilder sb = null;\nint foldedSize = 0;\nNode prev = null;\nNode elem = arrayNode.getFirstChild();\n// Merges adjacent String nodes.",
+        "if (NodeUtil.isImmutableValue(right) && !right.isEmpty()) {\n  joinString = NodeUtil.getStringValue(right);\n}"
+      ],
+      "source_draws": [
+        40
+      ]
+    },
+    {
+      "id": "002b66545e08070bc8761b7ab26ff93273aa5fb9ec337ab440779f56b370b63e",
+      "defect": "Closure-118",
+      "candidate_path": "/home/keyan/TYY/thesis-experiments/full-suite-combined/candidate-spool/002b66545e08070bc8761b7ab26ff93273aa5fb9ec337ab440779f56b370b63e.json",
+      "candidate_sha256": "7f4b6d5d31329df08b2e0a128b01fd2d886e92ee048a28e945bc1f6036b10b60",
+      "compiler_messages": [
+        "class, interface, or enum expected",
+        "class, interface, or enum expected",
+        "class, interface, or enum expected",
+        "class, interface, or enum expected",
+        "class, interface, or enum expected"
+      ],
+      "regions": [
+        {
+          "file": "src/com/google/javascript/jscomp/DisambiguateProperties.java",
+          "id": "1",
+          "original": "",
+          "start": 494,
+          "stop": 494
+        }
+      ],
+      "replacements": [
+        "    }"
+      ],
+      "source_draws": [
+        15
+      ]
+    },
+    {
+      "id": "004cc4c79f481ab89b42a741f444409d85450356ac4a5a11b2c03dce8b53a666",
+      "defect": "Closure-132",
+      "candidate_path": "/home/keyan/TYY/thesis-experiments/full-suite-combined/candidate-spool/004cc4c79f481ab89b42a741f444409d85450356ac4a5a11b2c03dce8b53a666.json",
+      "candidate_sha256": "04234fa8a6d6c99893c8f533169e84ee5c3f2ddbb1a55a86c15b44255316a819",
+      "compiler_messages": [
+        "')' expected",
+        "illegal start of type",
+        "<identifier> expected",
+        "';' expected",
+        "illegal start of type"
+      ],
+      "regions": [
+        {
+          "file": "src/com/google/javascript/jscomp/PeepholeSubstituteAlternateSyntax.java",
+          "id": "1",
+          "original": "              !mayEffectMutableState(lhs)) {",
+          "start": 781,
+          "stop": 782
+        }
+      ],
+      "replacements": [
+        "// Delete the line"
+      ],
+      "source_draws": [
+        32
+      ]
+    }
+  ],
+  "findings": [
+    "The generator asks for exact localized replacements; regions may be fragments of statements or empty insertion points.",
+    "Parsing enforces fences/JSON keys and excludes unchanged outputs, but does not verify Java syntax in its surrounding source.",
+    "The applier checks the exact original span and applies edits in descending source order; current-round official-fix controls passed on Closure, Mockito, and Time.",
+    "Closure-132 example replaces the continuation of an if condition with a comment, leaving the surrounding expression invalid.",
+    "Closure-118 example inserts a closing brace at an empty region; subsequent compilation reports class/interface/enum errors.",
+    "For empty regions, the prompt prints start+1..stop, so the numeric interval is reversed. It says insertion point but does not mark the exact gap inside context.",
+    "These examples motivate explicit insertion-gap markers, preserved surrounding tokens, and syntax-aware proposal checks. They do not establish a general application bug or a guaranteed repair gain."
+  ],
+  "followup_controls": [
+    "First compare existing prompts with explicitly marked replacement spans/insertion gaps at equal generated-token and validation budgets.",
+    "Compare one-shot generation against iterative diagnostic-conditioned revision; include generic retry and format/syntax-only controls.",
+    "Count generation, compiler checks, inference, and validation time; retain duplicate/invalid draws and failures in efficiency totals.",
+    "Evaluate known-correct candidate coverage and semantic correctness separately from compilation and test passing.",
+    "Any claimed innovation needs separation from established feedback-driven repair work and a new frozen evaluation design."
+  ]
+}

@@ -1,0 +1,736 @@
+{
+  "source_and_protocol_unchanged": true,
+  "input_hashes_unchanged": true,
+  "violations": [],
+  "choices_verified": 387,
+  "diagnostic_records_reparsed": 68,
+  "observed_partial_test_progress_events": 5,
+  "observed_local_compile_transfer_events": 5,
+  "total_feedback_observation_seconds": 0.05594789469614625,
+  "jobs_checked": 144,
+  "checks": [
+    {
+      "key": "Closure-11-120-fusion5_format-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-11-120-fusion5_format_feedback-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-11-120-fusion5_format_typed-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-11-120-fusion5_mean-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-11-240-fusion5_format-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-11-240-fusion5_format_feedback-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-11-240-fusion5_format_typed-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-11-240-fusion5_mean-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-115-120-fusion5_format-attempt-1",
+      "selections": 4,
+      "completed_feedback_updates": 3
+    },
+    {
+      "key": "Closure-115-120-fusion5_format_feedback-attempt-1",
+      "selections": 3,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-115-120-fusion5_format_typed-attempt-1",
+      "selections": 3,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-115-120-fusion5_mean-attempt-1",
+      "selections": 4,
+      "completed_feedback_updates": 3
+    },
+    {
+      "key": "Closure-115-240-fusion5_format-attempt-1",
+      "selections": 4,
+      "completed_feedback_updates": 4
+    },
+    {
+      "key": "Closure-115-240-fusion5_format_feedback-attempt-1",
+      "selections": 3,
+      "completed_feedback_updates": 3
+    },
+    {
+      "key": "Closure-115-240-fusion5_format_typed-attempt-1",
+      "selections": 3,
+      "completed_feedback_updates": 3
+    },
+    {
+      "key": "Closure-115-240-fusion5_mean-attempt-1",
+      "selections": 4,
+      "completed_feedback_updates": 4
+    },
+    {
+      "key": "Closure-126-120-fusion5_format-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-126-120-fusion5_format_feedback-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-126-120-fusion5_format_typed-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-126-120-fusion5_mean-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-126-240-fusion5_format-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-126-240-fusion5_format_feedback-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-126-240-fusion5_format_typed-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-126-240-fusion5_mean-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-19-120-fusion5_format-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-19-120-fusion5_format_feedback-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-19-120-fusion5_format_typed-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-19-120-fusion5_mean-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-19-240-fusion5_format-attempt-1",
+      "selections": 3,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-19-240-fusion5_format_feedback-attempt-1",
+      "selections": 3,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-19-240-fusion5_format_typed-attempt-1",
+      "selections": 3,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-19-240-fusion5_mean-attempt-1",
+      "selections": 3,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-31-120-fusion5_format-attempt-1",
+      "selections": 3,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-31-120-fusion5_format_feedback-attempt-1",
+      "selections": 4,
+      "completed_feedback_updates": 3
+    },
+    {
+      "key": "Closure-31-120-fusion5_format_typed-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-31-120-fusion5_mean-attempt-1",
+      "selections": 3,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-31-240-fusion5_format-attempt-1",
+      "selections": 6,
+      "completed_feedback_updates": 5
+    },
+    {
+      "key": "Closure-31-240-fusion5_format_feedback-attempt-1",
+      "selections": 4,
+      "completed_feedback_updates": 4
+    },
+    {
+      "key": "Closure-31-240-fusion5_format_typed-attempt-1",
+      "selections": 5,
+      "completed_feedback_updates": 4
+    },
+    {
+      "key": "Closure-31-240-fusion5_mean-attempt-1",
+      "selections": 6,
+      "completed_feedback_updates": 5
+    },
+    {
+      "key": "Closure-46-120-fusion5_format-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-46-120-fusion5_format_feedback-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-46-120-fusion5_format_typed-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-46-120-fusion5_mean-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-46-240-fusion5_format-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-46-240-fusion5_format_feedback-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-46-240-fusion5_format_typed-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-46-240-fusion5_mean-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-52-120-fusion5_format-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-52-120-fusion5_format_feedback-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-52-120-fusion5_format_typed-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-52-120-fusion5_mean-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-52-240-fusion5_format-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-52-240-fusion5_format_feedback-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-52-240-fusion5_format_typed-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-52-240-fusion5_mean-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-73-120-fusion5_format-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-73-120-fusion5_format_feedback-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-73-120-fusion5_format_typed-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-73-120-fusion5_mean-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-73-240-fusion5_format-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-73-240-fusion5_format_feedback-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-73-240-fusion5_format_typed-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-73-240-fusion5_mean-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-77-120-fusion5_format-attempt-1",
+      "selections": 7,
+      "completed_feedback_updates": 7
+    },
+    {
+      "key": "Closure-77-120-fusion5_format_feedback-attempt-1",
+      "selections": 6,
+      "completed_feedback_updates": 6
+    },
+    {
+      "key": "Closure-77-120-fusion5_format_typed-attempt-1",
+      "selections": 7,
+      "completed_feedback_updates": 7
+    },
+    {
+      "key": "Closure-77-120-fusion5_mean-attempt-1",
+      "selections": 7,
+      "completed_feedback_updates": 7
+    },
+    {
+      "key": "Closure-77-240-fusion5_format-attempt-1",
+      "selections": 7,
+      "completed_feedback_updates": 7
+    },
+    {
+      "key": "Closure-77-240-fusion5_format_feedback-attempt-1",
+      "selections": 6,
+      "completed_feedback_updates": 6
+    },
+    {
+      "key": "Closure-77-240-fusion5_format_typed-attempt-1",
+      "selections": 7,
+      "completed_feedback_updates": 7
+    },
+    {
+      "key": "Closure-77-240-fusion5_mean-attempt-1",
+      "selections": 7,
+      "completed_feedback_updates": 7
+    },
+    {
+      "key": "Closure-86-120-fusion5_format-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-86-120-fusion5_format_feedback-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-86-120-fusion5_format_typed-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-86-120-fusion5_mean-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-86-240-fusion5_format-attempt-1",
+      "selections": 4,
+      "completed_feedback_updates": 3
+    },
+    {
+      "key": "Closure-86-240-fusion5_format_feedback-attempt-1",
+      "selections": 4,
+      "completed_feedback_updates": 3
+    },
+    {
+      "key": "Closure-86-240-fusion5_format_typed-attempt-1",
+      "selections": 4,
+      "completed_feedback_updates": 3
+    },
+    {
+      "key": "Closure-86-240-fusion5_mean-attempt-1",
+      "selections": 4,
+      "completed_feedback_updates": 3
+    },
+    {
+      "key": "Closure-92-120-fusion5_format-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-92-120-fusion5_format_feedback-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-92-120-fusion5_format_typed-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-92-120-fusion5_mean-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-92-240-fusion5_format-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-92-240-fusion5_format_feedback-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-92-240-fusion5_format_typed-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-92-240-fusion5_mean-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Closure-93-120-fusion5_format-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-93-120-fusion5_format_feedback-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-93-120-fusion5_format_typed-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-93-120-fusion5_mean-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-93-240-fusion5_format-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-93-240-fusion5_format_feedback-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-93-240-fusion5_format_typed-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-93-240-fusion5_mean-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-97-120-fusion5_format-attempt-1",
+      "selections": 3,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-97-120-fusion5_format_feedback-attempt-1",
+      "selections": 3,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-97-120-fusion5_format_typed-attempt-1",
+      "selections": 3,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-97-120-fusion5_mean-attempt-1",
+      "selections": 3,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Closure-97-240-fusion5_format-attempt-1",
+      "selections": 3,
+      "completed_feedback_updates": 3
+    },
+    {
+      "key": "Closure-97-240-fusion5_format_feedback-attempt-1",
+      "selections": 3,
+      "completed_feedback_updates": 3
+    },
+    {
+      "key": "Closure-97-240-fusion5_format_typed-attempt-1",
+      "selections": 3,
+      "completed_feedback_updates": 3
+    },
+    {
+      "key": "Closure-97-240-fusion5_mean-attempt-1",
+      "selections": 3,
+      "completed_feedback_updates": 3
+    },
+    {
+      "key": "Mockito-26-120-fusion5_format-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Mockito-26-120-fusion5_format_feedback-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Mockito-26-120-fusion5_format_typed-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Mockito-26-120-fusion5_mean-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Mockito-26-240-fusion5_format-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Mockito-26-240-fusion5_format_feedback-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Mockito-26-240-fusion5_format_typed-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Mockito-26-240-fusion5_mean-attempt-1",
+      "selections": 1,
+      "completed_feedback_updates": 1
+    },
+    {
+      "key": "Mockito-29-120-fusion5_format-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Mockito-29-120-fusion5_format_feedback-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Mockito-29-120-fusion5_format_typed-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Mockito-29-120-fusion5_mean-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Mockito-29-240-fusion5_format-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Mockito-29-240-fusion5_format_feedback-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Mockito-29-240-fusion5_format_typed-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Mockito-29-240-fusion5_mean-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Mockito-34-120-fusion5_format-attempt-1",
+      "selections": 4,
+      "completed_feedback_updates": 4
+    },
+    {
+      "key": "Mockito-34-120-fusion5_format_feedback-attempt-1",
+      "selections": 3,
+      "completed_feedback_updates": 3
+    },
+    {
+      "key": "Mockito-34-120-fusion5_format_typed-attempt-1",
+      "selections": 4,
+      "completed_feedback_updates": 4
+    },
+    {
+      "key": "Mockito-34-120-fusion5_mean-attempt-1",
+      "selections": 4,
+      "completed_feedback_updates": 4
+    },
+    {
+      "key": "Mockito-34-240-fusion5_format-attempt-1",
+      "selections": 4,
+      "completed_feedback_updates": 4
+    },
+    {
+      "key": "Mockito-34-240-fusion5_format_feedback-attempt-1",
+      "selections": 3,
+      "completed_feedback_updates": 3
+    },
+    {
+      "key": "Mockito-34-240-fusion5_format_typed-attempt-1",
+      "selections": 4,
+      "completed_feedback_updates": 4
+    },
+    {
+      "key": "Mockito-34-240-fusion5_mean-attempt-1",
+      "selections": 4,
+      "completed_feedback_updates": 4
+    },
+    {
+      "key": "Mockito-38-120-fusion5_format-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Mockito-38-120-fusion5_format_feedback-attempt-1",
+      "selections": 7,
+      "completed_feedback_updates": 6
+    },
+    {
+      "key": "Mockito-38-120-fusion5_format_typed-attempt-1",
+      "selections": 9,
+      "completed_feedback_updates": 8
+    },
+    {
+      "key": "Mockito-38-120-fusion5_mean-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Mockito-38-240-fusion5_format-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Mockito-38-240-fusion5_format_feedback-attempt-1",
+      "selections": 11,
+      "completed_feedback_updates": 11
+    },
+    {
+      "key": "Mockito-38-240-fusion5_format_typed-attempt-1",
+      "selections": 11,
+      "completed_feedback_updates": 11
+    },
+    {
+      "key": "Mockito-38-240-fusion5_mean-attempt-1",
+      "selections": 2,
+      "completed_feedback_updates": 2
+    },
+    {
+      "key": "Time-11-120-fusion5_format-attempt-1",
+      "selections": 4,
+      "completed_feedback_updates": 4
+    },
+    {
+      "key": "Time-11-120-fusion5_format_feedback-attempt-1",
+      "selections": 3,
+      "completed_feedback_updates": 3
+    },
+    {
+      "key": "Time-11-120-fusion5_format_typed-attempt-1",
+      "selections": 4,
+      "completed_feedback_updates": 3
+    },
+    {
+      "key": "Time-11-120-fusion5_mean-attempt-1",
+      "selections": 4,
+      "completed_feedback_updates": 4
+    },
+    {
+      "key": "Time-11-240-fusion5_format-attempt-1",
+      "selections": 4,
+      "completed_feedback_updates": 4
+    },
+    {
+      "key": "Time-11-240-fusion5_format_feedback-attempt-1",
+      "selections": 3,
+      "completed_feedback_updates": 3
+    },
+    {
+      "key": "Time-11-240-fusion5_format_typed-attempt-1",
+      "selections": 4,
+      "completed_feedback_updates": 4
+    },
+    {
+      "key": "Time-11-240-fusion5_mean-attempt-1",
+      "selections": 4,
+      "completed_feedback_updates": 4
+    }
+  ],
+  "live_job_processes": [],
+  "work_directory_empty": true,
+  "scope": "Development study; all updates verified against only completed selected validations. No correctness label is a scheduler input."
+}
