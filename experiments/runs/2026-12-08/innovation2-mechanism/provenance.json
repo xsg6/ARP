@@ -1,0 +1,11 @@
+{
+  "files": {
+    "/home/keyan/TYY/thesis-experiments/redesign-20261207/pool-v2/manifest.jsonl": "b930540d8d2518f5b5dd2f7b4926172615e861d79fd9bb0fdb300ee296124b52",
+    "/home/keyan/TYY/thesis-experiments/redesign-20261207/features-batched.npz": "eb0a2ddd5ebe2c912998d02c1c9858684d33d1c5b4573cfa2c7fe6a1a7f584d8",
+    "/home/keyan/TYY/thesis-experiments/optimization-20261207/hard-negative-scores/hard-fusion5/predictions.csv": "ef8b45046ab8a357dba4ea476912d1002bfd82ea7c2efb732b768a9434ffdcff",
+    "/home/keyan/TYY/thesis-experiments/stage-cost-20261207/results/stage-predictions.npz": "207037f02872fb65b00089b2b6e698f215209a2b578176d75aa317745d1eef3f",
+    "/home/keyan/TYY/thesis-experiments/innovation2-mechanism-20261208/code/innovation2_mechanism.py": "b362a3703c66602d19cb3d05ef37d375fddd25d2a592af1a093507375eeb89be"
+  },
+  "test_rows_used": false,
+  "code_sha256": "b362a3703c66602d19cb3d05ef37d375fddd25d2a592af1a093507375eeb89be"
+}

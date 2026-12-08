@@ -1,0 +1,19 @@
+{
+  "completed_utc": "2026-12-08T02:35:37.279538+00:00",
+  "policies": 12,
+  "budgets": [
+    60,
+    120,
+    240,
+    480
+  ],
+  "development_defects": 198,
+  "development_candidates": 4828,
+  "replay_jobs": 9504,
+  "scope": "Historical-duration DEVELOPMENT replay and mechanism diagnostic; not a new real runtime or untouched confirmation experiment",
+  "limitations": [
+    "Dynamic Python selector CPU time recorded separately, not added to historical replay deadline. Meta application and cost-estimator inference overhead are not charged; real timing is required before latency claims.",
+    "Semantic similarity is a heuristic, not behavioral equivalence. Failed neighbors never permanently exclude a candidate.",
+    "SeAPR is prior related work, not reproduced here: no full per-test validation matrix is claimed."
+  ]
+}

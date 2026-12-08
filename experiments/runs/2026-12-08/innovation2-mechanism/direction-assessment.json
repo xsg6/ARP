@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-08",
+  "status": "development_diagnostic_complete_live_followup_preflight",
+  "diagnostic_jobs": 9504,
+  "main_findings": [
+    "Global candidate cost rescaling cannot meaningfully change same-step score/cost rankings without a separate feasibility/completion mechanism.",
+    "Frozen ensemble disagreement is a heuristic, not a posterior-updating confidence bound. p/u Spearman is 0.79353.",
+    "Matched-fold calibration including uncertainty did not improve overall Brier/AP/AUC; uncertainty penalty also regressed.",
+    "Semantic failure-neighborhood feedback had one additional known-correct return at 60 and 240 seconds in historical replay. This is a small, selected development signal, not statistical confirmation.",
+    "Stage-specific lexical/semantic feedback and its deadline combination did not beat the simple semantic feedback; retain all negative outcomes."
+  ],
+  "recommendation_zh": "建议将创新点二暂改为“语义验证反馈驱动的预算约束补丁验证”，把不确定性奖励降为消融项。重点检验失败反馈能否减少语义重复的无效验证；再单独检验剩余预算与完整验证完成概率的耦合。不得在新一轮数据出来前断言有效或新颖。",
+  "guardrails": [
+    "Live follow-up selected after diagnostic; all 18 known-repairable development defects, 3 arms, 2 budgets, 108 fresh jobs.",
+    "No future correctness, validation outcome, or actual runtime enters the selector.",
+    "Unknown correctness remains unknown; tests-passed does not establish correctness.",
+    "All inspected projects including Chart/Lang/Math are development evidence. Freeze before any newly collected confirmatory project outcomes.",
+    "Simple failure-based reranking overlaps SeAPR prior art; a faithful SeAPR comparison requires per-test outcomes, which current aggregate logs lack.",
+    "A later confirmatory cohort should include all prespecified defects, not only those known repairable; report practical absolute success and candidate-availability-conditional performance separately."
+  ],
+  "prior_art": [
+    {
+      "name": "SeAPR, ICSE 2022",
+      "url": "https://lingming.cs.illinois.edu/publications/icse2022b.pdf",
+      "relevance": "Execution-feedback patch prioritization predates this proposal; current aggregate-feedback policy is not a faithful reproduction."
+    },
+    {
+      "name": "Abstain and Validate",
+      "url": "https://arxiv.org/abs/2510.03217",
+      "relevance": "Risk/abstention-based budget allocation is also an existing research direction."
+    }
+  ],
+  "live_root": "/home/keyan/TYY/thesis-experiments/live-feedback-20261208"
+}
