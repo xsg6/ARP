@@ -1,0 +1,166 @@
+{
+  "completed_utc": "2026-12-08T03:20:11.721366+00:00",
+  "completed_jobs": 108,
+  "defects": 18,
+  "scope": "Development-only prospective live comparison after fixed mechanism diagnostic; all 18 previously identified repairable development defects, not independent confirmation",
+  "physical_gpus": [
+    1,
+    5
+  ],
+  "initial_placement": "All three encoder models split across the two GPUs; no CPU weight offload used",
+  "results": [
+    {
+      "budget": 120,
+      "arm": "fusion5_feedback",
+      "known_correct": 12,
+      "known_incorrect": 0,
+      "unknown": 0,
+      "known_correct_within_submission_budget": 12,
+      "status_counts": {
+        "returned": 12,
+        "budget_timeout": 6
+      },
+      "completed_candidates": 42
+    },
+    {
+      "budget": 120,
+      "arm": "fusion5_mean",
+      "known_correct": 12,
+      "known_incorrect": 1,
+      "unknown": 0,
+      "known_correct_within_submission_budget": 12,
+      "status_counts": {
+        "returned": 13,
+        "budget_timeout": 5
+      },
+      "completed_candidates": 39
+    },
+    {
+      "budget": 120,
+      "arm": "fusion5_uncertainty",
+      "known_correct": 13,
+      "known_incorrect": 1,
+      "unknown": 0,
+      "known_correct_within_submission_budget": 13,
+      "status_counts": {
+        "returned": 14,
+        "budget_timeout": 4
+      },
+      "completed_candidates": 37
+    },
+    {
+      "budget": 240,
+      "arm": "fusion5_feedback",
+      "known_correct": 14,
+      "known_incorrect": 1,
+      "unknown": 1,
+      "known_correct_within_submission_budget": 14,
+      "status_counts": {
+        "returned": 16,
+        "budget_timeout": 2
+      },
+      "completed_candidates": 51
+    },
+    {
+      "budget": 240,
+      "arm": "fusion5_mean",
+      "known_correct": 13,
+      "known_incorrect": 1,
+      "unknown": 1,
+      "known_correct_within_submission_budget": 13,
+      "status_counts": {
+        "returned": 15,
+        "budget_timeout": 3
+      },
+      "completed_candidates": 47
+    },
+    {
+      "budget": 240,
+      "arm": "fusion5_uncertainty",
+      "known_correct": 13,
+      "known_incorrect": 1,
+      "unknown": 1,
+      "known_correct_within_submission_budget": 13,
+      "status_counts": {
+        "returned": 15,
+        "budget_timeout": 3
+      },
+      "completed_candidates": 44
+    }
+  ],
+  "findings": [
+    "Original uncertainty bonus has a local 120-second gain (Closure-97) but ties the mean baseline at 240 seconds. It is not uniformly ineffective, nor independently established as a robust innovation.",
+    "Semantic feedback ties mean at 120 seconds and adds one known-correct return at 240 seconds. It loses one correct return versus uncertainty at 120 seconds. Neither new policy dominates the other.",
+    "Closure-31 at 240 seconds: feedback reordered after two observed failures, reached the correct fourth candidate in 186.4928 seconds; mean started the same correct candidate sixth and timed out. This is a concrete ordering mechanism case, not a measured baseline completion-time speedup.",
+    "Mockito-38 at 120 seconds: feedback avoids the known-incorrect test-passing return by timing out instead. This is a precision/time tradeoff, not an additional repair. At 240 seconds all three return a known-incorrect candidate for this defect.",
+    "Feedback changes 12 of 36 paired observed order prefixes; returned candidate agrees with mean in 34 of 36 cases.",
+    "Mean decision time is higher with feedback at both budgets; no general speedup claim is supported.",
+    "At 240 seconds the paired known-correct count gain is +1 with descriptive bootstrap interval [0,3]. Development selection and small sample prohibit an independent significance claim.",
+    "SeAPR and especially AccPR already study validation feedback and similarity-based prioritization/filtering. This simple semantic-feedback arm is a mechanism experiment, not an established new contribution."
+  ],
+  "feedback_preparation_mean_seconds": 0.08344988332181755,
+  "quality_checks": {
+    "source_unchanged": true,
+    "input_hashes_unchanged": true,
+    "choices_verified": 283,
+    "selection_violations": [],
+    "infrastructure_errors": 0,
+    "oom_recoveries": 0,
+    "historical_test_contradictions": 0,
+    "cleanup": {
+      "removed": 108
+    },
+    "maximum_deadline_overshoot_seconds": 0.0020598857663571835
+  },
+  "unknown_label_sensitivity": [
+    {
+      "budget": 120,
+      "left": "fusion5_feedback",
+      "right": "fusion5_mean",
+      "unknown_label_delta_bounds": [
+        0,
+        0
+      ],
+      "strict_submission_known_correct_difference": 0
+    },
+    {
+      "budget": 120,
+      "left": "fusion5_feedback",
+      "right": "fusion5_uncertainty",
+      "unknown_label_delta_bounds": [
+        -1,
+        -1
+      ],
+      "strict_submission_known_correct_difference": -1
+    },
+    {
+      "budget": 240,
+      "left": "fusion5_feedback",
+      "right": "fusion5_mean",
+      "unknown_label_delta_bounds": [
+        1,
+        1
+      ],
+      "strict_submission_known_correct_difference": 1
+    },
+    {
+      "budget": 240,
+      "left": "fusion5_feedback",
+      "right": "fusion5_uncertainty",
+      "unknown_label_delta_bounds": [
+        1,
+        1
+      ],
+      "strict_submission_known_correct_difference": 1
+    }
+  ],
+  "recommendation_zh": "降低继续调整不确定性奖励权重的优先级。保留均值排序基础，将简单语义失败反馈作为对照；探索反馈可靠性与回退约束、以及候选完整验证完成概率和剩余预算的联合决策。不得仅凭此开发轮或换模型表征宣称新颖性和稳定优越性。冻结最终方案后，在此前未检查的新项目上验证。",
+  "timing_boundary": "Warm resident model candidate-pool-to-decision. Fresh feature/score calls; feedback kernel construction and persistence charged after encoding. Admission queue and cleanup reported separately; no generation or cold-start claim.",
+  "limitations": [
+    "One live repetition per arm/budget. Shared machine load and warm filesystem caches vary; use same-round paired comparisons.",
+    "Cohort deliberately contains all 18 known-repairable development defects; percentages are conditional and not overall benchmark repair rates.",
+    "Same candidates and models were inspected during development. Repeating wall-clock runs does not create new independent defects.",
+    "Unknown correctness remains unknown. Passed tests are not semantic correctness proof.",
+    "All prior Chart/Lang/Math outcomes have been inspected; do not relabel them untouched confirmation."
+  ]
+}

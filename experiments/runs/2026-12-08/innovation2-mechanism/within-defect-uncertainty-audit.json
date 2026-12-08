@@ -1,0 +1,8 @@
+{
+  "scope": "Supplementary descriptive audit of the completed registered run; no new policies or parameters",
+  "minimum_candidates": 5,
+  "defects": 195,
+  "median": 0.7772304324028462,
+  "positive_fraction": 0.9948717948717949,
+  "limitation": "Correlation is not conditional redundancy or proof of no uncertainty benefit; use matched calibration and paired policy comparisons as well."
+}

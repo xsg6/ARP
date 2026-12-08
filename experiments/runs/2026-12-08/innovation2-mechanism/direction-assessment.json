@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "status": "development_diagnostic_complete_live_followup_preflight",
+  "status": "development_diagnostic_and_live_followup_complete",
   "diagnostic_jobs": 9504,
   "main_findings": [
     "Global candidate cost rescaling cannot meaningfully change same-step score/cost rankings without a separate feasibility/completion mechanism.",
@@ -9,14 +9,17 @@
     "Semantic failure-neighborhood feedback had one additional known-correct return at 60 and 240 seconds in historical replay. This is a small, selected development signal, not statistical confirmation.",
     "Stage-specific lexical/semantic feedback and its deadline combination did not beat the simple semantic feedback; retain all negative outcomes."
   ],
-  "recommendation_zh": "建议将创新点二暂改为“语义验证反馈驱动的预算约束补丁验证”，把不确定性奖励降为消融项。重点检验失败反馈能否减少语义重复的无效验证；再单独检验剩余预算与完整验证完成概率的耦合。不得在新一轮数据出来前断言有效或新颖。",
+  "recommendation_zh": "原不确定性奖励机制的独立收益未得到稳定支持。语义失败反馈可继续作为机制实验，但已有 SeAPR 和 AccPR 先例，不能直接改名作为新创新。更值得研究的候选方向是“预算感知、带回退约束的验证反馈调度”：检验反馈何时可迁移、限制错误反馈传播，并将候选完整验证完成概率与剩余预算共同建模。该方向的新颖性和有效性均待验证；当前运行的简单反馈实验不代表已经实现或证明这些扩展。",
   "guardrails": [
     "Live follow-up selected after diagnostic; all 18 known-repairable development defects, 3 arms, 2 budgets, 108 fresh jobs.",
     "No future correctness, validation outcome, or actual runtime enters the selector.",
     "Unknown correctness remains unknown; tests-passed does not establish correctness.",
     "All inspected projects including Chart/Lang/Math are development evidence. Freeze before any newly collected confirmatory project outcomes.",
     "Simple failure-based reranking overlaps SeAPR prior art; a faithful SeAPR comparison requires per-test outcomes, which current aggregate logs lack.",
-    "A later confirmatory cohort should include all prespecified defects, not only those known repairable; report practical absolute success and candidate-availability-conditional performance separately."
+    "A later confirmatory cohort should include all prespecified defects, not only those known repairable; report practical absolute success and candidate-availability-conditional performance separately.",
+    "Compare against AccPR-inspired filtering and a faithful SeAPR implementation when required per-test traces exist; disclose adaptations and never label a simplified similarity baseline as a reproduced published method.",
+    "Do not equate no hard deletion with guaranteed no loss of correct-patch recall under a finite budget.",
+    "Keep potential improvements as research hypotheses until fresh independent evidence supports them."
   ],
   "prior_art": [
     {
@@ -28,7 +31,31 @@
       "name": "Abstain and Validate",
       "url": "https://arxiv.org/abs/2510.03217",
       "relevance": "Risk/abstention-based budget allocation is also an existing research direction."
+    },
+    {
+      "name": "AccPR, ESEC/FSE 2021 Student Research Competition; expanded ACM SRC document",
+      "url": "https://doi.org/10.1145/3468264.3473496",
+      "full_text": "https://src.acm.org/binaries/content/assets/src/2022/chen-yang.pdf",
+      "relevance": "Already combines neural code representations with adaptive filtering of candidates similar to previously validated incorrect patches. Therefore semantic failure feedback alone is not a defensible novelty claim."
     }
   ],
-  "live_root": "/home/keyan/TYY/thesis-experiments/live-feedback-20261208"
+  "live_root": "/home/keyan/TYY/thesis-experiments/live-feedback-20261208",
+  "version": 2,
+  "updated_reason": "Additional targeted literature audit found direct AccPR overlap after the live protocol was frozen; live arms and parameters remain unchanged.",
+  "live_completed_jobs": 108,
+  "live_results": {
+    "mean": {
+      "120": 12,
+      "240": 13
+    },
+    "uncertainty": {
+      "120": 13,
+      "240": 13
+    },
+    "semantic_feedback": {
+      "120": 12,
+      "240": 14
+    }
+  },
+  "live_interpretation": "Local gains in different budgets; no overall dominance or general speedup. Closure-31 provides a concrete feedback order-change case. Independent significance and novelty are not established."
 }

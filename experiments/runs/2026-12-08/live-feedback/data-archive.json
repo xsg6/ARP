@@ -1,0 +1,9 @@
+{
+  "path": "live-feedback-data.zip",
+  "bytes": 5364168,
+  "sha256": "e7d3c106f8ea4554b30bb35715903aa7570e8d95b97518a1d3ab39e1857f2c1a",
+  "files": 1494,
+  "generated_utc": "2026-12-08T03:21:29.628792+00:00",
+  "fresh_tensors": 110,
+  "git_blob_sha": "007829e119313ea82dff5f5ce640c15e89f308b4"
+}

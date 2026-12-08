@@ -1,0 +1,117 @@
+{
+  "pid": 3640508,
+  "physical_gpu": 1,
+  "startup_seconds": 133.42955208895728,
+  "model_loads": [
+    {
+      "model": "unixcoder-base",
+      "load_seconds": 4.858153110835701,
+      "gpu_caps": {
+        "0": 12241928192,
+        "1": 9209446400
+      },
+      "placement": {
+        "embeddings": 0,
+        "encoder.layer.0": 0,
+        "encoder.layer.1": 0,
+        "encoder.layer.2": 0,
+        "encoder.layer.3": 0,
+        "encoder.layer.4": 0,
+        "encoder.layer.5": 0,
+        "encoder.layer.6": 0,
+        "encoder.layer.7": 0,
+        "encoder.layer.8": 0,
+        "encoder.layer.9": 1,
+        "encoder.layer.10": 1,
+        "encoder.layer.11": 1,
+        "pooler": 1
+      }
+    },
+    {
+      "model": "Qwen2.5-Coder-1.5B",
+      "load_seconds": 21.46694141579792,
+      "gpu_caps": {
+        "0": 11822497792,
+        "1": 9119268864
+      },
+      "placement": {
+        "embed_tokens": 0,
+        "layers.0": 0,
+        "layers.1": 0,
+        "layers.2": 0,
+        "layers.3": 0,
+        "layers.4": 0,
+        "layers.5": 0,
+        "layers.6": 0,
+        "layers.7": 0,
+        "layers.8": 0,
+        "layers.9": 0,
+        "layers.10": 0,
+        "layers.11": 1,
+        "layers.12": 1,
+        "layers.13": 1,
+        "layers.14": 1,
+        "layers.15": 1,
+        "layers.16": 1,
+        "layers.17": 1,
+        "layers.18": 1,
+        "layers.19": 1,
+        "layers.20": 1,
+        "layers.21": 1,
+        "layers.22": 1,
+        "layers.23": 1,
+        "layers.24": 1,
+        "layers.25": 1,
+        "layers.26": 1,
+        "layers.27": 1,
+        "norm": 1,
+        "rotary_emb": 1
+      }
+    },
+    {
+      "model": "Qwen2.5-Coder-7B",
+      "load_seconds": 95.41884623700753,
+      "gpu_caps": {
+        "0": 10306256896,
+        "1": 7496073216
+      },
+      "placement": {
+        "embed_tokens": 0,
+        "layers.0": 0,
+        "layers.1": 0,
+        "layers.2": 0,
+        "layers.3": 0,
+        "layers.4": 0,
+        "layers.5": 0,
+        "layers.6": 0,
+        "layers.7": 0,
+        "layers.8": 0,
+        "layers.9": 0,
+        "layers.10": 0,
+        "layers.11": 0,
+        "layers.12": 0,
+        "layers.13": 1,
+        "layers.14": 1,
+        "layers.15": 1,
+        "layers.16": 1,
+        "layers.17": 1,
+        "layers.18": 1,
+        "layers.19": 1,
+        "layers.20": 1,
+        "layers.21": 1,
+        "layers.22": 1,
+        "layers.23": 1,
+        "layers.24": 1,
+        "layers.25": 1,
+        "layers.26": 1,
+        "layers.27": 1,
+        "norm": 1,
+        "rotary_emb": 1
+      }
+    }
+  ],
+  "visible_physical_gpus": "1,5",
+  "cuda_name": "NVIDIA GeForce RTX 4090",
+  "allocated_bytes": 9124583424,
+  "batch": 2
+}
