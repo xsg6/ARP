@@ -1,0 +1,1231 @@
+{
+  "checked_beijing": "2026-12-08T21:27:15.482000+08:00",
+  "pipeline": {
+    "phase": "waiting_for_ods",
+    "pid": 3639725,
+    "utc": "2026-12-08T13:12:16.414667+00:00",
+    "core_neural_heads_complete": true
+  },
+  "neural_heads_completed": 105,
+  "independent_score_recalculation": {
+    "passed": true,
+    "variants": 21,
+    "checks": [
+      {
+        "family": "base",
+        "variant": "diff",
+        "passed": true,
+        "seeds": 5,
+        "auc": 0.4471264367816092,
+        "mrr": 0.2650712109302572
+      },
+      {
+        "family": "base",
+        "variant": "edit_small",
+        "passed": true,
+        "seeds": 5,
+        "auc": 0.2770114942528736,
+        "mrr": 0.2679981853894897
+      },
+      {
+        "family": "base",
+        "variant": "edit_large",
+        "passed": true,
+        "seeds": 5,
+        "auc": 0.2333333333333333,
+        "mrr": 0.24838225145130513
+      },
+      {
+        "family": "base",
+        "variant": "large",
+        "passed": true,
+        "seeds": 5,
+        "auc": 0.24022988505747125,
+        "mrr": 0.22748071652330518
+      },
+      {
+        "family": "base",
+        "variant": "fusion",
+        "passed": true,
+        "seeds": 5,
+        "auc": 0.12873563218390804,
+        "mrr": 0.30962121402624837
+      },
+      {
+        "family": "base",
+        "variant": "mean",
+        "passed": true,
+        "seeds": 5,
+        "auc": 0.33448275862068966,
+        "mrr": 0.27763285906675206
+      },
+      {
+        "family": "base",
+        "variant": "last",
+        "passed": true,
+        "seeds": 5,
+        "auc": 0.6413793103448275,
+        "mrr": 0.29889719544451
+      },
+      {
+        "family": "base",
+        "variant": "no_rank",
+        "passed": true,
+        "seeds": 5,
+        "auc": 0.5873563218390804,
+        "mrr": 0.27981837003576127
+      },
+      {
+        "family": "base",
+        "variant": "equal_edit_large",
+        "passed": true,
+        "seeds": 5,
+        "auc": 0.33218390804597697,
+        "mrr": 0.2860394436481392
+      },
+      {
+        "family": "base",
+        "variant": "equal_fusion",
+        "passed": true,
+        "seeds": 5,
+        "auc": 0.07126436781609195,
+        "mrr": 0.2684241419279782
+      },
+      {
+        "family": "instruct",
+        "variant": "diff",
+        "passed": true,
+        "seeds": 5,
+        "auc": 0.4471264367816092,
+        "mrr": 0.2650712109302572
+      },
+      {
+        "family": "instruct",
+        "variant": "edit_small",
+        "passed": true,
+        "seeds": 5,
+        "auc": 0.35977011494252875,
+        "mrr": 0.2730109217893576
+      },
+      {
+        "family": "instruct",
+        "variant": "edit_large",
+        "passed": true,
+        "seeds": 5,
+        "auc": 0.1425287356321839,
+        "mrr": 0.3426291100204143
+      },
+      {
+        "family": "instruct",
+        "variant": "large",
+        "passed": true,
+        "seeds": 5,
+        "auc": 0.020114942528735632,
+        "mrr": 0.32170196952805646
+      },
+      {
+        "family": "instruct",
+        "variant": "fusion",
+        "passed": true,
+        "seeds": 5,
+        "auc": 0.3103448275862069,
+        "mrr": 0.36632316958403915
+      },
+      {
+        "family": "instruct",
+        "variant": "mean",
+        "passed": true,
+        "seeds": 5,
+        "auc": 0.027586206896551724,
+        "mrr": 0.40063358329948723
+      },
+      {
+        "family": "instruct",
+        "variant": "last",
+        "passed": true,
+        "seeds": 5,
+        "auc": 0.37241379310344824,
+        "mrr": 0.31085014019796625
+      },
+      {
+        "family": "instruct",
+        "variant": "no_rank",
+        "passed": true,
+        "seeds": 5,
+        "auc": 0.24367816091954023,
+        "mrr": 0.38384871735255366
+      },
+      {
+        "family": "instruct",
+        "variant": "equal_edit_large",
+        "passed": true,
+        "seeds": 5,
+        "auc": 0.46781609195402296,
+        "mrr": 0.34682853378505546
+      },
+      {
+        "family": "instruct",
+        "variant": "equal_fusion",
+        "passed": true,
+        "seeds": 5,
+        "auc": 0.5045977011494253,
+        "mrr": 0.3520366710584102
+      },
+      {
+        "family": "deepseek",
+        "variant": "equal_edit_large",
+        "passed": true,
+        "seeds": 5,
+        "auc": 0.07011494252873562,
+        "mrr": 0.26586100623824405
+      }
+    ]
+  },
+  "results": {
+    "base/diff": {
+      "ranks": {
+        "Chart-11": 2,
+        "Chart-13": 7,
+        "Chart-19": 6,
+        "Chart-20": 4,
+        "Lang-16": 2,
+        "Lang-21": 11,
+        "Lang-24": 9,
+        "Lang-26": 31,
+        "Lang-33": 2,
+        "Lang-39": 8,
+        "Lang-51": 18,
+        "Math-105": 8,
+        "Math-22": 1,
+        "Math-4": 10,
+        "Math-41": 8,
+        "Math-50": 2,
+        "Math-59": 7,
+        "Math-69": 25,
+        "Math-70": 5,
+        "Math-72": 1,
+        "Math-77": 16,
+        "Math-82": 4,
+        "Math-85": 13
+      },
+      "metrics": {
+        "passing_known_auc": 0.4471264367816092,
+        "passing_known_count": 73,
+        "unsupported_candidates": 0,
+        "defects": 197,
+        "known_repairable": 23,
+        "mrr": 0.2650712109302572,
+        "hits": {
+          "1": 2,
+          "3": 6,
+          "5": 9,
+          "10": 17,
+          "20": 21,
+          "30": 22,
+          "50": 23
+        }
+      }
+    },
+    "base/edit_small": {
+      "ranks": {
+        "Chart-11": 2,
+        "Chart-13": 2,
+        "Chart-19": 6,
+        "Chart-20": 4,
+        "Lang-16": 10,
+        "Lang-21": 7,
+        "Lang-24": 9,
+        "Lang-26": 13,
+        "Lang-33": 2,
+        "Lang-39": 10,
+        "Lang-51": 22,
+        "Math-105": 13,
+        "Math-22": 1,
+        "Math-4": 11,
+        "Math-41": 2,
+        "Math-50": 1,
+        "Math-59": 7,
+        "Math-69": 15,
+        "Math-70": 12,
+        "Math-72": 13,
+        "Math-77": 3,
+        "Math-82": 5,
+        "Math-85": 10
+      },
+      "metrics": {
+        "passing_known_auc": 0.2770114942528736,
+        "passing_known_count": 73,
+        "unsupported_candidates": 0,
+        "defects": 197,
+        "known_repairable": 23,
+        "mrr": 0.2679981853894897,
+        "hits": {
+          "1": 2,
+          "3": 7,
+          "5": 9,
+          "10": 16,
+          "20": 22,
+          "30": 23,
+          "50": 23
+        }
+      }
+    },
+    "base/edit_large": {
+      "ranks": {
+        "Chart-11": 2,
+        "Chart-13": 2,
+        "Chart-19": 6,
+        "Chart-20": 3,
+        "Lang-16": 8,
+        "Lang-21": 8,
+        "Lang-24": 5,
+        "Lang-26": 21,
+        "Lang-33": 4,
+        "Lang-39": 9,
+        "Lang-51": 3,
+        "Math-105": 17,
+        "Math-22": 2,
+        "Math-4": 10,
+        "Math-41": 3,
+        "Math-50": 1,
+        "Math-59": 7,
+        "Math-69": 21,
+        "Math-70": 12,
+        "Math-72": 10,
+        "Math-77": 14,
+        "Math-82": 4,
+        "Math-85": 3
+      },
+      "metrics": {
+        "passing_known_auc": 0.2333333333333333,
+        "passing_known_count": 73,
+        "unsupported_candidates": 0,
+        "defects": 197,
+        "known_repairable": 23,
+        "mrr": 0.24838225145130513,
+        "hits": {
+          "1": 1,
+          "3": 8,
+          "5": 11,
+          "10": 18,
+          "20": 21,
+          "30": 23,
+          "50": 23
+        }
+      }
+    },
+    "base/large": {
+      "ranks": {
+        "Chart-11": 2,
+        "Chart-13": 4,
+        "Chart-19": 3,
+        "Chart-20": 3,
+        "Lang-16": 5,
+        "Lang-21": 7,
+        "Lang-24": 5,
+        "Lang-26": 25,
+        "Lang-33": 3,
+        "Lang-39": 10,
+        "Lang-51": 23,
+        "Math-105": 15,
+        "Math-22": 2,
+        "Math-4": 11,
+        "Math-41": 3,
+        "Math-50": 1,
+        "Math-59": 7,
+        "Math-69": 18,
+        "Math-70": 12,
+        "Math-72": 12,
+        "Math-77": 17,
+        "Math-82": 4,
+        "Math-85": 11
+      },
+      "metrics": {
+        "passing_known_auc": 0.24022988505747125,
+        "passing_known_count": 73,
+        "unsupported_candidates": 0,
+        "defects": 197,
+        "known_repairable": 23,
+        "mrr": 0.22748071652330518,
+        "hits": {
+          "1": 1,
+          "3": 7,
+          "5": 11,
+          "10": 14,
+          "20": 21,
+          "30": 23,
+          "50": 23
+        }
+      }
+    },
+    "base/fusion": {
+      "ranks": {
+        "Chart-11": 2,
+        "Chart-13": 8,
+        "Chart-19": 2,
+        "Chart-20": 3,
+        "Lang-16": 19,
+        "Lang-21": 7,
+        "Lang-24": 5,
+        "Lang-26": 3,
+        "Lang-33": 2,
+        "Lang-39": 5,
+        "Lang-51": 26,
+        "Math-105": 14,
+        "Math-22": 2,
+        "Math-4": 6,
+        "Math-41": 2,
+        "Math-50": 1,
+        "Math-59": 6,
+        "Math-69": 5,
+        "Math-70": 6,
+        "Math-72": 11,
+        "Math-77": 2,
+        "Math-82": 2,
+        "Math-85": 3
+      },
+      "metrics": {
+        "passing_known_auc": 0.12873563218390804,
+        "passing_known_count": 73,
+        "unsupported_candidates": 0,
+        "defects": 197,
+        "known_repairable": 23,
+        "mrr": 0.30962121402624837,
+        "hits": {
+          "1": 1,
+          "3": 11,
+          "5": 14,
+          "10": 19,
+          "20": 22,
+          "30": 23,
+          "50": 23
+        }
+      }
+    },
+    "base/mean": {
+      "ranks": {
+        "Chart-11": 2,
+        "Chart-13": 2,
+        "Chart-19": 5,
+        "Chart-20": 3,
+        "Lang-16": 4,
+        "Lang-21": 4,
+        "Lang-24": 6,
+        "Lang-26": 25,
+        "Lang-33": 3,
+        "Lang-39": 7,
+        "Lang-51": 23,
+        "Math-105": 17,
+        "Math-22": 1,
+        "Math-4": 9,
+        "Math-41": 4,
+        "Math-50": 2,
+        "Math-59": 5,
+        "Math-69": 21,
+        "Math-70": 12,
+        "Math-72": 12,
+        "Math-77": 24,
+        "Math-82": 1,
+        "Math-85": 4
+      },
+      "metrics": {
+        "passing_known_auc": 0.33448275862068966,
+        "passing_known_count": 73,
+        "unsupported_candidates": 0,
+        "defects": 197,
+        "known_repairable": 23,
+        "mrr": 0.27763285906675206,
+        "hits": {
+          "1": 2,
+          "3": 7,
+          "5": 13,
+          "10": 16,
+          "20": 19,
+          "30": 23,
+          "50": 23
+        }
+      }
+    },
+    "base/last": {
+      "ranks": {
+        "Chart-11": 2,
+        "Chart-13": 6,
+        "Chart-19": 5,
+        "Chart-20": 3,
+        "Lang-16": 8,
+        "Lang-21": 5,
+        "Lang-24": 9,
+        "Lang-26": 17,
+        "Lang-33": 3,
+        "Lang-39": 4,
+        "Lang-51": 4,
+        "Math-105": 3,
+        "Math-22": 3,
+        "Math-4": 9,
+        "Math-41": 2,
+        "Math-50": 1,
+        "Math-59": 5,
+        "Math-69": 13,
+        "Math-70": 8,
+        "Math-72": 12,
+        "Math-77": 4,
+        "Math-82": 1,
+        "Math-85": 3
+      },
+      "metrics": {
+        "passing_known_auc": 0.6413793103448275,
+        "passing_known_count": 73,
+        "unsupported_candidates": 0,
+        "defects": 197,
+        "known_repairable": 23,
+        "mrr": 0.29889719544451,
+        "hits": {
+          "1": 2,
+          "3": 9,
+          "5": 15,
+          "10": 20,
+          "20": 23,
+          "30": 23,
+          "50": 23
+        }
+      }
+    },
+    "base/no_rank": {
+      "ranks": {
+        "Chart-11": 2,
+        "Chart-13": 2,
+        "Chart-19": 3,
+        "Chart-20": 3,
+        "Lang-16": 14,
+        "Lang-21": 8,
+        "Lang-24": 11,
+        "Lang-26": 10,
+        "Lang-33": 2,
+        "Lang-39": 4,
+        "Lang-51": 5,
+        "Math-105": 15,
+        "Math-22": 3,
+        "Math-4": 11,
+        "Math-41": 2,
+        "Math-50": 1,
+        "Math-59": 6,
+        "Math-69": 12,
+        "Math-70": 10,
+        "Math-72": 11,
+        "Math-77": 3,
+        "Math-82": 3,
+        "Math-85": 3
+      },
+      "metrics": {
+        "passing_known_auc": 0.5873563218390804,
+        "passing_known_count": 73,
+        "unsupported_candidates": 0,
+        "defects": 197,
+        "known_repairable": 23,
+        "mrr": 0.27981837003576127,
+        "hits": {
+          "1": 1,
+          "3": 11,
+          "5": 13,
+          "10": 17,
+          "20": 23,
+          "30": 23,
+          "50": 23
+        }
+      }
+    },
+    "base/equal_edit_large": {
+      "ranks": {
+        "Chart-11": 2,
+        "Chart-13": 3,
+        "Chart-19": 3,
+        "Chart-20": 2,
+        "Lang-16": 6,
+        "Lang-21": 9,
+        "Lang-24": 4,
+        "Lang-26": 26,
+        "Lang-33": 2,
+        "Lang-39": 9,
+        "Lang-51": 26,
+        "Math-105": 15,
+        "Math-22": 1,
+        "Math-4": 3,
+        "Math-41": 9,
+        "Math-50": 1,
+        "Math-59": 4,
+        "Math-69": 14,
+        "Math-70": 12,
+        "Math-72": 10,
+        "Math-77": 18,
+        "Math-82": 2,
+        "Math-85": 8
+      },
+      "metrics": {
+        "passing_known_auc": 0.33218390804597697,
+        "passing_known_count": 73,
+        "unsupported_candidates": 0,
+        "defects": 197,
+        "known_repairable": 23,
+        "mrr": 0.2860394436481392,
+        "hits": {
+          "1": 2,
+          "3": 9,
+          "5": 11,
+          "10": 17,
+          "20": 21,
+          "30": 23,
+          "50": 23
+        }
+      }
+    },
+    "base/equal_fusion": {
+      "ranks": {
+        "Chart-11": 2,
+        "Chart-13": 7,
+        "Chart-19": 2,
+        "Chart-20": 2,
+        "Lang-16": 5,
+        "Lang-21": 7,
+        "Lang-24": 6,
+        "Lang-26": 25,
+        "Lang-33": 2,
+        "Lang-39": 10,
+        "Lang-51": 25,
+        "Math-105": 17,
+        "Math-22": 1,
+        "Math-4": 4,
+        "Math-41": 3,
+        "Math-50": 2,
+        "Math-59": 7,
+        "Math-69": 11,
+        "Math-70": 11,
+        "Math-72": 13,
+        "Math-77": 21,
+        "Math-82": 4,
+        "Math-85": 2
+      },
+      "metrics": {
+        "passing_known_auc": 0.07126436781609195,
+        "passing_known_count": 73,
+        "unsupported_candidates": 0,
+        "defects": 197,
+        "known_repairable": 23,
+        "mrr": 0.2684241419279782,
+        "hits": {
+          "1": 1,
+          "3": 8,
+          "5": 11,
+          "10": 16,
+          "20": 20,
+          "30": 23,
+          "50": 23
+        }
+      }
+    },
+    "instruct/diff": {
+      "ranks": {
+        "Chart-11": 2,
+        "Chart-13": 7,
+        "Chart-19": 6,
+        "Chart-20": 4,
+        "Lang-16": 2,
+        "Lang-21": 11,
+        "Lang-24": 9,
+        "Lang-26": 31,
+        "Lang-33": 2,
+        "Lang-39": 8,
+        "Lang-51": 18,
+        "Math-105": 8,
+        "Math-22": 1,
+        "Math-4": 10,
+        "Math-41": 8,
+        "Math-50": 2,
+        "Math-59": 7,
+        "Math-69": 25,
+        "Math-70": 5,
+        "Math-72": 1,
+        "Math-77": 16,
+        "Math-82": 4,
+        "Math-85": 13
+      },
+      "metrics": {
+        "passing_known_auc": 0.4471264367816092,
+        "passing_known_count": 73,
+        "unsupported_candidates": 0,
+        "defects": 197,
+        "known_repairable": 23,
+        "mrr": 0.2650712109302572,
+        "hits": {
+          "1": 2,
+          "3": 6,
+          "5": 9,
+          "10": 17,
+          "20": 21,
+          "30": 22,
+          "50": 23
+        }
+      }
+    },
+    "instruct/edit_small": {
+      "ranks": {
+        "Chart-11": 2,
+        "Chart-13": 4,
+        "Chart-19": 4,
+        "Chart-20": 3,
+        "Lang-16": 3,
+        "Lang-21": 3,
+        "Lang-24": 3,
+        "Lang-26": 14,
+        "Lang-33": 1,
+        "Lang-39": 10,
+        "Lang-51": 19,
+        "Math-105": 9,
+        "Math-22": 2,
+        "Math-4": 2,
+        "Math-41": 5,
+        "Math-50": 2,
+        "Math-59": 5,
+        "Math-69": 10,
+        "Math-70": 10,
+        "Math-72": 17,
+        "Math-77": 8,
+        "Math-82": 4,
+        "Math-85": 13
+      },
+      "metrics": {
+        "passing_known_auc": 0.35977011494252875,
+        "passing_known_count": 73,
+        "unsupported_candidates": 0,
+        "defects": 197,
+        "known_repairable": 23,
+        "mrr": 0.2730109217893576,
+        "hits": {
+          "1": 1,
+          "3": 9,
+          "5": 14,
+          "10": 19,
+          "20": 23,
+          "30": 23,
+          "50": 23
+        }
+      }
+    },
+    "instruct/edit_large": {
+      "ranks": {
+        "Chart-11": 1,
+        "Chart-13": 4,
+        "Chart-19": 1,
+        "Chart-20": 2,
+        "Lang-16": 3,
+        "Lang-21": 3,
+        "Lang-24": 7,
+        "Lang-26": 13,
+        "Lang-33": 2,
+        "Lang-39": 7,
+        "Lang-51": 13,
+        "Math-105": 3,
+        "Math-22": 3,
+        "Math-4": 3,
+        "Math-41": 2,
+        "Math-50": 3,
+        "Math-59": 5,
+        "Math-69": 10,
+        "Math-70": 10,
+        "Math-72": 11,
+        "Math-77": 5,
+        "Math-82": 2,
+        "Math-85": 2
+      },
+      "metrics": {
+        "passing_known_auc": 0.1425287356321839,
+        "passing_known_count": 73,
+        "unsupported_candidates": 0,
+        "defects": 197,
+        "known_repairable": 23,
+        "mrr": 0.3426291100204143,
+        "hits": {
+          "1": 2,
+          "3": 13,
+          "5": 16,
+          "10": 20,
+          "20": 23,
+          "30": 23,
+          "50": 23
+        }
+      }
+    },
+    "instruct/large": {
+      "ranks": {
+        "Chart-11": 2,
+        "Chart-13": 3,
+        "Chart-19": 1,
+        "Chart-20": 2,
+        "Lang-16": 5,
+        "Lang-21": 4,
+        "Lang-24": 8,
+        "Lang-26": 12,
+        "Lang-33": 3,
+        "Lang-39": 8,
+        "Lang-51": 18,
+        "Math-105": 10,
+        "Math-22": 3,
+        "Math-4": 3,
+        "Math-41": 2,
+        "Math-50": 1,
+        "Math-59": 4,
+        "Math-69": 15,
+        "Math-70": 15,
+        "Math-72": 13,
+        "Math-77": 6,
+        "Math-82": 2,
+        "Math-85": 2
+      },
+      "metrics": {
+        "passing_known_auc": 0.020114942528735632,
+        "passing_known_count": 73,
+        "unsupported_candidates": 0,
+        "defects": 197,
+        "known_repairable": 23,
+        "mrr": 0.32170196952805646,
+        "hits": {
+          "1": 2,
+          "3": 11,
+          "5": 14,
+          "10": 18,
+          "20": 23,
+          "30": 23,
+          "50": 23
+        }
+      }
+    },
+    "instruct/fusion": {
+      "ranks": {
+        "Chart-11": 1,
+        "Chart-13": 4,
+        "Chart-19": 3,
+        "Chart-20": 2,
+        "Lang-16": 4,
+        "Lang-21": 3,
+        "Lang-24": 10,
+        "Lang-26": 11,
+        "Lang-33": 1,
+        "Lang-39": 8,
+        "Lang-51": 3,
+        "Math-105": 3,
+        "Math-22": 2,
+        "Math-4": 3,
+        "Math-41": 2,
+        "Math-50": 2,
+        "Math-59": 6,
+        "Math-69": 14,
+        "Math-70": 10,
+        "Math-72": 14,
+        "Math-77": 5,
+        "Math-82": 1,
+        "Math-85": 3
+      },
+      "metrics": {
+        "passing_known_auc": 0.3103448275862069,
+        "passing_known_count": 73,
+        "unsupported_candidates": 0,
+        "defects": 197,
+        "known_repairable": 23,
+        "mrr": 0.36632316958403915,
+        "hits": {
+          "1": 3,
+          "3": 13,
+          "5": 16,
+          "10": 20,
+          "20": 23,
+          "30": 23,
+          "50": 23
+        }
+      }
+    },
+    "instruct/mean": {
+      "ranks": {
+        "Chart-11": 1,
+        "Chart-13": 3,
+        "Chart-19": 1,
+        "Chart-20": 2,
+        "Lang-16": 3,
+        "Lang-21": 1,
+        "Lang-24": 7,
+        "Lang-26": 19,
+        "Lang-33": 2,
+        "Lang-39": 8,
+        "Lang-51": 18,
+        "Math-105": 14,
+        "Math-22": 1,
+        "Math-4": 4,
+        "Math-41": 3,
+        "Math-50": 1,
+        "Math-59": 4,
+        "Math-69": 14,
+        "Math-70": 11,
+        "Math-72": 14,
+        "Math-77": 3,
+        "Math-82": 2,
+        "Math-85": 5
+      },
+      "metrics": {
+        "passing_known_auc": 0.027586206896551724,
+        "passing_known_count": 73,
+        "unsupported_candidates": 0,
+        "defects": 197,
+        "known_repairable": 23,
+        "mrr": 0.40063358329948723,
+        "hits": {
+          "1": 5,
+          "3": 12,
+          "5": 15,
+          "10": 17,
+          "20": 23,
+          "30": 23,
+          "50": 23
+        }
+      }
+    },
+    "instruct/last": {
+      "ranks": {
+        "Chart-11": 2,
+        "Chart-13": 3,
+        "Chart-19": 5,
+        "Chart-20": 4,
+        "Lang-16": 6,
+        "Lang-21": 2,
+        "Lang-24": 8,
+        "Lang-26": 11,
+        "Lang-33": 5,
+        "Lang-39": 6,
+        "Lang-51": 5,
+        "Math-105": 3,
+        "Math-22": 4,
+        "Math-4": 11,
+        "Math-41": 2,
+        "Math-50": 1,
+        "Math-59": 5,
+        "Math-69": 18,
+        "Math-70": 13,
+        "Math-72": 13,
+        "Math-77": 2,
+        "Math-82": 1,
+        "Math-85": 3
+      },
+      "metrics": {
+        "passing_known_auc": 0.37241379310344824,
+        "passing_known_count": 73,
+        "unsupported_candidates": 0,
+        "defects": 197,
+        "known_repairable": 23,
+        "mrr": 0.31085014019796625,
+        "hits": {
+          "1": 2,
+          "3": 9,
+          "5": 15,
+          "10": 18,
+          "20": 23,
+          "30": 23,
+          "50": 23
+        }
+      }
+    },
+    "instruct/no_rank": {
+      "ranks": {
+        "Chart-11": 1,
+        "Chart-13": 3,
+        "Chart-19": 6,
+        "Chart-20": 2,
+        "Lang-16": 6,
+        "Lang-21": 1,
+        "Lang-24": 5,
+        "Lang-26": 11,
+        "Lang-33": 1,
+        "Lang-39": 5,
+        "Lang-51": 22,
+        "Math-105": 10,
+        "Math-22": 3,
+        "Math-4": 4,
+        "Math-41": 1,
+        "Math-50": 1,
+        "Math-59": 6,
+        "Math-69": 17,
+        "Math-70": 10,
+        "Math-72": 12,
+        "Math-77": 5,
+        "Math-82": 3,
+        "Math-85": 2
+      },
+      "metrics": {
+        "passing_known_auc": 0.24367816091954023,
+        "passing_known_count": 73,
+        "unsupported_candidates": 0,
+        "defects": 197,
+        "known_repairable": 23,
+        "mrr": 0.38384871735255366,
+        "hits": {
+          "1": 5,
+          "3": 10,
+          "5": 14,
+          "10": 19,
+          "20": 22,
+          "30": 23,
+          "50": 23
+        }
+      }
+    },
+    "instruct/equal_edit_large": {
+      "ranks": {
+        "Chart-11": 1,
+        "Chart-13": 6,
+        "Chart-19": 1,
+        "Chart-20": 1,
+        "Lang-16": 5,
+        "Lang-21": 6,
+        "Lang-24": 11,
+        "Lang-26": 11,
+        "Lang-33": 3,
+        "Lang-39": 7,
+        "Lang-51": 7,
+        "Math-105": 3,
+        "Math-22": 4,
+        "Math-4": 2,
+        "Math-41": 3,
+        "Math-50": 2,
+        "Math-59": 2,
+        "Math-69": 3,
+        "Math-70": 7,
+        "Math-72": 18,
+        "Math-77": 3,
+        "Math-82": 4,
+        "Math-85": 9
+      },
+      "metrics": {
+        "passing_known_auc": 0.46781609195402296,
+        "passing_known_count": 73,
+        "unsupported_candidates": 0,
+        "defects": 197,
+        "known_repairable": 23,
+        "mrr": 0.34682853378505546,
+        "hits": {
+          "1": 3,
+          "3": 11,
+          "5": 14,
+          "10": 20,
+          "20": 23,
+          "30": 23,
+          "50": 23
+        }
+      }
+    },
+    "instruct/equal_fusion": {
+      "ranks": {
+        "Chart-11": 1,
+        "Chart-13": 6,
+        "Chart-19": 2,
+        "Chart-20": 2,
+        "Lang-16": 4,
+        "Lang-21": 4,
+        "Lang-24": 10,
+        "Lang-26": 22,
+        "Lang-33": 2,
+        "Lang-39": 9,
+        "Lang-51": 6,
+        "Math-105": 8,
+        "Math-22": 1,
+        "Math-4": 2,
+        "Math-41": 2,
+        "Math-50": 1,
+        "Math-59": 6,
+        "Math-69": 9,
+        "Math-70": 8,
+        "Math-72": 16,
+        "Math-77": 6,
+        "Math-82": 4,
+        "Math-85": 2
+      },
+      "metrics": {
+        "passing_known_auc": 0.5045977011494253,
+        "passing_known_count": 73,
+        "unsupported_candidates": 0,
+        "defects": 197,
+        "known_repairable": 23,
+        "mrr": 0.3520366710584102,
+        "hits": {
+          "1": 3,
+          "3": 9,
+          "5": 12,
+          "10": 21,
+          "20": 22,
+          "30": 23,
+          "50": 23
+        }
+      }
+    },
+    "deepseek/equal_edit_large": {
+      "ranks": {
+        "Chart-11": 1,
+        "Chart-13": 5,
+        "Chart-19": 4,
+        "Chart-20": 3,
+        "Lang-16": 12,
+        "Lang-21": 5,
+        "Lang-24": 12,
+        "Lang-26": 27,
+        "Lang-33": 4,
+        "Lang-39": 2,
+        "Lang-51": 14,
+        "Math-105": 3,
+        "Math-22": 2,
+        "Math-4": 6,
+        "Math-41": 7,
+        "Math-50": 2,
+        "Math-59": 5,
+        "Math-69": 17,
+        "Math-70": 3,
+        "Math-72": 17,
+        "Math-77": 16,
+        "Math-82": 4,
+        "Math-85": 2
+      },
+      "metrics": {
+        "passing_known_auc": 0.07011494252873562,
+        "passing_known_count": 73,
+        "unsupported_candidates": 0,
+        "defects": 197,
+        "known_repairable": 23,
+        "mrr": 0.26586100623824405,
+        "hits": {
+          "1": 1,
+          "3": 8,
+          "5": 14,
+          "10": 16,
+          "20": 22,
+          "30": 23,
+          "50": 23
+        }
+      }
+    },
+    "adapted_entropy": {
+      "ranks": {
+        "Chart-11": 1,
+        "Chart-13": 6,
+        "Chart-19": 6,
+        "Chart-20": 1,
+        "Lang-16": 4,
+        "Lang-21": 5,
+        "Lang-24": 3,
+        "Lang-26": 23,
+        "Lang-33": 2,
+        "Lang-39": 10,
+        "Lang-51": 26,
+        "Math-105": 12,
+        "Math-22": 2,
+        "Math-4": 8,
+        "Math-41": 7,
+        "Math-50": 4,
+        "Math-59": 1,
+        "Math-69": 23,
+        "Math-70": 1,
+        "Math-72": 10,
+        "Math-77": 20,
+        "Math-82": 3,
+        "Math-85": 10
+      },
+      "metrics": {
+        "known_repairable": 23,
+        "mrr": 0.3272438494083106,
+        "hits": {
+          "1": 4,
+          "3": 8,
+          "5": 11,
+          "10": 18,
+          "20": 20,
+          "30": 23,
+          "50": 23
+        },
+        "passing_known_auc": 0.6517241379310345,
+        "passing_known_count": 73
+      }
+    },
+    "generation_score": {
+      "ranks": {
+        "Chart-11": 1,
+        "Chart-13": 3,
+        "Chart-19": 3,
+        "Chart-20": 1,
+        "Lang-16": 1,
+        "Lang-21": 1,
+        "Lang-24": 4,
+        "Lang-26": 16,
+        "Lang-33": 2,
+        "Lang-39": 9,
+        "Lang-51": 25,
+        "Math-105": 7,
+        "Math-22": 3,
+        "Math-4": 4,
+        "Math-41": 5,
+        "Math-50": 3,
+        "Math-59": 2,
+        "Math-69": 22,
+        "Math-70": 1,
+        "Math-72": 7,
+        "Math-77": 20,
+        "Math-82": 2,
+        "Math-85": 7
+      },
+      "metrics": {
+        "known_repairable": 23,
+        "mrr": 0.4030856703682791,
+        "hits": {
+          "1": 5,
+          "3": 12,
+          "5": 15,
+          "10": 19,
+          "20": 21,
+          "30": 23,
+          "50": 23
+        },
+        "passing_known_auc": 0.21379310344827587,
+        "passing_known_count": 73
+      }
+    }
+  },
+  "paired": [
+    {
+      "left": "instruct/large",
+      "right": "adapted_entropy",
+      "mean_rr_difference": -0.005541879880254177,
+      "descriptive_95": [
+        -0.17340723679806855,
+        0.1574385359179783
+      ],
+      "defects": 23
+    },
+    {
+      "left": "deepseek/equal_edit_large",
+      "right": "instruct/equal_edit_large",
+      "mean_rr_difference": -0.08096752754681144,
+      "descriptive_95": [
+        -0.19756424424183375,
+        0.021794980234078765
+      ],
+      "defects": 23
+    }
+  ],
+  "ods": {
+    "processed": 1382,
+    "total": 9321,
+    "supported": 1178,
+    "errors": {
+      "ValueError('Coming returned no feature families for the patch')": 108,
+      "TimeoutError('Coming feature deadline 120 seconds')": 77,
+      "RuntimeError('Coming exited 1')": 19
+    }
+  },
+  "limitations": [
+    "Previously inspected target projects are exploratory, not independent confirmation.",
+    "Ranking denominator is 23 defects with a known correct candidate among 197 target defects; classification AUC uses 73 known-label test-passing candidates.",
+    "Full ODS/final comparison still pending; native external methods and real cold validation budgets not started."
+  ]
+}
