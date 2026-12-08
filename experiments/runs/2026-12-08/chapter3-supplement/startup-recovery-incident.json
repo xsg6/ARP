@@ -1,0 +1,54 @@
+{
+  "utc": "2026-12-08T11:30:20.097569+00:00",
+  "reason": "Base training result serialization failed on numpy.int64; preserve completed head checkpoint and restart after a record-writing-only fix.",
+  "processes": [
+    {
+      "pid": 3570082,
+      "ppid": 1,
+      "pgid": 3570082,
+      "cmd": "/home/keyan/TYY/.venv/bin/python run_pipeline.py"
+    },
+    {
+      "pid": 3570097,
+      "ppid": 3570082,
+      "pgid": 3570097,
+      "cmd": "/home/keyan/TYY/.venv/bin/python train_compare.py --feature-set base"
+    },
+    {
+      "pid": 3570098,
+      "ppid": 3570082,
+      "pgid": 3570098,
+      "cmd": "/home/keyan/TYY/.venv/bin/python ods_supplement.py"
+    },
+    {
+      "pid": 3570099,
+      "ppid": 3570082,
+      "pgid": 3570099,
+      "cmd": "/home/keyan/TYY/.venv/bin/python download_models.py"
+    },
+    {
+      "pid": 3578416,
+      "ppid": 3570098,
+      "pgid": 3578416,
+      "cmd": "java -Xmx1g -XX:ActiveProcessorCount=2 -classpath /home/keyan/TYY/tools/ods-coming/coming-5.2.0-jar-with-dependencies.jar fr.inria.coming.main.ComingMain -input files -mode features -location /home/keyan/TYY/thesis-experiments/chapter3-supplement-20261208/ods/work/tmpyd_9hkvv/input -output /home/keyan/TYY/thesis-experiments/chapter3-supplement-20261208/ods/work/tmpyd_9hkvv/out"
+    },
+    {
+      "pid": 3593617,
+      "ppid": 3570098,
+      "pgid": 3593617,
+      "cmd": "java -Xmx1g -XX:ActiveProcessorCount=2 -classpath /home/keyan/TYY/tools/ods-coming/coming-5.2.0-jar-with-dependencies.jar fr.inria.coming.main.ComingMain -input files -mode features -location /home/keyan/TYY/thesis-experiments/chapter3-supplement-20261208/ods/work/tmpph0ux_xp/input -output /home/keyan/TYY/thesis-experiments/chapter3-supplement-20261208/ods/work/tmpph0ux_xp/out"
+    },
+    {
+      "pid": 3595584,
+      "ppid": 3570098,
+      "pgid": 3595584,
+      "cmd": "defects4j checkout"
+    },
+    {
+      "pid": 3595673,
+      "ppid": 3595584,
+      "pgid": 3595584,
+      "cmd": "svn -r 749 co file:///home/keyan/TYY/tools/defects4j/project_repos/jfreechart/trunk /home/keyan/TYY/thesis-experiments/chapter3-supplement-20261208/ods/work/Chart-15-0w05or3u/repo"
+    }
+  ]
+}

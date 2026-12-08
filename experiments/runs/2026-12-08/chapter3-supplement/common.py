@@ -3,8 +3,13 @@ import datetime,hashlib,json,os,subprocess
 ROOT=Path(__file__).resolve().parent
 BASE=ROOT.parent
 def read(p):return json.loads(Path(p).read_bytes())
+def json_scalar(value):
+ if type(value).__module__.startswith('numpy') and hasattr(value,'item'):
+  return value.item()
+ raise TypeError('Unsupported JSON value: '+type(value).__name__)
+
 def save(p,x):
- p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);q=p.with_suffix(p.suffix+'.partial');q.write_text(json.dumps(x,indent=2,ensure_ascii=False,allow_nan=False)+'\n');q.replace(p)
+ p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);q=p.with_suffix(p.suffix+'.partial');q.write_text(json.dumps(x,indent=2,ensure_ascii=False,allow_nan=False,default=json_scalar)+'\n');q.replace(p)
 def utc():return datetime.datetime.now(datetime.timezone.utc).isoformat()
 def sha(p):
  with Path(p).open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()

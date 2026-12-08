@@ -1,0 +1,69 @@
+{
+  "utc": "2026-12-08T11:29:39.541259+00:00",
+  "launch": {
+    "pid": 3570082,
+    "utc": "2026-12-08T11:28:57.685763+00:00",
+    "root": "/home/keyan/TYY/thesis-experiments/chapter3-supplement-20261208",
+    "preregistration_commit": "7339f46a5361260c2e19e467fc198979ec534c79",
+    "planned_neural_heads": 105,
+    "planned_ods_seeds": 5,
+    "mode": "detached_background",
+    "pipeline_log": "logs/pipeline.log",
+    "status_file": "pipeline-status.json"
+  },
+  "status": {
+    "phase": "base_cache_ablation_and_model_download",
+    "pid": 3570082,
+    "utc": "2026-12-08T11:28:57.914778+00:00",
+    "planned_heads": 105
+  },
+  "stages": {
+    "downloads": {
+      "pid": 3570099,
+      "utc": "2026-12-08T11:28:57.918699+00:00",
+      "command": [
+        "/home/keyan/TYY/.venv/bin/python",
+        "download_models.py"
+      ],
+      "alive": true,
+      "log_tail": "{\"model\": \"deepseek-coder-6.7b-instruct\", \"file\": \"LICENSE\", \"verified\": true}\n{\"model\": \"Qwen2.5-Coder-1.5B-Instruct\", \"file\": \"LICENSE\", \"verified\": true}\n{\"model\": \"deepseek-coder-6.7b-instruct\", \"file\": \"config.json\", \"verified\": true}\n{\"model\": \"Qwen2.5-Coder-1.5B-Instruct\", \"file\": \"config.json\", \"verified\": true}\n{\"model\": \"deepseek-coder-6.7b-instruct\", \"file\": \"configuration.json\", \"verified\": true}\n{\"model\": \"Qwen2.5-Coder-1.5B-Instruct\", \"file\": \"configuration.json\", \"verified\": true}\n{\"model\": \"deepseek-coder-6.7b-instruct\", \"file\": \"generation_config.json\", \"verified\": true}\n{\"model\": \"Qwen2.5-Coder-1.5B-Instruct\", \"file\": \"generation_config.json\", \"verified\": true}\n{\"model\": \"Qwen2.5-Coder-1.5B-Instruct\", \"file\": \"merges.txt\", \"verified\": true}\n"
+    },
+    "base-training": {
+      "pid": 3570097,
+      "utc": "2026-12-08T11:28:57.919025+00:00",
+      "command": [
+        "/home/keyan/TYY/.venv/bin/python",
+        "train_compare.py",
+        "--feature-set",
+        "base"
+      ],
+      "alive": true,
+      "log_tail": " line 238, in dumps\n    **kw).encode(obj)\n          ^^^^^^^^^^^\n  File \"/usr/lib/python3.12/json/encoder.py\", line 202, in encode\n    chunks = list(chunks)\n             ^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/json/encoder.py\", line 432, in _iterencode\n    yield from _iterencode_dict(o, _current_indent_level)\n  File \"/usr/lib/python3.12/json/encoder.py\", line 406, in _iterencode_dict\n    yield from chunks\n  File \"/usr/lib/python3.12/json/encoder.py\", line 406, in _iterencode_dict\n    yield from chunks\n  File \"/usr/lib/python3.12/json/encoder.py\", line 326, in _iterencode_list\n    yield from chunks\n  File \"/usr/lib/python3.12/json/encoder.py\", line 406, in _iterencode_dict\n    yield from chunks\n  File \"/usr/lib/python3.12/json/encoder.py\", line 439, in _iterencode\n    o = _default(o)\n        ^^^^^^^^^^^\n  File \"/usr/lib/python3.12/json/encoder.py\", line 180, in default\n    raise TypeError(f'Object of type {o.__class__.__name__} '\nTypeError: Object of type int64 is not JSON serializable\n"
+    },
+    "ods": {
+      "pid": 3570098,
+      "utc": "2026-12-08T11:28:57.918760+00:00",
+      "command": [
+        "/home/keyan/TYY/.venv/bin/python",
+        "ods_supplement.py"
+      ],
+      "alive": true,
+      "log_tail": "{\"defect\": \"Chart-11\", \"ods_candidates\": 3, \"finished\": true}\n"
+    }
+  },
+  "base_runtime": {
+    "gpu": {
+      "index": 1,
+      "uuid": "GPU-699bf5b3-548a-5dd9-fe25-7958574e40b3",
+      "free": 21333
+    },
+    "utc": "2026-12-08T11:29:24+00:00",
+    "features": "base",
+    "fit": 28,
+    "validation": 22,
+    "known_label_training_only": true,
+    "cache_sha256": "eb0a2ddd5ebe2c912998d02c1c9858684d33d1c5b4573cfa2c7fe6a1a7f584d8"
+  },
+  "ods_candidate_records": 14,
+  "scope": "Startup verification only. Long-running stages proceed detached; completion and result publication require a subsequent check."
+}

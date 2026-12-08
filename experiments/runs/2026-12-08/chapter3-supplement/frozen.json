@@ -2,7 +2,7 @@
   "utc": "2026-12-08T11:21:04.070626+00:00",
   "files": {
     "check_implementation.py": "dea8e1a86f82bb5299c6ebb72a6058c80413be5d64ddca93dfd3e59a0074ea9f",
-    "common.py": "b08480c2e83418bfd3a822df27453357c2757827c28e8744bb4b1cced7cd665d",
+    "common.py": "979a650cbf2fb08441f1314c8960865936d459703bc5792e7a01eb849caba2e0",
     "dataset-audit.json": "8de73173e2b5f1d85b6241e6ba2291dc33a1f8f4c370abcc4ac8e7ee4422a15f",
     "download_models.py": "af3b2fa14b1296508fdee2a44b6c8999bafc5052c0cec2e2afcd0066a5345166",
     "evaluate_extras.py": "874d994f97004d7a1284bde9898f68b235323c98d0bc422e1fcaa2180e408c74",
@@ -36,5 +36,16 @@
       }
     ],
     "checkpoint_resume": "Require both feature tensor and row metadata before skipping a defect; model reloads have bounded retries as well as initial load."
-  }
+  },
+  "postlaunch_amendments": [
+    {
+      "utc": "2026-12-08T11:31:22.068382+00:00",
+      "reason": "Serialize NumPy scalar metrics to standard JSON scalars; no changes to features, labels, splits, hyperparameters, seeds, scoring or metrics.",
+      "before": "b08480c2e83418bfd3a822df27453357c2757827c28e8744bb4b1cced7cd665d",
+      "after": "979a650cbf2fb08441f1314c8960865936d459703bc5792e7a01eb849caba2e0",
+      "observed_checkpoint_heads": 5,
+      "incident": "startup-recovery-incident.json",
+      "original_preregistration_commit": "7339f46a5361260c2e19e467fc198979ec534c79"
+    }
+  ]
 }

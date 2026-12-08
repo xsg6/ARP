@@ -1,0 +1,10 @@
+{
+  "integer": 2,
+  "boolean": true,
+  "float": 0.5,
+  "nested": [
+    {
+      "n": 3
+    }
+  ]
+}
