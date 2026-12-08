@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "checks": [
+    "exact-context-reconstruction",
+    "explicit-insertion-gap",
+    "common-initial-prompt",
+    "selected-previous-only-feedback",
+    "independent-resampling-control",
+    "unchanged-parser"
+  ]
+}

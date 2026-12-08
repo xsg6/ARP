@@ -1,0 +1,104 @@
+{
+  "Closure-41": {
+    "id": "Closure-41",
+    "replacements": [
+      "      while (oldParams.hasNext()) {\n        paramBuilder.newParameterFromNode(oldParams.next());\n      }",
+      "    if (!isVarArgs) {\n      while (oldParameterType != null && !isVarArgs) {\n        builder.newParameterFromNode(oldParameterType);\n        oldParameterType = oldParameterType.getNext();\n      }\n    }"
+    ]
+  },
+  "Closure-115": {
+    "id": "Closure-115",
+    "replacements": [
+      "",
+      ""
+    ]
+  },
+  "Closure-46": {
+    "id": "Closure-46",
+    "replacements": [
+      ""
+    ]
+  },
+  "Closure-83": {
+    "id": "Closure-83",
+    "replacements": [
+      "        String param = null;\n        try {\n          param = params.getParameter(0);\n        } catch (CmdLineException e) {}"
+    ]
+  },
+  "Mockito-25": {
+    "id": "Mockito-25",
+    "replacements": [
+      "import org.mockito.MockSettings;",
+      "import static org.mockito.Mockito.mock;\nimport static org.mockito.Mockito.withSettings;",
+      "        return getMock(invocation, returnTypeGenericMetadata);\n    }\n\n    private Object getMock(InvocationOnMock invocation, GenericMetadataSupport returnTypeGenericMetadata) throws Throwable {",
+      "        return recordDeepStubMock(createNewDeepStubMock(returnTypeGenericMetadata), container);",
+      "    private Object createNewDeepStubMock(GenericMetadataSupport returnTypeGenericMetadata) {\n        return mock(\n                returnTypeGenericMetadata.rawType(),\n                withSettingsUsing(returnTypeGenericMetadata)\n        );\n    }\n\n    private MockSettings withSettingsUsing(GenericMetadataSupport returnTypeGenericMetadata) {\n        MockSettings mockSettings =\n                returnTypeGenericMetadata.rawExtraInterfaces().length > 0 ?\n                withSettings().extraInterfaces(returnTypeGenericMetadata.rawExtraInterfaces())\n                : withSettings();\n\n        return mockSettings\n                .defaultAnswer(returnsDeepStubsAnswerUsing(returnTypeGenericMetadata));\n    }\n\n    private ReturnsDeepStubs returnsDeepStubsAnswerUsing(final GenericMetadataSupport returnTypeGenericMetadata) {\n        return new ReturnsDeepStubs() {\n            @Override\n            protected GenericMetadataSupport actualParameterizedType(Object mock) {\n                return returnTypeGenericMetadata;\n            }\n        };\n    }\n\n    private Object recordDeepStubMock(final Object mock, InvocationContainerImpl container) throws Throwable {"
+    ]
+  },
+  "Mockito-6": {
+    "id": "Mockito-6",
+    "replacements": [
+      "        return reportMatcher(new InstanceOf(Boolean.class)).returnFalse();",
+      "        return reportMatcher(new InstanceOf(Byte.class)).returnZero();",
+      "        return reportMatcher(new InstanceOf(Character.class)).returnChar();",
+      "        return reportMatcher(new InstanceOf(Integer.class)).returnZero();",
+      "        return reportMatcher(new InstanceOf(Long.class)).returnZero();",
+      "        return reportMatcher(new InstanceOf(Float.class)).returnZero();",
+      "        return reportMatcher(new InstanceOf(Double.class)).returnZero();",
+      "        return reportMatcher(new InstanceOf(Short.class)).returnZero();",
+      "        return (T) reportMatcher(new InstanceOf(Object.class)).returnNull();",
+      "        return (T) reportMatcher(new InstanceOf(clazz)).returnFor(clazz);",
+      "        return (T) reportMatcher(Any.ANY).returnNull();",
+      "        return reportMatcher(new InstanceOf(String.class)).returnString();",
+      "        return reportMatcher(new InstanceOf(List.class)).returnList();",
+      "        return anyList();",
+      "        return reportMatcher(new InstanceOf(Set.class)).returnSet();",
+      "        return anySet();",
+      "        return reportMatcher(new InstanceOf(Map.class)).returnMap();",
+      "        return anyMap();",
+      "        return reportMatcher(new InstanceOf(Collection.class)).returnList();",
+      "        return anyCollection();"
+    ]
+  },
+  "Mockito-12": {
+    "id": "Mockito-12",
+    "replacements": [
+      "            if (actual instanceof Class) {\n                return (Class) actual;\n            } else if (actual instanceof ParameterizedType) {\n                //in case of nested generics we don't go deep\n                return (Class) ((ParameterizedType) actual).getRawType();\n            }"
+    ]
+  },
+  "Mockito-28": {
+    "id": "Mockito-28",
+    "replacements": [
+      "            Object injected = mockCandidateFilter.filterCandidate(mocks, field, fieldInstance).thenInject();\n            mocks.remove(injected);"
+    ]
+  },
+  "Time-12": {
+    "id": "Time-12",
+    "replacements": [
+      "        int era = calendar.get(Calendar.ERA);\n        int yearOfEra = calendar.get(Calendar.YEAR);\n        return new LocalDate(\n            (era == GregorianCalendar.AD ? yearOfEra : 1 - yearOfEra),",
+      "        if (date.getTime() < 0) {\n            // handle years in era BC\n            GregorianCalendar cal = new GregorianCalendar();\n            cal.setTime(date);\n            return fromCalendarFields(cal);\n        }",
+      "        int era = calendar.get(Calendar.ERA);\n        int yearOfEra = calendar.get(Calendar.YEAR);\n        return new LocalDateTime(\n            (era == GregorianCalendar.AD ? yearOfEra : 1 - yearOfEra),",
+      "        if (date.getTime() < 0) {\n            // handle years in era BC\n            GregorianCalendar cal = new GregorianCalendar();\n            cal.setTime(date);\n            return fromCalendarFields(cal);\n        }"
+    ]
+  },
+  "Time-13": {
+    "id": "Time-13",
+    "replacements": [
+      "                sum = (valueLong < 0 ? Math.max(sum, 5) : Math.max(sum, 4));",
+      "            int bufLen = buf.length();",
+      "                    if (valueLong < 0 && valueLong > -DateTimeConstants.MILLIS_PER_SECOND) {\n                        buf.insert(bufLen, '-');\n                    }"
+    ]
+  },
+  "Time-11": {
+    "id": "Time-11",
+    "replacements": [
+      "    static ThreadLocal<Boolean> cVerbose = new ThreadLocal<Boolean>() {\n        protected Boolean initialValue() {\n            return Boolean.FALSE;\n        }\n    };"
+    ]
+  },
+  "Time-15": {
+    "id": "Time-15",
+    "replacements": [
+      "                if (val1 == Long.MIN_VALUE) {\n                    throw new ArithmeticException(\"Multiplication overflows a long: \" + val1 + \" * \" + val2);\n                }"
+    ]
+  }
+}

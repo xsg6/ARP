@@ -1,0 +1,2179 @@
+[
+  {
+    "id": "00f034650341096d3f938764050c5092ed3509def4af13f9cf1b4e33bce8114e",
+    "defect": "Closure-115",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "01cdbee28485d61c030deba32cd7d784ad28da5c514c947bc494d44e6ca3ba5a",
+    "defect": "Closure-46",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "020b763f31e5afc28c6d3ec61218208e565b45ecf3b2be3ec5e78ad6dc2d8333",
+    "defect": "Closure-46",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "02528e5a981c1a8fb40ae811b294138b21673985e10eafc0f3649aeb2f1f18aa",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "0263598874006a61b7efee1b7abbb0f0976ea892a79e5adc6faa5c46e24834c3",
+    "defect": "Closure-115",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "05567d427e100d1ff53bb6e5a6b3d889a8744b0f5f78e5cd63b174a2d778bf29",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "06b603d52c7dc9e5e64100ad12cde638e66205c15d4fbbb37a95d2d0507f6ea0",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "07a7b68054200960877b8951d0e8b1a6cb6884a1f9ec25b4e3747523bd9ecb72",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "07f285a99bb1cc89fad6d3d5121686ad18a6acf28d7888ebe55a6211cbf52cec",
+    "defect": "Time-13",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "0967fd45aa5749eb887d77bd7b0f098a0fb62a2bd8cb008ee1288b4f8b0540a4",
+    "defect": "Closure-115",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "0a04cf195dbc308a1df305c5a1f635a9bf5bd7f6bae3df249ea5400346ca49f0",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "0b160724b682e687455d7ccf75ad70a8571d0987bbe0d429d5f66a68bcf438c3",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "0ca3e85a8166d0119d157074f1484a5d3b8216748506673d998672c221c38436",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "0d79d8681e455437719f9ad787d8b81febaab97ea6fc3e0426cfc88909a0cf2f",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "0d83667791dac49b028c1d0671eaa4eaa260508ca3715cdec1442eb70c568d92",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "0db3d7b26eb523a0f670123cd1d8df2f60fbe5f3d79251b32f94bebbaac79a27",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "0dd3c6d9b26149f88d9ea9fd147cde5b382a77333d9b3fc1e28bdd7fb2f91725",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "0e93d3df9cc97a140d3c44d286ce454872af69bd1553cc60a25ceebf89e79089",
+    "defect": "Time-15",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "0f24b67d69251a8e30426fc7bfec90052350876f50157497079e3ff08bee04b0",
+    "defect": "Closure-46",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "0f8db7d5cc889ed0eff1e253210082a07f4a79c22f70d6ef632e424f6897cfa0",
+    "defect": "Closure-46",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "0fe0dbbd8f57d88e7fb30e4a211583d4d1326ef13f381d5f6d66270383e3e160",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "108d1f2c40b4201253bfed4be144a65d8ec3e9500e5ff98a8d612b7ace0c2987",
+    "defect": "Closure-46",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "11812835fecf197b4a4c4995432eb3eca093263494bcb919dfd4c8de3aea10d4",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "11faf9a76324a26ddd6095a250520870387384c35e4d4dc60b2c33e8ba59a9ad",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "13535ae6efcff703c15d13344288aa270308cfa6dc766f42df3ae0e99993bafd",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "137c72772910bf4dfe48c2cc4e3e63679a500208f2ae7e3d4b6405045cb14335",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "13ac489c216310f2aa797323f951d8070667fcbc65df82cee975d189416b3b1a",
+    "defect": "Closure-46",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "176618a32c1bb7a5533915a0f235848eee561b4714963d151160b002dd2bf0f3",
+    "defect": "Mockito-6",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "179a0fa77b3b1d56ca559484a38002695989364337886aaa677dcfb7ecbbde42",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "184b86698a75db38418d6c8b45e4bb7f898fb88f7ebc077e9239eeb823d53b9a",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "1859025012115cdfa77759878398bb18931c0f65895cac52ea47fc12b32aaad0",
+    "defect": "Time-15",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "19b4e9afcfedfd4885038d532ca76519012a945cfe1e42759121a2fd355199c6",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "19e419dfb6c1f1ead9a9d56756cba99254682fdefebf79a5c1a3ca6d97cd0451",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "1a85c1999c8ca93149eab33216036682d47158168b44411fba214cb812cd63d0",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "1ba6b1b30b84ba359316239ed58f9282e3928ca217fef00003f594bfa6a3a849",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "1cef7526a3737e91d0ded62f4b11e674a7e292a47cd7cade6e3415ac4ae7ee08",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "1cf2a856d144ea312f36152a04b4f841b782110446f7d73eb90d87ca11b40706",
+    "defect": "Time-13",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "1d285220d60f160fb9f96798e24f04e441743240003e94918e6560cdee4315b4",
+    "defect": "Time-15",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "1d82c41ffcd2298cd1a6170d4b43f5d5eff79e84ce783c9e69357810b1e91e2c",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "1e77de37c3c432512fb5b91dc6f8b4cf8a381d08830f3f5bfd64e60d7c617e1a",
+    "defect": "Closure-46",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "1f9520062fe3018308cea6ce7cbe5f4cdd249425539f743d5b46a84a1fdfc200",
+    "defect": "Time-13",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "1faad237c20e9f1fdb27c0eae81e0cf7daf869bd73ce0425a131d2a09740fd47",
+    "defect": "Time-11",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "212ec2510118177e92277ec169f6b4bef5529e39e1cf54f8141df754af0a9982",
+    "defect": "Closure-46",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "25efa77a80b89c01834650086618209f4b2c5b7cd9b06b2422d272482a3aea87",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "26b43c849bf23b6c8716899c8c103c495052b81db9f77ae81e0b9c9385cb2c15",
+    "defect": "Closure-115",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "26ceb783ff07bb581ffc01a19054c93136801b573f2461ee726cde758cf77448",
+    "defect": "Time-13",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "27d9e875a53efe201255314b64abac917a9d3bf39b294ab66d69d7cb565ec1b8",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "28614466b191746daa4a1f8d6d1ea49c56d5243634104415e1149c33c1c37a8f",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "2903ef9c68878db6a98d948d70f32c5cee1b37b2c10b938defdb1a7d84b281a1",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "2a53eb17e7e3c4211a4f7169dd1b3343afe3fcdad5507c76dc225e009ee2b2cf",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "2aae7c0ecb1afd0621b64f588514cebbe354952ff91411dbe424bc30fefcf44a",
+    "defect": "Time-15",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "2b99ff745445a68f5f2bfe7073e97aedae8952a2d69c82df5b85df3f0efe1d6d",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "2c4a427fd9f24654b81862e3514ac318b143357bee35cd1113b76b097eec2e5f",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "2c8624def175f2137e33bac6023ef40113fc8ffff277b525fac7dace312b2095",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "2cf12aba25ed6f948b71a64aadf5b54c196e211f84590abb72e0e8b57fa197fd",
+    "defect": "Time-13",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "2cf527c7ce231e4fc80ede557a558f11d7e5aa92f99dfbc4ff458d365dae05c6",
+    "defect": "Mockito-28",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "2e1a477866ab00075596fb6ed9de74065952aa2b5027917726ccaebe66929520",
+    "defect": "Time-11",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "2e7c45b3ccd9bc28e63139a573d05b35025a4a7f423300c7c49382ee8de857b5",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "303420e6b79546b6a9466a59c6c4f1fb957041703986311f43bdfe71604e6da3",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "31b6b8a78ec124e937ffd8aea8402c8440b41ef0eaf33352268fdb91da32f495",
+    "defect": "Time-15",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "3381e483936d0757e68fe73b6ed45e9b36c68170665c854fc621bc9599374ac3",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "35399c00c9b6519862820a5c7c76176792a4fc76d35f0089689571e7fd0383c6",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "355accccb69e3be89c080a8d014988f9f7d5f592866a35575503bd9676565069",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "3683ec3298d25c451ca07662df1173c9c9136030287d382612034e44ad428d40",
+    "defect": "Time-11",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "3734bff7c29e067dd24df2b2c0903b12292c556f32ba39f470a0ad4c67fb4d02",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "373d06a426ae20bf0ff636917dd18572ab881d4fec76b6ed58e13e58d4710624",
+    "defect": "Time-11",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "384c2128782277ed604eca04414b904afd74c2517094c98ff29314ccc6df86e7",
+    "defect": "Time-11",
+    "status": "passed",
+    "correct": 1,
+    "label_basis": "independent_review"
+  },
+  {
+    "id": "39426441aacd54940418ed72c7779aa116f53cc8704b8ef43e2d70bc461973a6",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "3a0e43761c5032528c9a9a38f323b349c5de0dbec42fe2cb681f07c8665b5e87",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "3a5c12b7206ec17849ff3fbed482c6da33a1aed96883c216c28c7fdda2580e77",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "3b443878cbd355794715368e433fbbee6c509441a7ece868e6df0b899538ac48",
+    "defect": "Mockito-28",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "3b837e84001a2d76aa145879ed907d87dd5dcd849b5b15bfd7b977d203df2688",
+    "defect": "Time-13",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "3d78250ec29716d7ef44090225c7f74e53e09d82165a034dff14feaaae9be76b",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "3e0762a9281acc352e9168dc6ba5451914deef60ee44fbc21dcdce11f3b59a5d",
+    "defect": "Mockito-28",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "3e23f3cd71c56988e218d6fc3a1272e765bbeb3b64bdba5e4fcdac7e55fb1b94",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "3e828af23c04a8225d52bb5bcc98e1b307a34c407fba73452420d9e4440140f4",
+    "defect": "Mockito-28",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "3f388bf5613114b0412805bddbd2b25a6e07e4100eb2df722ae23a624afee462",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "3f7dc184f069bf0dfa8d5572d25b1d133a331af88100c8909eebf72748ab23a7",
+    "defect": "Closure-41",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "402d36481acf29e67d1764cb127a32537b35a5f62a052a4e98d0cfd7077fc0d7",
+    "defect": "Closure-46",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "4086028e396d399250c909fb92861509456a51e363c93536ef4c3f13480e2c55",
+    "defect": "Time-13",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "426fd74284c76be4b2907212af827ed9f35f72734ab728725492ad6e840331b4",
+    "defect": "Closure-115",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "42d40d181946dd1a19ffaf9b1a2ac41baf7f611e36bde7217496fe80ca4f1891",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "4383c6297a43664df4931bebab98aa85f17ec6307aaa15a40ead04ac52e478c4",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "453800b814cf1179c27863a5dec3d1a1de9475a594c7175e8e8b8a6bb137f2d7",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "46689fb906502aa5c753f23491d35942f7c934c77e131f2de18060d552c9aceb",
+    "defect": "Closure-46",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "468d64f950ed0c2c22839d8b50152018fbb47fbfa9fce10a7fe5c1776e9c2c00",
+    "defect": "Closure-46",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "4777a9146a5a34680078c7d34402872fd94fe35ceb4908406540705e04ff6db2",
+    "defect": "Mockito-28",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "4af1f105a6d765599bb887173659f001723573bb5f722848a4564045255ad100",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "4bc9526871a1f167fc39fb91a98c4906abeee3faa1060ce29e8a6d07e2643a67",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "4c1a0aa2f83fb2e8d40e6c48dbf432a3b182a65ce0fd1381cd19b4af83b936cc",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "4d58f1156b793b0314fb7b9a29b3b84feaaccf3e479bc5011998633e42a44aee",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "4da286cc2a8133c3690995ccf8d0a0ef455fea1c4e97d4536eadd0b754a33dda",
+    "defect": "Time-13",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "4f0567d918ce0089f45a92ca2f198fd7cd469e1844627514117e854237cb5465",
+    "defect": "Closure-41",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "507bb1cfb96a288fd6e3986c0cc66d17c82d5c6a4e557eee3eb147b1cec12c7c",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "511d9bf41d42035d8aa0a8495d632273b1a310f93381692b5cd0866787c8f5a3",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "5139649cd166938cd8cd3c92f00059e50b951ff3e417ce7e6fa148815678a4a2",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "518b1b0f9ff82acf84ca065c932641e7ee7d63dd73d547c9140e226ec3760719",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "543fe316e1e229ca378ae86e9258a9bb787578279b7d6e7cb95a9b70bd8a588e",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "5641e2bcc6bce7ef16fc0fd746dc6c085ce05c5fc5c8b08cd99953013e548745",
+    "defect": "Closure-115",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "565bccf3499b4025ef81e60cd6dddcd20d63594d57823ade1d2b998424a6e790",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "58511900efd7d77cb48456f8fe93f76e2ccc281fe2aa87c80f95405c2a0c75f2",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "58f9044b69f9499f1f8f95b79a5360382a8967c6aa56c5e84dcc4cd954bbf8c1",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "5b0fac35d52d216befa7a2f168d092ebafcf317cd5e31e498f9b096f8cddd6b1",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "5c8f70c90c1cf4a84f9a51c6c0c664226a4e7471dd6a494613c6f43717f8a163",
+    "defect": "Closure-46",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "5ca1859829acfab672d6438419d52f31df701a908601e4d9a9b077b676fb1a4b",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "600b1e2d71923a7355bf38a6c633fe27e0b1fdf672b340448f798006b8100f79",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "608340d538b090e8014c8cb85c10ef255e8aefaa12896101d0312143ccf7567e",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "615fc28586c676aa0744a0d958d8f6dbfb57ded2d5713332dc43a48682d6d19b",
+    "defect": "Closure-115",
+    "status": "passed",
+    "correct": 1,
+    "label_basis": "independent_review"
+  },
+  {
+    "id": "621089228f9efa7f3991842130a59b55249a63668cf28dbe3acf75c13ae5bd0a",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "625a14365256df52ec0f81e0b204aecc1396f52ba4ede05eaaa76d02be1d7605",
+    "defect": "Closure-46",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "62c41b6d6a8ffcac50f1b8b542a3171452224ef1ec403b0a21404d31e43605a2",
+    "defect": "Mockito-28",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "633cb24d1d97f9776570f7c01a728444f3cccdf573268d6a59f00f2974e66ca5",
+    "defect": "Time-13",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "65b1dd29fc59ff78a1488dc8c2c64f1fa801dda74cf6e6b49c4ee90ecbdc5c6e",
+    "defect": "Time-15",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "65c55a6b0e0c93c2eecc0ed942e0a8f76d59815667e257877bbd87c61d979a2b",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "66e893d603daa5470e68ef3ae59df55f2d87ae2f4f5fe49bcee4e4eaecd4d55d",
+    "defect": "Time-15",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "670e7c45fd5fd0856f0315ca287a938a24c7263063d36842b93987913b5c660a",
+    "defect": "Mockito-28",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "67a5a70aafa5ee6d5f3a1561c5518a89bf5c6f2855a954d1d2e15dfbf3e0e58f",
+    "defect": "Time-13",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "68169898082ea88f820c1e28669b2b8e0442dc36545d39cd42fab059549df722",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "682127f42c8f603b7eb28384c28dd47c2e041dc11d08fb8292fdd302b2214324",
+    "defect": "Mockito-28",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "68909776b552c0144c625456861d16a10a73068bc27efcecbe42a4aec58d3f23",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "69ea952410ced381273821c145ceaba6dd5d7d2fceefeef07544a0f694b15d94",
+    "defect": "Closure-41",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "6a80e9e2ddae379d3db3b2c66b8fc09b0454e8c0f05d6ac4dbf0dedb5ab31192",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "6b1f569537ed048e9a584ab91237bbdfbb0a20911af2a226042b880ea38eeaef",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "6c0d0fa88bed1d81614ea5162932294497ae7d723ca018b12613cc258a9908bb",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "6c69c47ca55600c7ec17548f3c9898d05df9383aa58ba7392d7791e22343be27",
+    "defect": "Time-15",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "6d0cd983d1ea2fae6072e8ac390e51b28526391f0a6cb25d90f62e55363c780c",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "6ee361b5190a17e842848e25f3620c35c21d7ce5e10c5b6156f80e524f34293b",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "6f3a3a582bef927f9dcaa37921589adadde87df632997192732c25fb9d1155e7",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "70acf65735ac5875e00da2b7ff569cc9a164d1c54b13887bdd653d09c878579a",
+    "defect": "Mockito-28",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "70fa838ff040e7bb3701d21fe9f822aee92246ba79d058e85f7160ff8d198e8d",
+    "defect": "Closure-46",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "71743fadc0b1b9b5b86256e23b060e1f12927ba1b874d1483596fb62909dfd12",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "718d7828fee75c77b8c58edcf64bb655d9e5b121c757d18abf44e5a7699b9279",
+    "defect": "Time-13",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "724c9ce38a379a3447464576d832d2453b9b739f0c92496e443db9d316a68cd4",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "72e056a8c6e8ca9e857132cbf8715ff3809c56a1e25d657ed4dc05ebebb42a16",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "737cf23bfeaa47b2dcb5a85a906203ce0b906f7c81abe9b0b2fdb24bd5dfe5a3",
+    "defect": "Closure-115",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "745c5e4d69db558612a3a638b62e33cd489c84697ed6425baf306bc39835a4a5",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "74c16d7bd9b35d7cfc66b338c1cc284f60ee4f5b5bcf07e5e855ab9caf3ebe72",
+    "defect": "Closure-115",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "759168c5d8c90935efd27a58e7edd70ec859227d07d1c942f48006f766e89460",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "75f01c6db06eb448b5bd8393e8babe968034e4eb13719db473ee16c8661710d9",
+    "defect": "Closure-46",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "773a2ae194560f77f3e89522d2a5f5fc51757be96a13e0bfe59a8d5ccb45f1ae",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "776d077f6f916e272658fd9b92a94873c663299d24db0cfbdbd0a1ee3cb228b8",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "7aa4172dbc4b88c5c0362508c97751b1a6d187ccbe9763565ed7a9d554e41d60",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "7b4214388e6a86faee34c3ecfd9645fb0a0b67f5f4a7885e28d77abaa21bcbe9",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "7b899c3d3af30239788012654a56885681ce8d968f288e4df4d88b86895ddf3c",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "7ca431975ce681235f44450f8281a4c210fe05931ae22d08f86d9373c8dce8e1",
+    "defect": "Time-13",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "7d4465ceec1b6269f019b833dda834e6032e5ed4b3ceded52b605338477894ea",
+    "defect": "Closure-41",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "7d5dc759702a2530a077ea25fb41d98ffe2b136e3c8823e1c60d51a8c29a0721",
+    "defect": "Closure-46",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "7ebbbe18ff8cdfa0dd3e66f0c44dea8172f3d045be87e0103b5d27ee70fde33c",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "7f9b3962b1dc429d6cf81b3253adab05b403ac95569fa772eb7a8e1f5129fcf6",
+    "defect": "Mockito-28",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "80ced34c43eab907dfc1e16e912ec39fc50a832d3b0e591fb16fe571f9923b9b",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "818f1f00f8877b50a21f368f7c3ce958e7d9f8755126e13662a02084a1a8e920",
+    "defect": "Time-11",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "83415afa6a849803abae496ea81fbccbda0de2059d0557d0c89b88400623c5b5",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "85cb6fa40d5b5143b0a2ade793aaeade5137e8c6bbb499b4e52810707353613f",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "86232f5c7a64c000b30204e971408c6157db9ddb8975225dc619df026e266c4f",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "866825ec27529d88e75b530415ff31aac91f0c2a703cd4823c47be4eb667fd33",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "8668c26b012df62b81d8c6fe00d64a68ffb81d1a1959d588a440f533dee17a1f",
+    "defect": "Closure-46",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "871713e2325ab8893ff1295019f0f154514649241e63b473e23ef07480b6c7c3",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "88784b6b320d1a2c44b21f12688e086e0ddbfc19bb719b096ecda3881cc9e1f8",
+    "defect": "Mockito-28",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "89208355dc11832038f629be8e951a0df830590dd27487a6becddbe5a32ecd7a",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "8aa69e16a467969fda66cd039d27b3dd8da671792d30b5ee37488eac43f5f59b",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "8b145fd6d1e384c9caf07be9f645ffb0c9706b934690438d7e69cf67bb567a54",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "8d24d92bbfbf91051ddbcb84331dcb218f60dc11159353f8f2f49a68ab2b7391",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "8eedb82d3a1babe70f919c932112749596483f7d0f131cebb44a7af32abb6cb9",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "90dbe3348bca33ce6fd23050fe87f7bed45331fce113a15f3952fdf56aa26d25",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "9265086ca0e096ebdb532db4aa2ae28bccebe1ab86bb145ca46eb74ca6664315",
+    "defect": "Mockito-28",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "92db7f41ebc0de4c66076f00e4f85ae71420683496950a81653de295e2795cab",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "935cdcd211c7123e4e5c800ff38a026d3c17aa5e1b9f7800e68bc74190e69d44",
+    "defect": "Mockito-28",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "9388878f983352092ea5fa40a9c2d22e085eb1c558f9d653fe22e7f4507eac0f",
+    "defect": "Time-11",
+    "status": "passed",
+    "correct": null,
+    "label_basis": "passing_but_correctness_unresolved"
+  },
+  {
+    "id": "93a99246c562748678874e7234c783668e1b171e4931add86a78db28de341213",
+    "defect": "Closure-41",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "93ee706862e69305b120323dcc2420e8b3252dfe61d08a6de988dd7173f84d92",
+    "defect": "Closure-41",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "94cca958090dc44e36c125e16935420f8214075c8ee08ffc53410cb5d819478a",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "94e9438fbb9eed6c44163911a60fc7df2f635f29d73cbd793f5720b22caa8944",
+    "defect": "Time-11",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "95220876f6fffe0ffe689e2c938a7459e9526c6726bca84ff36ef255d92cc621",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "956df4a27b454ee39349d74d24d8ef0a8193ff55719a39de6bcbf07c2b55a72d",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "95aced4724c68c8e3bfbb4c42803e29a0dd93d699bbbb7b46a6afae86316c9a0",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "963beedbf61fff4ff113d0b779b8aa122f7931f740cd21ccd72be359ea1956fb",
+    "defect": "Time-15",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "966283192f01a6c259ae8aa4a1ff23fcb27e1e7e0abb3e7f40ecd9677616562e",
+    "defect": "Mockito-28",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "9714bc249e93effabdf5c2e5d3f229bd7d53e346e7c4b46d262ff5e95156321c",
+    "defect": "Time-15",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "98805f8abd0d26108cb345b2199bddcdbb3a2cd01261375254a757a662e069fd",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "988c5687ba31eb8d8cd82ec14de8e1f1f196f830c4edf30d14d344b27bf7c185",
+    "defect": "Mockito-28",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "98a3e57409075da88eb3171264b5c857109f3d990974ab01b99d7afbbf363fb3",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "98d6939906812cb29ce419b697161fe297fab58c6cea05cb5868cc2ef583058f",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "98e871e1d950281aa0736cf5b605928240444a781533b108d9026b34702abd28",
+    "defect": "Closure-46",
+    "status": "passed",
+    "correct": null,
+    "label_basis": "passing_but_correctness_unresolved"
+  },
+  {
+    "id": "99e29e8b3530ac38184166f9b9fb485bb62cd9dcf58241d8a41f2c8eac300f38",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "9a886cc9c2f33564ffe2406f75c53373ae475733ab6015c581beef57a5f6726c",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "9ba896b7e8c45569184db874f96702a849a143b196af2a50c0cb50866d2d5fc1",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "9c2b0d10b52f768336150092267d62b2fc9ec07b83f09fd327d5e6fb817bbe92",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "9cd45f515de70f0fb26d30842543b530fb784de663ec09671fe2fb0c9bc8956a",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "9cfd3b2a2e97654710b38fff82e0fde494a2798621846e3309f2f68122c386e5",
+    "defect": "Closure-46",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "9dd76bbd3dacf71728fbb37fdd9c38ef14d56bf5533947505f28410cac8eb3a4",
+    "defect": "Closure-115",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "9de8fb7f1e7ec0ff05d240b1886d9e2e3b50c6e5c142cd4be78aaf562c538c6d",
+    "defect": "Closure-83",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "9eef3501f5fdc5fcab79136d66e7641e5d10d1666e96ed83aeb3938fe5a7d0e3",
+    "defect": "Closure-46",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "9f736974e273619fcbfcc02265df777e07e13b19f8653cba1ccb90ead41acc6d",
+    "defect": "Closure-41",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "9f755ad823b84845d97239db7143af32316f527a3ed7891a9b6bd3eb7a0e0c1e",
+    "defect": "Closure-46",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "a01aa436eafcdb63720505f312f896b89b09d4ede5b1f8bfd903f6573a29d3d0",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "a041306aa0ed044aaf8554a14ac585d92884bd60d1d49939df1a683cb347a19e",
+    "defect": "Closure-115",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "a1ddeda26169a74c34753ad4bf2a176e2abeb114ab557998cac0a9685f72515e",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "a2456d08c93133e17b47a52c607ddf8e53d69d37aaafbf6cd21d0cc19a498afd",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "a2c2c280487b42a49b376753366cab5a833dd7c8ac771ae886b60832403fbd00",
+    "defect": "Closure-115",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "a2ce349f8667f2d8850e5d43618af0335e71ef043e1326335443b70ac7c9e2d8",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "a3eafdc4a08006de124a432b2c3a244f2d2d425dfecef38b583ca20b9c50c1fe",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "a46b2185291570baf8f44ca0f975cc5fd3389b92bb223b11f79fb6f66e188b03",
+    "defect": "Mockito-28",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "a4d7fbbc937bce13c4096b9855a6fc402d8db9a113a523c5db0dec4570fe8c91",
+    "defect": "Mockito-28",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "a676874b7e845643205d3ca9b944e5723fee91bbf2084ec2e65d51525ff8b4b3",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "a69210020575aad67e435084aa8eb35f486fb041fc5f8e08d2f036d387e8ff39",
+    "defect": "Mockito-28",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "a6b3262d9acbdf284e23ef15b7402c3d3f87bc0d3beb4f77b5746b73943f8365",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "a6ec868f89028494a2935032613346423f42ff9bc4922982e247977e84c80864",
+    "defect": "Closure-41",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "a7992374352735369e7192ceed4e8a9718164bc92ae825901b61f7cfd3ef9b2b",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "a7bf7cb8ff962b7d0859077eca4361f497dbbca70616cf31f761cd593aeaa5c2",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "a7c385ac78e7945788b4aa3843a8044477d3c9ab7f9c6ef2d46f8bb08f2f55a4",
+    "defect": "Mockito-28",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "aab2aa2c13eae7cb03c137b4ac40d24e2bc71d2812eaddae3c0119957ddc5db4",
+    "defect": "Closure-115",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "aac735ffee584ce7110f63a37a044d36b8efc4bb1b88d94982cb0762e8d655b8",
+    "defect": "Closure-115",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "ab376b5d1352203cab1ecd07ca7f17de00c67b556c2c26c8716e8321d77b4898",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "ab920115b128a97770de83041103ed066f11637181e2d61850ac96096383738d",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "ae7672450a1644d7bf777b58fd956213f570cd4324b1bb9cd1c0e469c459200a",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "aeb3f8ebd1384ac584956cb53d0b70f11fed610c0acf5119061e68c446253901",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "af9e856a2bc660fce47a724344d585c347526626bc31ec7c7d83460f551ccc5a",
+    "defect": "Mockito-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "b019c3e3e2917933f56065dfb55216de4efe768d957c20c4aae0fb54ec4e57cf",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "b18064cb8bc11b62158426b02f54701a26092fb92134948eefce4088f2ab712f",
+    "defect": "Closure-46",
+    "status": "passed",
+    "correct": 1,
+    "label_basis": "same_reference_text_after_common_indent_and_green_tests"
+  },
+  {
+    "id": "b2902afc0b7a2dad0f1d171ec171e66c63910c18707fe7154bd8747fcc3788fb",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "b40cf83df0713806c52f48d16aa23f686f01cc2d0154a95a57622156f9baf6fd",
+    "defect": "Mockito-28",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "b45827e50d84e87a807043794af1e170727e11e6637138ca5afa33aa47d18015",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "b4b605adda816ae242729a71f3bf01e5a66679154774a64dfec041285a089075",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "b5d29a86b0d596a7b7ed3f77c57eec603e588160dcb0796ff25ae6f2f376c275",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "b6f1fedfce22dd827aaac6cd85fb100cffda3647ad2d7a11d942fa23d7e772cb",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "b83398b81b8598afcaa2072f8c0066b592580b2ee97f42e555bad58fefd1787e",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "b87f73eefdc6cb32322618fc555b3249b6527deee1d72bf3f1f16671033bb020",
+    "defect": "Closure-115",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "b90f163af0a3d5e23babc7c110bda306a898cb7ef4a86b13d46ad9c052ac2d2d",
+    "defect": "Closure-115",
+    "status": "passed",
+    "correct": null,
+    "label_basis": "passing_but_correctness_unresolved"
+  },
+  {
+    "id": "b9cfa579e958f2c0747560d26e243e51db66bb39176d74063c9ed11c6a0fc834",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "ba38bc12b600111e3991708ce8ef16804e163832598bdab023e839b42f236d63",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "baaa9633367e2c9344dbd28df4b647ec0e27eb72ec32f289291918421ac78434",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "baebfde156fca050a3ade5c28f3b532830daf9b533d16f06233528711d38509f",
+    "defect": "Mockito-28",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "bc25920d5e88100c1aa3099e399a03eb5e688bbf5117afdb04c97bc0ac7c3284",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "bcc6537e5aa17af4f78c26c8f846decc096d7d21074ddff25d4e76bf3d94b8d2",
+    "defect": "Mockito-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "bd6e4fad99d592930966a329a12b86d622185f93893270b79a57baaa60db2fbb",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "be83d3b348a1442e0e7fc36718dcb1cfe1659670bed2ebe2253df912bcc4740b",
+    "defect": "Time-15",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "bef814bac2bcfdf1ee5f961f125ef4e4b223170b632e3cfcd7e580ad20bad583",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "c17e32ed4fbcbf4eea2051432e3b15e6acd1e400bd7fdd6822de65662ee58db1",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "c1d72f3304b7dbfe1ae69da8d3c3d3426a87f4338bf3be38ea4e2b221b8dc969",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "c2c9f6f61554c7dc88c05c638517a27e7b6150cc3992f4fb1884d26e1bb86dc2",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "c4a2e6c72c857f7c9b178d66d966dfc7d6cae17d9ec4d414e45e4a81da9ee2fa",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "c4a4b9fcea0f113ae37791b27cf6b0d41e7b800c6932757be6d45f2c80e668fa",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "c4c5491775598bc1c2a0177533fefbae855a9a6384642a7bf9c8573f6e8de7aa",
+    "defect": "Time-15",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "c66b67b74e5df29274230d625711ca395d00eaef41d169cb1a59d3fdcbd68add",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "c72df4b2f27b1fa502285101dfdcd3be3103d4529bbc73bb39da3020d049d2b2",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "c8d5578d8a1f14d04acade2329b0190b026cca5d57854449375a1de7c332bcba",
+    "defect": "Closure-115",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "c904111c3d71ea0f1069115af0a1caf075346a1d7f6a826797d2b4e165e38e09",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "c959fe1527c8499803b181fe884277c61de608caf7c8fe987ab5af78f0373c20",
+    "defect": "Closure-115",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "c983aa9b7b5c45b96406147958561bbde3a98ce2f5d2088fec3a36fe4e368131",
+    "defect": "Mockito-28",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "ca5b8e6d178962231671acd59ad4a05adbff6c8001f4ddf27064c525c5fa0c60",
+    "defect": "Time-15",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "cb2ef15ce02a73297eab14644aa63a1c3c3089b4d64ffd1ff2cdb8965100ca23",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "cb664b2d5e542e4626f46fb01a9a3c1fd097aedf272ac83aead1bc72657adce9",
+    "defect": "Closure-46",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "cbc88a9700c2833725b8134d051ee172b211319a70151f95806f76fdb4da3e14",
+    "defect": "Time-13",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "cd91d48d20baaecb49a4a0c5d6ad6415f10e1a214afc2c4de8f0aeedc1fae52e",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "d008a5500ef833852449521baf8000c040a41dac8effcdd6b3fcfa3c2f430909",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "d0303fa389bbadfaca1beffaf8b1ec973555d1c61ccca5e5a46ad4e0f98dd75b",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "d12fe508848f528dc1b9a5e2ba24d8519b8386c4e71f907cdd607c16cea0be85",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "d197a108f4abd37bbb0b8b658ea8d85fa2e49f354e87b80a3b29146fc160b0e1",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "d3aef00d7e4805c54f3fa24aaecebee3a9b8be11ed35889740ad30a71c33b673",
+    "defect": "Time-11",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "d6865e9919f809c8c756c1280bdc5c132ba2aa52788c754f107ca50312279a26",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "d82c8e7b3f1a3de2f1aac8ca270268ead0cfdac366acec7805a502e39f2187d3",
+    "defect": "Mockito-28",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "d8a90359feb65253dc0a92fdca331d1450c5df0672848a22904ee3bfacc5fb4a",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "d8b87ddeb70afd73304f5ca2a42618c099ed52218e4b5cb38d226e7f8491881d",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "d8c96c6a2bd0f45b06ec414b15616f96d45333f8ede4ae996bf4b25e53bc63c0",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "db5f3cb86896d9f0a1550e1ec32b500032d6e57e149d2157a1110dbbf60b964e",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "dc9af4bdbf91c996a0009e9915154e7a2d99842982f24d3472e4475ba8000f15",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "ddb5f168f561a3f92db2ef59e32e7483de08471cc0da26b8829f37796998ca6b",
+    "defect": "Mockito-28",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "de6a901aafeb923baec7f185f986c6155e7c6a3d2703d8a870678a5716a0db0a",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "deb6ef4ba28807c2f7940621cff817e60521b1ffd8e675d67f3d3d00ba1c5d5e",
+    "defect": "Mockito-28",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "e070fa495b247e2b0fcd0ed5d7b5b62975eeed035d2aae31517557a9716f8c1f",
+    "defect": "Time-13",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "e1ae73602a8acf72de3fd9e4901065f1bfcf480d61e29636881c678a6083e7ec",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "e405ae155a7c49dcda72741e8fbbf6e0ff221bb643252424db045cdf7afb7793",
+    "defect": "Mockito-28",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "e4e15ae9ec31f28aa46113847f454d6f967b29ac7d2ed1b0b69563c68bb0e43a",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "e536976f7da0784c86e6d53bd9d37c3318b5072e09eabc701bcd31414e17f845",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "e61a435c1714cbcbd384de6439ec7f0c5409fe42e572945eed63b9d94cfc29d7",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "e6371eead6b2006332e56f84c7d09dddeb1b807887dc122b1e3989308d3ab488",
+    "defect": "Time-15",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "e66a74a3fb21fc0b80e64e80d822552c171fefd7ca09b3c1108a75896364b563",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "e699fc9727d1e218aba79c8987eae8f878b19cceb95e934b7f386bd2f246ae6c",
+    "defect": "Closure-46",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "e75300f729e526c3755e68611c7779bf7352120658addbe07ac639ddf69cdc65",
+    "defect": "Closure-46",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "e7cc45a3d1d5ea11afd45ea0d07ef8157e31273b97f796829608fe7b8974131e",
+    "defect": "Closure-46",
+    "status": "passed",
+    "correct": null,
+    "label_basis": "passing_but_correctness_unresolved"
+  },
+  {
+    "id": "e87653cae7c0efc487c989f5a58e5959c3a952646fb780ed90294e7bcfdafaf6",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "e993163d6b84a3848ff62784ff69a7892ee35700d40a00eb786c07352cf060b7",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "e9eb6caf7eddf9c65e45d3948bf0ac1643e35b2b4c2d98365ddfe488b15ebfab",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "ebb2bae8e36313429eaf37533c3d12e4fcdf225291a32111593072e669e90a9e",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "ec06eadae5102336a4a7b881b75cf7b4791a06850c335983190fb0f4607b16e7",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "ec0e146d1984a4b63a73c6ef8f634aabca0e1c198ac7e029b55c45f6fd3e9b8c",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "ec3f71c02174abad38a7d23a95f97b086f5027316faeac6ca5ab842629d4ff01",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "ec65d1a35f68c5b38ab4adb99495650cccd500cbcd3e73d0c070b15b5284290a",
+    "defect": "Mockito-28",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "ec7c471a08a76b4001d9a6e6647f704d0870eba754b5f862cc4d14b205d09521",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "ec88d61522f9225e04fb18346a44bf0360e44901fc20c040cf1799dca1073931",
+    "defect": "Mockito-28",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "ef15a4f304b2632fd8c87ab68f03fd2a389da7f71058abf79f6341e4b58e3ae0",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "f08669cf761a9f995f61d97577e2e434f893bb085043bdac780d90191d6f9555",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "f166ba8a7f17a2566623d31831dceeababa8c1bd172e42861ef2b03e5e3501c1",
+    "defect": "Time-13",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "f30af6c8aa4e01bfc33388ac40d87ad4d556a5ecd33420d17937258598a46f63",
+    "defect": "Mockito-12",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "f3bb1bebced8fe086e139e75c5a0116430d1920bd22b0db0c1631a73cdcf6cb3",
+    "defect": "Mockito-28",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "f4fb79be96c6983a33811efe9ee9f2c78fabe4dce799129c6819d65a603186cc",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "f502703d8292006de3570272a9123bb5439fa63c4790a25a4113d9018f2d1d68",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "f651f431730521728d6689563a3071d16dd8dda524dcec835ac21baef72695a2",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "f6e072d6c434d6e0d9e0c01030f0fa0dcf68227899fb496f69fc9752b767caad",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "f782ea1bd1afc453521cc10989522dca2ba2cbb5ab7275bd1100f6223c6d2906",
+    "defect": "Closure-115",
+    "status": "passed",
+    "correct": 1,
+    "label_basis": "same_reference_text_after_common_indent_and_green_tests"
+  },
+  {
+    "id": "f7b3516f1de86257d7f4c5c51926603304eb75fd6f1b806111a7dfc450dbe914",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "fa6300bd8ecf9675df9f4a011550475b6a74a49da43cdee602f425738dc00002",
+    "defect": "Mockito-6",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "fb3eb2d09783f8fc957b73cf2d0ee8ea8e592d1dfd295b6ce46aae7da1a92971",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "fba68888909a77174ea1e6844cf1674de99d01ac55d2d8fe39685bb1d4229811",
+    "defect": "Time-15",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "fcf8a4517adbf6bad956100c37f49d8ea45bf46d516aa2ad75ad56177527b81e",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "fdacc735774d192c6dc9e7815b943b76738939af5161f81a2e4c6aa997924332",
+    "defect": "Closure-46",
+    "status": "tests_failed",
+    "correct": 0,
+    "label_basis": "local_test_failure_with_matching_controls"
+  },
+  {
+    "id": "fddd29ed1916acada663c7ce3dfa71913f9815904b9dd54932b590bbe038e36c",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "ff2616c64771d9800282488ead930f8dae1848972a3a167ed93d9545ca2f6bd3",
+    "defect": "Time-12",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "ff2d9d88e566259ca94e89e2c3d7b67e439ee1dfad36e981ad45b6b0e059dcd5",
+    "defect": "Mockito-25",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "ff824344681b3db28b606980f90955f4ebb494dd18d4527feb9ff61f88bbb7bc",
+    "defect": "Closure-115",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  },
+  {
+    "id": "ff8e5ca1057518361233557ee8fb36cc8e3194664bc30b58401c08685a54609a",
+    "defect": "Closure-83",
+    "status": "compile_failed",
+    "correct": 0,
+    "label_basis": "compiler_rejection_with_verified_buggy_and_fixed_controls"
+  }
+]

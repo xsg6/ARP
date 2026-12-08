@@ -1,0 +1,342 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "defect": "Closure-41",
+      "arm": "legacy_resample",
+      "prompt_tokens": 1296,
+      "sha256": "ac92882bfb24f8e264c8730c00e6945a9464c725c61ef30f4822684b37bf998c",
+      "regions": 2
+    },
+    {
+      "defect": "Closure-41",
+      "arm": "schema_resample",
+      "prompt_tokens": 1423,
+      "sha256": "cdda1b9686ba31daa410145dc300ae0438cb0c53cce38f5d09e39db84df803b9",
+      "regions": 2
+    },
+    {
+      "defect": "Closure-41",
+      "arm": "marked_schema_resample",
+      "prompt_tokens": 1483,
+      "sha256": "7b2b56a158bb46c6139e7498e06b0e26aff1d212e5f389af09b6fcbbc32c949e",
+      "regions": 2
+    },
+    {
+      "defect": "Closure-41",
+      "arm": "marked_schema_feedback",
+      "prompt_tokens": 1483,
+      "sha256": "7b2b56a158bb46c6139e7498e06b0e26aff1d212e5f389af09b6fcbbc32c949e",
+      "regions": 2
+    },
+    {
+      "defect": "Closure-115",
+      "arm": "legacy_resample",
+      "prompt_tokens": 1583,
+      "sha256": "f6aeaee3398b0c690e88e3864605a1093f8d8ea209c15759ddcc1bacecac84c3",
+      "regions": 2
+    },
+    {
+      "defect": "Closure-115",
+      "arm": "schema_resample",
+      "prompt_tokens": 1709,
+      "sha256": "d028e5a25156aa92ef83a7ffd38bd44935f0ee725f0d4e9713bc658232056a3d",
+      "regions": 2
+    },
+    {
+      "defect": "Closure-115",
+      "arm": "marked_schema_resample",
+      "prompt_tokens": 1691,
+      "sha256": "85400db917f6e3058a4fd6ef31706b905caa3738d36e7e0b370e148780a51419",
+      "regions": 2
+    },
+    {
+      "defect": "Closure-115",
+      "arm": "marked_schema_feedback",
+      "prompt_tokens": 1691,
+      "sha256": "85400db917f6e3058a4fd6ef31706b905caa3738d36e7e0b370e148780a51419",
+      "regions": 2
+    },
+    {
+      "defect": "Closure-46",
+      "arm": "legacy_resample",
+      "prompt_tokens": 1304,
+      "sha256": "e95c95064dd566d7a2de58609e5f0f40edd8443f45767f037f2cb9c8255ac1ba",
+      "regions": 1
+    },
+    {
+      "defect": "Closure-46",
+      "arm": "schema_resample",
+      "prompt_tokens": 1304,
+      "sha256": "e95c95064dd566d7a2de58609e5f0f40edd8443f45767f037f2cb9c8255ac1ba",
+      "regions": 1
+    },
+    {
+      "defect": "Closure-46",
+      "arm": "marked_schema_resample",
+      "prompt_tokens": 1257,
+      "sha256": "12d9a2beedd2215ca4915dfdf017bf00c9282b0bdbbb42ad4ed1b6c3636cc7ea",
+      "regions": 1
+    },
+    {
+      "defect": "Closure-46",
+      "arm": "marked_schema_feedback",
+      "prompt_tokens": 1257,
+      "sha256": "12d9a2beedd2215ca4915dfdf017bf00c9282b0bdbbb42ad4ed1b6c3636cc7ea",
+      "regions": 1
+    },
+    {
+      "defect": "Closure-83",
+      "arm": "legacy_resample",
+      "prompt_tokens": 1047,
+      "sha256": "5901e4a394da0adc99e7f7ef3d939e97391462aecf4c606a17b4262d37759f8d",
+      "regions": 1
+    },
+    {
+      "defect": "Closure-83",
+      "arm": "schema_resample",
+      "prompt_tokens": 1047,
+      "sha256": "5901e4a394da0adc99e7f7ef3d939e97391462aecf4c606a17b4262d37759f8d",
+      "regions": 1
+    },
+    {
+      "defect": "Closure-83",
+      "arm": "marked_schema_resample",
+      "prompt_tokens": 1112,
+      "sha256": "9b1a1e4f45738473e17bd1f2762b8c14a1dcfc75567779dd3244dd8ed4f2bbaf",
+      "regions": 1
+    },
+    {
+      "defect": "Closure-83",
+      "arm": "marked_schema_feedback",
+      "prompt_tokens": 1112,
+      "sha256": "9b1a1e4f45738473e17bd1f2762b8c14a1dcfc75567779dd3244dd8ed4f2bbaf",
+      "regions": 1
+    },
+    {
+      "defect": "Mockito-25",
+      "arm": "legacy_resample",
+      "prompt_tokens": 2231,
+      "sha256": "74146c02e4add3370e8296cc1a6da1271e76dec75ee32b7057d23a0e4391371b",
+      "regions": 5
+    },
+    {
+      "defect": "Mockito-25",
+      "arm": "schema_resample",
+      "prompt_tokens": 2406,
+      "sha256": "a9259f8c5e380d875f334f3c7ce77c8d19a43ea6bc59236f515ec6f6b2a54359",
+      "regions": 5
+    },
+    {
+      "defect": "Mockito-25",
+      "arm": "marked_schema_resample",
+      "prompt_tokens": 2460,
+      "sha256": "8ef74b54d82d3c7d56e1a83d7e37fee481d06378d4cd9b4207bfacd52add3ef8",
+      "regions": 5
+    },
+    {
+      "defect": "Mockito-25",
+      "arm": "marked_schema_feedback",
+      "prompt_tokens": 2460,
+      "sha256": "8ef74b54d82d3c7d56e1a83d7e37fee481d06378d4cd9b4207bfacd52add3ef8",
+      "regions": 5
+    },
+    {
+      "defect": "Mockito-6",
+      "arm": "legacy_resample",
+      "prompt_tokens": 7834,
+      "sha256": "fafaab7d745fe20fdd41cffb598ddab6e94e058b2db106533711774327c7c8c3",
+      "regions": 20
+    },
+    {
+      "defect": "Mockito-6",
+      "arm": "schema_resample",
+      "prompt_tokens": 8282,
+      "sha256": "5de7163e8826462f1075c060dd57806a59849a07ef52d68c47e46d4f16fba35a",
+      "regions": 20
+    },
+    {
+      "defect": "Mockito-6",
+      "arm": "marked_schema_resample",
+      "prompt_tokens": 8558,
+      "sha256": "1ba7044d5e9d39770887710d81c94e0d91e0191454607c461ee109be6fa48a02",
+      "regions": 20
+    },
+    {
+      "defect": "Mockito-6",
+      "arm": "marked_schema_feedback",
+      "prompt_tokens": 8558,
+      "sha256": "1ba7044d5e9d39770887710d81c94e0d91e0191454607c461ee109be6fa48a02",
+      "regions": 20
+    },
+    {
+      "defect": "Mockito-12",
+      "arm": "legacy_resample",
+      "prompt_tokens": 961,
+      "sha256": "70b536043b9a5227610a9c8e26dd84a23281e48178c3c893c9df26181171111f",
+      "regions": 1
+    },
+    {
+      "defect": "Mockito-12",
+      "arm": "schema_resample",
+      "prompt_tokens": 961,
+      "sha256": "70b536043b9a5227610a9c8e26dd84a23281e48178c3c893c9df26181171111f",
+      "regions": 1
+    },
+    {
+      "defect": "Mockito-12",
+      "arm": "marked_schema_resample",
+      "prompt_tokens": 1015,
+      "sha256": "00d7a1298872ba7f3d0db4ea14ea9a4458546cf068b16cde4ebe67466252c215",
+      "regions": 1
+    },
+    {
+      "defect": "Mockito-12",
+      "arm": "marked_schema_feedback",
+      "prompt_tokens": 1015,
+      "sha256": "00d7a1298872ba7f3d0db4ea14ea9a4458546cf068b16cde4ebe67466252c215",
+      "regions": 1
+    },
+    {
+      "defect": "Mockito-28",
+      "arm": "legacy_resample",
+      "prompt_tokens": 1060,
+      "sha256": "b69127e3537b00e898d84492548cd658b77bf8c4904bb3aceb202b3c788df829",
+      "regions": 1
+    },
+    {
+      "defect": "Mockito-28",
+      "arm": "schema_resample",
+      "prompt_tokens": 1060,
+      "sha256": "b69127e3537b00e898d84492548cd658b77bf8c4904bb3aceb202b3c788df829",
+      "regions": 1
+    },
+    {
+      "defect": "Mockito-28",
+      "arm": "marked_schema_resample",
+      "prompt_tokens": 1117,
+      "sha256": "3b165ab7df335b2e8e6a39b3cdcb6f4fdcd0926f80ea7d58699fee742e205fe7",
+      "regions": 1
+    },
+    {
+      "defect": "Mockito-28",
+      "arm": "marked_schema_feedback",
+      "prompt_tokens": 1117,
+      "sha256": "3b165ab7df335b2e8e6a39b3cdcb6f4fdcd0926f80ea7d58699fee742e205fe7",
+      "regions": 1
+    },
+    {
+      "defect": "Time-12",
+      "arm": "legacy_resample",
+      "prompt_tokens": 2243,
+      "sha256": "7eff7031bb04edebc4641f12a77fe81b98c41a5ed06d816c1c507fb0ae627370",
+      "regions": 4
+    },
+    {
+      "defect": "Time-12",
+      "arm": "schema_resample",
+      "prompt_tokens": 2402,
+      "sha256": "10bcab3435219592058dc49b31cfc946325d1ef4fcae18150cd5316a804b8853",
+      "regions": 4
+    },
+    {
+      "defect": "Time-12",
+      "arm": "marked_schema_resample",
+      "prompt_tokens": 2458,
+      "sha256": "85769a303e6e8bd94d8671551c4e961fbe338f31e738df791ddd0399cdd7e52d",
+      "regions": 4
+    },
+    {
+      "defect": "Time-12",
+      "arm": "marked_schema_feedback",
+      "prompt_tokens": 2458,
+      "sha256": "85769a303e6e8bd94d8671551c4e961fbe338f31e738df791ddd0399cdd7e52d",
+      "regions": 4
+    },
+    {
+      "defect": "Time-13",
+      "arm": "legacy_resample",
+      "prompt_tokens": 1739,
+      "sha256": "5d06f2f947b9b178b34d26a1ff331b0794f5aa227cd8c661c5464d9647f98de8",
+      "regions": 3
+    },
+    {
+      "defect": "Time-13",
+      "arm": "schema_resample",
+      "prompt_tokens": 1881,
+      "sha256": "2c596569221c5f8d15601bb68a6a85df16076952936234c472f543fa9f910dfc",
+      "regions": 3
+    },
+    {
+      "defect": "Time-13",
+      "arm": "marked_schema_resample",
+      "prompt_tokens": 1954,
+      "sha256": "0fc6f6dffca57c56d10e97975f06b95ce5ff80049a799708965e33ae4961458a",
+      "regions": 3
+    },
+    {
+      "defect": "Time-13",
+      "arm": "marked_schema_feedback",
+      "prompt_tokens": 1954,
+      "sha256": "0fc6f6dffca57c56d10e97975f06b95ce5ff80049a799708965e33ae4961458a",
+      "regions": 3
+    },
+    {
+      "defect": "Time-11",
+      "arm": "legacy_resample",
+      "prompt_tokens": 1045,
+      "sha256": "cdcab619613c008420a20fde6d7865970de48a8bfaa2b932a1d68844fc0cbd53",
+      "regions": 1
+    },
+    {
+      "defect": "Time-11",
+      "arm": "schema_resample",
+      "prompt_tokens": 1045,
+      "sha256": "cdcab619613c008420a20fde6d7865970de48a8bfaa2b932a1d68844fc0cbd53",
+      "regions": 1
+    },
+    {
+      "defect": "Time-11",
+      "arm": "marked_schema_resample",
+      "prompt_tokens": 1091,
+      "sha256": "baa78549d564eb64dfb863046d00c9d70fdaf98df3fb99ef3b139da0c15d4bb4",
+      "regions": 1
+    },
+    {
+      "defect": "Time-11",
+      "arm": "marked_schema_feedback",
+      "prompt_tokens": 1091,
+      "sha256": "baa78549d564eb64dfb863046d00c9d70fdaf98df3fb99ef3b139da0c15d4bb4",
+      "regions": 1
+    },
+    {
+      "defect": "Time-15",
+      "arm": "legacy_resample",
+      "prompt_tokens": 1000,
+      "sha256": "a7c0afbcd72593ffbd64f32ed59046a9d91d14cbebbc1e16fecbe85e5f3194cf",
+      "regions": 1
+    },
+    {
+      "defect": "Time-15",
+      "arm": "schema_resample",
+      "prompt_tokens": 1110,
+      "sha256": "f9daba9d93f2b270fde65fed7c54cbfb47c116dab51abf7cf17154552903c2de",
+      "regions": 1
+    },
+    {
+      "defect": "Time-15",
+      "arm": "marked_schema_resample",
+      "prompt_tokens": 1153,
+      "sha256": "0e8dd234aacea8d13add62d42a14f3a0b56f913c6cee69176b5650657c199107",
+      "regions": 1
+    },
+    {
+      "defect": "Time-15",
+      "arm": "marked_schema_feedback",
+      "prompt_tokens": 1153,
+      "sha256": "0e8dd234aacea8d13add62d42a14f3a0b56f913c6cee69176b5650657c199107",
+      "regions": 1
+    }
+  ],
+  "context_visibility": "All chosen multi-region contexts fit legacy 4200-character per-region cap. Both variants see the same source and original failure diagnostic."
+}

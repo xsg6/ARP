@@ -1,0 +1,28 @@
+{
+  "frozen_utc": "2026-12-08T08:26:15.545163+00:00",
+  "files": {
+    "protocol.json": "5926d89016008577d431bcc46e4e2815fc554590ce35d646610008c814b618ba",
+    "inputs.json": "de5fc223e9560c2393de1ac83f24cec2881980829bba85016074efdce0aeb1a6",
+    "sampling.json": "50b4544028252ea6568cf4773b1ed98f1d32148e3deac2ad5657be5f3923019a",
+    "evaluation/developer-fixes.json": "3e39d76657083f505d725d09c0611618b9e7db3f5986b083a933538ac8f05c57",
+    "evaluation/old-labels.json": "78372493b6cea60b21b3d7da64f121e2270795ad24ea34ded983df267dbc25ca",
+    "pipeline.py": "a3f992cc653cdcf3d63341fc41bfa1463eb7e7ffcfacd2f5394c7d31482ca989",
+    "run-main.sh": "5030e2b2947b91fc1c0645b0af36957aeffb829d76bf0292f0e58e8f52000533",
+    "run-controls.sh": "5133a6143eb7a3732ff9d9d0d5401d992ec6232c0ccb0247ffc41217f3c8976b",
+    "run-probe.sh": "23f48cf95f152de3fd619ea3179ece82332af9c198e1c07b1333e12299703fd5",
+    "code/interface_fix.py": "7271c0b706f44e7f3ce2db7f334b7801e27aca98ffe7bce2227f4e89e6d20992",
+    "code/pilot_common.py": "fe5c72fa047611fbbc65868326de22e0230c5a8f0eeb02104b789b33bd128f73",
+    "code/pilot_run.py": "ddc443537c3668c8fdba89d4f51405edcf1c2dff5fd7bf5cc8b29a738b37c5f2",
+    "code/pilot_validation.py": "948fa4fa9b7a22560eed8cb6805082b2db01226a8b46a8c78ebb546edb0e6cb7",
+    "code/preflight_probe.py": "104f15a38e216056c4fa156de53965e6c0c2125dd7d514aa680147c1d60f5888",
+    "code/prepare_inputs.py": "61c666c9cf6fe6eebbbb8468b08dde6d3a9566c6b659bf9583447a3631fc8f56",
+    "code/schema_probe.py": "9a491d120c9387bdfc82d0ae32d66da7adb31ddf529f1c06761aed87cf840c6b",
+    "dependencies/full_suite.py": "4fca440255c456c1861204a64e78598572fd8783cf178ee6a8636679c5349c08",
+    "dependencies/public_pilot.py": "47d9e6acb3eb9e9adf1343f15fcb12caa444579a616fd25e5e4f488c2ae1e500",
+    "analysis-code/analyze_pilot.py": "d2d33134b463785992616ce22aad7d14111e53c1787dca6b8e4ed668675d4b99",
+    "analysis-code/archive_pilot.py": "8e292c71419d3dd6534baf927f63d88becce3d995428b3ba83bef9c62ae4e445",
+    "analysis-code/finalize_pilot.py": "bb5f0b5c08ea05d13798172e38e6b67ab13a42dc7b589f3856c3c276fe329422",
+    "analysis-code/output_diagnostics.py": "f92fefb3c0dc47b8e1accb03a50594739efe3f0913a4b5be35f6132ee2c527c6"
+  },
+  "scope": "Frozen before new model probes and cohort generation; previous experiments remain untouched."
+}

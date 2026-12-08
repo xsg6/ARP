@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "arms": [
+    "legacy_resample",
+    "schema_resample",
+    "marked_schema_resample",
+    "marked_schema_feedback"
+  ],
+  "same_12_defects": true,
+  "legacy_prompt_unchanged": true,
+  "common_initial_feedback_prompt": true,
+  "old_frozen_files_unchanged": true
+}

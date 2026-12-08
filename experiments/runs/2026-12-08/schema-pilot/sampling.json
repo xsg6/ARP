@@ -1,0 +1,62 @@
+{
+  "population": 198,
+  "selection": "Two per project x single/multi region stratum, sorted SHA256(generation-pilot-v1:ID); no outcome or known-correct filter.",
+  "strata": [
+    {
+      "project": "Closure",
+      "kind": "multi",
+      "eligible": 49,
+      "chosen": [
+        "Closure-41",
+        "Closure-115"
+      ]
+    },
+    {
+      "project": "Closure",
+      "kind": "single",
+      "eligible": 84,
+      "chosen": [
+        "Closure-46",
+        "Closure-83"
+      ]
+    },
+    {
+      "project": "Mockito",
+      "kind": "multi",
+      "eligible": 20,
+      "chosen": [
+        "Mockito-25",
+        "Mockito-6"
+      ]
+    },
+    {
+      "project": "Mockito",
+      "kind": "single",
+      "eligible": 18,
+      "chosen": [
+        "Mockito-12",
+        "Mockito-28"
+      ]
+    },
+    {
+      "project": "Time",
+      "kind": "multi",
+      "eligible": 10,
+      "chosen": [
+        "Time-12",
+        "Time-13"
+      ]
+    },
+    {
+      "project": "Time",
+      "kind": "single",
+      "eligible": 17,
+      "chosen": [
+        "Time-11",
+        "Time-15"
+      ]
+    }
+  ],
+  "source_roster_sha256": "bd5c438f650b878ea574e0f82278bc52434a504c920a932840217df761000b67",
+  "development_membership_sha256": "7987fef9fec4b363b1b9d2e6f4df999c652e76f63f098f7140da7434431b37c8"
+}
