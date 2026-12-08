@@ -1,0 +1,40 @@
+{
+  "utc": "2026-12-08T11:21:04.070626+00:00",
+  "files": {
+    "check_implementation.py": "dea8e1a86f82bb5299c6ebb72a6058c80413be5d64ddca93dfd3e59a0074ea9f",
+    "common.py": "b08480c2e83418bfd3a822df27453357c2757827c28e8744bb4b1cced7cd665d",
+    "dataset-audit.json": "8de73173e2b5f1d85b6241e6ba2291dc33a1f8f4c370abcc4ac8e7ee4422a15f",
+    "download_models.py": "af3b2fa14b1296508fdee2a44b6c8999bafc5052c0cec2e2afcd0066a5345166",
+    "evaluate_extras.py": "874d994f97004d7a1284bde9898f68b235323c98d0bc422e1fcaa2180e408c74",
+    "extract_features.py": "b97976af431baaf8e20503819fc57caa708bca9793e3dabfb28d97612ce473d2",
+    "gap-review.json": "fde86c10b8c2c6f5991efc20aa19c041f0012697f78f05b19f9eed3982377382",
+    "manifest.jsonl": "b930540d8d2518f5b5dd2f7b4926172615e861d79fd9bb0fdb300ee296124b52",
+    "ods-source-provenance.json": "916c766d714a495952daac19df1ed27516e230d27cf8abc8135d38dedbb0434a",
+    "ods_supplement.py": "edc777586c99a37a62787f87d165fb53ea8918f4ad68554dfada84eba7e7b713",
+    "prepare_run.py": "660a5e4c92d3f82945382511debdaffe6507f99ce5449236b08322f13ac3017d",
+    "protocol.json": "ad2c9d8a338f30f136877e16dbb6a25b22728619fb12686ed28c823803c70827",
+    "run_pipeline.py": "1698566cfd8aafde4122786d766b9aed638d84fec36daea16374fdd18a35f875",
+    "scorer.py": "d5a2231b36ef33320ba7834db57ec59445922891aeff53c8fa08e25c33d93543",
+    "source/Qwen2.5-Coder-1.5B-Instruct-modelscope.json": "9da110fa1b21aaa684019fed1f8a32f70aae124a069cf55bde60ef1b9dfba052",
+    "source/deepseek-coder-6.7b-instruct-modelscope.json": "b43f9eec7029c9da5c0598d3fec4d1346c4c8efbc7654e8c96fd0a3d247d957c",
+    "split.json": "27c77bd446ca7dfe9a59fa166b4e2eeb15f841ea627e272928b4fc94ed9cfc0e",
+    "train_compare.py": "2a0d2d8208e14178661f8fc6c46cbc30712d51c7ec4fdc26f4df2b9970d86031",
+    "run.sh": "642d3058ef2585dd23c1e78579f36d912dc22c83c2aa604a15ec1fcc214a2c1d"
+  },
+  "prelaunch_amendment": {
+    "reason": "Resume a fully downloaded partial file without an invalid EOF range, and release failed CUDA allocations after leaving the exception scope. No real training or extraction has begun.",
+    "files": [
+      {
+        "file": "download_models.py",
+        "before": "c5494fbf4d4a0a5a31d36bae2219043b82c2a77b0cdc7d10783345f7e1954cdf",
+        "after": "af3b2fa14b1296508fdee2a44b6c8999bafc5052c0cec2e2afcd0066a5345166"
+      },
+      {
+        "file": "extract_features.py",
+        "before": "862a7f08472198be6152bcd0f84cc9ddf8dd5063d642433acdc181a48cca2c29",
+        "after": "1a25054629c144f98deea207946a2041f10cf6c5d92b1faed12ba8ebc165dc9a"
+      }
+    ],
+    "checkpoint_resume": "Require both feature tensor and row metadata before skipping a defect; model reloads have bounded retries as well as initial load."
+  }
+}

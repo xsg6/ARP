@@ -1,0 +1,24 @@
+{
+  "source_document": "source/thesis-current.docx",
+  "source_git_blob": "9ae4fbe979b9b76aa4716518fbdeeb80ded730fe",
+  "review_scope": "Read latest chapter 3 content/tables and the accompanying baseline/fair-budget protocol; no thesis text or historical numerical table is modified.",
+  "existing_evidence": "Previous runs already include prefix-density/masking and multiple-seed diagnostics. They do not supply the newly requested encoder+7B, pooling, equal-width, cross-family and correctly scoped external-method comparisons as one matched experiment.",
+  "gaps": [
+    {"section":"3.6.3 / table 3.11","item":"编码器＋7B，与编码器＋1.5B及完整融合比较","status":"included_in_background_pipeline","detail":"同一候选池、训练/验证缺陷、五个种子；分别报告Base缓存和新Instruct特征结果。"},
+    {"section":"3.5.4 / 3.6.3","item":"注意力与平均汇聚、末位、移除排序损失","status":"included_in_background_pipeline","detail":"同一十个位置，固定其余训练参数与候选；导出逐种子与逐缺陷记录。"},
+    {"section":"3.6.3","item":"等宽投影与评分头参数量","status":"included_in_background_pipeline","detail":"冻结随机投影，每分量256维，评分头输入768维，缺失小模型保留零槽；明确名义参数与实际输入分量的差异。"},
+    {"section":"3.5.4","item":"Qwen 7B与DeepSeek-Coder-6.7B-Instruct跨系列","status":"included_after_verified_model_download","detail":"同池、相同可见代码、各自分词器，等宽投影且不接入1.5B；重新训练相同评分头。"},
+    {"section":"3.5.4","item":"同一Qwen 7B的熵差与监督评分","status":"included_in_background_pipeline","detail":"明确标为因果熵差适配版，计算修改前后平均NLL，固定共同上下文和空片段EOS约定，不冒充原生InCoder填空协议。"},
+    {"section":"3.5.4 / table 3.5","item":"ODS同池重训和概率方向核验","status":"included_in_background_pipeline","detail":"Coming真实完整文件差异；特征列仅由训练折确定，XGBoost开发验证早停，classes_定位正确类概率，失败候选保留回退状态。"},
+    {"section":"3.5.4 / table 3.6","item":"相同K与开发保留目标","status":"ranking_and_goal_selection_included","detail":"K=1/3/5/10/20/30/50和90%/95%/99%目标；目标只在开发验证集选K，目标项目报告实际命中分子分母。此阶段不将历史验证时间当真实墙钟。"},
+    {"section":"3.6.4","item":"缺陷配对及五种子波动","status":"included_in_background_pipeline","detail":"保留每个种子的预测和指标，缺陷级配对重采样；既有目标项目已被查看，属于探索性补充。"},
+    {"section":"3.5.4 / table 3.5","item":"原生熵差、PRISM、PrevaRank","status":"not_launched_requires_native_toolchain_adapter","detail":"原生熵差使用InCoder填空，PRISM包含编译与动态信息，PrevaRank需要审计历史修复库；当前适配版或静态代理不能冒充这些方法。"},
+    {"section":"3.5.4 / 3.6.2","item":"冷启动真实墙钟公平预算验证","status":"not_launched_requires_completed_frozen_scores_and_separate_live_protocol","detail":"模型加载、特征提取、评分、实际编译测试和清理需共享截止时间。此次先启动特征/评分补充，未用缓存耗时拼接代替实测。"}
+  ],
+  "critical_data_limits": [
+    "现有可追溯重构池为9321个候选、395个缺陷；无法恢复原小论文候选和逐候选日志，因此不能宣称复现原稿19750次生成或8394次验证。",
+    "开发项目只有50个测试通过且已定性候选，其中7个已知过拟合；原稿历史319正确候选等汇总不能补作训练数据。",
+    "原缓存Qwen为Base型号，与补充协议的Instruct命名不同；两条结果链分开保存，不能混用。",
+    "附录E人工估计数据不会读取、拟合或进入实验统计。"
+  ]
+}

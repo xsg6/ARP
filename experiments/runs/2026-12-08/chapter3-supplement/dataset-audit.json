@@ -1,0 +1,121 @@
+{
+  "candidates": 9321,
+  "defects": 395,
+  "counts": [
+    {
+      "split": "test",
+      "status": "compile_failed",
+      "correct": "0",
+      "count": 3409
+    },
+    {
+      "split": "test",
+      "status": "tests_failed",
+      "correct": "0",
+      "count": 888
+    },
+    {
+      "split": "train",
+      "status": "tests_failed",
+      "correct": "0",
+      "count": 724
+    },
+    {
+      "split": "train",
+      "status": "compile_failed",
+      "correct": "0",
+      "count": 3064
+    },
+    {
+      "split": "cal",
+      "status": "tests_failed",
+      "correct": "0",
+      "count": 135
+    },
+    {
+      "split": "cal",
+      "status": "compile_failed",
+      "correct": "0",
+      "count": 823
+    },
+    {
+      "split": "test",
+      "status": "passed",
+      "correct": "1",
+      "count": 58
+    },
+    {
+      "split": "test",
+      "status": "test_timeout",
+      "correct": "None",
+      "count": 30
+    },
+    {
+      "split": "train",
+      "status": "passed",
+      "correct": "1",
+      "count": 23
+    },
+    {
+      "split": "test",
+      "status": "passed",
+      "correct": "0",
+      "count": 15
+    },
+    {
+      "split": "test",
+      "status": "passed",
+      "correct": "None",
+      "count": 92
+    },
+    {
+      "split": "cal",
+      "status": "passed",
+      "correct": "0",
+      "count": 4
+    },
+    {
+      "split": "train",
+      "status": "passed",
+      "correct": "None",
+      "count": 18
+    },
+    {
+      "split": "cal",
+      "status": "passed",
+      "correct": "1",
+      "count": 20
+    },
+    {
+      "split": "train",
+      "status": "compile_failed",
+      "correct": "None",
+      "count": 11
+    },
+    {
+      "split": "train",
+      "status": "tests_failed",
+      "correct": "None",
+      "count": 2
+    },
+    {
+      "split": "train",
+      "status": "passed",
+      "correct": "0",
+      "count": 3
+    },
+    {
+      "split": "test",
+      "status": "source_span_mismatch",
+      "correct": "None",
+      "count": 1
+    },
+    {
+      "split": "train",
+      "status": "test_timeout",
+      "correct": "None",
+      "count": 1
+    }
+  ],
+  "original_scorer_sha256": "933a0118e95476d8f25527170aadf9dd748555a18ba16196af0371eaccf2ce8d"
+}

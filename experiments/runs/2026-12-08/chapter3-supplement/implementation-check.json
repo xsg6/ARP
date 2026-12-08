@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "checks": [
+    "diff-width",
+    "diff-finite",
+    "edit_small-width",
+    "edit_small-finite",
+    "edit_large-width",
+    "edit_large-finite",
+    "large-width",
+    "large-finite",
+    "fusion-width",
+    "fusion-finite",
+    "mean-width",
+    "mean-finite",
+    "last-width",
+    "last-finite",
+    "no_rank-width",
+    "no_rank-finite",
+    "mean-position-permutation-invariance",
+    "synthetic-training-finite",
+    "measured-inference-times",
+    "defect-disjoint-split",
+    "target-not-fit"
+  ],
+  "count": 21,
+  "scope": "Synthetic architecture, training, timing and partition checks; no real experiment outcomes."
+}
