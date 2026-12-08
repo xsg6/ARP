@@ -1,0 +1,119 @@
+{
+  "checked_beijing": "2026-12-08T21:50:32.200968+08:00",
+  "launch": {
+    "pid": 2937998,
+    "utc": "2026-12-08T13:49:37.496154+00:00",
+    "preregistration_commit": "3d3f94019ce7bd5732db4f26ea5969175ec919bb",
+    "root": "/home/keyan/TYY/thesis-experiments/reviewer-response-20261208",
+    "neural_heads": 520,
+    "compass_heads": 10,
+    "contrastive_pretrains": 5,
+    "cold_timing_defects": 18,
+    "cold_timing_repetitions": 2,
+    "mode": "detached_background"
+  },
+  "status": {
+    "phase": "controlled_training_and_external_inputs",
+    "pid": 2937998,
+    "utc": "2026-12-08T13:49:37.708822+00:00",
+    "planned_neural_heads": 520
+  },
+  "stages": {
+    "training": {
+      "pid": 2938012,
+      "command": [
+        "/home/keyan/TYY/.venv/bin/python",
+        "train.py"
+      ],
+      "attempt": 1,
+      "utc": "2026-12-08T13:49:37.713125+00:00",
+      "log": "/home/keyan/TYY/thesis-experiments/reviewer-response-20261208/logs/training-attempt1.log",
+      "alive": true,
+      "tail": "g-edit_large-2-attention-rank\", \"seed\": 11, \"done\": true}\n{\"variant\": \"primary-passing-edit_large-2-attention-rank\", \"seed\": 23, \"done\": true}\n{\"variant\": \"primary-passing-edit_large-2-attention-rank\", \"seed\": 37, \"done\": true}\n{\"variant\": \"primary-passing-edit_large-2-attention-rank\", \"seed\": 53, \"done\": true}\n{\"variant\": \"primary-passing-edit_large-2-attention-rank\", \"seed\": 71, \"done\": true}\n{\"variant\": \"primary-passing-edit_large-5-mean-rank\", \"seed\": 11, \"done\": true}\n{\"variant\": \"primary-passing-edit_large-5-mean-rank\", \"seed\": 23, \"done\": true}\n{\"variant\": \"primary-passing-edit_large-5-mean-rank\", \"seed\": 37, \"done\": true}\n{\"variant\": \"primary-passing-edit_large-5-mean-rank\", \"seed\": 53, \"done\": true}\n{\"variant\": \"primary-passing-edit_large-5-mean-rank\", \"seed\": 71, \"done\": true}\n{\"variant\": \"primary-passing-edit_large-5-attention-rank\", \"seed\": 11, \"done\": true}\n{\"variant\": \"primary-passing-edit_large-5-attention-rank\", \"seed\": 23, \"done\": true}\n{\"variant\": \"primary-passing-edit_large-5-attention-rank\", \"seed\": 37, \"done\": true}\n{\"variant\": \"primary-passing-edit_large-5-attention-rank\", \"seed\": 53, \"done\": true}\n{\"variant\": \"primary-passing-edit_large-5-attention-rank\", \"seed\": 71, \"done\": true}\n{\"variant\": \"primary-passing-edit_large-10-mean-rank\", \"seed\": 11, \"done\": true}\n{\"variant\": \"primary-passing-edit_large-10-mean-rank\", \"seed\": 23, \"done\": true}\n{\"variant\": \"primary-passing-edit_large-10-mean-rank\", \"seed\": 37, \"done\": true}\n{\"variant\": \"primary-passing-edit_large-10-mean-rank\", \"seed\": 53, \"done\": true}\n{\"variant\": \"primary-passing-edit_large-10-mean-rank\", \"seed\": 71, \"done\": true}\n{\"variant\": \"primary-passing-edit_large-10-attention-rank\", \"seed\": 11, \"done\": true}\n{\"variant\": \"primary-passing-edit_large-10-attention-rank\", \"seed\": 23, \"done\": true}\n"
+    },
+    "download": {
+      "pid": 2938011,
+      "command": [
+        "/home/keyan/TYY/.venv/bin/python",
+        "download.py"
+      ],
+      "attempt": 1,
+      "utc": "2026-12-08T13:49:37.713190+00:00",
+      "log": "/home/keyan/TYY/thesis-experiments/reviewer-response-20261208/logs/download-attempt1.log",
+      "alive": false,
+      "tail": "{\"file\": \"config.json\", \"verified\": true}\n{\"file\": \"model.safetensors\", \"verified\": true}\n{\"file\": \"tokenizer.json\", \"verified\": true}\n{\"file\": \"tokenizer_config.json\", \"verified\": true}\n{\"file\": \"vocab.txt\", \"verified\": true}\n",
+      "exit": {
+        "returncode": 0,
+        "seconds": 20.50307062920183,
+        "attempt": 1,
+        "utc": "2026-12-08T13:49:58.214110+00:00",
+        "log": "/home/keyan/TYY/thesis-experiments/reviewer-response-20261208/logs/download-attempt1.log"
+      }
+    },
+    "test-inputs": {
+      "pid": 2938013,
+      "command": [
+        "/home/keyan/TYY/.venv/bin/python",
+        "external_inputs.py"
+      ],
+      "attempt": 1,
+      "utc": "2026-12-08T13:49:37.713615+00:00",
+      "log": "/home/keyan/TYY/thesis-experiments/reviewer-response-20261208/logs/test-inputs-attempt1.log",
+      "alive": false,
+      "tail": "Traceback (most recent call last):\n  File \"/home/keyan/TYY/thesis-experiments/reviewer-response-20261208/external_inputs.py\", line 5, in <module>\n    import full_suite,javalang\n  File \"/home/keyan/TYY/.venv/lib/python3.12/site-packages/javalang/__init__.py\", line 2, in <module>\n    from . import parser\n  File \"/home/keyan/TYY/.venv/lib/python3.12/site-packages/javalang/parser.py\", line 1, in <module>\n    import six\nModuleNotFoundError: No module named 'six'\n",
+      "exit": {
+        "returncode": 1,
+        "seconds": 0.3662978261709213,
+        "attempt": 1,
+        "utc": "2026-12-08T13:49:38.078101+00:00",
+        "log": "/home/keyan/TYY/thesis-experiments/reviewer-response-20261208/logs/test-inputs-attempt1.log"
+      }
+    }
+  },
+  "training_runtime": {
+    "placement": {
+      "device": "cuda",
+      "selected": {
+        "index": 5,
+        "uuid": "GPU-f1988c49-df3f-3886-163e-f7df100701bd",
+        "free": 13271
+      },
+      "inventory": [
+        {
+          "index": 0,
+          "uuid": "GPU-3dfa1740-51cc-33f7-9e70-074569e560d8",
+          "free": 3541
+        },
+        {
+          "index": 1,
+          "uuid": "GPU-699bf5b3-548a-5dd9-fe25-7958574e40b3",
+          "free": 961
+        },
+        {
+          "index": 2,
+          "uuid": "GPU-afa01960-1178-03fa-4c26-6b6eb65d11bf",
+          "free": 2131
+        },
+        {
+          "index": 3,
+          "uuid": "GPU-505566aa-7c8f-73dc-0ef8-326b0a3a3de4",
+          "free": 7599
+        },
+        {
+          "index": 4,
+          "uuid": "GPU-3e94ac29-3468-af39-afcf-6ec38723ec5f",
+          "free": 7595
+        },
+        {
+          "index": 5,
+          "uuid": "GPU-f1988c49-df3f-3886-163e-f7df100701bd",
+          "free": 13271
+        }
+      ]
+    },
+    "pid": 2938012,
+    "utc": "2026-12-08T13:49:52.805916+00:00"
+  },
+  "heads_written": 32,
+  "test_sources_written": 0
+}

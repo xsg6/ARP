@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-08T13:52:37.072975+00:00",
+  "reason": "javalang imported missing dependency six; install pinned six 1.17.0 and resume unchanged experiments.",
+  "stopped": [
+    {
+      "pid": 2937998,
+      "ppid": 1,
+      "cmd": "/home/keyan/TYY/.venv/bin/python pipeline.py"
+    },
+    {
+      "pid": 2938012,
+      "ppid": 2937998,
+      "cmd": "/home/keyan/TYY/.venv/bin/python train.py"
+    }
+  ],
+  "preserved_heads": 120
+}

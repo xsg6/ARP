@@ -4,7 +4,7 @@
     "compass.py": "1b489040ad1f82e1d2feb83182432898e1baaf5e277fba9db37c5a07ca01ad91",
     "live.py": "8e518fcf81c8d9120f4fe5c1f3ae0de3342f38ad530ccd3a0cad0252d4442df8",
     "download.py": "95f6af9c71ea7a21b2e7c8a3c15ba1afafe9dd72c4f4844ecf28243708319223",
-    "analyze.py": "1024dcc860a82a6e3bb002ef7c1d9fe7b58b9cd207ace669d2411fb269a48db8",
+    "analyze.py": "d8294dfff015acddf5ae60c7737d567c3872abec2c90404722df7dfc5e4563d4",
     "live_worker.py": "64b86ff0ecac1d71d24414b03c07d5fc9f26836bd97fc3430fd1cfb61dcf6da6",
     "apostle.py": "0009015500afa9fa905eebfc38fc06162bf9a5ebba72e1bfac128e82241ac8d1",
     "splits.json": "a324ec84a7bba7d42b992c88824ddf041b99e37c83307011f572e3ee0217d77e",
@@ -28,6 +28,17 @@
     "source/upstream-provenance.json": "1875df511da860675ae64f494b6def39f04fce9abd450f06b73279d4d5c807d7",
     "manifest.jsonl": "b930540d8d2518f5b5dd2f7b4926172615e861d79fd9bb0fdb300ee296124b52",
     "training-domain-audit.json": "9a5c6735e437c4c35aea15c1e71ad253d26f594a38a8c9d47b95e7f711910e12",
-    "implementation-check.json": "4691336b7a9132368d576a25e2a89b365a6958540ea29afb51798ec1455a40c1"
-  }
+    "implementation-check.json": "4691336b7a9132368d576a25e2a89b365a6958540ea29afb51798ec1455a40c1",
+    "check_external.py": "414bd506ea20d84a1f41fa587c61108f59df79df5b2e0f832f05f4bb26a5bd41",
+    "external-implementation-check.json": "386bdaf66e3f22ec91881c7bbcee2354e86bc5e39f5759dd68778fae8f0bbb6a"
+  },
+  "postlaunch_amendments": [
+    {
+      "utc": "2026-12-08T13:53:36.481976+00:00",
+      "reason": "Install missing six dependency; add real-BERT synthetic checks. Case reports now distinguish fitting, validation and target membership explicitly. Training configuration, seeds, labels, scores and selection criteria unchanged.",
+      "analysis_before": "1024dcc860a82a6e3bb002ef7c1d9fe7b58b9cd207ace669d2411fb269a48db8",
+      "analysis_after": "d8294dfff015acddf5ae60c7737d567c3872abec2c90404722df7dfc5e4563d4",
+      "preserved_heads": 120
+    }
+  ]
 }

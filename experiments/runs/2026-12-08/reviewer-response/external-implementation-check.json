@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "checks": [
+    "javalang-six-import-and-lexical-equivalence",
+    "real-bert-pair-forward-backward",
+    "real-bert-contrastive-forward-backward"
+  ],
+  "six": "1.17.0",
+  "javalang": "0.13.0",
+  "scope": "Synthetic code strings only, real pinned BERT model; no experimental candidates or labels."
+}

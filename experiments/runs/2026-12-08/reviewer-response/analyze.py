@@ -84,11 +84,11 @@ for bug in sorted({r['defect'] for r in data}):
                 diff=''.join(''.join(difflib.unified_diff(z['original'].splitlines(keepends=True),p.splitlines(keepends=True),fromfile=z['file']+' (buggy)',tofile=z['file']+' (candidate)')) for z,p in zip(item['regions'],item['replacements']))
                 artifacts.append(dict(id=data[i]['id'],known_correct=data[i]['correct'],label_basis=data[i].get('label_basis'),
                     diff=diff,scores={m:float(scores[m][i]) if np.isfinite(scores[m][i]) else None for m in methods},ranks={m:ranks[m][i] for m in methods}))
-            cases.append(dict(defect=bug,split='target' if bug in target else 'development',candidates=artifacts,
+            cases.append(dict(defect=bug,split='target' if bug in target else 'validation' if bug in split['validation_defects'] else 'fitting',candidates=artifacts,
                   ranking_change=ranks[methods[2]][good]-ranks[methods[1]][good],
                   ten_position_puts_wrong_first=ranks[methods[1]][bad]<ranks[methods[1]][good]))
 save(ROOT/'cases/all-passing-correct-incorrect-pairs.json',cases)
-save(ROOT/'cases/selection.json',dict(rule='Largest improvement and largest regression in first-correct candidate rank, ties by defect and candidate IDs. All eligible pairs retained; no new human correctness adjudication implied.',
+save(ROOT/'cases/selection.json',dict(rule='Largest improvement and largest regression in first-correct candidate rank, ties by defect and candidate IDs. All eligible pairs retained and fitting/validation/target membership explicit; no new human correctness adjudication or held-out case availability implied.',
     improvements=sorted(cases,key=lambda x:(-x['ranking_change'],x['defect']))[:3],
     regressions=sorted(cases,key=lambda x:(x['ranking_change'],x['defect']))[:3],annotation_agreement=None))
 primary={name:dict(ensemble=v['ensemble'],retention=v['retention']) for name,v in results.items() if not name.startswith('lopo-')}
