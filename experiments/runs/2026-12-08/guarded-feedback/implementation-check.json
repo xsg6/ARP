@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "adversarial_rank_bound_checks": 384,
+  "zero_residual_update_check": true,
+  "guard_claim": "Without early stopping, baseline rank r is selected by attempt 2r. No guarantee for elapsed time, correctness, or finite-budget recall."
+}

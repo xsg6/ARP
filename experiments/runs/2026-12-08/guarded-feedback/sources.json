@@ -1,0 +1,22 @@
+[
+  {
+    "name": "SeAPR",
+    "url": "https://lingming.cs.illinois.edu/publications/icse2022b.pdf",
+    "relevance": "Observed validation feedback for patch prioritization is established prior work."
+  },
+  {
+    "name": "AccPR",
+    "url": "https://xgdsmileboy.github.io/files/paper/fse21-src.pdf",
+    "relevance": "Neural representations plus failure-neighbor filtering already exist; this round does not establish novelty."
+  },
+  {
+    "name": "Contextual Conservative Interleaving Bandits, ICML 2023",
+    "url": "https://proceedings.mlr.press/v202/takemura23a.html",
+    "relevance": "Interleaving against baseline actions is established. Our simple rank guard does not satisfy or inherit that work's reward-safety theorem."
+  },
+  {
+    "name": "Conservative Contextual Bandits: Beyond Linear Representations, ICLR 2025",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/dbca58f35bddc6e4003b2dd80e42f838-Abstract-Conference.html",
+    "relevance": "Baseline safety has explicit modeling assumptions; do not describe our empirical guard as a proven conservative contextual bandit."
+  }
+]

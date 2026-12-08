@@ -1,0 +1,113 @@
+{
+  "created_utc": "2026-12-08T03:49:03.274887+00:00",
+  "scope": "Exploratory development mechanism study; original 198 Closure/Mockito/Time defects and 4828 candidates, no new confirmation dataset.",
+  "policies": [
+    "mean",
+    "bonus",
+    "feedback",
+    "consensus_feedback",
+    "guard_feedback",
+    "deadline_static",
+    "deadline_online",
+    "feedback_deadline_static",
+    "feedback_deadline_online",
+    "guard_feedback_deadline_online",
+    "consensus_guard_feedback_deadline_online",
+    "guard_deadline_online"
+  ],
+  "policy_settings": {
+    "mean": {},
+    "bonus": {
+      "beta": 0.5
+    },
+    "feedback": {
+      "feedback": true
+    },
+    "consensus_feedback": {
+      "feedback": true,
+      "consensus": true
+    },
+    "guard_feedback": {
+      "feedback": true,
+      "guard": true
+    },
+    "deadline_static": {
+      "deadline": true
+    },
+    "deadline_online": {
+      "deadline": true,
+      "online": true
+    },
+    "feedback_deadline_static": {
+      "feedback": true,
+      "deadline": true
+    },
+    "feedback_deadline_online": {
+      "feedback": true,
+      "deadline": true,
+      "online": true
+    },
+    "guard_feedback_deadline_online": {
+      "feedback": true,
+      "guard": true,
+      "deadline": true,
+      "online": true
+    },
+    "consensus_guard_feedback_deadline_online": {
+      "feedback": true,
+      "consensus": true,
+      "guard": true,
+      "deadline": true,
+      "online": true
+    },
+    "guard_deadline_online": {
+      "guard": true,
+      "deadline": true,
+      "online": true
+    }
+  },
+  "budgets": [
+    60,
+    120,
+    240,
+    480
+  ],
+  "expected_replay_jobs": 9504,
+  "primary_comparison": "guard_feedback_deadline_online versus mean at 240 seconds; report all budgets and all policies without outcome-based selection.",
+  "guard": "After one action deviating from the highest remaining frozen mean score, the next action must select that mean baseline. No two consecutive deviations. Baseline rank r is selected by attempt 2r only if execution continues; no wall-clock or correctness/recall safety guarantee.",
+  "feedback": "Reuse bounded ln(2) semantic failure affinity demotion. Only observed completed compilation/test failures update the scheduler. No permanent pruning.",
+  "agreement": "Additional control uses minimum positive cosine-squared affinity across the UniXcoder edit-difference and two decoder prefix-mean representations. Fixed heuristic agreement; not calibrated probability, independent voters, or a confidence bound.",
+  "cost": "Exact export of prior frozen leave-project-out stage models. Full successful path checkout + successful compile + tests enters the log-normal completion CDF; no cost denominator or cheap-failure-as-success definition.",
+  "online_cost": "Separate log scales for checkout, compile failure, compile success, and tests. Prior count 4, log residual clipped [-3,3]. Only durations from completed chosen actions update scales.",
+  "return_rule": "First test-passing candidate; correctness and unknown labels joined only during evaluation.",
+  "timing": "Historical validation/feature durations. Kernel preparation and fresh cost-predictor calls charged. Measured scheduler construction/select/update CPU charged. Evaluation-only rank diagnostics, data loading and imports excluded. Not a new wall-clock latency experiment.",
+  "feedback_harm_audit": "After each completed observation, compare the best remaining known-correct rank before and after the update at the SAME remaining-time value. Evaluation only. In combined policies this includes cost updates, not feedback alone.",
+  "live_followup": {
+    "arms": [
+      "mean",
+      "feedback",
+      "guard_feedback_deadline_online"
+    ],
+    "defects": "All same 18 known-repairable development defects",
+    "budgets": [
+      120,
+      240
+    ],
+    "expected_jobs": 108,
+    "repetitions": 1,
+    "selection": "Fixed before replay results, irrespective of which diagnostic policy looks best. No parameters will be chosen from live outcomes.",
+    "encoding": "Fresh all-three-model encoding per arm; choose currently available GPUs and record placement. Same service for all arms.",
+    "boundary": "Warm model, already-generated candidate pool to validation decision; no generation/cold-start claim."
+  },
+  "limitations": [
+    "One deterministic within-defect scheduling policy per variant, not an independently validated algorithm.",
+    "The correct-rank guard does not prevent wrong test-passing early returns.",
+    "Repeated budgets and policies share defects; 9504 replays do not represent 9504 independent samples.",
+    "No claim of theoretical conservative-bandit safety or novelty. Related baseline-fallback/interleaving literature has different assumptions."
+  ],
+  "code_sha256": {
+    "guarded_scheduler.py": "7990a490aba0dfd7a29efdd528fe5b712071a945e74c3b939dc7378df8ba6f63",
+    "guarded_research.py": "65faaee70b2d1bd6d096bf532a761f831fd902f53440db03a0e09e52094b7ac6"
+  },
+  "cost_model_sha256": "0a295396628df7b4a051c83743dfc5102df04959cb7845a99151370b47f79de1"
+}
