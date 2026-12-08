@@ -1,0 +1,716 @@
+{
+  "completed_utc": "2026-12-07T14:46:00.401529+00:00",
+  "status": "all_scheduled_work_complete",
+  "task": "新一轮真实计时、实验优化及完整结果记录",
+  "completed": {
+    "live_timing_jobs": 240,
+    "live_repairable_diagnostic_jobs": 180,
+    "masked_training_heads": 30,
+    "stage_cost_trials": 48
+  },
+  "physical_gpu": {
+    "live": 1,
+    "masked_training": 1,
+    "name": "NVIDIA GeForce RTX 4090"
+  },
+  "timing_boundary": "模型常驻；从冻结的已有候选池到验证决策。每个模型任务重新编码及评分，并实际检出、应用、编译和运行测试。排队和清理耗时单独保留；不包含新补丁生成或冷启动。",
+  "cohorts": {
+    "timing": "24个按预先固定哈希选择的开发缺陷，只有1个含已知正确候选；用于计时与工程可靠性，不并入可修复组成功率。",
+    "repairable": "全部18个已知可修复开发缺陷；条件化机制诊断，不是总体基准成功率。"
+  },
+  "repairable_results": [
+    {
+      "budget": 120,
+      "arm": "fusion5_mean",
+      "jobs": 18,
+      "known_correct": 12,
+      "known_incorrect": 1,
+      "unknown": 0,
+      "known_correct_within_submission_budget": 12
+    },
+    {
+      "budget": 120,
+      "arm": "fusion5_uncertainty",
+      "jobs": 18,
+      "known_correct": 12,
+      "known_incorrect": 1,
+      "unknown": 0,
+      "known_correct_within_submission_budget": 12
+    },
+    {
+      "budget": 120,
+      "arm": "generation",
+      "jobs": 18,
+      "known_correct": 7,
+      "known_incorrect": 1,
+      "unknown": 2,
+      "known_correct_within_submission_budget": 7
+    },
+    {
+      "budget": 120,
+      "arm": "last_mean",
+      "jobs": 18,
+      "known_correct": 9,
+      "known_incorrect": 1,
+      "unknown": 0,
+      "known_correct_within_submission_budget": 9
+    },
+    {
+      "budget": 120,
+      "arm": "last_uncertainty",
+      "jobs": 18,
+      "known_correct": 9,
+      "known_incorrect": 1,
+      "unknown": 0,
+      "known_correct_within_submission_budget": 9
+    },
+    {
+      "budget": 240,
+      "arm": "fusion5_mean",
+      "jobs": 18,
+      "known_correct": 13,
+      "known_incorrect": 1,
+      "unknown": 1,
+      "known_correct_within_submission_budget": 13
+    },
+    {
+      "budget": 240,
+      "arm": "fusion5_uncertainty",
+      "jobs": 18,
+      "known_correct": 13,
+      "known_incorrect": 1,
+      "unknown": 1,
+      "known_correct_within_submission_budget": 13
+    },
+    {
+      "budget": 240,
+      "arm": "generation",
+      "jobs": 18,
+      "known_correct": 9,
+      "known_incorrect": 1,
+      "unknown": 2,
+      "known_correct_within_submission_budget": 9
+    },
+    {
+      "budget": 240,
+      "arm": "last_mean",
+      "jobs": 18,
+      "known_correct": 11,
+      "known_incorrect": 1,
+      "unknown": 1,
+      "known_correct_within_submission_budget": 11
+    },
+    {
+      "budget": 240,
+      "arm": "last_uncertainty",
+      "jobs": 18,
+      "known_correct": 11,
+      "known_incorrect": 1,
+      "unknown": 1,
+      "known_correct_within_submission_budget": 11
+    }
+  ],
+  "findings": [
+    "真实运行中，120/240秒下：生成顺序7/9，单前缀9/11，五前缀12/13个已知正确修复（每项分母18）。",
+    "本轮五前缀比单前缀多3/2个，但配对bootstrap差值区间跨0，且数据已反复用于开发，不能写成独立显著性证据。",
+    "不确定性项未增加总体已知正确数；五前缀120秒有1胜1负，240秒均持平。已记录实际验证顺序变化，不能把总数持平解释为从未改变排序。",
+    "掩码10前缀Top-5为14/18，原10前缀13/18；固定beta0历史回放60/120/240/480秒为1/8/12/15，对照2/7/9/14。收益不覆盖所有预算，且仍未超过原五前缀整体结果。",
+    "掩码5前缀Top-5从13降至12、Top-10从17降至15；完整保留负结果。",
+    "分阶段成本估计的缺陷宏平均绝对误差24.2978秒，高于原23.3826秒；没有据此替换真实运行配置。"
+  ],
+  "decision": "保留原五前缀作为当前主模型候选；不将掩码策略或新成本估计整体替换为默认方案。第二个创新点仍缺乏本轮真实运行的额外收益证据。",
+  "next_design_direction": "先在独立校准数据上检验不确定性是否预测排序错误或过拟合风险，再决定其调度作用；冻结配置后用独立确认数据及重复真实计时验证，避免继续按这18个开发缺陷选择参数。",
+  "optimization_ranking": [
+    {
+      "model": "generation",
+      "known_repairable_defects": 18,
+      "retained_at_k": {
+        "1": 6,
+        "3": 7,
+        "5": 8,
+        "10": 13,
+        "20": 17
+      },
+      "mrr_known_repairable": 0.4189291491007177
+    },
+    {
+      "model": "masked-fusion5",
+      "known_repairable_defects": 18,
+      "retained_at_k": {
+        "1": 5,
+        "3": 10,
+        "5": 12,
+        "10": 15,
+        "20": 18
+      },
+      "mrr_known_repairable": 0.4610469777136443
+    },
+    {
+      "model": "masked-fusion10",
+      "known_repairable_defects": 18,
+      "retained_at_k": {
+        "1": 6,
+        "3": 11,
+        "5": 14,
+        "10": 16,
+        "20": 18
+      },
+      "mrr_known_repairable": 0.5152998236331569
+    },
+    {
+      "model": "hard-fusion5",
+      "known_repairable_defects": 18,
+      "retained_at_k": {
+        "1": 5,
+        "3": 11,
+        "5": 13,
+        "10": 17,
+        "20": 18
+      },
+      "mrr_known_repairable": 0.48870439988861036
+    },
+    {
+      "model": "hard-fusion10",
+      "known_repairable_defects": 18,
+      "retained_at_k": {
+        "1": 5,
+        "3": 9,
+        "5": 13,
+        "10": 16,
+        "20": 18
+      },
+      "mrr_known_repairable": 0.45866402116402116
+    },
+    {
+      "model": "hard-last",
+      "known_repairable_defects": 18,
+      "retained_at_k": {
+        "1": 7,
+        "3": 10,
+        "5": 12,
+        "10": 16,
+        "20": 18
+      },
+      "mrr_known_repairable": 0.5177048260381594
+    }
+  ],
+  "optimization_replay": [
+    {
+      "model": "masked-fusion5",
+      "beta": 0.0,
+      "budget": 60,
+      "correct_lower": 1.0,
+      "correct_upper": 1.0,
+      "unknown": 0.0,
+      "returned": 1.0,
+      "attempted": 998.0,
+      "elapsed": 11875.676819440443
+    },
+    {
+      "model": "masked-fusion5",
+      "beta": 0.0,
+      "budget": 120,
+      "correct_lower": 8.0,
+      "correct_upper": 8.0,
+      "unknown": 0.0,
+      "returned": 9.0,
+      "attempted": 1753.0,
+      "elapsed": 23136.652235994115
+    },
+    {
+      "model": "masked-fusion5",
+      "beta": 0.0,
+      "budget": 240,
+      "correct_lower": 12.0,
+      "correct_upper": 13.0,
+      "unknown": 1.0,
+      "returned": 15.0,
+      "attempted": 2762.0,
+      "elapsed": 41389.522903999314
+    },
+    {
+      "model": "masked-fusion5",
+      "beta": 0.0,
+      "budget": 480,
+      "correct_lower": 14.0,
+      "correct_upper": 19.0,
+      "unknown": 5.0,
+      "returned": 21.0,
+      "attempted": 3537.0,
+      "elapsed": 63733.58505325485
+    },
+    {
+      "model": "masked-fusion5",
+      "beta": 0.5,
+      "budget": 60,
+      "correct_lower": 1.0,
+      "correct_upper": 1.0,
+      "unknown": 0.0,
+      "returned": 1.0,
+      "attempted": 995.0,
+      "elapsed": 11875.676819440443
+    },
+    {
+      "model": "masked-fusion5",
+      "beta": 0.5,
+      "budget": 120,
+      "correct_lower": 9.0,
+      "correct_upper": 9.0,
+      "unknown": 0.0,
+      "returned": 10.0,
+      "attempted": 1744.0,
+      "elapsed": 23139.989082328044
+    },
+    {
+      "model": "masked-fusion5",
+      "beta": 0.5,
+      "budget": 240,
+      "correct_lower": 11.0,
+      "correct_upper": 12.0,
+      "unknown": 1.0,
+      "returned": 14.0,
+      "attempted": 2760.0,
+      "elapsed": 41471.982781193685
+    },
+    {
+      "model": "masked-fusion5",
+      "beta": 0.5,
+      "budget": 480,
+      "correct_lower": 14.0,
+      "correct_upper": 19.0,
+      "unknown": 5.0,
+      "returned": 21.0,
+      "attempted": 3541.0,
+      "elapsed": 63853.55254698265
+    },
+    {
+      "model": "masked-fusion10",
+      "beta": 0.0,
+      "budget": 60,
+      "correct_lower": 1.0,
+      "correct_upper": 1.0,
+      "unknown": 0.0,
+      "returned": 1.0,
+      "attempted": 961.0,
+      "elapsed": 11875.678885750473
+    },
+    {
+      "model": "masked-fusion10",
+      "beta": 0.0,
+      "budget": 120,
+      "correct_lower": 8.0,
+      "correct_upper": 8.0,
+      "unknown": 0.0,
+      "returned": 9.0,
+      "attempted": 1693.0,
+      "elapsed": 23159.930242284667
+    },
+    {
+      "model": "masked-fusion10",
+      "beta": 0.0,
+      "budget": 240,
+      "correct_lower": 12.0,
+      "correct_upper": 13.0,
+      "unknown": 1.0,
+      "returned": 15.0,
+      "attempted": 2717.0,
+      "elapsed": 41437.6675338177
+    },
+    {
+      "model": "masked-fusion10",
+      "beta": 0.0,
+      "budget": 480,
+      "correct_lower": 15.0,
+      "correct_upper": 19.0,
+      "unknown": 4.0,
+      "returned": 21.0,
+      "attempted": 3528.0,
+      "elapsed": 63975.462163872086
+    },
+    {
+      "model": "masked-fusion10",
+      "beta": 0.5,
+      "budget": 60,
+      "correct_lower": 1.0,
+      "correct_upper": 1.0,
+      "unknown": 0.0,
+      "returned": 1.0,
+      "attempted": 958.0,
+      "elapsed": 11875.678885750473
+    },
+    {
+      "model": "masked-fusion10",
+      "beta": 0.5,
+      "budget": 120,
+      "correct_lower": 8.0,
+      "correct_upper": 9.0,
+      "unknown": 1.0,
+      "returned": 10.0,
+      "attempted": 1685.0,
+      "elapsed": 23158.189469453413
+    },
+    {
+      "model": "masked-fusion10",
+      "beta": 0.5,
+      "budget": 240,
+      "correct_lower": 11.0,
+      "correct_upper": 12.0,
+      "unknown": 1.0,
+      "returned": 14.0,
+      "attempted": 2717.0,
+      "elapsed": 41468.300641805865
+    },
+    {
+      "model": "masked-fusion10",
+      "beta": 0.5,
+      "budget": 480,
+      "correct_lower": 15.0,
+      "correct_upper": 19.0,
+      "unknown": 4.0,
+      "returned": 21.0,
+      "attempted": 3528.0,
+      "elapsed": 64184.724025698844
+    },
+    {
+      "model": "hard-fusion5",
+      "beta": 0.0,
+      "budget": 60,
+      "correct_lower": 1.0,
+      "correct_upper": 1.0,
+      "unknown": 0.0,
+      "returned": 1.0,
+      "attempted": 975.0,
+      "elapsed": 11875.375795242377
+    },
+    {
+      "model": "hard-fusion5",
+      "beta": 0.0,
+      "budget": 120,
+      "correct_lower": 8.0,
+      "correct_upper": 8.0,
+      "unknown": 0.0,
+      "returned": 9.0,
+      "attempted": 1708.0,
+      "elapsed": 23113.34953382658
+    },
+    {
+      "model": "hard-fusion5",
+      "beta": 0.0,
+      "budget": 240,
+      "correct_lower": 13.0,
+      "correct_upper": 15.0,
+      "unknown": 2.0,
+      "returned": 17.0,
+      "attempted": 2717.0,
+      "elapsed": 41312.83598064771
+    },
+    {
+      "model": "hard-fusion5",
+      "beta": 0.0,
+      "budget": 480,
+      "correct_lower": 15.0,
+      "correct_upper": 19.0,
+      "unknown": 4.0,
+      "returned": 21.0,
+      "attempted": 3510.0,
+      "elapsed": 63619.68647175655
+    },
+    {
+      "model": "hard-fusion5",
+      "beta": 0.5,
+      "budget": 60,
+      "correct_lower": 1.0,
+      "correct_upper": 1.0,
+      "unknown": 0.0,
+      "returned": 2.0,
+      "attempted": 962.0,
+      "elapsed": 11852.184567845892
+    },
+    {
+      "model": "hard-fusion5",
+      "beta": 0.5,
+      "budget": 120,
+      "correct_lower": 10.0,
+      "correct_upper": 10.0,
+      "unknown": 0.0,
+      "returned": 11.0,
+      "attempted": 1707.0,
+      "elapsed": 23050.101651108824
+    },
+    {
+      "model": "hard-fusion5",
+      "beta": 0.5,
+      "budget": 240,
+      "correct_lower": 13.0,
+      "correct_upper": 15.0,
+      "unknown": 2.0,
+      "returned": 17.0,
+      "attempted": 2714.0,
+      "elapsed": 41136.33720043814
+    },
+    {
+      "model": "hard-fusion5",
+      "beta": 0.5,
+      "budget": 480,
+      "correct_lower": 15.0,
+      "correct_upper": 19.0,
+      "unknown": 4.0,
+      "returned": 21.0,
+      "attempted": 3508.0,
+      "elapsed": 63444.78821468679
+    },
+    {
+      "model": "hard-fusion10",
+      "beta": 0.0,
+      "budget": 60,
+      "correct_lower": 2.0,
+      "correct_upper": 2.0,
+      "unknown": 0.0,
+      "returned": 2.0,
+      "attempted": 972.0,
+      "elapsed": 11869.614990436938
+    },
+    {
+      "model": "hard-fusion10",
+      "beta": 0.0,
+      "budget": 120,
+      "correct_lower": 7.0,
+      "correct_upper": 8.0,
+      "unknown": 1.0,
+      "returned": 9.0,
+      "attempted": 1705.0,
+      "elapsed": 23160.11270534247
+    },
+    {
+      "model": "hard-fusion10",
+      "beta": 0.0,
+      "budget": 240,
+      "correct_lower": 9.0,
+      "correct_upper": 11.0,
+      "unknown": 2.0,
+      "returned": 13.0,
+      "attempted": 2682.0,
+      "elapsed": 41622.415209863335
+    },
+    {
+      "model": "hard-fusion10",
+      "beta": 0.0,
+      "budget": 480,
+      "correct_lower": 14.0,
+      "correct_upper": 19.0,
+      "unknown": 5.0,
+      "returned": 21.0,
+      "attempted": 3522.0,
+      "elapsed": 64310.0678390041
+    },
+    {
+      "model": "hard-fusion10",
+      "beta": 0.5,
+      "budget": 60,
+      "correct_lower": 2.0,
+      "correct_upper": 2.0,
+      "unknown": 0.0,
+      "returned": 2.0,
+      "attempted": 962.0,
+      "elapsed": 11869.614990436938
+    },
+    {
+      "model": "hard-fusion10",
+      "beta": 0.5,
+      "budget": 120,
+      "correct_lower": 7.0,
+      "correct_upper": 8.0,
+      "unknown": 1.0,
+      "returned": 9.0,
+      "attempted": 1690.0,
+      "elapsed": 23154.122146075126
+    },
+    {
+      "model": "hard-fusion10",
+      "beta": 0.5,
+      "budget": 240,
+      "correct_lower": 10.0,
+      "correct_upper": 12.0,
+      "unknown": 2.0,
+      "returned": 14.0,
+      "attempted": 2673.0,
+      "elapsed": 41462.27010732284
+    },
+    {
+      "model": "hard-fusion10",
+      "beta": 0.5,
+      "budget": 480,
+      "correct_lower": 14.0,
+      "correct_upper": 19.0,
+      "unknown": 5.0,
+      "returned": 21.0,
+      "attempted": 3511.0,
+      "elapsed": 64084.73433282506
+    },
+    {
+      "model": "hard-last",
+      "beta": 0.0,
+      "budget": 60,
+      "correct_lower": 3.0,
+      "correct_upper": 3.0,
+      "unknown": 0.0,
+      "returned": 3.0,
+      "attempted": 920.0,
+      "elapsed": 11859.36516172858
+    },
+    {
+      "model": "hard-last",
+      "beta": 0.0,
+      "budget": 120,
+      "correct_lower": 8.0,
+      "correct_upper": 8.0,
+      "unknown": 0.0,
+      "returned": 9.0,
+      "attempted": 1628.0,
+      "elapsed": 23003.06088930089
+    },
+    {
+      "model": "hard-last",
+      "beta": 0.0,
+      "budget": 240,
+      "correct_lower": 9.0,
+      "correct_upper": 11.0,
+      "unknown": 2.0,
+      "returned": 13.0,
+      "attempted": 2613.0,
+      "elapsed": 41492.10506048426
+    },
+    {
+      "model": "hard-last",
+      "beta": 0.0,
+      "budget": 480,
+      "correct_lower": 13.0,
+      "correct_upper": 17.0,
+      "unknown": 4.0,
+      "returned": 19.0,
+      "attempted": 3474.0,
+      "elapsed": 64415.15804605931
+    },
+    {
+      "model": "hard-last",
+      "beta": 0.5,
+      "budget": 60,
+      "correct_lower": 3.0,
+      "correct_upper": 3.0,
+      "unknown": 0.0,
+      "returned": 3.0,
+      "attempted": 915.0,
+      "elapsed": 11859.36516172858
+    },
+    {
+      "model": "hard-last",
+      "beta": 0.5,
+      "budget": 120,
+      "correct_lower": 8.0,
+      "correct_upper": 8.0,
+      "unknown": 0.0,
+      "returned": 9.0,
+      "attempted": 1628.0,
+      "elapsed": 23003.06088930089
+    },
+    {
+      "model": "hard-last",
+      "beta": 0.5,
+      "budget": 240,
+      "correct_lower": 9.0,
+      "correct_upper": 11.0,
+      "unknown": 2.0,
+      "returned": 13.0,
+      "attempted": 2616.0,
+      "elapsed": 41506.394808426034
+    },
+    {
+      "model": "hard-last",
+      "beta": 0.5,
+      "budget": 480,
+      "correct_lower": 13.0,
+      "correct_upper": 18.0,
+      "unknown": 5.0,
+      "returned": 20.0,
+      "attempted": 3476.0,
+      "elapsed": 64095.023577370215
+    },
+    {
+      "model": "generation",
+      "beta": 0.0,
+      "budget": 60,
+      "correct_lower": 2.0,
+      "correct_upper": 2.0,
+      "unknown": 0.0,
+      "returned": 3.0,
+      "attempted": 1103.0,
+      "elapsed": 11807.22005838668
+    },
+    {
+      "model": "generation",
+      "beta": 0.0,
+      "budget": 120,
+      "correct_lower": 7.0,
+      "correct_upper": 9.0,
+      "unknown": 2.0,
+      "returned": 10.0,
+      "attempted": 1861.0,
+      "elapsed": 22992.52369854506
+    },
+    {
+      "model": "generation",
+      "beta": 0.0,
+      "budget": 240,
+      "correct_lower": 8.0,
+      "correct_upper": 11.0,
+      "unknown": 3.0,
+      "returned": 12.0,
+      "attempted": 2892.0,
+      "elapsed": 41437.78991813911
+    },
+    {
+      "model": "generation",
+      "beta": 0.0,
+      "budget": 480,
+      "correct_lower": 11.0,
+      "correct_upper": 16.0,
+      "unknown": 5.0,
+      "returned": 18.0,
+      "attempted": 3723.0,
+      "elapsed": 64503.77614833182
+    }
+  ],
+  "validation": {
+    "no_infrastructure_errors": true,
+    "no_oom": true,
+    "no_historical_test_conflicts": true,
+    "no_late_return_accepted": true,
+    "no_orphan_validation_processes": true,
+    "frozen_execution_hashes_unchanged": true,
+    "deadline_jitter": "两次大于50ms的预算截止调度延迟，最大0.296921秒；保留为超时，没有采纳迟到结果，无法仅据日志确定调度延迟原因。"
+  },
+  "uncertainty": "未知正确性补丁保持未知；通过测试不等于语义正确。单次真实配对、共享服务器负载及反复开发选择均限制结论强度。",
+  "artifacts": {
+    "live_archive": {
+      "path": "live-experiment-data.zip",
+      "bytes": 14703370,
+      "sha256": "0681234e6d689e3661ef79fbbbaf7fa2e52c0fba95646864b515db4dd8733b3c",
+      "files": 9693,
+      "fresh_tensor_files_on_server": 336,
+      "frozen_source_hashes_passed": true,
+      "zip_crc_passed": true
+    },
+    "mask_archive": {
+      "bytes": 8051454,
+      "sha256": "8bf4cf299fceed5e03d708b58999d07b44591bc65f806bfc3db1ff22d9f22431",
+      "files": 117,
+      "zip_crc_and_hashes_passed": true
+    },
+    "server_roots": [
+      "/home/keyan/TYY/thesis-experiments/live-e2e-20261207",
+      "/home/keyan/TYY/thesis-experiments/live-e2e-repairable-20261207",
+      "/home/keyan/TYY/thesis-experiments/prefix-mask-20261207",
+      "/home/keyan/TYY/thesis-experiments/stage-cost-20261207"
+    ]
+  }
+}

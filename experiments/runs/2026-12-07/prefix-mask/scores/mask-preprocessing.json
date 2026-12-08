@@ -1,0 +1,37 @@
+{
+  "scope": "Existing cached prefix states only, not re-encoding or resampling",
+  "metadata_headers_only": true,
+  "generated_rows": 4828,
+  "auxiliary_rows": 197,
+  "tests_passed": true,
+  "counts": {
+    "fusion5": {
+      "valid_count_histogram": {
+        "1": 760,
+        "2": 676,
+        "3": 606,
+        "4": 1036,
+        "5": 1947
+      },
+      "no_code_fallback_rows": 223
+    },
+    "fusion10": {
+      "valid_count_histogram": {
+        "1": 388,
+        "2": 313,
+        "3": 384,
+        "4": 433,
+        "5": 368,
+        "6": 356,
+        "7": 326,
+        "8": 556,
+        "9": 783,
+        "10": 1118
+      },
+      "no_code_fallback_rows": 110
+    }
+  },
+  "tokenizer_load_seconds": 2.086757179815322,
+  "total_preprocessing_seconds": 46.974669081158936,
+  "timing": "Per-candidate metadata load, tokenization and eligibility calculation charged to feature_seconds; shared tokenizer startup recorded separately"
+}

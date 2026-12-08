@@ -1,0 +1,9 @@
+{
+  "path": "live-experiment-data.zip",
+  "bytes": 14703370,
+  "sha256": "0681234e6d689e3661ef79fbbbaf7fa2e52c0fba95646864b515db4dd8733b3c",
+  "files": 9693,
+  "fresh_tensor_files_on_server": 336,
+  "frozen_source_hashes_passed": true,
+  "zip_crc_passed": true
+}

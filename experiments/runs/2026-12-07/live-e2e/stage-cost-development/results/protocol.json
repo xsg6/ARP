@@ -1,0 +1,35 @@
+{
+  "scope": "Exploratory development replay using historical stage timings only; ongoing live results are not inputs",
+  "budgets": [
+    60,
+    120,
+    240,
+    480
+  ],
+  "beta": [
+    0,
+    0.5
+  ],
+  "gamma": [
+    0,
+    0.5,
+    1
+  ],
+  "completion": [
+    false,
+    true
+  ],
+  "online": [
+    false,
+    true
+  ],
+  "models": [
+    "hard-last",
+    "hard-fusion5"
+  ],
+  "selection": "Sum lower-bound correct returns across all 4 budgets, then lower elapsed, simpler policy",
+  "cost_model": "LOPO logistic compile success + separate log-linear checkout, failed compile, successful compile and tests",
+  "completion_definition": "Chance of finishing FULL successful compile+test path, not merely finishing a cheap compilation failure",
+  "online_update": "Observed completed stage durations only; four independent shrunk log scales; prior weight 4",
+  "additional_claim": "Completion probability and stage-specific online estimation are extensions requiring separate ablation, not proof of the original cost denominator"
+}

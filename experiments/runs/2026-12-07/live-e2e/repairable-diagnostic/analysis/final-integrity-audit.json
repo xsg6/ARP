@@ -1,0 +1,519 @@
+{
+  "root": "/home/keyan/TYY/thesis-experiments/live-e2e-repairable-20261207",
+  "completed_jobs": 180,
+  "protocol_hash_unchanged": true,
+  "execution_source_and_dependency_hashes_unchanged": true,
+  "no_correctness_or_historical_timing_fields_in_online_input": true,
+  "no_late_return_accepted": true,
+  "cleanups_removed": 180,
+  "deadline_overshoot_above_50ms": [],
+  "feature_responses": 144,
+  "fresh_score_repeat_comparisons": [
+    {
+      "defect": "Closure-52",
+      "mode": "hard-fusion5",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-52",
+      "mode": "hard-fusion5",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Mockito-34",
+      "mode": "hard-last",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Mockito-34",
+      "mode": "hard-last",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-77",
+      "mode": "hard-fusion5",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-77",
+      "mode": "hard-fusion5",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Mockito-26",
+      "mode": "hard-fusion5",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Mockito-26",
+      "mode": "hard-fusion5",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-73",
+      "mode": "hard-last",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-73",
+      "mode": "hard-last",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-126",
+      "mode": "hard-last",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-126",
+      "mode": "hard-last",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Mockito-29",
+      "mode": "hard-last",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Mockito-29",
+      "mode": "hard-last",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-115",
+      "mode": "hard-last",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-115",
+      "mode": "hard-last",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-46",
+      "mode": "hard-fusion5",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-46",
+      "mode": "hard-fusion5",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-126",
+      "mode": "hard-fusion5",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-126",
+      "mode": "hard-fusion5",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-11",
+      "mode": "hard-fusion5",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-11",
+      "mode": "hard-fusion5",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-92",
+      "mode": "hard-fusion5",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-92",
+      "mode": "hard-fusion5",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-115",
+      "mode": "hard-fusion5",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-115",
+      "mode": "hard-fusion5",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-97",
+      "mode": "hard-fusion5",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-97",
+      "mode": "hard-fusion5",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-93",
+      "mode": "hard-last",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-93",
+      "mode": "hard-last",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-19",
+      "mode": "hard-fusion5",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-19",
+      "mode": "hard-fusion5",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-86",
+      "mode": "hard-fusion5",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-86",
+      "mode": "hard-fusion5",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Mockito-26",
+      "mode": "hard-last",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Mockito-26",
+      "mode": "hard-last",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-92",
+      "mode": "hard-last",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-92",
+      "mode": "hard-last",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-19",
+      "mode": "hard-last",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-19",
+      "mode": "hard-last",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Mockito-38",
+      "mode": "hard-last",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Mockito-38",
+      "mode": "hard-last",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-77",
+      "mode": "hard-last",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-77",
+      "mode": "hard-last",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-11",
+      "mode": "hard-last",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-11",
+      "mode": "hard-last",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-46",
+      "mode": "hard-last",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-46",
+      "mode": "hard-last",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Time-11",
+      "mode": "hard-fusion5",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Time-11",
+      "mode": "hard-fusion5",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-93",
+      "mode": "hard-fusion5",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-93",
+      "mode": "hard-fusion5",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-73",
+      "mode": "hard-fusion5",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-73",
+      "mode": "hard-fusion5",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-86",
+      "mode": "hard-last",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-86",
+      "mode": "hard-last",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-52",
+      "mode": "hard-last",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-52",
+      "mode": "hard-last",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-31",
+      "mode": "hard-last",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-31",
+      "mode": "hard-last",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Mockito-34",
+      "mode": "hard-fusion5",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Mockito-34",
+      "mode": "hard-fusion5",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-97",
+      "mode": "hard-last",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-97",
+      "mode": "hard-last",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Mockito-29",
+      "mode": "hard-fusion5",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Mockito-29",
+      "mode": "hard-fusion5",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-31",
+      "mode": "hard-fusion5",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Closure-31",
+      "mode": "hard-fusion5",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Mockito-38",
+      "mode": "hard-fusion5",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Mockito-38",
+      "mode": "hard-fusion5",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Time-11",
+      "mode": "hard-last",
+      "field": "p",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "defect": "Time-11",
+      "mode": "hard-last",
+      "field": "u",
+      "repeats": 4,
+      "max_absolute_difference": 0.0
+    }
+  ],
+  "infrastructure_errors": [],
+  "historical_outcome_anomalies": []
+}

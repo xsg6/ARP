@@ -1,0 +1,26 @@
+{
+  "scope": "Development-only. Test rows never scored or used for fitting/selection.",
+  "previous_manifest_sha256": "b930540d8d2518f5b5dd2f7b4926172615e861d79fd9bb0fdb300ee296124b52",
+  "reference_manifest_sha256": "d01b028da61851e0eebc29ec535d2a6d9b507e2492f14d245e915b00a18f94e4",
+  "reference_cache_sha256": "7c15fac421c693a8f19ce5d36492da500fdfacd6d3f7461d519a8d7a018d5a93",
+  "code_sha256": "6e754b780277883232f122ef5851dd0f418d9c114e9ab873efb79af166497bc1",
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "modes": [
+    "fusion5",
+    "fusion10"
+  ],
+  "augmentation": [
+    false
+  ],
+  "generated_candidates": 4828,
+  "reference_candidates": 197,
+  "architecture": "Matched hidden64/attention16/dropout0.1; metadata header and duplicate-position attention mask; all-masked fallback last",
+  "training": "12 epochs, AdamW lr3e-4 wd0.01; defect bootstrap, 32 positive and 32 negative examples per batch; 16 within-defect ranking pairs; 70% preference for available compilable incorrect negatives",
+  "calibration": "Shared monotone sigmoid fitted to ensemble mean probability; p and u derived from identical member probabilities"
+}
