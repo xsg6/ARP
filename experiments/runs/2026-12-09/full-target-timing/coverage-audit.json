@@ -1,0 +1,16 @@
+{
+  "defects": 197,
+  "candidates": 4493,
+  "known_correct": 58,
+  "known_repairable": 23,
+  "unknown": 123,
+  "jobs": 1970,
+  "all_target_defects_included": true,
+  "policy_k": {
+    "generation": 22,
+    "primary-full-fusion-10-attention-rank": 20,
+    "primary-passing-fusion-10-attention-rank": 18,
+    "primary-full-fusion-1-mean-rank": 19,
+    "compass_adapted": 20
+  }
+}

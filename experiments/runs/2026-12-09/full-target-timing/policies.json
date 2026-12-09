@@ -1,0 +1,132 @@
+{
+  "generation": {
+    "k": 22,
+    "goal": 0.95,
+    "scores_file": null,
+    "prior_offline_retention": {
+      "goal": 0.95,
+      "k": 22,
+      "development": {
+        "known_correct_patch_retention": 1.0,
+        "known_correct_kept": 18,
+        "known_correct_total": 18,
+        "known_repairable_defect_coverage": 1.0,
+        "known_repairable_defects": 4,
+        "selected_candidates": 758
+      },
+      "target": {
+        "known_correct_patch_retention": 0.9655172413793104,
+        "known_correct_kept": 56,
+        "known_correct_total": 58,
+        "known_repairable_defect_coverage": 0.9565217391304348,
+        "known_repairable_defects": 23,
+        "selected_candidates": 3546
+      },
+      "selection": "development labels only"
+    }
+  },
+  "primary-full-fusion-10-attention-rank": {
+    "k": 20,
+    "goal": 0.95,
+    "scores_file": "/home/keyan/TYY/thesis-experiments/reviewer-response-20261208/results/primary-full-fusion-10-attention-rank.npz",
+    "prior_offline_retention": {
+      "goal": 0.95,
+      "k": 20,
+      "development": {
+        "known_correct_patch_retention": 1.0,
+        "known_correct_kept": 18,
+        "known_correct_total": 18,
+        "known_repairable_defect_coverage": 1.0,
+        "known_repairable_defects": 4,
+        "selected_candidates": 708
+      },
+      "target": {
+        "known_correct_patch_retention": 0.9655172413793104,
+        "known_correct_kept": 56,
+        "known_correct_total": 58,
+        "known_repairable_defect_coverage": 1.0,
+        "known_repairable_defects": 23,
+        "selected_candidates": 3335
+      },
+      "selection": "development labels only"
+    }
+  },
+  "primary-passing-fusion-10-attention-rank": {
+    "k": 18,
+    "goal": 0.95,
+    "scores_file": "/home/keyan/TYY/thesis-experiments/reviewer-response-20261208/results/primary-passing-fusion-10-attention-rank.npz",
+    "prior_offline_retention": {
+      "goal": 0.95,
+      "k": 18,
+      "development": {
+        "known_correct_patch_retention": 1.0,
+        "known_correct_kept": 18,
+        "known_correct_total": 18,
+        "known_repairable_defect_coverage": 1.0,
+        "known_repairable_defects": 4,
+        "selected_candidates": 653
+      },
+      "target": {
+        "known_correct_patch_retention": 0.896551724137931,
+        "known_correct_kept": 52,
+        "known_correct_total": 58,
+        "known_repairable_defect_coverage": 1.0,
+        "known_repairable_defects": 23,
+        "selected_candidates": 3098
+      },
+      "selection": "development labels only"
+    }
+  },
+  "primary-full-fusion-1-mean-rank": {
+    "k": 19,
+    "goal": 0.95,
+    "scores_file": "/home/keyan/TYY/thesis-experiments/reviewer-response-20261208/results/primary-full-fusion-1-mean-rank.npz",
+    "prior_offline_retention": {
+      "goal": 0.95,
+      "k": 19,
+      "development": {
+        "known_correct_patch_retention": 1.0,
+        "known_correct_kept": 18,
+        "known_correct_total": 18,
+        "known_repairable_defect_coverage": 1.0,
+        "known_repairable_defects": 4,
+        "selected_candidates": 681
+      },
+      "target": {
+        "known_correct_patch_retention": 0.8793103448275862,
+        "known_correct_kept": 51,
+        "known_correct_total": 58,
+        "known_repairable_defect_coverage": 0.9130434782608695,
+        "known_repairable_defects": 23,
+        "selected_candidates": 3220
+      },
+      "selection": "development labels only"
+    }
+  },
+  "compass_adapted": {
+    "k": 20,
+    "goal": 0.95,
+    "scores_file": "/home/keyan/TYY/thesis-experiments/reviewer-response-20261208/external/compass/full-scores.npz",
+    "prior_offline_retention": {
+      "goal": 0.95,
+      "k": 20,
+      "development": {
+        "known_correct_patch_retention": 1.0,
+        "known_correct_kept": 18,
+        "known_correct_total": 18,
+        "known_repairable_defect_coverage": 1.0,
+        "known_repairable_defects": 4,
+        "selected_candidates": 708
+      },
+      "target": {
+        "known_correct_patch_retention": 0.9137931034482759,
+        "known_correct_kept": 53,
+        "known_correct_total": 58,
+        "known_repairable_defect_coverage": 0.8695652173913043,
+        "known_repairable_defects": 23,
+        "selected_candidates": 3335
+      },
+      "selection": "development labels only"
+    }
+  }
+}
