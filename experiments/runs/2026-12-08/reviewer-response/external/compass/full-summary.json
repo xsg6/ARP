@@ -1,0 +1,9340 @@
+{
+  "method": "ComPass same-pool BERT adaptation",
+  "domain": "full",
+  "metrics": {
+    "defects": 197,
+    "known_repairable": 23,
+    "known_correct_candidates": 58,
+    "mrr_known_repairable": 0.24515494482413194,
+    "mrr_all_defects": 0.028622150918553475,
+    "hits": {
+      "1": 2,
+      "3": 6,
+      "5": 8,
+      "10": 14,
+      "20": 20,
+      "30": 23,
+      "50": 23
+    },
+    "passing_auc": 0.05172413793103448,
+    "passing_known_count": 73,
+    "compilable_auc": 0.5994863863749189,
+    "compilable_known_count": 961,
+    "full_auc": 0.5512983014522423,
+    "full_known_count": 4370,
+    "per_project": {
+      "Chart": {
+        "defects": 26,
+        "known_repairable": 4,
+        "mrr_known_repairable": 0.4107142857142857
+      },
+      "Lang": {
+        "defects": 65,
+        "known_repairable": 7,
+        "mrr_known_repairable": 0.2441566370137799
+      },
+      "Math": {
+        "defects": 106,
+        "known_repairable": 12,
+        "mrr_known_repairable": 0.1905508440834528
+      }
+    }
+  },
+  "per_defect": [
+    {
+      "defect": "Chart-1",
+      "project": "Chart",
+      "pool_size": 11,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 4,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 9,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 10,
+          "tests_failed": 1
+        },
+        "30": {
+          "compile_failed": 10,
+          "tests_failed": 1
+        },
+        "50": {
+          "compile_failed": 10,
+          "tests_failed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Chart-10",
+      "project": "Chart",
+      "pool_size": 31,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 19,
+          "tests_failed": 1
+        },
+        "30": {
+          "compile_failed": 26,
+          "tests_failed": 4
+        },
+        "50": {
+          "compile_failed": 27,
+          "tests_failed": 4
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Chart-11",
+      "project": "Chart",
+      "pool_size": 3,
+      "known_correct": 2,
+      "unknown": 0,
+      "correct_ranks": [
+        1,
+        2
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "top_status": {
+        "1": {
+          "passed": 1
+        },
+        "3": {
+          "passed": 2,
+          "compile_failed": 1
+        },
+        "5": {
+          "passed": 2,
+          "compile_failed": 1
+        },
+        "10": {
+          "passed": 2,
+          "compile_failed": 1
+        },
+        "20": {
+          "passed": 2,
+          "compile_failed": 1
+        },
+        "30": {
+          "passed": 2,
+          "compile_failed": 1
+        },
+        "50": {
+          "passed": 2,
+          "compile_failed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Chart-12",
+      "project": "Chart",
+      "pool_size": 8,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 5,
+          "tests_failed": 3
+        },
+        "20": {
+          "compile_failed": 5,
+          "tests_failed": 3
+        },
+        "30": {
+          "compile_failed": 5,
+          "tests_failed": 3
+        },
+        "50": {
+          "compile_failed": 5,
+          "tests_failed": 3
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Chart-13",
+      "project": "Chart",
+      "pool_size": 10,
+      "known_correct": 1,
+      "unknown": 1,
+      "correct_ranks": [
+        7
+      ],
+      "first_rank": 7,
+      "rr": 0.14285714285714285,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 8,
+          "passed": 2
+        },
+        "20": {
+          "compile_failed": 8,
+          "passed": 2
+        },
+        "30": {
+          "compile_failed": 8,
+          "passed": 2
+        },
+        "50": {
+          "compile_failed": 8,
+          "passed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 1,
+        "20": 1,
+        "30": 1,
+        "50": 1
+      }
+    },
+    {
+      "defect": "Chart-14",
+      "project": "Chart",
+      "pool_size": 22,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 1,
+          "tests_failed": 2
+        },
+        "5": {
+          "compile_failed": 3,
+          "tests_failed": 2
+        },
+        "10": {
+          "compile_failed": 5,
+          "tests_failed": 5
+        },
+        "20": {
+          "compile_failed": 11,
+          "tests_failed": 9
+        },
+        "30": {
+          "compile_failed": 12,
+          "tests_failed": 10
+        },
+        "50": {
+          "compile_failed": 12,
+          "tests_failed": 10
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Chart-15",
+      "project": "Chart",
+      "pool_size": 12,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 3,
+          "tests_failed": 2
+        },
+        "10": {
+          "compile_failed": 5,
+          "tests_failed": 5
+        },
+        "20": {
+          "compile_failed": 7,
+          "tests_failed": 5
+        },
+        "30": {
+          "compile_failed": 7,
+          "tests_failed": 5
+        },
+        "50": {
+          "compile_failed": 7,
+          "tests_failed": 5
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Chart-16",
+      "project": "Chart",
+      "pool_size": 31,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 4,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 9,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 19,
+          "tests_failed": 1
+        },
+        "30": {
+          "compile_failed": 29,
+          "tests_failed": 1
+        },
+        "50": {
+          "compile_failed": 30,
+          "tests_failed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Chart-17",
+      "project": "Chart",
+      "pool_size": 13,
+      "known_correct": 0,
+      "unknown": 2,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 4,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 5,
+          "tests_failed": 3,
+          "passed": 2
+        },
+        "20": {
+          "compile_failed": 7,
+          "tests_failed": 4,
+          "passed": 2
+        },
+        "30": {
+          "compile_failed": 7,
+          "tests_failed": 4,
+          "passed": 2
+        },
+        "50": {
+          "compile_failed": 7,
+          "tests_failed": 4,
+          "passed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 2,
+        "20": 2,
+        "30": 2,
+        "50": 2
+      }
+    },
+    {
+      "defect": "Chart-18",
+      "project": "Chart",
+      "pool_size": 26,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 26
+        },
+        "50": {
+          "compile_failed": 26
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Chart-19",
+      "project": "Chart",
+      "pool_size": 7,
+      "known_correct": 1,
+      "unknown": 0,
+      "correct_ranks": [
+        6
+      ],
+      "first_rank": 6,
+      "rr": 0.16666666666666666,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 6,
+          "passed": 1
+        },
+        "20": {
+          "compile_failed": 6,
+          "passed": 1
+        },
+        "30": {
+          "compile_failed": 6,
+          "passed": 1
+        },
+        "50": {
+          "compile_failed": 6,
+          "passed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Chart-2",
+      "project": "Chart",
+      "pool_size": 9,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 9
+        },
+        "20": {
+          "compile_failed": 9
+        },
+        "30": {
+          "compile_failed": 9
+        },
+        "50": {
+          "compile_failed": 9
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Chart-20",
+      "project": "Chart",
+      "pool_size": 4,
+      "known_correct": 1,
+      "unknown": 0,
+      "correct_ranks": [
+        3
+      ],
+      "first_rank": 3,
+      "rr": 0.3333333333333333,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 2,
+          "passed": 1
+        },
+        "5": {
+          "tests_failed": 3,
+          "passed": 1
+        },
+        "10": {
+          "tests_failed": 3,
+          "passed": 1
+        },
+        "20": {
+          "tests_failed": 3,
+          "passed": 1
+        },
+        "30": {
+          "tests_failed": 3,
+          "passed": 1
+        },
+        "50": {
+          "tests_failed": 3,
+          "passed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Chart-21",
+      "project": "Chart",
+      "pool_size": 26,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 18,
+          "tests_failed": 2
+        },
+        "30": {
+          "compile_failed": 24,
+          "tests_failed": 2
+        },
+        "50": {
+          "compile_failed": 24,
+          "tests_failed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Chart-22",
+      "project": "Chart",
+      "pool_size": 35,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 30
+        },
+        "50": {
+          "compile_failed": 35
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Chart-23",
+      "project": "Chart",
+      "pool_size": 21,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 8,
+          "tests_failed": 2
+        },
+        "20": {
+          "compile_failed": 14,
+          "tests_failed": 6
+        },
+        "30": {
+          "compile_failed": 15,
+          "tests_failed": 6
+        },
+        "50": {
+          "compile_failed": 15,
+          "tests_failed": 6
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Chart-24",
+      "project": "Chart",
+      "pool_size": 24,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 24
+        },
+        "50": {
+          "compile_failed": 24
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Chart-25",
+      "project": "Chart",
+      "pool_size": 15,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 9,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 14,
+          "tests_failed": 1
+        },
+        "30": {
+          "compile_failed": 14,
+          "tests_failed": 1
+        },
+        "50": {
+          "compile_failed": 14,
+          "tests_failed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Chart-26",
+      "project": "Chart",
+      "pool_size": 29,
+      "known_correct": 0,
+      "unknown": 7,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "passed": 1
+        },
+        "3": {
+          "passed": 1,
+          "compile_failed": 2
+        },
+        "5": {
+          "passed": 1,
+          "compile_failed": 4
+        },
+        "10": {
+          "passed": 1,
+          "compile_failed": 9
+        },
+        "20": {
+          "passed": 1,
+          "compile_failed": 19
+        },
+        "30": {
+          "passed": 7,
+          "compile_failed": 22
+        },
+        "50": {
+          "passed": 7,
+          "compile_failed": 22
+        }
+      },
+      "top_unknown": {
+        "1": 1,
+        "3": 1,
+        "5": 1,
+        "10": 1,
+        "20": 1,
+        "30": 7,
+        "50": 7
+      }
+    },
+    {
+      "defect": "Chart-3",
+      "project": "Chart",
+      "pool_size": 33,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 4,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 8,
+          "tests_failed": 2
+        },
+        "20": {
+          "compile_failed": 15,
+          "tests_failed": 5
+        },
+        "30": {
+          "compile_failed": 24,
+          "tests_failed": 6
+        },
+        "50": {
+          "compile_failed": 27,
+          "tests_failed": 6
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Chart-4",
+      "project": "Chart",
+      "pool_size": 35,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 3,
+          "tests_failed": 2
+        },
+        "10": {
+          "compile_failed": 8,
+          "tests_failed": 2
+        },
+        "20": {
+          "compile_failed": 16,
+          "tests_failed": 4
+        },
+        "30": {
+          "compile_failed": 21,
+          "tests_failed": 9
+        },
+        "50": {
+          "compile_failed": 25,
+          "tests_failed": 10
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Chart-5",
+      "project": "Chart",
+      "pool_size": 47,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 30
+        },
+        "50": {
+          "compile_failed": 45,
+          "tests_failed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Chart-6",
+      "project": "Chart",
+      "pool_size": 22,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 4,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 8,
+          "tests_failed": 2
+        },
+        "20": {
+          "compile_failed": 15,
+          "tests_failed": 5
+        },
+        "30": {
+          "compile_failed": 16,
+          "tests_failed": 6
+        },
+        "50": {
+          "compile_failed": 16,
+          "tests_failed": 6
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Chart-7",
+      "project": "Chart",
+      "pool_size": 5,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 5
+        },
+        "20": {
+          "compile_failed": 5
+        },
+        "30": {
+          "compile_failed": 5
+        },
+        "50": {
+          "compile_failed": 5
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Chart-8",
+      "project": "Chart",
+      "pool_size": 7,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 1,
+          "tests_failed": 2
+        },
+        "5": {
+          "compile_failed": 2,
+          "tests_failed": 3
+        },
+        "10": {
+          "compile_failed": 2,
+          "tests_failed": 5
+        },
+        "20": {
+          "compile_failed": 2,
+          "tests_failed": 5
+        },
+        "30": {
+          "compile_failed": 2,
+          "tests_failed": 5
+        },
+        "50": {
+          "compile_failed": 2,
+          "tests_failed": 5
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Chart-9",
+      "project": "Chart",
+      "pool_size": 25,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 25
+        },
+        "50": {
+          "compile_failed": 25
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-1",
+      "project": "Lang",
+      "pool_size": 14,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 14
+        },
+        "30": {
+          "compile_failed": 14
+        },
+        "50": {
+          "compile_failed": 14
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-10",
+      "project": "Lang",
+      "pool_size": 19,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 19
+        },
+        "30": {
+          "compile_failed": 19
+        },
+        "50": {
+          "compile_failed": 19
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-11",
+      "project": "Lang",
+      "pool_size": 31,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 1,
+          "tests_failed": 2
+        },
+        "5": {
+          "compile_failed": 1,
+          "tests_failed": 4
+        },
+        "10": {
+          "compile_failed": 3,
+          "tests_failed": 7
+        },
+        "20": {
+          "compile_failed": 4,
+          "tests_failed": 16
+        },
+        "30": {
+          "compile_failed": 5,
+          "tests_failed": 25
+        },
+        "50": {
+          "compile_failed": 5,
+          "tests_failed": 26
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-12",
+      "project": "Lang",
+      "pool_size": 19,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 19
+        },
+        "30": {
+          "compile_failed": 19
+        },
+        "50": {
+          "compile_failed": 19
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-13",
+      "project": "Lang",
+      "pool_size": 26,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 9,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 19,
+          "tests_failed": 1
+        },
+        "30": {
+          "compile_failed": 24,
+          "tests_failed": 2
+        },
+        "50": {
+          "compile_failed": 24,
+          "tests_failed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-14",
+      "project": "Lang",
+      "pool_size": 16,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 3,
+          "tests_failed": 2
+        },
+        "10": {
+          "compile_failed": 6,
+          "tests_failed": 4
+        },
+        "20": {
+          "compile_failed": 8,
+          "tests_failed": 8
+        },
+        "30": {
+          "compile_failed": 8,
+          "tests_failed": 8
+        },
+        "50": {
+          "compile_failed": 8,
+          "tests_failed": 8
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-15",
+      "project": "Lang",
+      "pool_size": 19,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 9,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 18,
+          "tests_failed": 1
+        },
+        "30": {
+          "compile_failed": 18,
+          "tests_failed": 1
+        },
+        "50": {
+          "compile_failed": 18,
+          "tests_failed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-16",
+      "project": "Lang",
+      "pool_size": 29,
+      "known_correct": 1,
+      "unknown": 3,
+      "correct_ranks": [
+        9
+      ],
+      "first_rank": 9,
+      "rr": 0.1111111111111111,
+      "top_status": {
+        "1": {
+          "passed": 1
+        },
+        "3": {
+          "passed": 1,
+          "compile_failed": 2
+        },
+        "5": {
+          "passed": 1,
+          "compile_failed": 4
+        },
+        "10": {
+          "passed": 2,
+          "compile_failed": 7,
+          "tests_failed": 1
+        },
+        "20": {
+          "passed": 4,
+          "compile_failed": 13,
+          "tests_failed": 3
+        },
+        "30": {
+          "passed": 4,
+          "compile_failed": 20,
+          "tests_failed": 5
+        },
+        "50": {
+          "passed": 4,
+          "compile_failed": 20,
+          "tests_failed": 5
+        }
+      },
+      "top_unknown": {
+        "1": 1,
+        "3": 1,
+        "5": 1,
+        "10": 1,
+        "20": 3,
+        "30": 3,
+        "50": 3
+      }
+    },
+    {
+      "defect": "Lang-17",
+      "project": "Lang",
+      "pool_size": 22,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 22
+        },
+        "50": {
+          "compile_failed": 22
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-18",
+      "project": "Lang",
+      "pool_size": 16,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 16
+        },
+        "30": {
+          "compile_failed": 16
+        },
+        "50": {
+          "compile_failed": 16
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-19",
+      "project": "Lang",
+      "pool_size": 41,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 9,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 19,
+          "tests_failed": 1
+        },
+        "30": {
+          "compile_failed": 23,
+          "tests_failed": 7
+        },
+        "50": {
+          "compile_failed": 24,
+          "tests_failed": 17
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-2",
+      "project": "Lang",
+      "pool_size": 34,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 29,
+          "tests_failed": 1
+        },
+        "50": {
+          "compile_failed": 33,
+          "tests_failed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-20",
+      "project": "Lang",
+      "pool_size": 13,
+      "known_correct": 0,
+      "unknown": 1,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 2,
+          "compile_failed": 1
+        },
+        "5": {
+          "tests_failed": 2,
+          "compile_failed": 2,
+          "passed": 1
+        },
+        "10": {
+          "tests_failed": 2,
+          "compile_failed": 7,
+          "passed": 1
+        },
+        "20": {
+          "tests_failed": 2,
+          "compile_failed": 10,
+          "passed": 1
+        },
+        "30": {
+          "tests_failed": 2,
+          "compile_failed": 10,
+          "passed": 1
+        },
+        "50": {
+          "tests_failed": 2,
+          "compile_failed": 10,
+          "passed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 1,
+        "10": 1,
+        "20": 1,
+        "30": 1,
+        "50": 1
+      }
+    },
+    {
+      "defect": "Lang-21",
+      "project": "Lang",
+      "pool_size": 12,
+      "known_correct": 2,
+      "unknown": 0,
+      "correct_ranks": [
+        1,
+        2
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "top_status": {
+        "1": {
+          "passed": 1
+        },
+        "3": {
+          "passed": 2,
+          "compile_failed": 1
+        },
+        "5": {
+          "passed": 2,
+          "compile_failed": 1,
+          "tests_failed": 2
+        },
+        "10": {
+          "passed": 2,
+          "compile_failed": 5,
+          "tests_failed": 3
+        },
+        "20": {
+          "passed": 2,
+          "compile_failed": 7,
+          "tests_failed": 3
+        },
+        "30": {
+          "passed": 2,
+          "compile_failed": 7,
+          "tests_failed": 3
+        },
+        "50": {
+          "passed": 2,
+          "compile_failed": 7,
+          "tests_failed": 3
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-22",
+      "project": "Lang",
+      "pool_size": 8,
+      "known_correct": 0,
+      "unknown": 3,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 5,
+          "passed": 3
+        },
+        "20": {
+          "compile_failed": 5,
+          "passed": 3
+        },
+        "30": {
+          "compile_failed": 5,
+          "passed": 3
+        },
+        "50": {
+          "compile_failed": 5,
+          "passed": 3
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 3,
+        "20": 3,
+        "30": 3,
+        "50": 3
+      }
+    },
+    {
+      "defect": "Lang-23",
+      "project": "Lang",
+      "pool_size": 18,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 4,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 8,
+          "tests_failed": 2
+        },
+        "20": {
+          "compile_failed": 13,
+          "tests_failed": 5
+        },
+        "30": {
+          "compile_failed": 13,
+          "tests_failed": 5
+        },
+        "50": {
+          "compile_failed": 13,
+          "tests_failed": 5
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-24",
+      "project": "Lang",
+      "pool_size": 16,
+      "known_correct": 1,
+      "unknown": 0,
+      "correct_ranks": [
+        14
+      ],
+      "first_rank": 14,
+      "rr": 0.07142857142857142,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 2,
+          "compile_failed": 1
+        },
+        "5": {
+          "tests_failed": 4,
+          "compile_failed": 1
+        },
+        "10": {
+          "tests_failed": 7,
+          "compile_failed": 3
+        },
+        "20": {
+          "tests_failed": 11,
+          "compile_failed": 4,
+          "passed": 1
+        },
+        "30": {
+          "tests_failed": 11,
+          "compile_failed": 4,
+          "passed": 1
+        },
+        "50": {
+          "tests_failed": 11,
+          "compile_failed": 4,
+          "passed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-25",
+      "project": "Lang",
+      "pool_size": 27,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "passed": 1
+        },
+        "3": {
+          "passed": 1,
+          "compile_failed": 2
+        },
+        "5": {
+          "passed": 3,
+          "compile_failed": 2
+        },
+        "10": {
+          "passed": 8,
+          "compile_failed": 2
+        },
+        "20": {
+          "passed": 13,
+          "compile_failed": 4,
+          "tests_failed": 3
+        },
+        "30": {
+          "passed": 15,
+          "compile_failed": 8,
+          "tests_failed": 4
+        },
+        "50": {
+          "passed": 15,
+          "compile_failed": 8,
+          "tests_failed": 4
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-26",
+      "project": "Lang",
+      "pool_size": 34,
+      "known_correct": 1,
+      "unknown": 0,
+      "correct_ranks": [
+        26
+      ],
+      "first_rank": 26,
+      "rr": 0.038461538461538464,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 6,
+          "tests_failed": 4
+        },
+        "20": {
+          "compile_failed": 10,
+          "tests_failed": 10
+        },
+        "30": {
+          "compile_failed": 16,
+          "tests_failed": 13,
+          "passed": 1
+        },
+        "50": {
+          "compile_failed": 19,
+          "tests_failed": 14,
+          "passed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-27",
+      "project": "Lang",
+      "pool_size": 33,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 18,
+          "tests_failed": 2
+        },
+        "30": {
+          "compile_failed": 27,
+          "tests_failed": 3
+        },
+        "50": {
+          "compile_failed": 30,
+          "tests_failed": 3
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-28",
+      "project": "Lang",
+      "pool_size": 12,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 2,
+          "compile_failed": 1
+        },
+        "5": {
+          "tests_failed": 4,
+          "compile_failed": 1
+        },
+        "10": {
+          "tests_failed": 9,
+          "compile_failed": 1
+        },
+        "20": {
+          "tests_failed": 11,
+          "compile_failed": 1
+        },
+        "30": {
+          "tests_failed": 11,
+          "compile_failed": 1
+        },
+        "50": {
+          "tests_failed": 11,
+          "compile_failed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-29",
+      "project": "Lang",
+      "pool_size": 10,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 10
+        },
+        "30": {
+          "compile_failed": 10
+        },
+        "50": {
+          "compile_failed": 10
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-3",
+      "project": "Lang",
+      "pool_size": 15,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 3
+        },
+        "5": {
+          "tests_failed": 3,
+          "compile_failed": 2
+        },
+        "10": {
+          "tests_failed": 6,
+          "compile_failed": 4
+        },
+        "20": {
+          "tests_failed": 10,
+          "compile_failed": 5
+        },
+        "30": {
+          "tests_failed": 10,
+          "compile_failed": 5
+        },
+        "50": {
+          "tests_failed": 10,
+          "compile_failed": 5
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-30",
+      "project": "Lang",
+      "pool_size": 34,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 30
+        },
+        "50": {
+          "compile_failed": 34
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-31",
+      "project": "Lang",
+      "pool_size": 20,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 20
+        },
+        "50": {
+          "compile_failed": 20
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-32",
+      "project": "Lang",
+      "pool_size": 23,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 8,
+          "tests_failed": 2
+        },
+        "20": {
+          "compile_failed": 18,
+          "tests_failed": 2
+        },
+        "30": {
+          "compile_failed": 21,
+          "tests_failed": 2
+        },
+        "50": {
+          "compile_failed": 21,
+          "tests_failed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-33",
+      "project": "Lang",
+      "pool_size": 6,
+      "known_correct": 1,
+      "unknown": 1,
+      "correct_ranks": [
+        4
+      ],
+      "first_rank": 4,
+      "rr": 0.25,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 1,
+          "compile_failed": 1,
+          "passed": 1
+        },
+        "5": {
+          "tests_failed": 2,
+          "compile_failed": 1,
+          "passed": 2
+        },
+        "10": {
+          "tests_failed": 3,
+          "compile_failed": 1,
+          "passed": 2
+        },
+        "20": {
+          "tests_failed": 3,
+          "compile_failed": 1,
+          "passed": 2
+        },
+        "30": {
+          "tests_failed": 3,
+          "compile_failed": 1,
+          "passed": 2
+        },
+        "50": {
+          "tests_failed": 3,
+          "compile_failed": 1,
+          "passed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 1,
+        "5": 1,
+        "10": 1,
+        "20": 1,
+        "30": 1,
+        "50": 1
+      }
+    },
+    {
+      "defect": "Lang-34",
+      "project": "Lang",
+      "pool_size": 24,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 4,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 9,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 19,
+          "tests_failed": 1
+        },
+        "30": {
+          "compile_failed": 23,
+          "tests_failed": 1
+        },
+        "50": {
+          "compile_failed": 23,
+          "tests_failed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-35",
+      "project": "Lang",
+      "pool_size": 27,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 3
+        },
+        "5": {
+          "tests_failed": 5
+        },
+        "10": {
+          "tests_failed": 8,
+          "compile_failed": 2
+        },
+        "20": {
+          "tests_failed": 9,
+          "compile_failed": 11
+        },
+        "30": {
+          "tests_failed": 15,
+          "compile_failed": 12
+        },
+        "50": {
+          "tests_failed": 15,
+          "compile_failed": 12
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-36",
+      "project": "Lang",
+      "pool_size": 22,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 1,
+          "compile_failed": 2
+        },
+        "5": {
+          "tests_failed": 3,
+          "compile_failed": 2
+        },
+        "10": {
+          "tests_failed": 4,
+          "compile_failed": 6
+        },
+        "20": {
+          "tests_failed": 7,
+          "compile_failed": 13
+        },
+        "30": {
+          "tests_failed": 7,
+          "compile_failed": 15
+        },
+        "50": {
+          "tests_failed": 7,
+          "compile_failed": 15
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-37",
+      "project": "Lang",
+      "pool_size": 16,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 2,
+          "compile_failed": 1
+        },
+        "5": {
+          "tests_failed": 4,
+          "compile_failed": 1
+        },
+        "10": {
+          "tests_failed": 8,
+          "compile_failed": 2
+        },
+        "20": {
+          "tests_failed": 14,
+          "compile_failed": 2
+        },
+        "30": {
+          "tests_failed": 14,
+          "compile_failed": 2
+        },
+        "50": {
+          "tests_failed": 14,
+          "compile_failed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-38",
+      "project": "Lang",
+      "pool_size": 33,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 28,
+          "tests_failed": 2
+        },
+        "50": {
+          "compile_failed": 31,
+          "tests_failed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-39",
+      "project": "Lang",
+      "pool_size": 26,
+      "known_correct": 2,
+      "unknown": 5,
+      "correct_ranks": [
+        6,
+        12
+      ],
+      "first_rank": 6,
+      "rr": 0.16666666666666666,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 1,
+          "tests_failed": 2
+        },
+        "5": {
+          "compile_failed": 1,
+          "tests_failed": 4
+        },
+        "10": {
+          "compile_failed": 3,
+          "tests_failed": 4,
+          "passed": 3
+        },
+        "20": {
+          "compile_failed": 6,
+          "tests_failed": 9,
+          "passed": 5
+        },
+        "30": {
+          "compile_failed": 7,
+          "tests_failed": 12,
+          "passed": 7
+        },
+        "50": {
+          "compile_failed": 7,
+          "tests_failed": 12,
+          "passed": 7
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 2,
+        "20": 3,
+        "30": 5,
+        "50": 5
+      }
+    },
+    {
+      "defect": "Lang-4",
+      "project": "Lang",
+      "pool_size": 28,
+      "known_correct": 0,
+      "unknown": 1,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "passed": 1
+        },
+        "5": {
+          "compile_failed": 4,
+          "passed": 1
+        },
+        "10": {
+          "compile_failed": 9,
+          "passed": 1
+        },
+        "20": {
+          "compile_failed": 19,
+          "passed": 1
+        },
+        "30": {
+          "compile_failed": 27,
+          "passed": 1
+        },
+        "50": {
+          "compile_failed": 27,
+          "passed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 1,
+        "5": 1,
+        "10": 1,
+        "20": 1,
+        "30": 1,
+        "50": 1
+      }
+    },
+    {
+      "defect": "Lang-40",
+      "project": "Lang",
+      "pool_size": 16,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 2,
+          "compile_failed": 1
+        },
+        "5": {
+          "tests_failed": 4,
+          "compile_failed": 1
+        },
+        "10": {
+          "tests_failed": 8,
+          "compile_failed": 2
+        },
+        "20": {
+          "tests_failed": 11,
+          "compile_failed": 5
+        },
+        "30": {
+          "tests_failed": 11,
+          "compile_failed": 5
+        },
+        "50": {
+          "tests_failed": 11,
+          "compile_failed": 5
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-41",
+      "project": "Lang",
+      "pool_size": 23,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 8,
+          "tests_failed": 2
+        },
+        "20": {
+          "compile_failed": 14,
+          "tests_failed": 6
+        },
+        "30": {
+          "compile_failed": 16,
+          "tests_failed": 7
+        },
+        "50": {
+          "compile_failed": 16,
+          "tests_failed": 7
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-42",
+      "project": "Lang",
+      "pool_size": 39,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 29,
+          "tests_failed": 1
+        },
+        "50": {
+          "compile_failed": 38,
+          "tests_failed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-43",
+      "project": "Lang",
+      "pool_size": 31,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 1,
+          "tests_failed": 2
+        },
+        "5": {
+          "compile_failed": 3,
+          "tests_failed": 2
+        },
+        "10": {
+          "compile_failed": 7,
+          "tests_failed": 3
+        },
+        "20": {
+          "compile_failed": 15,
+          "tests_failed": 5
+        },
+        "30": {
+          "compile_failed": 23,
+          "tests_failed": 7
+        },
+        "50": {
+          "compile_failed": 24,
+          "tests_failed": 7
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-44",
+      "project": "Lang",
+      "pool_size": 35,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 15,
+          "tests_failed": 5
+        },
+        "30": {
+          "compile_failed": 19,
+          "tests_failed": 11
+        },
+        "50": {
+          "compile_failed": 23,
+          "tests_failed": 12
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-45",
+      "project": "Lang",
+      "pool_size": 31,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 30
+        },
+        "50": {
+          "compile_failed": 31
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-46",
+      "project": "Lang",
+      "pool_size": 34,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 30
+        },
+        "50": {
+          "compile_failed": 34
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-47",
+      "project": "Lang",
+      "pool_size": 18,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 3,
+          "tests_failed": 2
+        },
+        "10": {
+          "compile_failed": 8,
+          "tests_failed": 2
+        },
+        "20": {
+          "compile_failed": 15,
+          "tests_failed": 3
+        },
+        "30": {
+          "compile_failed": 15,
+          "tests_failed": 3
+        },
+        "50": {
+          "compile_failed": 15,
+          "tests_failed": 3
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-48",
+      "project": "Lang",
+      "pool_size": 11,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 8,
+          "tests_failed": 2
+        },
+        "20": {
+          "compile_failed": 9,
+          "tests_failed": 2
+        },
+        "30": {
+          "compile_failed": 9,
+          "tests_failed": 2
+        },
+        "50": {
+          "compile_failed": 9,
+          "tests_failed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-49",
+      "project": "Lang",
+      "pool_size": 34,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 28,
+          "tests_failed": 2
+        },
+        "50": {
+          "compile_failed": 32,
+          "tests_failed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-5",
+      "project": "Lang",
+      "pool_size": 35,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 2,
+          "tests_failed": 3
+        },
+        "10": {
+          "compile_failed": 7,
+          "tests_failed": 3
+        },
+        "20": {
+          "compile_failed": 15,
+          "tests_failed": 5
+        },
+        "30": {
+          "compile_failed": 21,
+          "tests_failed": 9
+        },
+        "50": {
+          "compile_failed": 22,
+          "tests_failed": 13
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-50",
+      "project": "Lang",
+      "pool_size": 14,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 2,
+          "tests_failed": 3
+        },
+        "10": {
+          "compile_failed": 5,
+          "tests_failed": 5
+        },
+        "20": {
+          "compile_failed": 9,
+          "tests_failed": 5
+        },
+        "30": {
+          "compile_failed": 9,
+          "tests_failed": 5
+        },
+        "50": {
+          "compile_failed": 9,
+          "tests_failed": 5
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-51",
+      "project": "Lang",
+      "pool_size": 26,
+      "known_correct": 1,
+      "unknown": 2,
+      "correct_ranks": [
+        14
+      ],
+      "first_rank": 14,
+      "rr": 0.07142857142857142,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 17,
+          "tests_failed": 1,
+          "passed": 2
+        },
+        "30": {
+          "compile_failed": 17,
+          "tests_failed": 6,
+          "passed": 3
+        },
+        "50": {
+          "compile_failed": 17,
+          "tests_failed": 6,
+          "passed": 3
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 1,
+        "30": 2,
+        "50": 2
+      }
+    },
+    {
+      "defect": "Lang-52",
+      "project": "Lang",
+      "pool_size": 21,
+      "known_correct": 0,
+      "unknown": 1,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 4,
+          "passed": 1
+        },
+        "10": {
+          "compile_failed": 7,
+          "passed": 1,
+          "tests_failed": 2
+        },
+        "20": {
+          "compile_failed": 14,
+          "passed": 1,
+          "tests_failed": 5
+        },
+        "30": {
+          "compile_failed": 15,
+          "passed": 1,
+          "tests_failed": 5
+        },
+        "50": {
+          "compile_failed": 15,
+          "passed": 1,
+          "tests_failed": 5
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 1,
+        "10": 1,
+        "20": 1,
+        "30": 1,
+        "50": 1
+      }
+    },
+    {
+      "defect": "Lang-53",
+      "project": "Lang",
+      "pool_size": 14,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 1,
+          "compile_failed": 2
+        },
+        "5": {
+          "tests_failed": 1,
+          "compile_failed": 4
+        },
+        "10": {
+          "tests_failed": 3,
+          "compile_failed": 7
+        },
+        "20": {
+          "tests_failed": 6,
+          "compile_failed": 8
+        },
+        "30": {
+          "tests_failed": 6,
+          "compile_failed": 8
+        },
+        "50": {
+          "tests_failed": 6,
+          "compile_failed": 8
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-54",
+      "project": "Lang",
+      "pool_size": 44,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 3,
+          "tests_failed": 2
+        },
+        "10": {
+          "compile_failed": 6,
+          "tests_failed": 4
+        },
+        "20": {
+          "compile_failed": 12,
+          "tests_failed": 8
+        },
+        "30": {
+          "compile_failed": 22,
+          "tests_failed": 8
+        },
+        "50": {
+          "compile_failed": 32,
+          "tests_failed": 12
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-55",
+      "project": "Lang",
+      "pool_size": 5,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 2,
+          "compile_failed": 1
+        },
+        "5": {
+          "tests_failed": 3,
+          "compile_failed": 2
+        },
+        "10": {
+          "tests_failed": 3,
+          "compile_failed": 2
+        },
+        "20": {
+          "tests_failed": 3,
+          "compile_failed": 2
+        },
+        "30": {
+          "tests_failed": 3,
+          "compile_failed": 2
+        },
+        "50": {
+          "tests_failed": 3,
+          "compile_failed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-56",
+      "project": "Lang",
+      "pool_size": 22,
+      "known_correct": 0,
+      "unknown": 2,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 1,
+          "tests_failed": 2
+        },
+        "5": {
+          "compile_failed": 3,
+          "tests_failed": 2
+        },
+        "10": {
+          "compile_failed": 6,
+          "tests_failed": 4
+        },
+        "20": {
+          "compile_failed": 11,
+          "tests_failed": 7,
+          "passed": 2
+        },
+        "30": {
+          "compile_failed": 12,
+          "tests_failed": 8,
+          "passed": 2
+        },
+        "50": {
+          "compile_failed": 12,
+          "tests_failed": 8,
+          "passed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 2,
+        "30": 2,
+        "50": 2
+      }
+    },
+    {
+      "defect": "Lang-57",
+      "project": "Lang",
+      "pool_size": 29,
+      "known_correct": 0,
+      "unknown": 2,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 4,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 9,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 18,
+          "tests_failed": 1,
+          "passed": 1
+        },
+        "30": {
+          "compile_failed": 25,
+          "tests_failed": 2,
+          "passed": 2
+        },
+        "50": {
+          "compile_failed": 25,
+          "tests_failed": 2,
+          "passed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 1,
+        "30": 2,
+        "50": 2
+      }
+    },
+    {
+      "defect": "Lang-58",
+      "project": "Lang",
+      "pool_size": 8,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 8
+        },
+        "20": {
+          "compile_failed": 8
+        },
+        "30": {
+          "compile_failed": 8
+        },
+        "50": {
+          "compile_failed": 8
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-59",
+      "project": "Lang",
+      "pool_size": 20,
+      "known_correct": 0,
+      "unknown": 2,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 7,
+          "tests_failed": 3
+        },
+        "20": {
+          "compile_failed": 10,
+          "tests_failed": 8,
+          "passed": 2
+        },
+        "30": {
+          "compile_failed": 10,
+          "tests_failed": 8,
+          "passed": 2
+        },
+        "50": {
+          "compile_failed": 10,
+          "tests_failed": 8,
+          "passed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 2,
+        "30": 2,
+        "50": 2
+      }
+    },
+    {
+      "defect": "Lang-6",
+      "project": "Lang",
+      "pool_size": 16,
+      "known_correct": 0,
+      "unknown": 6,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 1,
+          "passed": 1,
+          "compile_failed": 1
+        },
+        "5": {
+          "tests_failed": 1,
+          "passed": 1,
+          "compile_failed": 2,
+          "test_timeout": 1
+        },
+        "10": {
+          "tests_failed": 2,
+          "passed": 1,
+          "compile_failed": 3,
+          "test_timeout": 4
+        },
+        "20": {
+          "tests_failed": 7,
+          "passed": 1,
+          "compile_failed": 3,
+          "test_timeout": 5
+        },
+        "30": {
+          "tests_failed": 7,
+          "passed": 1,
+          "compile_failed": 3,
+          "test_timeout": 5
+        },
+        "50": {
+          "tests_failed": 7,
+          "passed": 1,
+          "compile_failed": 3,
+          "test_timeout": 5
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 1,
+        "5": 2,
+        "10": 5,
+        "20": 6,
+        "30": 6,
+        "50": 6
+      }
+    },
+    {
+      "defect": "Lang-60",
+      "project": "Lang",
+      "pool_size": 9,
+      "known_correct": 0,
+      "unknown": 3,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "passed": 1
+        },
+        "3": {
+          "passed": 1,
+          "compile_failed": 2
+        },
+        "5": {
+          "passed": 2,
+          "compile_failed": 3
+        },
+        "10": {
+          "passed": 3,
+          "compile_failed": 6
+        },
+        "20": {
+          "passed": 3,
+          "compile_failed": 6
+        },
+        "30": {
+          "passed": 3,
+          "compile_failed": 6
+        },
+        "50": {
+          "passed": 3,
+          "compile_failed": 6
+        }
+      },
+      "top_unknown": {
+        "1": 1,
+        "3": 1,
+        "5": 2,
+        "10": 3,
+        "20": 3,
+        "30": 3,
+        "50": 3
+      }
+    },
+    {
+      "defect": "Lang-61",
+      "project": "Lang",
+      "pool_size": 18,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 3
+        },
+        "5": {
+          "tests_failed": 3,
+          "compile_failed": 2
+        },
+        "10": {
+          "tests_failed": 5,
+          "compile_failed": 5
+        },
+        "20": {
+          "tests_failed": 11,
+          "compile_failed": 7
+        },
+        "30": {
+          "tests_failed": 11,
+          "compile_failed": 7
+        },
+        "50": {
+          "tests_failed": 11,
+          "compile_failed": 7
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-62",
+      "project": "Lang",
+      "pool_size": 24,
+      "known_correct": 0,
+      "unknown": 1,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 19,
+          "source_span_mismatch": 1
+        },
+        "30": {
+          "compile_failed": 23,
+          "source_span_mismatch": 1
+        },
+        "50": {
+          "compile_failed": 23,
+          "source_span_mismatch": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 1,
+        "30": 1,
+        "50": 1
+      }
+    },
+    {
+      "defect": "Lang-63",
+      "project": "Lang",
+      "pool_size": 34,
+      "known_correct": 0,
+      "unknown": 5,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 9,
+          "test_timeout": 1
+        },
+        "20": {
+          "compile_failed": 17,
+          "test_timeout": 3
+        },
+        "30": {
+          "compile_failed": 25,
+          "test_timeout": 4,
+          "passed": 1
+        },
+        "50": {
+          "compile_failed": 29,
+          "test_timeout": 4,
+          "passed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 1,
+        "20": 3,
+        "30": 5,
+        "50": 5
+      }
+    },
+    {
+      "defect": "Lang-64",
+      "project": "Lang",
+      "pool_size": 17,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 4,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 7,
+          "tests_failed": 3
+        },
+        "20": {
+          "compile_failed": 10,
+          "tests_failed": 7
+        },
+        "30": {
+          "compile_failed": 10,
+          "tests_failed": 7
+        },
+        "50": {
+          "compile_failed": 10,
+          "tests_failed": 7
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-65",
+      "project": "Lang",
+      "pool_size": 38,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 2,
+          "compile_failed": 1
+        },
+        "5": {
+          "tests_failed": 3,
+          "compile_failed": 2
+        },
+        "10": {
+          "tests_failed": 7,
+          "compile_failed": 3
+        },
+        "20": {
+          "tests_failed": 15,
+          "compile_failed": 5
+        },
+        "30": {
+          "tests_failed": 25,
+          "compile_failed": 5
+        },
+        "50": {
+          "tests_failed": 31,
+          "compile_failed": 7
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-7",
+      "project": "Lang",
+      "pool_size": 26,
+      "known_correct": 0,
+      "unknown": 18,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "passed": 1
+        },
+        "3": {
+          "passed": 2,
+          "compile_failed": 1
+        },
+        "5": {
+          "passed": 4,
+          "compile_failed": 1
+        },
+        "10": {
+          "passed": 7,
+          "compile_failed": 1,
+          "tests_failed": 2
+        },
+        "20": {
+          "passed": 13,
+          "compile_failed": 2,
+          "tests_failed": 5
+        },
+        "30": {
+          "passed": 18,
+          "compile_failed": 2,
+          "tests_failed": 6
+        },
+        "50": {
+          "passed": 18,
+          "compile_failed": 2,
+          "tests_failed": 6
+        }
+      },
+      "top_unknown": {
+        "1": 1,
+        "3": 2,
+        "5": 4,
+        "10": 7,
+        "20": 13,
+        "30": 18,
+        "50": 18
+      }
+    },
+    {
+      "defect": "Lang-8",
+      "project": "Lang",
+      "pool_size": 11,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 11
+        },
+        "30": {
+          "compile_failed": 11
+        },
+        "50": {
+          "compile_failed": 11
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Lang-9",
+      "project": "Lang",
+      "pool_size": 23,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 3,
+          "tests_failed": 2
+        },
+        "10": {
+          "compile_failed": 4,
+          "tests_failed": 6
+        },
+        "20": {
+          "compile_failed": 10,
+          "tests_failed": 10
+        },
+        "30": {
+          "compile_failed": 11,
+          "tests_failed": 12
+        },
+        "50": {
+          "compile_failed": 11,
+          "tests_failed": 12
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-1",
+      "project": "Math",
+      "pool_size": 17,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 17
+        },
+        "30": {
+          "compile_failed": 17
+        },
+        "50": {
+          "compile_failed": 17
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-10",
+      "project": "Math",
+      "pool_size": 42,
+      "known_correct": 0,
+      "unknown": 1,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 2,
+          "tests_failed": 3
+        },
+        "10": {
+          "compile_failed": 4,
+          "tests_failed": 6
+        },
+        "20": {
+          "compile_failed": 9,
+          "tests_failed": 11
+        },
+        "30": {
+          "compile_failed": 14,
+          "tests_failed": 16
+        },
+        "50": {
+          "compile_failed": 25,
+          "tests_failed": 16,
+          "passed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 1
+      }
+    },
+    {
+      "defect": "Math-100",
+      "project": "Math",
+      "pool_size": 11,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 9,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 10,
+          "tests_failed": 1
+        },
+        "30": {
+          "compile_failed": 10,
+          "tests_failed": 1
+        },
+        "50": {
+          "compile_failed": 10,
+          "tests_failed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-101",
+      "project": "Math",
+      "pool_size": 15,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 1,
+          "compile_failed": 2
+        },
+        "5": {
+          "tests_failed": 1,
+          "compile_failed": 4
+        },
+        "10": {
+          "tests_failed": 1,
+          "compile_failed": 9
+        },
+        "20": {
+          "tests_failed": 1,
+          "compile_failed": 14
+        },
+        "30": {
+          "tests_failed": 1,
+          "compile_failed": 14
+        },
+        "50": {
+          "tests_failed": 1,
+          "compile_failed": 14
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-102",
+      "project": "Math",
+      "pool_size": 29,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 29
+        },
+        "50": {
+          "compile_failed": 29
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-103",
+      "project": "Math",
+      "pool_size": 33,
+      "known_correct": 0,
+      "unknown": 6,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 9,
+          "passed": 1
+        },
+        "20": {
+          "compile_failed": 13,
+          "passed": 2,
+          "tests_failed": 5
+        },
+        "30": {
+          "compile_failed": 15,
+          "passed": 5,
+          "tests_failed": 10
+        },
+        "50": {
+          "compile_failed": 15,
+          "passed": 6,
+          "tests_failed": 12
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 1,
+        "20": 2,
+        "30": 5,
+        "50": 6
+      }
+    },
+    {
+      "defect": "Math-104",
+      "project": "Math",
+      "pool_size": 9,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 3
+        },
+        "5": {
+          "tests_failed": 5
+        },
+        "10": {
+          "tests_failed": 8,
+          "compile_failed": 1
+        },
+        "20": {
+          "tests_failed": 8,
+          "compile_failed": 1
+        },
+        "30": {
+          "tests_failed": 8,
+          "compile_failed": 1
+        },
+        "50": {
+          "tests_failed": 8,
+          "compile_failed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-105",
+      "project": "Math",
+      "pool_size": 17,
+      "known_correct": 1,
+      "unknown": 3,
+      "correct_ranks": [
+        12
+      ],
+      "first_rank": 12,
+      "rr": 0.08333333333333333,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 12,
+          "passed": 4,
+          "tests_failed": 1
+        },
+        "30": {
+          "compile_failed": 12,
+          "passed": 4,
+          "tests_failed": 1
+        },
+        "50": {
+          "compile_failed": 12,
+          "passed": 4,
+          "tests_failed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 3,
+        "30": 3,
+        "50": 3
+      }
+    },
+    {
+      "defect": "Math-106",
+      "project": "Math",
+      "pool_size": 17,
+      "known_correct": 0,
+      "unknown": 1,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 4,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 6,
+          "tests_failed": 3,
+          "passed": 1
+        },
+        "20": {
+          "compile_failed": 7,
+          "tests_failed": 9,
+          "passed": 1
+        },
+        "30": {
+          "compile_failed": 7,
+          "tests_failed": 9,
+          "passed": 1
+        },
+        "50": {
+          "compile_failed": 7,
+          "tests_failed": 9,
+          "passed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 1,
+        "20": 1,
+        "30": 1,
+        "50": 1
+      }
+    },
+    {
+      "defect": "Math-11",
+      "project": "Math",
+      "pool_size": 28,
+      "known_correct": 0,
+      "unknown": 2,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 19,
+          "passed": 1
+        },
+        "30": {
+          "compile_failed": 25,
+          "passed": 2,
+          "tests_failed": 1
+        },
+        "50": {
+          "compile_failed": 25,
+          "passed": 2,
+          "tests_failed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 1,
+        "30": 2,
+        "50": 2
+      }
+    },
+    {
+      "defect": "Math-12",
+      "project": "Math",
+      "pool_size": 21,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 21
+        },
+        "50": {
+          "compile_failed": 21
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-13",
+      "project": "Math",
+      "pool_size": 38,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 3,
+          "tests_failed": 2
+        },
+        "10": {
+          "compile_failed": 8,
+          "tests_failed": 2
+        },
+        "20": {
+          "compile_failed": 17,
+          "tests_failed": 3
+        },
+        "30": {
+          "compile_failed": 27,
+          "tests_failed": 3
+        },
+        "50": {
+          "compile_failed": 34,
+          "tests_failed": 4
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-14",
+      "project": "Math",
+      "pool_size": 19,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 19
+        },
+        "30": {
+          "compile_failed": 19
+        },
+        "50": {
+          "compile_failed": 19
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-15",
+      "project": "Math",
+      "pool_size": 46,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 30
+        },
+        "50": {
+          "compile_failed": 39,
+          "tests_failed": 7
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-16",
+      "project": "Math",
+      "pool_size": 29,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 4,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 8,
+          "tests_failed": 2
+        },
+        "20": {
+          "compile_failed": 14,
+          "tests_failed": 6
+        },
+        "30": {
+          "compile_failed": 20,
+          "tests_failed": 9
+        },
+        "50": {
+          "compile_failed": 20,
+          "tests_failed": 9
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-17",
+      "project": "Math",
+      "pool_size": 27,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 19,
+          "tests_failed": 1
+        },
+        "30": {
+          "compile_failed": 26,
+          "tests_failed": 1
+        },
+        "50": {
+          "compile_failed": 26,
+          "tests_failed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-18",
+      "project": "Math",
+      "pool_size": 29,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 29
+        },
+        "50": {
+          "compile_failed": 29
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-19",
+      "project": "Math",
+      "pool_size": 24,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 24
+        },
+        "50": {
+          "compile_failed": 24
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-2",
+      "project": "Math",
+      "pool_size": 20,
+      "known_correct": 0,
+      "unknown": 1,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 1,
+          "tests_failed": 2
+        },
+        "5": {
+          "compile_failed": 2,
+          "tests_failed": 3
+        },
+        "10": {
+          "compile_failed": 3,
+          "tests_failed": 7
+        },
+        "20": {
+          "compile_failed": 7,
+          "tests_failed": 12,
+          "passed": 1
+        },
+        "30": {
+          "compile_failed": 7,
+          "tests_failed": 12,
+          "passed": 1
+        },
+        "50": {
+          "compile_failed": 7,
+          "tests_failed": 12,
+          "passed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 1,
+        "30": 1,
+        "50": 1
+      }
+    },
+    {
+      "defect": "Math-20",
+      "project": "Math",
+      "pool_size": 16,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 16
+        },
+        "30": {
+          "compile_failed": 16
+        },
+        "50": {
+          "compile_failed": 16
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-21",
+      "project": "Math",
+      "pool_size": 31,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 30
+        },
+        "50": {
+          "compile_failed": 31
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-22",
+      "project": "Math",
+      "pool_size": 14,
+      "known_correct": 6,
+      "unknown": 0,
+      "correct_ranks": [
+        2,
+        5,
+        6,
+        7,
+        13,
+        14
+      ],
+      "first_rank": 2,
+      "rr": 0.5,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "passed": 1
+        },
+        "5": {
+          "compile_failed": 3,
+          "passed": 2
+        },
+        "10": {
+          "compile_failed": 4,
+          "passed": 4,
+          "tests_failed": 2
+        },
+        "20": {
+          "compile_failed": 5,
+          "passed": 6,
+          "tests_failed": 3
+        },
+        "30": {
+          "compile_failed": 5,
+          "passed": 6,
+          "tests_failed": 3
+        },
+        "50": {
+          "compile_failed": 5,
+          "passed": 6,
+          "tests_failed": 3
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-23",
+      "project": "Math",
+      "pool_size": 35,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 30
+        },
+        "50": {
+          "compile_failed": 35
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-24",
+      "project": "Math",
+      "pool_size": 17,
+      "known_correct": 0,
+      "unknown": 10,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "test_timeout": 1
+        },
+        "3": {
+          "test_timeout": 3
+        },
+        "5": {
+          "test_timeout": 5
+        },
+        "10": {
+          "test_timeout": 6,
+          "compile_failed": 3,
+          "tests_failed": 1
+        },
+        "20": {
+          "test_timeout": 10,
+          "compile_failed": 6,
+          "tests_failed": 1
+        },
+        "30": {
+          "test_timeout": 10,
+          "compile_failed": 6,
+          "tests_failed": 1
+        },
+        "50": {
+          "test_timeout": 10,
+          "compile_failed": 6,
+          "tests_failed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 1,
+        "3": 3,
+        "5": 5,
+        "10": 6,
+        "20": 10,
+        "30": 10,
+        "50": 10
+      }
+    },
+    {
+      "defect": "Math-25",
+      "project": "Math",
+      "pool_size": 27,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 9,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 18,
+          "tests_failed": 2
+        },
+        "30": {
+          "compile_failed": 19,
+          "tests_failed": 8
+        },
+        "50": {
+          "compile_failed": 19,
+          "tests_failed": 8
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-26",
+      "project": "Math",
+      "pool_size": 13,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 9,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 10,
+          "tests_failed": 3
+        },
+        "30": {
+          "compile_failed": 10,
+          "tests_failed": 3
+        },
+        "50": {
+          "compile_failed": 10,
+          "tests_failed": 3
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-27",
+      "project": "Math",
+      "pool_size": 28,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 18,
+          "tests_failed": 2
+        },
+        "30": {
+          "compile_failed": 24,
+          "tests_failed": 4
+        },
+        "50": {
+          "compile_failed": 24,
+          "tests_failed": 4
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-28",
+      "project": "Math",
+      "pool_size": 41,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 30
+        },
+        "50": {
+          "compile_failed": 41
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-29",
+      "project": "Math",
+      "pool_size": 30,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 30
+        },
+        "50": {
+          "compile_failed": 30
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-3",
+      "project": "Math",
+      "pool_size": 12,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 8,
+          "tests_failed": 2
+        },
+        "20": {
+          "compile_failed": 9,
+          "tests_failed": 3
+        },
+        "30": {
+          "compile_failed": 9,
+          "tests_failed": 3
+        },
+        "50": {
+          "compile_failed": 9,
+          "tests_failed": 3
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-30",
+      "project": "Math",
+      "pool_size": 14,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 3,
+          "tests_failed": 2
+        },
+        "10": {
+          "compile_failed": 5,
+          "tests_failed": 5
+        },
+        "20": {
+          "compile_failed": 9,
+          "tests_failed": 5
+        },
+        "30": {
+          "compile_failed": 9,
+          "tests_failed": 5
+        },
+        "50": {
+          "compile_failed": 9,
+          "tests_failed": 5
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-31",
+      "project": "Math",
+      "pool_size": 34,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 18,
+          "tests_failed": 2
+        },
+        "30": {
+          "compile_failed": 28,
+          "tests_failed": 2
+        },
+        "50": {
+          "compile_failed": 32,
+          "tests_failed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-32",
+      "project": "Math",
+      "pool_size": 24,
+      "known_correct": 0,
+      "unknown": 3,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 18,
+          "passed": 1,
+          "tests_failed": 1
+        },
+        "30": {
+          "compile_failed": 20,
+          "passed": 3,
+          "tests_failed": 1
+        },
+        "50": {
+          "compile_failed": 20,
+          "passed": 3,
+          "tests_failed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 1,
+        "30": 3,
+        "50": 3
+      }
+    },
+    {
+      "defect": "Math-33",
+      "project": "Math",
+      "pool_size": 20,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 1,
+          "tests_failed": 2
+        },
+        "5": {
+          "compile_failed": 2,
+          "tests_failed": 3
+        },
+        "10": {
+          "compile_failed": 7,
+          "tests_failed": 3
+        },
+        "20": {
+          "compile_failed": 17,
+          "tests_failed": 3
+        },
+        "30": {
+          "compile_failed": 17,
+          "tests_failed": 3
+        },
+        "50": {
+          "compile_failed": 17,
+          "tests_failed": 3
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-34",
+      "project": "Math",
+      "pool_size": 15,
+      "known_correct": 0,
+      "unknown": 2,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 1,
+          "compile_failed": 1,
+          "passed": 1
+        },
+        "5": {
+          "tests_failed": 2,
+          "compile_failed": 2,
+          "passed": 1
+        },
+        "10": {
+          "tests_failed": 6,
+          "compile_failed": 2,
+          "passed": 2
+        },
+        "20": {
+          "tests_failed": 9,
+          "compile_failed": 4,
+          "passed": 2
+        },
+        "30": {
+          "tests_failed": 9,
+          "compile_failed": 4,
+          "passed": 2
+        },
+        "50": {
+          "tests_failed": 9,
+          "compile_failed": 4,
+          "passed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 1,
+        "5": 1,
+        "10": 2,
+        "20": 2,
+        "30": 2,
+        "50": 2
+      }
+    },
+    {
+      "defect": "Math-35",
+      "project": "Math",
+      "pool_size": 2,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 2
+        },
+        "5": {
+          "tests_failed": 2
+        },
+        "10": {
+          "tests_failed": 2
+        },
+        "20": {
+          "tests_failed": 2
+        },
+        "30": {
+          "tests_failed": 2
+        },
+        "50": {
+          "tests_failed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-36",
+      "project": "Math",
+      "pool_size": 46,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 9,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 17,
+          "tests_failed": 3
+        },
+        "30": {
+          "compile_failed": 22,
+          "tests_failed": 8
+        },
+        "50": {
+          "compile_failed": 33,
+          "tests_failed": 13
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-37",
+      "project": "Math",
+      "pool_size": 14,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 9,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 12,
+          "tests_failed": 2
+        },
+        "30": {
+          "compile_failed": 12,
+          "tests_failed": 2
+        },
+        "50": {
+          "compile_failed": 12,
+          "tests_failed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-38",
+      "project": "Math",
+      "pool_size": 27,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 15,
+          "tests_failed": 5
+        },
+        "30": {
+          "compile_failed": 17,
+          "tests_failed": 10
+        },
+        "50": {
+          "compile_failed": 17,
+          "tests_failed": 10
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-39",
+      "project": "Math",
+      "pool_size": 34,
+      "known_correct": 0,
+      "unknown": 4,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 4,
+          "test_timeout": 1
+        },
+        "10": {
+          "compile_failed": 8,
+          "test_timeout": 2
+        },
+        "20": {
+          "compile_failed": 16,
+          "test_timeout": 2,
+          "tests_failed": 2
+        },
+        "30": {
+          "compile_failed": 26,
+          "test_timeout": 2,
+          "tests_failed": 2
+        },
+        "50": {
+          "compile_failed": 28,
+          "test_timeout": 4,
+          "tests_failed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 1,
+        "10": 2,
+        "20": 2,
+        "30": 2,
+        "50": 4
+      }
+    },
+    {
+      "defect": "Math-4",
+      "project": "Math",
+      "pool_size": 28,
+      "known_correct": 13,
+      "unknown": 0,
+      "correct_ranks": [
+        4,
+        7,
+        8,
+        9,
+        12,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        24
+      ],
+      "first_rank": 4,
+      "rr": 0.25,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 3,
+          "passed": 1,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 5,
+          "passed": 4,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 6,
+          "passed": 11,
+          "tests_failed": 3
+        },
+        "30": {
+          "compile_failed": 10,
+          "passed": 13,
+          "tests_failed": 5
+        },
+        "50": {
+          "compile_failed": 10,
+          "passed": 13,
+          "tests_failed": 5
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-40",
+      "project": "Math",
+      "pool_size": 11,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 2,
+          "tests_failed": 3
+        },
+        "10": {
+          "compile_failed": 5,
+          "tests_failed": 5
+        },
+        "20": {
+          "compile_failed": 6,
+          "tests_failed": 5
+        },
+        "30": {
+          "compile_failed": 6,
+          "tests_failed": 5
+        },
+        "50": {
+          "compile_failed": 6,
+          "tests_failed": 5
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-41",
+      "project": "Math",
+      "pool_size": 10,
+      "known_correct": 2,
+      "unknown": 0,
+      "correct_ranks": [
+        7,
+        8
+      ],
+      "first_rank": 7,
+      "rr": 0.14285714285714285,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 8,
+          "passed": 2
+        },
+        "20": {
+          "compile_failed": 8,
+          "passed": 2
+        },
+        "30": {
+          "compile_failed": 8,
+          "passed": 2
+        },
+        "50": {
+          "compile_failed": 8,
+          "passed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-42",
+      "project": "Math",
+      "pool_size": 26,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 26
+        },
+        "50": {
+          "compile_failed": 26
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-43",
+      "project": "Math",
+      "pool_size": 33,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 30
+        },
+        "50": {
+          "compile_failed": 33
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-44",
+      "project": "Math",
+      "pool_size": 19,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 2,
+          "compile_failed": 1
+        },
+        "5": {
+          "tests_failed": 4,
+          "compile_failed": 1
+        },
+        "10": {
+          "tests_failed": 7,
+          "compile_failed": 3
+        },
+        "20": {
+          "tests_failed": 16,
+          "compile_failed": 3
+        },
+        "30": {
+          "tests_failed": 16,
+          "compile_failed": 3
+        },
+        "50": {
+          "tests_failed": 16,
+          "compile_failed": 3
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-45",
+      "project": "Math",
+      "pool_size": 13,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 4,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 9,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 11,
+          "tests_failed": 2
+        },
+        "30": {
+          "compile_failed": 11,
+          "tests_failed": 2
+        },
+        "50": {
+          "compile_failed": 11,
+          "tests_failed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-46",
+      "project": "Math",
+      "pool_size": 10,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 3
+        },
+        "5": {
+          "tests_failed": 5
+        },
+        "10": {
+          "tests_failed": 10
+        },
+        "20": {
+          "tests_failed": 10
+        },
+        "30": {
+          "tests_failed": 10
+        },
+        "50": {
+          "tests_failed": 10
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-47",
+      "project": "Math",
+      "pool_size": 32,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 30
+        },
+        "50": {
+          "compile_failed": 32
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-48",
+      "project": "Math",
+      "pool_size": 35,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 4,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 9,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 17,
+          "tests_failed": 3
+        },
+        "30": {
+          "compile_failed": 25,
+          "tests_failed": 5
+        },
+        "50": {
+          "compile_failed": 30,
+          "tests_failed": 5
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-49",
+      "project": "Math",
+      "pool_size": 6,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 6
+        },
+        "20": {
+          "compile_failed": 6
+        },
+        "30": {
+          "compile_failed": 6
+        },
+        "50": {
+          "compile_failed": 6
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-5",
+      "project": "Math",
+      "pool_size": 8,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 2,
+          "compile_failed": 1
+        },
+        "5": {
+          "tests_failed": 4,
+          "compile_failed": 1
+        },
+        "10": {
+          "tests_failed": 5,
+          "compile_failed": 3
+        },
+        "20": {
+          "tests_failed": 5,
+          "compile_failed": 3
+        },
+        "30": {
+          "tests_failed": 5,
+          "compile_failed": 3
+        },
+        "50": {
+          "tests_failed": 5,
+          "compile_failed": 3
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-50",
+      "project": "Math",
+      "pool_size": 20,
+      "known_correct": 14,
+      "unknown": 0,
+      "correct_ranks": [
+        2,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "first_rank": 2,
+      "rr": 0.5,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "passed": 1
+        },
+        "5": {
+          "compile_failed": 3,
+          "passed": 1,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 4,
+          "passed": 5,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 5,
+          "passed": 14,
+          "tests_failed": 1
+        },
+        "30": {
+          "compile_failed": 5,
+          "passed": 14,
+          "tests_failed": 1
+        },
+        "50": {
+          "compile_failed": 5,
+          "passed": 14,
+          "tests_failed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-51",
+      "project": "Math",
+      "pool_size": 27,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 1,
+          "tests_failed": 2
+        },
+        "5": {
+          "compile_failed": 2,
+          "tests_failed": 3
+        },
+        "10": {
+          "compile_failed": 4,
+          "tests_failed": 6
+        },
+        "20": {
+          "compile_failed": 6,
+          "tests_failed": 14
+        },
+        "30": {
+          "compile_failed": 11,
+          "tests_failed": 16
+        },
+        "50": {
+          "compile_failed": 11,
+          "tests_failed": 16
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-52",
+      "project": "Math",
+      "pool_size": 39,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 30
+        },
+        "50": {
+          "compile_failed": 39
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-53",
+      "project": "Math",
+      "pool_size": 23,
+      "known_correct": 0,
+      "unknown": 8,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 4,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 9,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 12,
+          "tests_failed": 1,
+          "passed": 7
+        },
+        "30": {
+          "compile_failed": 12,
+          "tests_failed": 3,
+          "passed": 8
+        },
+        "50": {
+          "compile_failed": 12,
+          "tests_failed": 3,
+          "passed": 8
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 7,
+        "30": 8,
+        "50": 8
+      }
+    },
+    {
+      "defect": "Math-54",
+      "project": "Math",
+      "pool_size": 33,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 29,
+          "tests_failed": 1
+        },
+        "50": {
+          "compile_failed": 32,
+          "tests_failed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-55",
+      "project": "Math",
+      "pool_size": 46,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 4,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 9,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 18,
+          "tests_failed": 2
+        },
+        "30": {
+          "compile_failed": 27,
+          "tests_failed": 3
+        },
+        "50": {
+          "compile_failed": 43,
+          "tests_failed": 3
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-56",
+      "project": "Math",
+      "pool_size": 32,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 8,
+          "tests_failed": 2
+        },
+        "20": {
+          "compile_failed": 11,
+          "tests_failed": 9
+        },
+        "30": {
+          "compile_failed": 15,
+          "tests_failed": 15
+        },
+        "50": {
+          "compile_failed": 15,
+          "tests_failed": 17
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-57",
+      "project": "Math",
+      "pool_size": 10,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 1,
+          "tests_failed": 2
+        },
+        "5": {
+          "compile_failed": 2,
+          "tests_failed": 3
+        },
+        "10": {
+          "compile_failed": 6,
+          "tests_failed": 4
+        },
+        "20": {
+          "compile_failed": 6,
+          "tests_failed": 4
+        },
+        "30": {
+          "compile_failed": 6,
+          "tests_failed": 4
+        },
+        "50": {
+          "compile_failed": 6,
+          "tests_failed": 4
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-58",
+      "project": "Math",
+      "pool_size": 29,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 3,
+          "tests_failed": 2
+        },
+        "10": {
+          "compile_failed": 7,
+          "tests_failed": 3
+        },
+        "20": {
+          "compile_failed": 15,
+          "tests_failed": 5
+        },
+        "30": {
+          "compile_failed": 24,
+          "tests_failed": 5
+        },
+        "50": {
+          "compile_failed": 24,
+          "tests_failed": 5
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-59",
+      "project": "Math",
+      "pool_size": 7,
+      "known_correct": 1,
+      "unknown": 0,
+      "correct_ranks": [
+        6
+      ],
+      "first_rank": 6,
+      "rr": 0.16666666666666666,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 1,
+          "tests_failed": 2
+        },
+        "5": {
+          "compile_failed": 1,
+          "tests_failed": 4
+        },
+        "10": {
+          "compile_failed": 1,
+          "tests_failed": 5,
+          "passed": 1
+        },
+        "20": {
+          "compile_failed": 1,
+          "tests_failed": 5,
+          "passed": 1
+        },
+        "30": {
+          "compile_failed": 1,
+          "tests_failed": 5,
+          "passed": 1
+        },
+        "50": {
+          "compile_failed": 1,
+          "tests_failed": 5,
+          "passed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-6",
+      "project": "Math",
+      "pool_size": 39,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 30
+        },
+        "50": {
+          "compile_failed": 39
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-60",
+      "project": "Math",
+      "pool_size": 39,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 4,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 6,
+          "tests_failed": 4
+        },
+        "20": {
+          "compile_failed": 7,
+          "tests_failed": 13
+        },
+        "30": {
+          "compile_failed": 8,
+          "tests_failed": 22
+        },
+        "50": {
+          "compile_failed": 10,
+          "tests_failed": 29
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-61",
+      "project": "Math",
+      "pool_size": 20,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 2,
+          "compile_failed": 1
+        },
+        "5": {
+          "tests_failed": 3,
+          "compile_failed": 2
+        },
+        "10": {
+          "tests_failed": 3,
+          "compile_failed": 7
+        },
+        "20": {
+          "tests_failed": 6,
+          "compile_failed": 14
+        },
+        "30": {
+          "tests_failed": 6,
+          "compile_failed": 14
+        },
+        "50": {
+          "tests_failed": 6,
+          "compile_failed": 14
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-62",
+      "project": "Math",
+      "pool_size": 19,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 19
+        },
+        "30": {
+          "compile_failed": 19
+        },
+        "50": {
+          "compile_failed": 19
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-63",
+      "project": "Math",
+      "pool_size": 33,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 17,
+          "tests_failed": 3
+        },
+        "30": {
+          "compile_failed": 22,
+          "tests_failed": 8
+        },
+        "50": {
+          "compile_failed": 25,
+          "tests_failed": 8
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-64",
+      "project": "Math",
+      "pool_size": 43,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 1,
+          "tests_failed": 2
+        },
+        "5": {
+          "compile_failed": 3,
+          "tests_failed": 2
+        },
+        "10": {
+          "compile_failed": 5,
+          "tests_failed": 5
+        },
+        "20": {
+          "compile_failed": 10,
+          "tests_failed": 10
+        },
+        "30": {
+          "compile_failed": 16,
+          "tests_failed": 14
+        },
+        "50": {
+          "compile_failed": 23,
+          "tests_failed": 20
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-65",
+      "project": "Math",
+      "pool_size": 8,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 2,
+          "compile_failed": 1
+        },
+        "5": {
+          "tests_failed": 2,
+          "compile_failed": 3
+        },
+        "10": {
+          "tests_failed": 2,
+          "compile_failed": 6
+        },
+        "20": {
+          "tests_failed": 2,
+          "compile_failed": 6
+        },
+        "30": {
+          "tests_failed": 2,
+          "compile_failed": 6
+        },
+        "50": {
+          "tests_failed": 2,
+          "compile_failed": 6
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-66",
+      "project": "Math",
+      "pool_size": 21,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 21
+        },
+        "50": {
+          "compile_failed": 21
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-67",
+      "project": "Math",
+      "pool_size": 19,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 19
+        },
+        "30": {
+          "compile_failed": 19
+        },
+        "50": {
+          "compile_failed": 19
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-68",
+      "project": "Math",
+      "pool_size": 24,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 24
+        },
+        "50": {
+          "compile_failed": 24
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-69",
+      "project": "Math",
+      "pool_size": 25,
+      "known_correct": 1,
+      "unknown": 0,
+      "correct_ranks": [
+        23
+      ],
+      "first_rank": 23,
+      "rr": 0.043478260869565216,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 3
+        },
+        "5": {
+          "tests_failed": 5
+        },
+        "10": {
+          "tests_failed": 9,
+          "compile_failed": 1
+        },
+        "20": {
+          "tests_failed": 18,
+          "compile_failed": 2
+        },
+        "30": {
+          "tests_failed": 21,
+          "compile_failed": 3,
+          "passed": 1
+        },
+        "50": {
+          "tests_failed": 21,
+          "compile_failed": 3,
+          "passed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-7",
+      "project": "Math",
+      "pool_size": 18,
+      "known_correct": 0,
+      "unknown": 6,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 8,
+          "test_timeout": 2
+        },
+        "20": {
+          "compile_failed": 11,
+          "test_timeout": 6,
+          "tests_failed": 1
+        },
+        "30": {
+          "compile_failed": 11,
+          "test_timeout": 6,
+          "tests_failed": 1
+        },
+        "50": {
+          "compile_failed": 11,
+          "test_timeout": 6,
+          "tests_failed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 2,
+        "20": 6,
+        "30": 6,
+        "50": 6
+      }
+    },
+    {
+      "defect": "Math-70",
+      "project": "Math",
+      "pool_size": 15,
+      "known_correct": 1,
+      "unknown": 0,
+      "correct_ranks": [
+        13
+      ],
+      "first_rank": 13,
+      "rr": 0.07692307692307693,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 9,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 12,
+          "tests_failed": 2,
+          "passed": 1
+        },
+        "30": {
+          "compile_failed": 12,
+          "tests_failed": 2,
+          "passed": 1
+        },
+        "50": {
+          "compile_failed": 12,
+          "tests_failed": 2,
+          "passed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-71",
+      "project": "Math",
+      "pool_size": 21,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 2,
+          "tests_failed": 3
+        },
+        "10": {
+          "compile_failed": 4,
+          "tests_failed": 6
+        },
+        "20": {
+          "compile_failed": 14,
+          "tests_failed": 6
+        },
+        "30": {
+          "compile_failed": 15,
+          "tests_failed": 6
+        },
+        "50": {
+          "compile_failed": 15,
+          "tests_failed": 6
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-72",
+      "project": "Math",
+      "pool_size": 18,
+      "known_correct": 1,
+      "unknown": 5,
+      "correct_ranks": [
+        14
+      ],
+      "first_rank": 14,
+      "rr": 0.07142857142857142,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 1,
+          "passed": 1,
+          "compile_failed": 1
+        },
+        "5": {
+          "tests_failed": 1,
+          "passed": 1,
+          "compile_failed": 3
+        },
+        "10": {
+          "tests_failed": 2,
+          "passed": 3,
+          "compile_failed": 5
+        },
+        "20": {
+          "tests_failed": 7,
+          "passed": 6,
+          "compile_failed": 5
+        },
+        "30": {
+          "tests_failed": 7,
+          "passed": 6,
+          "compile_failed": 5
+        },
+        "50": {
+          "tests_failed": 7,
+          "passed": 6,
+          "compile_failed": 5
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 1,
+        "5": 1,
+        "10": 3,
+        "20": 5,
+        "30": 5,
+        "50": 5
+      }
+    },
+    {
+      "defect": "Math-73",
+      "project": "Math",
+      "pool_size": 24,
+      "known_correct": 0,
+      "unknown": 4,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 13,
+          "passed": 4,
+          "tests_failed": 3
+        },
+        "30": {
+          "compile_failed": 17,
+          "passed": 4,
+          "tests_failed": 3
+        },
+        "50": {
+          "compile_failed": 17,
+          "passed": 4,
+          "tests_failed": 3
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      }
+    },
+    {
+      "defect": "Math-74",
+      "project": "Math",
+      "pool_size": 12,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 12
+        },
+        "30": {
+          "compile_failed": 12
+        },
+        "50": {
+          "compile_failed": 12
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-75",
+      "project": "Math",
+      "pool_size": 32,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 29,
+          "tests_failed": 1
+        },
+        "50": {
+          "compile_failed": 30,
+          "tests_failed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-76",
+      "project": "Math",
+      "pool_size": 28,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 4,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 9,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 19,
+          "tests_failed": 1
+        },
+        "30": {
+          "compile_failed": 27,
+          "tests_failed": 1
+        },
+        "50": {
+          "compile_failed": 27,
+          "tests_failed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-77",
+      "project": "Math",
+      "pool_size": 25,
+      "known_correct": 1,
+      "unknown": 0,
+      "correct_ranks": [
+        24
+      ],
+      "first_rank": 24,
+      "rr": 0.041666666666666664,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 4,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 9,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 19,
+          "tests_failed": 1
+        },
+        "30": {
+          "compile_failed": 20,
+          "tests_failed": 4,
+          "passed": 1
+        },
+        "50": {
+          "compile_failed": 20,
+          "tests_failed": 4,
+          "passed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-78",
+      "project": "Math",
+      "pool_size": 40,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 1,
+          "compile_failed": 2
+        },
+        "5": {
+          "tests_failed": 1,
+          "compile_failed": 4
+        },
+        "10": {
+          "tests_failed": 1,
+          "compile_failed": 9
+        },
+        "20": {
+          "tests_failed": 2,
+          "compile_failed": 18
+        },
+        "30": {
+          "tests_failed": 2,
+          "compile_failed": 28
+        },
+        "50": {
+          "tests_failed": 3,
+          "compile_failed": 37
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-79",
+      "project": "Math",
+      "pool_size": 14,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 14
+        },
+        "30": {
+          "compile_failed": 14
+        },
+        "50": {
+          "compile_failed": 14
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-8",
+      "project": "Math",
+      "pool_size": 27,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 27
+        },
+        "50": {
+          "compile_failed": 27
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-80",
+      "project": "Math",
+      "pool_size": 25,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 4,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 7,
+          "tests_failed": 3
+        },
+        "20": {
+          "compile_failed": 17,
+          "tests_failed": 3
+        },
+        "30": {
+          "compile_failed": 22,
+          "tests_failed": 3
+        },
+        "50": {
+          "compile_failed": 22,
+          "tests_failed": 3
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-81",
+      "project": "Math",
+      "pool_size": 33,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 30
+        },
+        "50": {
+          "compile_failed": 33
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-82",
+      "project": "Math",
+      "pool_size": 5,
+      "known_correct": 1,
+      "unknown": 0,
+      "correct_ranks": [
+        3
+      ],
+      "first_rank": 3,
+      "rr": 0.3333333333333333,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "passed": 1
+        },
+        "5": {
+          "compile_failed": 3,
+          "passed": 1,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 3,
+          "passed": 1,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 3,
+          "passed": 1,
+          "tests_failed": 1
+        },
+        "30": {
+          "compile_failed": 3,
+          "passed": 1,
+          "tests_failed": 1
+        },
+        "50": {
+          "compile_failed": 3,
+          "passed": 1,
+          "tests_failed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-83",
+      "project": "Math",
+      "pool_size": 20,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 9,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 19,
+          "tests_failed": 1
+        },
+        "30": {
+          "compile_failed": 19,
+          "tests_failed": 1
+        },
+        "50": {
+          "compile_failed": 19,
+          "tests_failed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-84",
+      "project": "Math",
+      "pool_size": 42,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 3,
+          "tests_failed": 2
+        },
+        "10": {
+          "compile_failed": 6,
+          "tests_failed": 4
+        },
+        "20": {
+          "compile_failed": 14,
+          "tests_failed": 6
+        },
+        "30": {
+          "compile_failed": 21,
+          "tests_failed": 9
+        },
+        "50": {
+          "compile_failed": 32,
+          "tests_failed": 10
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-85",
+      "project": "Math",
+      "pool_size": 14,
+      "known_correct": 2,
+      "unknown": 0,
+      "correct_ranks": [
+        13,
+        14
+      ],
+      "first_rank": 13,
+      "rr": 0.07692307692307693,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 9,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 11,
+          "tests_failed": 1,
+          "passed": 2
+        },
+        "30": {
+          "compile_failed": 11,
+          "tests_failed": 1,
+          "passed": 2
+        },
+        "50": {
+          "compile_failed": 11,
+          "tests_failed": 1,
+          "passed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-86",
+      "project": "Math",
+      "pool_size": 12,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 4,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 5,
+          "tests_failed": 5
+        },
+        "20": {
+          "compile_failed": 5,
+          "tests_failed": 7
+        },
+        "30": {
+          "compile_failed": 5,
+          "tests_failed": 7
+        },
+        "50": {
+          "compile_failed": 5,
+          "tests_failed": 7
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-87",
+      "project": "Math",
+      "pool_size": 17,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 17
+        },
+        "30": {
+          "compile_failed": 17
+        },
+        "50": {
+          "compile_failed": 17
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-88",
+      "project": "Math",
+      "pool_size": 16,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 16
+        },
+        "30": {
+          "compile_failed": 16
+        },
+        "50": {
+          "compile_failed": 16
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-89",
+      "project": "Math",
+      "pool_size": 27,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 4,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 9,
+          "tests_failed": 1
+        },
+        "20": {
+          "compile_failed": 19,
+          "tests_failed": 1
+        },
+        "30": {
+          "compile_failed": 23,
+          "tests_failed": 4
+        },
+        "50": {
+          "compile_failed": 23,
+          "tests_failed": 4
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-9",
+      "project": "Math",
+      "pool_size": 7,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 2,
+          "compile_failed": 1
+        },
+        "5": {
+          "tests_failed": 4,
+          "compile_failed": 1
+        },
+        "10": {
+          "tests_failed": 5,
+          "compile_failed": 2
+        },
+        "20": {
+          "tests_failed": 5,
+          "compile_failed": 2
+        },
+        "30": {
+          "tests_failed": 5,
+          "compile_failed": 2
+        },
+        "50": {
+          "tests_failed": 5,
+          "compile_failed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-90",
+      "project": "Math",
+      "pool_size": 40,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 1,
+          "compile_failed": 2
+        },
+        "5": {
+          "tests_failed": 1,
+          "compile_failed": 4
+        },
+        "10": {
+          "tests_failed": 1,
+          "compile_failed": 9
+        },
+        "20": {
+          "tests_failed": 2,
+          "compile_failed": 18
+        },
+        "30": {
+          "tests_failed": 2,
+          "compile_failed": 28
+        },
+        "50": {
+          "tests_failed": 2,
+          "compile_failed": 38
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-91",
+      "project": "Math",
+      "pool_size": 33,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 4,
+          "tests_failed": 1
+        },
+        "10": {
+          "compile_failed": 7,
+          "tests_failed": 3
+        },
+        "20": {
+          "compile_failed": 16,
+          "tests_failed": 4
+        },
+        "30": {
+          "compile_failed": 25,
+          "tests_failed": 5
+        },
+        "50": {
+          "compile_failed": 26,
+          "tests_failed": 7
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-92",
+      "project": "Math",
+      "pool_size": 37,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 30
+        },
+        "50": {
+          "compile_failed": 35,
+          "tests_failed": 2
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-93",
+      "project": "Math",
+      "pool_size": 23,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 23
+        },
+        "50": {
+          "compile_failed": 23
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-94",
+      "project": "Math",
+      "pool_size": 17,
+      "known_correct": 0,
+      "unknown": 1,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 4,
+          "test_timeout": 1
+        },
+        "10": {
+          "compile_failed": 9,
+          "test_timeout": 1
+        },
+        "20": {
+          "compile_failed": 16,
+          "test_timeout": 1
+        },
+        "30": {
+          "compile_failed": 16,
+          "test_timeout": 1
+        },
+        "50": {
+          "compile_failed": 16,
+          "test_timeout": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 1,
+        "10": 1,
+        "20": 1,
+        "30": 1,
+        "50": 1
+      }
+    },
+    {
+      "defect": "Math-95",
+      "project": "Math",
+      "pool_size": 30,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 8,
+          "tests_failed": 2
+        },
+        "20": {
+          "compile_failed": 10,
+          "tests_failed": 10
+        },
+        "30": {
+          "compile_failed": 18,
+          "tests_failed": 12
+        },
+        "50": {
+          "compile_failed": 18,
+          "tests_failed": 12
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-96",
+      "project": "Math",
+      "pool_size": 7,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 2,
+          "tests_failed": 1
+        },
+        "5": {
+          "compile_failed": 2,
+          "tests_failed": 3
+        },
+        "10": {
+          "compile_failed": 2,
+          "tests_failed": 5
+        },
+        "20": {
+          "compile_failed": 2,
+          "tests_failed": 5
+        },
+        "30": {
+          "compile_failed": 2,
+          "tests_failed": 5
+        },
+        "50": {
+          "compile_failed": 2,
+          "tests_failed": 5
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-97",
+      "project": "Math",
+      "pool_size": 48,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "compile_failed": 1
+        },
+        "3": {
+          "compile_failed": 3
+        },
+        "5": {
+          "compile_failed": 5
+        },
+        "10": {
+          "compile_failed": 10
+        },
+        "20": {
+          "compile_failed": 20
+        },
+        "30": {
+          "compile_failed": 29,
+          "tests_failed": 1
+        },
+        "50": {
+          "compile_failed": 47,
+          "tests_failed": 1
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-98",
+      "project": "Math",
+      "pool_size": 11,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 1,
+          "compile_failed": 2
+        },
+        "5": {
+          "tests_failed": 2,
+          "compile_failed": 3
+        },
+        "10": {
+          "tests_failed": 4,
+          "compile_failed": 6
+        },
+        "20": {
+          "tests_failed": 4,
+          "compile_failed": 7
+        },
+        "30": {
+          "tests_failed": 4,
+          "compile_failed": 7
+        },
+        "50": {
+          "tests_failed": 4,
+          "compile_failed": 7
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    },
+    {
+      "defect": "Math-99",
+      "project": "Math",
+      "pool_size": 23,
+      "known_correct": 0,
+      "unknown": 0,
+      "correct_ranks": [],
+      "first_rank": null,
+      "rr": 0.0,
+      "top_status": {
+        "1": {
+          "tests_failed": 1
+        },
+        "3": {
+          "tests_failed": 3
+        },
+        "5": {
+          "tests_failed": 3,
+          "compile_failed": 2
+        },
+        "10": {
+          "tests_failed": 7,
+          "compile_failed": 3
+        },
+        "20": {
+          "tests_failed": 14,
+          "compile_failed": 6
+        },
+        "30": {
+          "tests_failed": 17,
+          "compile_failed": 6
+        },
+        "50": {
+          "tests_failed": 17,
+          "compile_failed": 6
+        }
+      },
+      "top_unknown": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0,
+        "30": 0,
+        "50": 0
+      }
+    }
+  ],
+  "retention": [
+    {
+      "goal": 0.9,
+      "k": 18,
+      "development": {
+        "known_correct_patch_retention": 0.9444444444444444,
+        "known_correct_kept": 17,
+        "known_correct_total": 18,
+        "known_repairable_defect_coverage": 1.0,
+        "known_repairable_defects": 4,
+        "selected_candidates": 653
+      },
+      "target": {
+        "known_correct_patch_retention": 0.8620689655172413,
+        "known_correct_kept": 50,
+        "known_correct_total": 58,
+        "known_repairable_defect_coverage": 0.8695652173913043,
+        "known_repairable_defects": 23,
+        "selected_candidates": 3098
+      },
+      "selection": "development labels only"
+    },
+    {
+      "goal": 0.95,
+      "k": 20,
+      "development": {
+        "known_correct_patch_retention": 1.0,
+        "known_correct_kept": 18,
+        "known_correct_total": 18,
+        "known_repairable_defect_coverage": 1.0,
+        "known_repairable_defects": 4,
+        "selected_candidates": 708
+      },
+      "target": {
+        "known_correct_patch_retention": 0.9137931034482759,
+        "known_correct_kept": 53,
+        "known_correct_total": 58,
+        "known_repairable_defect_coverage": 0.8695652173913043,
+        "known_repairable_defects": 23,
+        "selected_candidates": 3335
+      },
+      "selection": "development labels only"
+    },
+    {
+      "goal": 0.99,
+      "k": 20,
+      "development": {
+        "known_correct_patch_retention": 1.0,
+        "known_correct_kept": 18,
+        "known_correct_total": 18,
+        "known_repairable_defect_coverage": 1.0,
+        "known_repairable_defects": 4,
+        "selected_candidates": 708
+      },
+      "target": {
+        "known_correct_patch_retention": 0.9137931034482759,
+        "known_correct_kept": 53,
+        "known_correct_total": 58,
+        "known_repairable_defect_coverage": 0.8695652173913043,
+        "known_repairable_defects": 23,
+        "selected_candidates": 3335
+      },
+      "selection": "development labels only"
+    }
+  ],
+  "deviations": [
+    "Contrastive corpus and supervision restricted to fitting defects, rather than upstream external pretraining corpus.",
+    "Lexical-token-equivalent comment removal/format augmentation replaces upstream transformation corpus.",
+    "Explicitly load contrastive weights before fine-tuning: upstream train.py only loads weights when start_epoch>0 despite its shell using start_epoch=0.",
+    "Validation-only early stopping; no target-set checkpoint selection; inactive upstream LSTM omitted because upstream forward does not use it."
+  ]
+}

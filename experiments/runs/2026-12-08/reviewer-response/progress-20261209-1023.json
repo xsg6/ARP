@@ -1,0 +1,3216 @@
+{
+  "utc": "2026-12-09T02:25:50.186866+00:00",
+  "pipeline": {
+    "phase": "cold_paired_timing_pilot",
+    "pid": 2973676,
+    "utc": "2026-12-08T15:28:29.684229+00:00",
+    "completed": {
+      "training": true,
+      "test-inputs": true,
+      "download": true,
+      "apostle": true,
+      "compass": true,
+      "analysis": true
+    }
+  },
+  "primary": {
+    "generation": {
+      "ensemble": {
+        "defects": 197,
+        "known_repairable": 23,
+        "known_correct_candidates": 58,
+        "mrr_known_repairable": 0.4030856703682791,
+        "mrr_all_defects": 0.04706076354553512,
+        "hits": {
+          "1": 5,
+          "3": 12,
+          "5": 15,
+          "10": 19,
+          "20": 21,
+          "30": 23,
+          "50": 23
+        },
+        "passing_auc": 0.21379310344827587,
+        "passing_known_count": 73,
+        "compilable_auc": 0.49222896857219234,
+        "compilable_known_count": 961,
+        "full_auc": 0.44755213997824833,
+        "full_known_count": 4370,
+        "per_project": {
+          "Chart": {
+            "defects": 26,
+            "known_repairable": 4,
+            "mrr_known_repairable": 0.6666666666666666
+          },
+          "Lang": {
+            "defects": 65,
+            "known_repairable": 7,
+            "mrr_known_repairable": 0.4233730158730159
+          },
+          "Math": {
+            "defects": 106,
+            "known_repairable": 12,
+            "mrr_known_repairable": 0.3033910533910534
+          }
+        }
+      },
+      "retention": [
+        {
+          "goal": 0.9,
+          "k": 21,
+          "development": {
+            "known_correct_patch_retention": 0.9444444444444444,
+            "known_correct_kept": 17,
+            "known_correct_total": 18,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 4,
+            "selected_candidates": 733
+          },
+          "target": {
+            "known_correct_patch_retention": 0.9482758620689655,
+            "known_correct_kept": 55,
+            "known_correct_total": 58,
+            "known_repairable_defect_coverage": 0.9130434782608695,
+            "known_repairable_defects": 23,
+            "selected_candidates": 3443
+          },
+          "selection": "development labels only"
+        },
+        {
+          "goal": 0.95,
+          "k": 22,
+          "development": {
+            "known_correct_patch_retention": 1.0,
+            "known_correct_kept": 18,
+            "known_correct_total": 18,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 4,
+            "selected_candidates": 758
+          },
+          "target": {
+            "known_correct_patch_retention": 0.9655172413793104,
+            "known_correct_kept": 56,
+            "known_correct_total": 58,
+            "known_repairable_defect_coverage": 0.9565217391304348,
+            "known_repairable_defects": 23,
+            "selected_candidates": 3546
+          },
+          "selection": "development labels only"
+        },
+        {
+          "goal": 0.99,
+          "k": 22,
+          "development": {
+            "known_correct_patch_retention": 1.0,
+            "known_correct_kept": 18,
+            "known_correct_total": 18,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 4,
+            "selected_candidates": 758
+          },
+          "target": {
+            "known_correct_patch_retention": 0.9655172413793104,
+            "known_correct_kept": 56,
+            "known_correct_total": 58,
+            "known_repairable_defect_coverage": 0.9565217391304348,
+            "known_repairable_defects": 23,
+            "selected_candidates": 3546
+          },
+          "selection": "development labels only"
+        }
+      ]
+    },
+    "primary-passing-fusion-10-attention-rank": {
+      "ensemble": {
+        "defects": 197,
+        "known_repairable": 23,
+        "known_correct_candidates": 58,
+        "mrr_known_repairable": 0.37631770403509535,
+        "mrr_all_defects": 0.0439355695066355,
+        "hits": {
+          "1": 5,
+          "3": 10,
+          "5": 12,
+          "10": 16,
+          "20": 23,
+          "30": 23,
+          "50": 23
+        },
+        "passing_auc": 0.614367816091954,
+        "passing_known_count": 73,
+        "compilable_auc": 0.521203268797495,
+        "compilable_known_count": 961,
+        "full_auc": 0.556478312328066,
+        "full_known_count": 4370,
+        "per_project": {
+          "Chart": {
+            "defects": 26,
+            "known_repairable": 4,
+            "mrr_known_repairable": 0.675
+          },
+          "Lang": {
+            "defects": 65,
+            "known_repairable": 7,
+            "mrr_known_repairable": 0.2927066980638409
+          },
+          "Math": {
+            "defects": 106,
+            "known_repairable": 12,
+            "mrr_known_repairable": 0.3255300255300255
+          }
+        }
+      },
+      "retention": [
+        {
+          "goal": 0.9,
+          "k": 15,
+          "development": {
+            "known_correct_patch_retention": 0.9444444444444444,
+            "known_correct_kept": 17,
+            "known_correct_total": 18,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 4,
+            "selected_candidates": 562
+          },
+          "target": {
+            "known_correct_patch_retention": 0.8275862068965517,
+            "known_correct_kept": 48,
+            "known_correct_total": 58,
+            "known_repairable_defect_coverage": 0.9565217391304348,
+            "known_repairable_defects": 23,
+            "selected_candidates": 2695
+          },
+          "selection": "development labels only"
+        },
+        {
+          "goal": 0.95,
+          "k": 18,
+          "development": {
+            "known_correct_patch_retention": 1.0,
+            "known_correct_kept": 18,
+            "known_correct_total": 18,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 4,
+            "selected_candidates": 653
+          },
+          "target": {
+            "known_correct_patch_retention": 0.896551724137931,
+            "known_correct_kept": 52,
+            "known_correct_total": 58,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 23,
+            "selected_candidates": 3098
+          },
+          "selection": "development labels only"
+        },
+        {
+          "goal": 0.99,
+          "k": 18,
+          "development": {
+            "known_correct_patch_retention": 1.0,
+            "known_correct_kept": 18,
+            "known_correct_total": 18,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 4,
+            "selected_candidates": 653
+          },
+          "target": {
+            "known_correct_patch_retention": 0.896551724137931,
+            "known_correct_kept": 52,
+            "known_correct_total": 58,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 23,
+            "selected_candidates": 3098
+          },
+          "selection": "development labels only"
+        }
+      ]
+    },
+    "primary-full-fusion-10-attention-rank": {
+      "ensemble": {
+        "defects": 197,
+        "known_repairable": 23,
+        "known_correct_candidates": 58,
+        "mrr_known_repairable": 0.35341564161896644,
+        "mrr_all_defects": 0.041261724656021466,
+        "hits": {
+          "1": 3,
+          "3": 12,
+          "5": 16,
+          "10": 19,
+          "20": 23,
+          "30": 23,
+          "50": 23
+        },
+        "passing_auc": 0.23448275862068962,
+        "passing_known_count": 73,
+        "compilable_auc": 0.40384541948294955,
+        "compilable_known_count": 961,
+        "full_auc": 0.48848442198195896,
+        "full_known_count": 4370,
+        "per_project": {
+          "Chart": {
+            "defects": 26,
+            "known_repairable": 4,
+            "mrr_known_repairable": 0.5833333333333334
+          },
+          "Lang": {
+            "defects": 65,
+            "known_repairable": 7,
+            "mrr_known_repairable": 0.17427637721755368
+          },
+          "Math": {
+            "defects": 106,
+            "known_repairable": 12,
+            "mrr_known_repairable": 0.38127431528166816
+          }
+        }
+      },
+      "retention": [
+        {
+          "goal": 0.9,
+          "k": 11,
+          "development": {
+            "known_correct_patch_retention": 0.9444444444444444,
+            "known_correct_kept": 17,
+            "known_correct_total": 18,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 4,
+            "selected_candidates": 424
+          },
+          "target": {
+            "known_correct_patch_retention": 0.6379310344827587,
+            "known_correct_kept": 37,
+            "known_correct_total": 58,
+            "known_repairable_defect_coverage": 0.8260869565217391,
+            "known_repairable_defects": 23,
+            "selected_candidates": 2069
+          },
+          "selection": "development labels only"
+        },
+        {
+          "goal": 0.95,
+          "k": 20,
+          "development": {
+            "known_correct_patch_retention": 1.0,
+            "known_correct_kept": 18,
+            "known_correct_total": 18,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 4,
+            "selected_candidates": 708
+          },
+          "target": {
+            "known_correct_patch_retention": 0.9655172413793104,
+            "known_correct_kept": 56,
+            "known_correct_total": 58,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 23,
+            "selected_candidates": 3335
+          },
+          "selection": "development labels only"
+        },
+        {
+          "goal": 0.99,
+          "k": 20,
+          "development": {
+            "known_correct_patch_retention": 1.0,
+            "known_correct_kept": 18,
+            "known_correct_total": 18,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 4,
+            "selected_candidates": 708
+          },
+          "target": {
+            "known_correct_patch_retention": 0.9655172413793104,
+            "known_correct_kept": 56,
+            "known_correct_total": 58,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 23,
+            "selected_candidates": 3335
+          },
+          "selection": "development labels only"
+        }
+      ]
+    },
+    "primary-full-fusion-10-mean-rank": {
+      "ensemble": {
+        "defects": 197,
+        "known_repairable": 23,
+        "known_correct_candidates": 58,
+        "mrr_known_repairable": 0.40753968253968254,
+        "mrr_all_defects": 0.04758077511884618,
+        "hits": {
+          "1": 4,
+          "3": 13,
+          "5": 15,
+          "10": 21,
+          "20": 23,
+          "30": 23,
+          "50": 23
+        },
+        "passing_auc": 0.29310344827586204,
+        "passing_known_count": 73,
+        "compilable_auc": 0.39796463894298695,
+        "compilable_known_count": 961,
+        "full_auc": 0.4683641481671038,
+        "full_known_count": 4370,
+        "per_project": {
+          "Chart": {
+            "defects": 26,
+            "known_repairable": 4,
+            "mrr_known_repairable": 0.5416666666666666
+          },
+          "Lang": {
+            "defects": 65,
+            "known_repairable": 7,
+            "mrr_known_repairable": 0.26071428571428573
+          },
+          "Math": {
+            "defects": 106,
+            "known_repairable": 12,
+            "mrr_known_repairable": 0.44847883597883603
+          }
+        }
+      },
+      "retention": [
+        {
+          "goal": 0.9,
+          "k": 17,
+          "development": {
+            "known_correct_patch_retention": 0.9444444444444444,
+            "known_correct_kept": 17,
+            "known_correct_total": 18,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 4,
+            "selected_candidates": 624
+          },
+          "target": {
+            "known_correct_patch_retention": 0.8620689655172413,
+            "known_correct_kept": 50,
+            "known_correct_total": 58,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 23,
+            "selected_candidates": 2971
+          },
+          "selection": "development labels only"
+        },
+        {
+          "goal": 0.95,
+          "k": 20,
+          "development": {
+            "known_correct_patch_retention": 1.0,
+            "known_correct_kept": 18,
+            "known_correct_total": 18,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 4,
+            "selected_candidates": 708
+          },
+          "target": {
+            "known_correct_patch_retention": 0.9310344827586207,
+            "known_correct_kept": 54,
+            "known_correct_total": 58,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 23,
+            "selected_candidates": 3335
+          },
+          "selection": "development labels only"
+        },
+        {
+          "goal": 0.99,
+          "k": 20,
+          "development": {
+            "known_correct_patch_retention": 1.0,
+            "known_correct_kept": 18,
+            "known_correct_total": 18,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 4,
+            "selected_candidates": 708
+          },
+          "target": {
+            "known_correct_patch_retention": 0.9310344827586207,
+            "known_correct_kept": 54,
+            "known_correct_total": 58,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 23,
+            "selected_candidates": 3335
+          },
+          "selection": "development labels only"
+        }
+      ]
+    },
+    "primary-full-fusion-1-mean-rank": {
+      "ensemble": {
+        "defects": 197,
+        "known_repairable": 23,
+        "known_correct_candidates": 58,
+        "mrr_known_repairable": 0.5069546395633353,
+        "mrr_all_defects": 0.05918759751247061,
+        "hits": {
+          "1": 7,
+          "3": 15,
+          "5": 16,
+          "10": 20,
+          "20": 23,
+          "30": 23,
+          "50": 23
+        },
+        "passing_auc": 0.28965517241379307,
+        "passing_known_count": 73,
+        "compilable_auc": 0.5842211784473211,
+        "compilable_known_count": 961,
+        "full_auc": 0.6650046382189239,
+        "full_known_count": 4370,
+        "per_project": {
+          "Chart": {
+            "defects": 26,
+            "known_repairable": 4,
+            "mrr_known_repairable": 0.75
+          },
+          "Lang": {
+            "defects": 65,
+            "known_repairable": 7,
+            "mrr_known_repairable": 0.5085034013605442
+          },
+          "Math": {
+            "defects": 106,
+            "known_repairable": 12,
+            "mrr_known_repairable": 0.42503607503607493
+          }
+        }
+      },
+      "retention": [
+        {
+          "goal": 0.9,
+          "k": 19,
+          "development": {
+            "known_correct_patch_retention": 1.0,
+            "known_correct_kept": 18,
+            "known_correct_total": 18,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 4,
+            "selected_candidates": 681
+          },
+          "target": {
+            "known_correct_patch_retention": 0.8793103448275862,
+            "known_correct_kept": 51,
+            "known_correct_total": 58,
+            "known_repairable_defect_coverage": 0.9130434782608695,
+            "known_repairable_defects": 23,
+            "selected_candidates": 3220
+          },
+          "selection": "development labels only"
+        },
+        {
+          "goal": 0.95,
+          "k": 19,
+          "development": {
+            "known_correct_patch_retention": 1.0,
+            "known_correct_kept": 18,
+            "known_correct_total": 18,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 4,
+            "selected_candidates": 681
+          },
+          "target": {
+            "known_correct_patch_retention": 0.8793103448275862,
+            "known_correct_kept": 51,
+            "known_correct_total": 58,
+            "known_repairable_defect_coverage": 0.9130434782608695,
+            "known_repairable_defects": 23,
+            "selected_candidates": 3220
+          },
+          "selection": "development labels only"
+        },
+        {
+          "goal": 0.99,
+          "k": 19,
+          "development": {
+            "known_correct_patch_retention": 1.0,
+            "known_correct_kept": 18,
+            "known_correct_total": 18,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 4,
+            "selected_candidates": 681
+          },
+          "target": {
+            "known_correct_patch_retention": 0.8793103448275862,
+            "known_correct_kept": 51,
+            "known_correct_total": 58,
+            "known_repairable_defect_coverage": 0.9130434782608695,
+            "known_repairable_defects": 23,
+            "selected_candidates": 3220
+          },
+          "selection": "development labels only"
+        }
+      ]
+    },
+    "primary-full-fusion-5-attention-rank": {
+      "ensemble": {
+        "defects": 197,
+        "known_repairable": 23,
+        "known_correct_candidates": 58,
+        "mrr_known_repairable": 0.4049280810722458,
+        "mrr_all_defects": 0.04727586733330789,
+        "hits": {
+          "1": 5,
+          "3": 11,
+          "5": 13,
+          "10": 20,
+          "20": 23,
+          "30": 23,
+          "50": 23
+        },
+        "passing_auc": 0.3689655172413793,
+        "passing_known_count": 73,
+        "compilable_auc": 0.4961431244510635,
+        "compilable_known_count": 961,
+        "full_auc": 0.5667143816774358,
+        "full_known_count": 4370,
+        "per_project": {
+          "Chart": {
+            "defects": 26,
+            "known_repairable": 4,
+            "mrr_known_repairable": 0.7083333333333334
+          },
+          "Lang": {
+            "defects": 65,
+            "known_repairable": 7,
+            "mrr_known_repairable": 0.19697457930540635
+          },
+          "Math": {
+            "defects": 106,
+            "known_repairable": 12,
+            "mrr_known_repairable": 0.4250992063492063
+          }
+        }
+      },
+      "retention": [
+        {
+          "goal": 0.9,
+          "k": 18,
+          "development": {
+            "known_correct_patch_retention": 0.9444444444444444,
+            "known_correct_kept": 17,
+            "known_correct_total": 18,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 4,
+            "selected_candidates": 653
+          },
+          "target": {
+            "known_correct_patch_retention": 0.8793103448275862,
+            "known_correct_kept": 51,
+            "known_correct_total": 58,
+            "known_repairable_defect_coverage": 0.9565217391304348,
+            "known_repairable_defects": 23,
+            "selected_candidates": 3098
+          },
+          "selection": "development labels only"
+        },
+        {
+          "goal": 0.95,
+          "k": 19,
+          "development": {
+            "known_correct_patch_retention": 1.0,
+            "known_correct_kept": 18,
+            "known_correct_total": 18,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 4,
+            "selected_candidates": 681
+          },
+          "target": {
+            "known_correct_patch_retention": 0.9310344827586207,
+            "known_correct_kept": 54,
+            "known_correct_total": 58,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 23,
+            "selected_candidates": 3220
+          },
+          "selection": "development labels only"
+        },
+        {
+          "goal": 0.99,
+          "k": 19,
+          "development": {
+            "known_correct_patch_retention": 1.0,
+            "known_correct_kept": 18,
+            "known_correct_total": 18,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 4,
+            "selected_candidates": 681
+          },
+          "target": {
+            "known_correct_patch_retention": 0.9310344827586207,
+            "known_correct_kept": 54,
+            "known_correct_total": 58,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 23,
+            "selected_candidates": 3220
+          },
+          "selection": "development labels only"
+        }
+      ]
+    },
+    "compass_adapted": {
+      "ensemble": {
+        "defects": 197,
+        "known_repairable": 23,
+        "known_correct_candidates": 58,
+        "mrr_known_repairable": 0.24515494482413194,
+        "mrr_all_defects": 0.028622150918553475,
+        "hits": {
+          "1": 2,
+          "3": 6,
+          "5": 8,
+          "10": 14,
+          "20": 20,
+          "30": 23,
+          "50": 23
+        },
+        "passing_auc": 0.05172413793103448,
+        "passing_known_count": 73,
+        "compilable_auc": 0.5994863863749189,
+        "compilable_known_count": 961,
+        "full_auc": 0.5512983014522423,
+        "full_known_count": 4370,
+        "per_project": {
+          "Chart": {
+            "defects": 26,
+            "known_repairable": 4,
+            "mrr_known_repairable": 0.4107142857142857
+          },
+          "Lang": {
+            "defects": 65,
+            "known_repairable": 7,
+            "mrr_known_repairable": 0.2441566370137799
+          },
+          "Math": {
+            "defects": 106,
+            "known_repairable": 12,
+            "mrr_known_repairable": 0.1905508440834528
+          }
+        }
+      },
+      "retention": [
+        {
+          "goal": 0.9,
+          "k": 18,
+          "development": {
+            "known_correct_patch_retention": 0.9444444444444444,
+            "known_correct_kept": 17,
+            "known_correct_total": 18,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 4,
+            "selected_candidates": 653
+          },
+          "target": {
+            "known_correct_patch_retention": 0.8620689655172413,
+            "known_correct_kept": 50,
+            "known_correct_total": 58,
+            "known_repairable_defect_coverage": 0.8695652173913043,
+            "known_repairable_defects": 23,
+            "selected_candidates": 3098
+          },
+          "selection": "development labels only"
+        },
+        {
+          "goal": 0.95,
+          "k": 20,
+          "development": {
+            "known_correct_patch_retention": 1.0,
+            "known_correct_kept": 18,
+            "known_correct_total": 18,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 4,
+            "selected_candidates": 708
+          },
+          "target": {
+            "known_correct_patch_retention": 0.9137931034482759,
+            "known_correct_kept": 53,
+            "known_correct_total": 58,
+            "known_repairable_defect_coverage": 0.8695652173913043,
+            "known_repairable_defects": 23,
+            "selected_candidates": 3335
+          },
+          "selection": "development labels only"
+        },
+        {
+          "goal": 0.99,
+          "k": 20,
+          "development": {
+            "known_correct_patch_retention": 1.0,
+            "known_correct_kept": 18,
+            "known_correct_total": 18,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 4,
+            "selected_candidates": 708
+          },
+          "target": {
+            "known_correct_patch_retention": 0.9137931034482759,
+            "known_correct_kept": 53,
+            "known_correct_total": 58,
+            "known_repairable_defect_coverage": 0.8695652173913043,
+            "known_repairable_defects": 23,
+            "selected_candidates": 3335
+          },
+          "selection": "development labels only"
+        }
+      ]
+    },
+    "compass_passing_adapted": {
+      "ensemble": {
+        "defects": 197,
+        "known_repairable": 23,
+        "known_correct_candidates": 58,
+        "mrr_known_repairable": 0.3034702616224355,
+        "mrr_all_defects": 0.035430538158964554,
+        "hits": {
+          "1": 3,
+          "3": 9,
+          "5": 9,
+          "10": 15,
+          "20": 21,
+          "30": 23,
+          "50": 23
+        },
+        "passing_auc": 0.5,
+        "passing_known_count": 73,
+        "compilable_auc": 0.47157940963073275,
+        "compilable_known_count": 961,
+        "full_auc": 0.39114380078050026,
+        "full_known_count": 4370,
+        "per_project": {
+          "Chart": {
+            "defects": 26,
+            "known_repairable": 4,
+            "mrr_known_repairable": 0.5729166666666667
+          },
+          "Lang": {
+            "defects": 65,
+            "known_repairable": 7,
+            "mrr_known_repairable": 0.26607142857142857
+          },
+          "Math": {
+            "defects": 106,
+            "known_repairable": 12,
+            "mrr_known_repairable": 0.23547077922077922
+          }
+        }
+      },
+      "retention": [
+        {
+          "goal": 0.9,
+          "k": 21,
+          "development": {
+            "known_correct_patch_retention": 0.9444444444444444,
+            "known_correct_kept": 17,
+            "known_correct_total": 18,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 4,
+            "selected_candidates": 733
+          },
+          "target": {
+            "known_correct_patch_retention": 0.9137931034482759,
+            "known_correct_kept": 53,
+            "known_correct_total": 58,
+            "known_repairable_defect_coverage": 0.9130434782608695,
+            "known_repairable_defects": 23,
+            "selected_candidates": 3443
+          },
+          "selection": "development labels only"
+        },
+        {
+          "goal": 0.95,
+          "k": 22,
+          "development": {
+            "known_correct_patch_retention": 1.0,
+            "known_correct_kept": 18,
+            "known_correct_total": 18,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 4,
+            "selected_candidates": 758
+          },
+          "target": {
+            "known_correct_patch_retention": 0.9482758620689655,
+            "known_correct_kept": 55,
+            "known_correct_total": 58,
+            "known_repairable_defect_coverage": 0.9565217391304348,
+            "known_repairable_defects": 23,
+            "selected_candidates": 3546
+          },
+          "selection": "development labels only"
+        },
+        {
+          "goal": 0.99,
+          "k": 22,
+          "development": {
+            "known_correct_patch_retention": 1.0,
+            "known_correct_kept": 18,
+            "known_correct_total": 18,
+            "known_repairable_defect_coverage": 1.0,
+            "known_repairable_defects": 4,
+            "selected_candidates": 758
+          },
+          "target": {
+            "known_correct_patch_retention": 0.9482758620689655,
+            "known_correct_kept": 55,
+            "known_correct_total": 58,
+            "known_repairable_defect_coverage": 0.9565217391304348,
+            "known_repairable_defects": 23,
+            "selected_candidates": 3546
+          },
+          "selection": "development labels only"
+        }
+      ]
+    }
+  },
+  "lopo": {
+    "lopo-Chart-full-edit_large-1-mean-rank": {
+      "defects": 26,
+      "known_repairable": 4,
+      "known_correct_candidates": 5,
+      "mrr_known_repairable": 0.75,
+      "mrr_all_defects": 0.11538461538461539,
+      "hits": {
+        "1": 2,
+        "3": 4,
+        "5": 4,
+        "10": 4,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      },
+      "passing_auc": null,
+      "passing_known_count": 5,
+      "compilable_auc": 0.7797101449275362,
+      "compilable_known_count": 74,
+      "full_auc": 0.8612903225806452,
+      "full_known_count": 501,
+      "per_project": {
+        "Chart": {
+          "defects": 26,
+          "known_repairable": 4,
+          "mrr_known_repairable": 0.75
+        }
+      }
+    },
+    "lopo-Chart-full-edit_large-10-attention-rank": {
+      "defects": 26,
+      "known_repairable": 4,
+      "known_correct_candidates": 5,
+      "mrr_known_repairable": 0.3958333333333333,
+      "mrr_all_defects": 0.060897435897435896,
+      "hits": {
+        "1": 0,
+        "3": 3,
+        "5": 4,
+        "10": 4,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      },
+      "passing_auc": null,
+      "passing_known_count": 5,
+      "compilable_auc": 0.5768115942028986,
+      "compilable_known_count": 74,
+      "full_auc": 0.6673387096774194,
+      "full_known_count": 501,
+      "per_project": {
+        "Chart": {
+          "defects": 26,
+          "known_repairable": 4,
+          "mrr_known_repairable": 0.3958333333333333
+        }
+      }
+    },
+    "lopo-Chart-full-edit_large-10-mean-rank": {
+      "defects": 26,
+      "known_repairable": 4,
+      "known_correct_candidates": 5,
+      "mrr_known_repairable": 0.625,
+      "mrr_all_defects": 0.09615384615384616,
+      "hits": {
+        "1": 1,
+        "3": 4,
+        "5": 4,
+        "10": 4,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      },
+      "passing_auc": null,
+      "passing_known_count": 5,
+      "compilable_auc": 0.582608695652174,
+      "compilable_known_count": 74,
+      "full_auc": 0.7326612903225806,
+      "full_known_count": 501,
+      "per_project": {
+        "Chart": {
+          "defects": 26,
+          "known_repairable": 4,
+          "mrr_known_repairable": 0.625
+        }
+      }
+    },
+    "lopo-Chart-full-fusion-1-mean-rank": {
+      "defects": 26,
+      "known_repairable": 4,
+      "known_correct_candidates": 5,
+      "mrr_known_repairable": 0.7083333333333334,
+      "mrr_all_defects": 0.10897435897435896,
+      "hits": {
+        "1": 2,
+        "3": 4,
+        "5": 4,
+        "10": 4,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      },
+      "passing_auc": null,
+      "passing_known_count": 5,
+      "compilable_auc": 0.7710144927536232,
+      "compilable_known_count": 74,
+      "full_auc": 0.8629032258064516,
+      "full_known_count": 501,
+      "per_project": {
+        "Chart": {
+          "defects": 26,
+          "known_repairable": 4,
+          "mrr_known_repairable": 0.7083333333333334
+        }
+      }
+    },
+    "lopo-Chart-full-fusion-10-attention-rank": {
+      "defects": 26,
+      "known_repairable": 4,
+      "known_correct_candidates": 5,
+      "mrr_known_repairable": 0.3833333333333333,
+      "mrr_all_defects": 0.05897435897435897,
+      "hits": {
+        "1": 0,
+        "3": 3,
+        "5": 4,
+        "10": 4,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      },
+      "passing_auc": null,
+      "passing_known_count": 5,
+      "compilable_auc": 0.37681159420289856,
+      "compilable_known_count": 74,
+      "full_auc": 0.6060483870967742,
+      "full_known_count": 501,
+      "per_project": {
+        "Chart": {
+          "defects": 26,
+          "known_repairable": 4,
+          "mrr_known_repairable": 0.3833333333333333
+        }
+      }
+    },
+    "lopo-Chart-full-fusion-10-mean-rank": {
+      "defects": 26,
+      "known_repairable": 4,
+      "known_correct_candidates": 5,
+      "mrr_known_repairable": 0.5833333333333334,
+      "mrr_all_defects": 0.08974358974358973,
+      "hits": {
+        "1": 1,
+        "3": 4,
+        "5": 4,
+        "10": 4,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      },
+      "passing_auc": null,
+      "passing_known_count": 5,
+      "compilable_auc": 0.5826086956521739,
+      "compilable_known_count": 74,
+      "full_auc": 0.7516129032258065,
+      "full_known_count": 501,
+      "per_project": {
+        "Chart": {
+          "defects": 26,
+          "known_repairable": 4,
+          "mrr_known_repairable": 0.5833333333333334
+        }
+      }
+    },
+    "lopo-Chart-passing-edit_large-1-mean-rank": {
+      "defects": 26,
+      "known_repairable": 4,
+      "known_correct_candidates": 5,
+      "mrr_known_repairable": 0.4666666666666666,
+      "mrr_all_defects": 0.07179487179487179,
+      "hits": {
+        "1": 1,
+        "3": 3,
+        "5": 4,
+        "10": 4,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      },
+      "passing_auc": null,
+      "passing_known_count": 5,
+      "compilable_auc": 0.5391304347826087,
+      "compilable_known_count": 74,
+      "full_auc": 0.625,
+      "full_known_count": 501,
+      "per_project": {
+        "Chart": {
+          "defects": 26,
+          "known_repairable": 4,
+          "mrr_known_repairable": 0.4666666666666666
+        }
+      }
+    },
+    "lopo-Chart-passing-edit_large-10-attention-rank": {
+      "defects": 26,
+      "known_repairable": 4,
+      "known_correct_candidates": 5,
+      "mrr_known_repairable": 0.47916666666666663,
+      "mrr_all_defects": 0.0737179487179487,
+      "hits": {
+        "1": 1,
+        "3": 3,
+        "5": 4,
+        "10": 4,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      },
+      "passing_auc": null,
+      "passing_known_count": 5,
+      "compilable_auc": 0.7101449275362319,
+      "compilable_known_count": 74,
+      "full_auc": 0.6475806451612903,
+      "full_known_count": 501,
+      "per_project": {
+        "Chart": {
+          "defects": 26,
+          "known_repairable": 4,
+          "mrr_known_repairable": 0.47916666666666663
+        }
+      }
+    },
+    "lopo-Chart-passing-edit_large-10-mean-rank": {
+      "defects": 26,
+      "known_repairable": 4,
+      "known_correct_candidates": 5,
+      "mrr_known_repairable": 0.4458333333333333,
+      "mrr_all_defects": 0.06858974358974358,
+      "hits": {
+        "1": 1,
+        "3": 2,
+        "5": 4,
+        "10": 4,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      },
+      "passing_auc": null,
+      "passing_known_count": 5,
+      "compilable_auc": 0.6739130434782609,
+      "compilable_known_count": 74,
+      "full_auc": 0.6290322580645161,
+      "full_known_count": 501,
+      "per_project": {
+        "Chart": {
+          "defects": 26,
+          "known_repairable": 4,
+          "mrr_known_repairable": 0.4458333333333333
+        }
+      }
+    },
+    "lopo-Chart-passing-fusion-1-mean-rank": {
+      "defects": 26,
+      "known_repairable": 4,
+      "known_correct_candidates": 5,
+      "mrr_known_repairable": 0.6666666666666667,
+      "mrr_all_defects": 0.10256410256410256,
+      "hits": {
+        "1": 2,
+        "3": 4,
+        "5": 4,
+        "10": 4,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      },
+      "passing_auc": null,
+      "passing_known_count": 5,
+      "compilable_auc": 0.5550724637681159,
+      "compilable_known_count": 74,
+      "full_auc": 0.6633064516129032,
+      "full_known_count": 501,
+      "per_project": {
+        "Chart": {
+          "defects": 26,
+          "known_repairable": 4,
+          "mrr_known_repairable": 0.6666666666666667
+        }
+      }
+    },
+    "lopo-Chart-passing-fusion-10-attention-rank": {
+      "defects": 26,
+      "known_repairable": 4,
+      "known_correct_candidates": 5,
+      "mrr_known_repairable": 0.5083333333333333,
+      "mrr_all_defects": 0.0782051282051282,
+      "hits": {
+        "1": 1,
+        "3": 3,
+        "5": 4,
+        "10": 4,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      },
+      "passing_auc": null,
+      "passing_known_count": 5,
+      "compilable_auc": 0.7246376811594203,
+      "compilable_known_count": 74,
+      "full_auc": 0.6985887096774194,
+      "full_known_count": 501,
+      "per_project": {
+        "Chart": {
+          "defects": 26,
+          "known_repairable": 4,
+          "mrr_known_repairable": 0.5083333333333333
+        }
+      }
+    },
+    "lopo-Chart-passing-fusion-10-mean-rank": {
+      "defects": 26,
+      "known_repairable": 4,
+      "known_correct_candidates": 5,
+      "mrr_known_repairable": 0.4666666666666666,
+      "mrr_all_defects": 0.07179487179487179,
+      "hits": {
+        "1": 1,
+        "3": 3,
+        "5": 4,
+        "10": 4,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      },
+      "passing_auc": null,
+      "passing_known_count": 5,
+      "compilable_auc": 0.5579710144927537,
+      "compilable_known_count": 74,
+      "full_auc": 0.5564516129032258,
+      "full_known_count": 501,
+      "per_project": {
+        "Chart": {
+          "defects": 26,
+          "known_repairable": 4,
+          "mrr_known_repairable": 0.4666666666666666
+        }
+      }
+    },
+    "lopo-Closure-full-edit_large-1-mean-rank": {
+      "defects": 133,
+      "known_repairable": 13,
+      "known_correct_candidates": 30,
+      "mrr_known_repairable": 0.6864316239316239,
+      "mrr_all_defects": 0.06709482038429407,
+      "hits": {
+        "1": 7,
+        "3": 10,
+        "5": 11,
+        "10": 12,
+        "20": 13,
+        "30": 13,
+        "50": 13
+      },
+      "passing_auc": 0.6333333333333334,
+      "passing_known_count": 33,
+      "compilable_auc": 0.7606109324758842,
+      "compilable_known_count": 652,
+      "full_auc": 0.8495911949685535,
+      "full_known_count": 3210,
+      "per_project": {
+        "Closure": {
+          "defects": 133,
+          "known_repairable": 13,
+          "mrr_known_repairable": 0.6864316239316239
+        }
+      }
+    },
+    "lopo-Closure-full-edit_large-10-attention-rank": {
+      "defects": 133,
+      "known_repairable": 13,
+      "known_correct_candidates": 30,
+      "mrr_known_repairable": 0.6161172161172161,
+      "mrr_all_defects": 0.06022198353025421,
+      "hits": {
+        "1": 5,
+        "3": 10,
+        "5": 11,
+        "10": 13,
+        "20": 13,
+        "30": 13,
+        "50": 13
+      },
+      "passing_auc": 0.6,
+      "passing_known_count": 33,
+      "compilable_auc": 0.6692390139335476,
+      "compilable_known_count": 652,
+      "full_auc": 0.7802201257861635,
+      "full_known_count": 3210,
+      "per_project": {
+        "Closure": {
+          "defects": 133,
+          "known_repairable": 13,
+          "mrr_known_repairable": 0.6161172161172161
+        }
+      }
+    },
+    "lopo-Closure-full-edit_large-10-mean-rank": {
+      "defects": 133,
+      "known_repairable": 13,
+      "known_correct_candidates": 30,
+      "mrr_known_repairable": 0.5366300366300366,
+      "mrr_all_defects": 0.052452559971356956,
+      "hits": {
+        "1": 4,
+        "3": 9,
+        "5": 11,
+        "10": 13,
+        "20": 13,
+        "30": 13,
+        "50": 13
+      },
+      "passing_auc": 0.6444444444444445,
+      "passing_known_count": 33,
+      "compilable_auc": 0.6664523043944266,
+      "compilable_known_count": 652,
+      "full_auc": 0.7679350104821803,
+      "full_known_count": 3210,
+      "per_project": {
+        "Closure": {
+          "defects": 133,
+          "known_repairable": 13,
+          "mrr_known_repairable": 0.5366300366300366
+        }
+      }
+    },
+    "lopo-Closure-full-fusion-1-mean-rank": {
+      "defects": 133,
+      "known_repairable": 13,
+      "known_correct_candidates": 30,
+      "mrr_known_repairable": 0.5905982905982905,
+      "mrr_all_defects": 0.057727652464494565,
+      "hits": {
+        "1": 5,
+        "3": 11,
+        "5": 11,
+        "10": 12,
+        "20": 13,
+        "30": 13,
+        "50": 13
+      },
+      "passing_auc": 0.4111111111111111,
+      "passing_known_count": 33,
+      "compilable_auc": 0.7303322615219721,
+      "compilable_known_count": 652,
+      "full_auc": 0.8296016771488469,
+      "full_known_count": 3210,
+      "per_project": {
+        "Closure": {
+          "defects": 133,
+          "known_repairable": 13,
+          "mrr_known_repairable": 0.5905982905982905
+        }
+      }
+    },
+    "lopo-Closure-full-fusion-10-attention-rank": {
+      "defects": 133,
+      "known_repairable": 13,
+      "known_correct_candidates": 30,
+      "mrr_known_repairable": 0.5398351648351648,
+      "mrr_all_defects": 0.05276584317937702,
+      "hits": {
+        "1": 4,
+        "3": 9,
+        "5": 10,
+        "10": 13,
+        "20": 13,
+        "30": 13,
+        "50": 13
+      },
+      "passing_auc": 0.7555555555555555,
+      "passing_known_count": 33,
+      "compilable_auc": 0.6771704180064307,
+      "compilable_known_count": 652,
+      "full_auc": 0.7772851153039833,
+      "full_known_count": 3210,
+      "per_project": {
+        "Closure": {
+          "defects": 133,
+          "known_repairable": 13,
+          "mrr_known_repairable": 0.5398351648351648
+        }
+      }
+    },
+    "lopo-Closure-full-fusion-10-mean-rank": {
+      "defects": 133,
+      "known_repairable": 13,
+      "known_correct_candidates": 30,
+      "mrr_known_repairable": 0.5538461538461539,
+      "mrr_all_defects": 0.054135338345864654,
+      "hits": {
+        "1": 5,
+        "3": 8,
+        "5": 10,
+        "10": 13,
+        "20": 13,
+        "30": 13,
+        "50": 13
+      },
+      "passing_auc": 0.5777777777777778,
+      "passing_known_count": 33,
+      "compilable_auc": 0.6735798499464094,
+      "compilable_known_count": 652,
+      "full_auc": 0.764979035639413,
+      "full_known_count": 3210,
+      "per_project": {
+        "Closure": {
+          "defects": 133,
+          "known_repairable": 13,
+          "mrr_known_repairable": 0.5538461538461539
+        }
+      }
+    },
+    "lopo-Closure-passing-edit_large-1-mean-rank": {
+      "defects": 133,
+      "known_repairable": 13,
+      "known_correct_candidates": 30,
+      "mrr_known_repairable": 0.35885773770389157,
+      "mrr_all_defects": 0.03507632022669617,
+      "hits": {
+        "1": 2,
+        "3": 6,
+        "5": 8,
+        "10": 11,
+        "20": 12,
+        "30": 13,
+        "50": 13
+      },
+      "passing_auc": 0.2833333333333333,
+      "passing_known_count": 33,
+      "compilable_auc": 0.48210075026795285,
+      "compilable_known_count": 652,
+      "full_auc": 0.4298060796645703,
+      "full_known_count": 3210,
+      "per_project": {
+        "Closure": {
+          "defects": 133,
+          "known_repairable": 13,
+          "mrr_known_repairable": 0.35885773770389157
+        }
+      }
+    },
+    "lopo-Closure-passing-edit_large-10-attention-rank": {
+      "defects": 133,
+      "known_repairable": 13,
+      "known_correct_candidates": 30,
+      "mrr_known_repairable": 0.4994912494912495,
+      "mrr_all_defects": 0.0488224529577913,
+      "hits": {
+        "1": 5,
+        "3": 7,
+        "5": 7,
+        "10": 11,
+        "20": 12,
+        "30": 13,
+        "50": 13
+      },
+      "passing_auc": 0.2888888888888889,
+      "passing_known_count": 33,
+      "compilable_auc": 0.3942658092175777,
+      "compilable_known_count": 652,
+      "full_auc": 0.37844863731656186,
+      "full_known_count": 3210,
+      "per_project": {
+        "Closure": {
+          "defects": 133,
+          "known_repairable": 13,
+          "mrr_known_repairable": 0.4994912494912495
+        }
+      }
+    },
+    "lopo-Closure-passing-edit_large-10-mean-rank": {
+      "defects": 133,
+      "known_repairable": 13,
+      "known_correct_candidates": 30,
+      "mrr_known_repairable": 0.3937764514687591,
+      "mrr_all_defects": 0.03848942758717195,
+      "hits": {
+        "1": 3,
+        "3": 6,
+        "5": 7,
+        "10": 9,
+        "20": 12,
+        "30": 13,
+        "50": 13
+      },
+      "passing_auc": 0.30000000000000004,
+      "passing_known_count": 33,
+      "compilable_auc": 0.4129421221864951,
+      "compilable_known_count": 652,
+      "full_auc": 0.3404716981132076,
+      "full_known_count": 3210,
+      "per_project": {
+        "Closure": {
+          "defects": 133,
+          "known_repairable": 13,
+          "mrr_known_repairable": 0.3937764514687591
+        }
+      }
+    },
+    "lopo-Closure-passing-fusion-1-mean-rank": {
+      "defects": 133,
+      "known_repairable": 13,
+      "known_correct_candidates": 30,
+      "mrr_known_repairable": 0.33834491719107107,
+      "mrr_all_defects": 0.03307130769536784,
+      "hits": {
+        "1": 2,
+        "3": 5,
+        "5": 6,
+        "10": 11,
+        "20": 12,
+        "30": 13,
+        "50": 13
+      },
+      "passing_auc": 0.3333333333333333,
+      "passing_known_count": 33,
+      "compilable_auc": 0.49740085744908896,
+      "compilable_known_count": 652,
+      "full_auc": 0.43849056603773584,
+      "full_known_count": 3210,
+      "per_project": {
+        "Closure": {
+          "defects": 133,
+          "known_repairable": 13,
+          "mrr_known_repairable": 0.33834491719107107
+        }
+      }
+    },
+    "lopo-Closure-passing-fusion-10-attention-rank": {
+      "defects": 133,
+      "known_repairable": 13,
+      "known_correct_candidates": 30,
+      "mrr_known_repairable": 0.31733900003130766,
+      "mrr_all_defects": 0.03101809774742105,
+      "hits": {
+        "1": 2,
+        "3": 4,
+        "5": 6,
+        "10": 8,
+        "20": 12,
+        "30": 13,
+        "50": 13
+      },
+      "passing_auc": 0.25,
+      "passing_known_count": 33,
+      "compilable_auc": 0.48156484458735266,
+      "compilable_known_count": 652,
+      "full_auc": 0.44578092243186584,
+      "full_known_count": 3210,
+      "per_project": {
+        "Closure": {
+          "defects": 133,
+          "known_repairable": 13,
+          "mrr_known_repairable": 0.31733900003130766
+        }
+      }
+    },
+    "lopo-Closure-passing-fusion-10-mean-rank": {
+      "defects": 133,
+      "known_repairable": 13,
+      "known_correct_candidates": 30,
+      "mrr_known_repairable": 0.3412753201214739,
+      "mrr_all_defects": 0.03335773805698617,
+      "hits": {
+        "1": 2,
+        "3": 5,
+        "5": 8,
+        "10": 10,
+        "20": 12,
+        "30": 13,
+        "50": 13
+      },
+      "passing_auc": 0.43333333333333335,
+      "passing_known_count": 33,
+      "compilable_auc": 0.47116827438370845,
+      "compilable_known_count": 652,
+      "full_auc": 0.4627253668763103,
+      "full_known_count": 3210,
+      "per_project": {
+        "Closure": {
+          "defects": 133,
+          "known_repairable": 13,
+          "mrr_known_repairable": 0.3412753201214739
+        }
+      }
+    },
+    "lopo-Lang-full-edit_large-1-mean-rank": {
+      "defects": 65,
+      "known_repairable": 7,
+      "known_correct_candidates": 9,
+      "mrr_known_repairable": 0.37556689342403626,
+      "mrr_all_defects": 0.04044566544566545,
+      "hits": {
+        "1": 1,
+        "3": 3,
+        "5": 4,
+        "10": 7,
+        "20": 7,
+        "30": 7,
+        "50": 7
+      },
+      "passing_auc": 0.9555555555555556,
+      "passing_known_count": 24,
+      "compilable_auc": 0.8416447944006998,
+      "compilable_known_count": 390,
+      "full_auc": 0.8903925292814181,
+      "full_known_count": 1413,
+      "per_project": {
+        "Lang": {
+          "defects": 65,
+          "known_repairable": 7,
+          "mrr_known_repairable": 0.37556689342403626
+        }
+      }
+    },
+    "lopo-Lang-full-edit_large-10-attention-rank": {
+      "defects": 65,
+      "known_repairable": 7,
+      "known_correct_candidates": 9,
+      "mrr_known_repairable": 0.19449358690844756,
+      "mrr_all_defects": 0.020945463205525126,
+      "hits": {
+        "1": 0,
+        "3": 3,
+        "5": 4,
+        "10": 4,
+        "20": 7,
+        "30": 7,
+        "50": 7
+      },
+      "passing_auc": 0.7333333333333334,
+      "passing_known_count": 24,
+      "compilable_auc": 0.5861767279090114,
+      "compilable_known_count": 390,
+      "full_auc": 0.7038619816397593,
+      "full_known_count": 1413,
+      "per_project": {
+        "Lang": {
+          "defects": 65,
+          "known_repairable": 7,
+          "mrr_known_repairable": 0.19449358690844756
+        }
+      }
+    },
+    "lopo-Lang-full-edit_large-10-mean-rank": {
+      "defects": 65,
+      "known_repairable": 7,
+      "known_correct_candidates": 9,
+      "mrr_known_repairable": 0.4166666666666667,
+      "mrr_all_defects": 0.04487179487179488,
+      "hits": {
+        "1": 2,
+        "3": 3,
+        "5": 3,
+        "10": 6,
+        "20": 7,
+        "30": 7,
+        "50": 7
+      },
+      "passing_auc": 0.9037037037037037,
+      "passing_known_count": 24,
+      "compilable_auc": 0.6692913385826771,
+      "compilable_known_count": 390,
+      "full_auc": 0.7424026590693258,
+      "full_known_count": 1413,
+      "per_project": {
+        "Lang": {
+          "defects": 65,
+          "known_repairable": 7,
+          "mrr_known_repairable": 0.4166666666666667
+        }
+      }
+    },
+    "lopo-Lang-full-fusion-1-mean-rank": {
+      "defects": 65,
+      "known_repairable": 7,
+      "known_correct_candidates": 9,
+      "mrr_known_repairable": 0.4469954648526077,
+      "mrr_all_defects": 0.04813797313797314,
+      "hits": {
+        "1": 2,
+        "3": 3,
+        "5": 4,
+        "10": 7,
+        "20": 7,
+        "30": 7,
+        "50": 7
+      },
+      "passing_auc": 1.0,
+      "passing_known_count": 24,
+      "compilable_auc": 0.868766404199475,
+      "compilable_known_count": 390,
+      "full_auc": 0.9119183285849952,
+      "full_known_count": 1413,
+      "per_project": {
+        "Lang": {
+          "defects": 65,
+          "known_repairable": 7,
+          "mrr_known_repairable": 0.4469954648526077
+        }
+      }
+    },
+    "lopo-Lang-full-fusion-10-attention-rank": {
+      "defects": 65,
+      "known_repairable": 7,
+      "known_correct_candidates": 9,
+      "mrr_known_repairable": 0.18569624819624822,
+      "mrr_all_defects": 0.019998057498057498,
+      "hits": {
+        "1": 0,
+        "3": 1,
+        "5": 3,
+        "10": 3,
+        "20": 7,
+        "30": 7,
+        "50": 7
+      },
+      "passing_auc": 0.5851851851851851,
+      "passing_known_count": 24,
+      "compilable_auc": 0.6039661708953047,
+      "compilable_known_count": 390,
+      "full_auc": 0.6792497625830959,
+      "full_known_count": 1413,
+      "per_project": {
+        "Lang": {
+          "defects": 65,
+          "known_repairable": 7,
+          "mrr_known_repairable": 0.18569624819624822
+        }
+      }
+    },
+    "lopo-Lang-full-fusion-10-mean-rank": {
+      "defects": 65,
+      "known_repairable": 7,
+      "known_correct_candidates": 9,
+      "mrr_known_repairable": 0.4077380952380953,
+      "mrr_all_defects": 0.043910256410256414,
+      "hits": {
+        "1": 2,
+        "3": 3,
+        "5": 3,
+        "10": 6,
+        "20": 7,
+        "30": 7,
+        "50": 7
+      },
+      "passing_auc": 0.8962962962962964,
+      "passing_known_count": 24,
+      "compilable_auc": 0.7142023913677458,
+      "compilable_known_count": 390,
+      "full_auc": 0.7680436847103513,
+      "full_known_count": 1413,
+      "per_project": {
+        "Lang": {
+          "defects": 65,
+          "known_repairable": 7,
+          "mrr_known_repairable": 0.4077380952380953
+        }
+      }
+    },
+    "lopo-Lang-passing-edit_large-1-mean-rank": {
+      "defects": 65,
+      "known_repairable": 7,
+      "known_correct_candidates": 9,
+      "mrr_known_repairable": 0.30799319727891156,
+      "mrr_all_defects": 0.033168498168498164,
+      "hits": {
+        "1": 1,
+        "3": 2,
+        "5": 4,
+        "10": 5,
+        "20": 6,
+        "30": 7,
+        "50": 7
+      },
+      "passing_auc": 0.5333333333333333,
+      "passing_known_count": 24,
+      "compilable_auc": 0.5249343832020997,
+      "compilable_known_count": 390,
+      "full_auc": 0.5288461538461539,
+      "full_known_count": 1413,
+      "per_project": {
+        "Lang": {
+          "defects": 65,
+          "known_repairable": 7,
+          "mrr_known_repairable": 0.30799319727891156
+        }
+      }
+    },
+    "lopo-Lang-passing-edit_large-10-attention-rank": {
+      "defects": 65,
+      "known_repairable": 7,
+      "known_correct_candidates": 9,
+      "mrr_known_repairable": 0.3377684407096172,
+      "mrr_all_defects": 0.036375062845651084,
+      "hits": {
+        "1": 1,
+        "3": 3,
+        "5": 4,
+        "10": 5,
+        "20": 7,
+        "30": 7,
+        "50": 7
+      },
+      "passing_auc": 0.6,
+      "passing_known_count": 24,
+      "compilable_auc": 0.6325459317585302,
+      "compilable_known_count": 390,
+      "full_auc": 0.6164529914529914,
+      "full_known_count": 1413,
+      "per_project": {
+        "Lang": {
+          "defects": 65,
+          "known_repairable": 7,
+          "mrr_known_repairable": 0.3377684407096172
+        }
+      }
+    },
+    "lopo-Lang-passing-edit_large-10-mean-rank": {
+      "defects": 65,
+      "known_repairable": 7,
+      "known_correct_candidates": 9,
+      "mrr_known_repairable": 0.30144927536231886,
+      "mrr_all_defects": 0.03246376811594203,
+      "hits": {
+        "1": 1,
+        "3": 2,
+        "5": 4,
+        "10": 5,
+        "20": 5,
+        "30": 7,
+        "50": 7
+      },
+      "passing_auc": 0.5333333333333333,
+      "passing_known_count": 24,
+      "compilable_auc": 0.5183727034120735,
+      "compilable_known_count": 390,
+      "full_auc": 0.5146011396011396,
+      "full_known_count": 1413,
+      "per_project": {
+        "Lang": {
+          "defects": 65,
+          "known_repairable": 7,
+          "mrr_known_repairable": 0.30144927536231886
+        }
+      }
+    },
+    "lopo-Lang-passing-fusion-1-mean-rank": {
+      "defects": 65,
+      "known_repairable": 7,
+      "known_correct_candidates": 9,
+      "mrr_known_repairable": 0.3273809523809524,
+      "mrr_all_defects": 0.03525641025641026,
+      "hits": {
+        "1": 1,
+        "3": 2,
+        "5": 4,
+        "10": 6,
+        "20": 7,
+        "30": 7,
+        "50": 7
+      },
+      "passing_auc": 0.5333333333333333,
+      "passing_known_count": 24,
+      "compilable_auc": 0.5826771653543308,
+      "compilable_known_count": 390,
+      "full_auc": 0.5733618233618234,
+      "full_known_count": 1413,
+      "per_project": {
+        "Lang": {
+          "defects": 65,
+          "known_repairable": 7,
+          "mrr_known_repairable": 0.3273809523809524
+        }
+      }
+    },
+    "lopo-Lang-passing-fusion-10-attention-rank": {
+      "defects": 65,
+      "known_repairable": 7,
+      "known_correct_candidates": 9,
+      "mrr_known_repairable": 0.30454142131160766,
+      "mrr_all_defects": 0.03279676844894235,
+      "hits": {
+        "1": 1,
+        "3": 3,
+        "5": 3,
+        "10": 4,
+        "20": 5,
+        "30": 7,
+        "50": 7
+      },
+      "passing_auc": 0.40740740740740733,
+      "passing_known_count": 24,
+      "compilable_auc": 0.4511519393409157,
+      "compilable_known_count": 390,
+      "full_auc": 0.44424659702437475,
+      "full_known_count": 1413,
+      "per_project": {
+        "Lang": {
+          "defects": 65,
+          "known_repairable": 7,
+          "mrr_known_repairable": 0.30454142131160766
+        }
+      }
+    },
+    "lopo-Lang-passing-fusion-10-mean-rank": {
+      "defects": 65,
+      "known_repairable": 7,
+      "known_correct_candidates": 9,
+      "mrr_known_repairable": 0.30170807453416154,
+      "mrr_all_defects": 0.03249163879598662,
+      "hits": {
+        "1": 1,
+        "3": 2,
+        "5": 4,
+        "10": 5,
+        "20": 5,
+        "30": 7,
+        "50": 7
+      },
+      "passing_auc": 0.5333333333333333,
+      "passing_known_count": 24,
+      "compilable_auc": 0.5183727034120735,
+      "compilable_known_count": 390,
+      "full_auc": 0.5142450142450142,
+      "full_known_count": 1413,
+      "per_project": {
+        "Lang": {
+          "defects": 65,
+          "known_repairable": 7,
+          "mrr_known_repairable": 0.30170807453416154
+        }
+      }
+    },
+    "lopo-Math-full-edit_large-1-mean-rank": {
+      "defects": 106,
+      "known_repairable": 12,
+      "known_correct_candidates": 44,
+      "mrr_known_repairable": 0.499454365079365,
+      "mrr_all_defects": 0.05654200359389038,
+      "hits": {
+        "1": 4,
+        "3": 8,
+        "5": 8,
+        "10": 9,
+        "20": 12,
+        "30": 12,
+        "50": 12
+      },
+      "passing_auc": null,
+      "passing_known_count": 44,
+      "compilable_auc": 0.5856411800120409,
+      "compilable_known_count": 497,
+      "full_auc": 0.696319538670285,
+      "full_known_count": 2456,
+      "per_project": {
+        "Math": {
+          "defects": 106,
+          "known_repairable": 12,
+          "mrr_known_repairable": 0.499454365079365
+        }
+      }
+    },
+    "lopo-Math-full-edit_large-10-attention-rank": {
+      "defects": 106,
+      "known_repairable": 12,
+      "known_correct_candidates": 44,
+      "mrr_known_repairable": 0.44507575757575757,
+      "mrr_all_defects": 0.050385934819897095,
+      "hits": {
+        "1": 2,
+        "3": 8,
+        "5": 9,
+        "10": 10,
+        "20": 12,
+        "30": 12,
+        "50": 12
+      },
+      "passing_auc": null,
+      "passing_known_count": 44,
+      "compilable_auc": 0.5324603652418223,
+      "compilable_known_count": 497,
+      "full_auc": 0.6279398462234282,
+      "full_known_count": 2456,
+      "per_project": {
+        "Math": {
+          "defects": 106,
+          "known_repairable": 12,
+          "mrr_known_repairable": 0.44507575757575757
+        }
+      }
+    },
+    "lopo-Math-full-edit_large-10-mean-rank": {
+      "defects": 106,
+      "known_repairable": 12,
+      "known_correct_candidates": 44,
+      "mrr_known_repairable": 0.42663690476190474,
+      "mrr_all_defects": 0.048298517520215634,
+      "hits": {
+        "1": 2,
+        "3": 8,
+        "5": 9,
+        "10": 10,
+        "20": 11,
+        "30": 12,
+        "50": 12
+      },
+      "passing_auc": null,
+      "passing_known_count": 44,
+      "compilable_auc": 0.39067830624122013,
+      "compilable_known_count": 497,
+      "full_auc": 0.501488768279813,
+      "full_known_count": 2456,
+      "per_project": {
+        "Math": {
+          "defects": 106,
+          "known_repairable": 12,
+          "mrr_known_repairable": 0.42663690476190474
+        }
+      }
+    },
+    "lopo-Math-full-fusion-1-mean-rank": {
+      "defects": 106,
+      "known_repairable": 12,
+      "known_correct_candidates": 44,
+      "mrr_known_repairable": 0.48545274170274166,
+      "mrr_all_defects": 0.05495691415502737,
+      "hits": {
+        "1": 4,
+        "3": 7,
+        "5": 7,
+        "10": 9,
+        "20": 12,
+        "30": 12,
+        "50": 12
+      },
+      "passing_auc": null,
+      "passing_known_count": 44,
+      "compilable_auc": 0.5621111780052177,
+      "compilable_known_count": 497,
+      "full_auc": 0.6734509271822705,
+      "full_known_count": 2456,
+      "per_project": {
+        "Math": {
+          "defects": 106,
+          "known_repairable": 12,
+          "mrr_known_repairable": 0.48545274170274166
+        }
+      }
+    },
+    "lopo-Math-full-fusion-10-attention-rank": {
+      "defects": 106,
+      "known_repairable": 12,
+      "known_correct_candidates": 44,
+      "mrr_known_repairable": 0.3739195173018702,
+      "mrr_all_defects": 0.04233051139266456,
+      "hits": {
+        "1": 1,
+        "3": 7,
+        "5": 8,
+        "10": 10,
+        "20": 12,
+        "30": 12,
+        "50": 12
+      },
+      "passing_auc": null,
+      "passing_known_count": 44,
+      "compilable_auc": 0.5792193457756372,
+      "compilable_known_count": 497,
+      "full_auc": 0.6771351575456053,
+      "full_known_count": 2456,
+      "per_project": {
+        "Math": {
+          "defects": 106,
+          "known_repairable": 12,
+          "mrr_known_repairable": 0.3739195173018702
+        }
+      }
+    },
+    "lopo-Math-full-fusion-10-mean-rank": {
+      "defects": 106,
+      "known_repairable": 12,
+      "known_correct_candidates": 44,
+      "mrr_known_repairable": 0.3224723947550035,
+      "mrr_all_defects": 0.03650630884018907,
+      "hits": {
+        "1": 0,
+        "3": 6,
+        "5": 8,
+        "10": 10,
+        "20": 11,
+        "30": 12,
+        "50": 12
+      },
+      "passing_auc": null,
+      "passing_known_count": 44,
+      "compilable_auc": 0.34823399558498896,
+      "compilable_known_count": 497,
+      "full_auc": 0.4715532187547113,
+      "full_known_count": 2456,
+      "per_project": {
+        "Math": {
+          "defects": 106,
+          "known_repairable": 12,
+          "mrr_known_repairable": 0.3224723947550035
+        }
+      }
+    },
+    "lopo-Math-passing-edit_large-1-mean-rank": {
+      "defects": 106,
+      "known_repairable": 12,
+      "known_correct_candidates": 44,
+      "mrr_known_repairable": 0.41128724216959506,
+      "mrr_all_defects": 0.04656081986825605,
+      "hits": {
+        "1": 3,
+        "3": 6,
+        "5": 6,
+        "10": 10,
+        "20": 12,
+        "30": 12,
+        "50": 12
+      },
+      "passing_auc": null,
+      "passing_known_count": 44,
+      "compilable_auc": 0.4893387517559703,
+      "compilable_known_count": 497,
+      "full_auc": 0.49728158450173376,
+      "full_known_count": 2456,
+      "per_project": {
+        "Math": {
+          "defects": 106,
+          "known_repairable": 12,
+          "mrr_known_repairable": 0.41128724216959506
+        }
+      }
+    },
+    "lopo-Math-passing-edit_large-10-attention-rank": {
+      "defects": 106,
+      "known_repairable": 12,
+      "known_correct_candidates": 44,
+      "mrr_known_repairable": 0.40107774170274163,
+      "mrr_all_defects": 0.04540502736257453,
+      "hits": {
+        "1": 3,
+        "3": 5,
+        "5": 9,
+        "10": 10,
+        "20": 12,
+        "30": 12,
+        "50": 12
+      },
+      "passing_auc": null,
+      "passing_known_count": 44,
+      "compilable_auc": 0.4341761990768614,
+      "compilable_known_count": 497,
+      "full_auc": 0.48286031961405096,
+      "full_known_count": 2456,
+      "per_project": {
+        "Math": {
+          "defects": 106,
+          "known_repairable": 12,
+          "mrr_known_repairable": 0.40107774170274163
+        }
+      }
+    },
+    "lopo-Math-passing-edit_large-10-mean-rank": {
+      "defects": 106,
+      "known_repairable": 12,
+      "known_correct_candidates": 44,
+      "mrr_known_repairable": 0.3055916305916306,
+      "mrr_all_defects": 0.03459527893490157,
+      "hits": {
+        "1": 1,
+        "3": 4,
+        "5": 9,
+        "10": 11,
+        "20": 12,
+        "30": 12,
+        "50": 12
+      },
+      "passing_auc": null,
+      "passing_known_count": 44,
+      "compilable_auc": 0.47303331326510134,
+      "compilable_known_count": 497,
+      "full_auc": 0.511250565355043,
+      "full_known_count": 2456,
+      "per_project": {
+        "Math": {
+          "defects": 106,
+          "known_repairable": 12,
+          "mrr_known_repairable": 0.3055916305916306
+        }
+      }
+    },
+    "lopo-Math-passing-fusion-1-mean-rank": {
+      "defects": 106,
+      "known_repairable": 12,
+      "known_correct_candidates": 44,
+      "mrr_known_repairable": 0.34355459355459356,
+      "mrr_all_defects": 0.038892972855237004,
+      "hits": {
+        "1": 2,
+        "3": 5,
+        "5": 6,
+        "10": 9,
+        "20": 12,
+        "30": 12,
+        "50": 12
+      },
+      "passing_auc": null,
+      "passing_known_count": 44,
+      "compilable_auc": 0.49834437086092714,
+      "compilable_known_count": 497,
+      "full_auc": 0.5015688602442334,
+      "full_known_count": 2456,
+      "per_project": {
+        "Math": {
+          "defects": 106,
+          "known_repairable": 12,
+          "mrr_known_repairable": 0.34355459355459356
+        }
+      }
+    },
+    "lopo-Math-passing-fusion-10-attention-rank": {
+      "defects": 106,
+      "known_repairable": 12,
+      "known_correct_candidates": 44,
+      "mrr_known_repairable": 0.3105769230769231,
+      "mrr_all_defects": 0.035159651669085634,
+      "hits": {
+        "1": 1,
+        "3": 5,
+        "5": 8,
+        "10": 10,
+        "20": 12,
+        "30": 12,
+        "50": 12
+      },
+      "passing_auc": null,
+      "passing_known_count": 44,
+      "compilable_auc": 0.3525486654625727,
+      "compilable_known_count": 497,
+      "full_auc": 0.42279134629880893,
+      "full_known_count": 2456,
+      "per_project": {
+        "Math": {
+          "defects": 106,
+          "known_repairable": 12,
+          "mrr_known_repairable": 0.3105769230769231
+        }
+      }
+    },
+    "lopo-Math-passing-fusion-10-mean-rank": {
+      "defects": 106,
+      "known_repairable": 12,
+      "known_correct_candidates": 44,
+      "mrr_known_repairable": 0.434931422063775,
+      "mrr_all_defects": 0.04923751947891793,
+      "hits": {
+        "1": 3,
+        "3": 7,
+        "5": 7,
+        "10": 10,
+        "20": 12,
+        "30": 12,
+        "50": 12
+      },
+      "passing_auc": null,
+      "passing_known_count": 44,
+      "compilable_auc": 0.5429209311659642,
+      "compilable_known_count": 497,
+      "full_auc": 0.6105787351123171,
+      "full_known_count": 2456,
+      "per_project": {
+        "Math": {
+          "defects": 106,
+          "known_repairable": 12,
+          "mrr_known_repairable": 0.434931422063775
+        }
+      }
+    },
+    "lopo-Mockito-full-edit_large-1-mean-rank": {
+      "defects": 38,
+      "known_repairable": 4,
+      "known_correct_candidates": 12,
+      "mrr_known_repairable": 0.875,
+      "mrr_all_defects": 0.09210526315789473,
+      "hits": {
+        "1": 3,
+        "3": 4,
+        "5": 4,
+        "10": 4,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      },
+      "passing_auc": 0.9166666666666666,
+      "passing_known_count": 16,
+      "compilable_auc": 0.917948717948718,
+      "compilable_known_count": 142,
+      "full_auc": 0.965377532228361,
+      "full_known_count": 917,
+      "per_project": {
+        "Mockito": {
+          "defects": 38,
+          "known_repairable": 4,
+          "mrr_known_repairable": 0.875
+        }
+      }
+    },
+    "lopo-Mockito-full-edit_large-10-attention-rank": {
+      "defects": 38,
+      "known_repairable": 4,
+      "known_correct_candidates": 12,
+      "mrr_known_repairable": 0.35833333333333334,
+      "mrr_all_defects": 0.03771929824561403,
+      "hits": {
+        "1": 0,
+        "3": 3,
+        "5": 3,
+        "10": 4,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      },
+      "passing_auc": 0.6041666666666667,
+      "passing_known_count": 16,
+      "compilable_auc": 0.6006410256410256,
+      "compilable_known_count": 142,
+      "full_auc": 0.8593922651933702,
+      "full_known_count": 917,
+      "per_project": {
+        "Mockito": {
+          "defects": 38,
+          "known_repairable": 4,
+          "mrr_known_repairable": 0.35833333333333334
+        }
+      }
+    },
+    "lopo-Mockito-full-edit_large-10-mean-rank": {
+      "defects": 38,
+      "known_repairable": 4,
+      "known_correct_candidates": 12,
+      "mrr_known_repairable": 0.4305555555555555,
+      "mrr_all_defects": 0.04532163742690058,
+      "hits": {
+        "1": 1,
+        "3": 3,
+        "5": 3,
+        "10": 3,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      },
+      "passing_auc": 0.7916666666666667,
+      "passing_known_count": 16,
+      "compilable_auc": 0.8846153846153846,
+      "compilable_known_count": 142,
+      "full_auc": 0.9539594843462248,
+      "full_known_count": 917,
+      "per_project": {
+        "Mockito": {
+          "defects": 38,
+          "known_repairable": 4,
+          "mrr_known_repairable": 0.4305555555555555
+        }
+      }
+    },
+    "lopo-Mockito-full-fusion-1-mean-rank": {
+      "defects": 38,
+      "known_repairable": 4,
+      "known_correct_candidates": 12,
+      "mrr_known_repairable": 1.0,
+      "mrr_all_defects": 0.10526315789473684,
+      "hits": {
+        "1": 4,
+        "3": 4,
+        "5": 4,
+        "10": 4,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      },
+      "passing_auc": 0.8125,
+      "passing_known_count": 16,
+      "compilable_auc": 0.8987179487179486,
+      "compilable_known_count": 142,
+      "full_auc": 0.9505524861878453,
+      "full_known_count": 917,
+      "per_project": {
+        "Mockito": {
+          "defects": 38,
+          "known_repairable": 4,
+          "mrr_known_repairable": 1.0
+        }
+      }
+    },
+    "lopo-Mockito-full-fusion-10-attention-rank": {
+      "defects": 38,
+      "known_repairable": 4,
+      "known_correct_candidates": 12,
+      "mrr_known_repairable": 0.369047619047619,
+      "mrr_all_defects": 0.03884711779448621,
+      "hits": {
+        "1": 0,
+        "3": 3,
+        "5": 3,
+        "10": 4,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      },
+      "passing_auc": 0.6666666666666666,
+      "passing_known_count": 16,
+      "compilable_auc": 0.6653846153846154,
+      "compilable_known_count": 142,
+      "full_auc": 0.8696132596685082,
+      "full_known_count": 917,
+      "per_project": {
+        "Mockito": {
+          "defects": 38,
+          "known_repairable": 4,
+          "mrr_known_repairable": 0.369047619047619
+        }
+      }
+    },
+    "lopo-Mockito-full-fusion-10-mean-rank": {
+      "defects": 38,
+      "known_repairable": 4,
+      "known_correct_candidates": 12,
+      "mrr_known_repairable": 0.44166666666666665,
+      "mrr_all_defects": 0.04649122807017544,
+      "hits": {
+        "1": 1,
+        "3": 3,
+        "5": 3,
+        "10": 4,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      },
+      "passing_auc": 0.7708333333333333,
+      "passing_known_count": 16,
+      "compilable_auc": 0.860897435897436,
+      "compilable_known_count": 142,
+      "full_auc": 0.9220073664825046,
+      "full_known_count": 917,
+      "per_project": {
+        "Mockito": {
+          "defects": 38,
+          "known_repairable": 4,
+          "mrr_known_repairable": 0.44166666666666665
+        }
+      }
+    },
+    "lopo-Mockito-passing-edit_large-1-mean-rank": {
+      "defects": 38,
+      "known_repairable": 4,
+      "known_correct_candidates": 12,
+      "mrr_known_repairable": 0.481060606060606,
+      "mrr_all_defects": 0.05063795853269538,
+      "hits": {
+        "1": 1,
+        "3": 3,
+        "5": 3,
+        "10": 3,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      },
+      "passing_auc": 0.5,
+      "passing_known_count": 16,
+      "compilable_auc": 0.5269230769230769,
+      "compilable_known_count": 142,
+      "full_auc": 0.5132596685082873,
+      "full_known_count": 917,
+      "per_project": {
+        "Mockito": {
+          "defects": 38,
+          "known_repairable": 4,
+          "mrr_known_repairable": 0.481060606060606
+        }
+      }
+    },
+    "lopo-Mockito-passing-edit_large-10-attention-rank": {
+      "defects": 38,
+      "known_repairable": 4,
+      "known_correct_candidates": 12,
+      "mrr_known_repairable": 0.481060606060606,
+      "mrr_all_defects": 0.05063795853269538,
+      "hits": {
+        "1": 1,
+        "3": 3,
+        "5": 3,
+        "10": 3,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      },
+      "passing_auc": 0.5,
+      "passing_known_count": 16,
+      "compilable_auc": 0.5192307692307692,
+      "compilable_known_count": 142,
+      "full_auc": 0.5077348066298343,
+      "full_known_count": 917,
+      "per_project": {
+        "Mockito": {
+          "defects": 38,
+          "known_repairable": 4,
+          "mrr_known_repairable": 0.481060606060606
+        }
+      }
+    },
+    "lopo-Mockito-passing-edit_large-10-mean-rank": {
+      "defects": 38,
+      "known_repairable": 4,
+      "known_correct_candidates": 12,
+      "mrr_known_repairable": 0.481060606060606,
+      "mrr_all_defects": 0.05063795853269538,
+      "hits": {
+        "1": 1,
+        "3": 3,
+        "5": 3,
+        "10": 3,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      },
+      "passing_auc": 0.5,
+      "passing_known_count": 16,
+      "compilable_auc": 0.5192307692307692,
+      "compilable_known_count": 142,
+      "full_auc": 0.5093922651933702,
+      "full_known_count": 917,
+      "per_project": {
+        "Mockito": {
+          "defects": 38,
+          "known_repairable": 4,
+          "mrr_known_repairable": 0.481060606060606
+        }
+      }
+    },
+    "lopo-Mockito-passing-fusion-1-mean-rank": {
+      "defects": 38,
+      "known_repairable": 4,
+      "known_correct_candidates": 12,
+      "mrr_known_repairable": 0.481060606060606,
+      "mrr_all_defects": 0.05063795853269538,
+      "hits": {
+        "1": 1,
+        "3": 3,
+        "5": 3,
+        "10": 3,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      },
+      "passing_auc": 0.5,
+      "passing_known_count": 16,
+      "compilable_auc": 0.523076923076923,
+      "compilable_known_count": 142,
+      "full_auc": 0.512707182320442,
+      "full_known_count": 917,
+      "per_project": {
+        "Mockito": {
+          "defects": 38,
+          "known_repairable": 4,
+          "mrr_known_repairable": 0.481060606060606
+        }
+      }
+    },
+    "lopo-Mockito-passing-fusion-10-attention-rank": {
+      "defects": 38,
+      "known_repairable": 4,
+      "known_correct_candidates": 12,
+      "mrr_known_repairable": 0.481060606060606,
+      "mrr_all_defects": 0.05063795853269538,
+      "hits": {
+        "1": 1,
+        "3": 3,
+        "5": 3,
+        "10": 3,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      },
+      "passing_auc": 0.5,
+      "passing_known_count": 16,
+      "compilable_auc": 0.5192307692307692,
+      "compilable_known_count": 142,
+      "full_auc": 0.5099447513812154,
+      "full_known_count": 917,
+      "per_project": {
+        "Mockito": {
+          "defects": 38,
+          "known_repairable": 4,
+          "mrr_known_repairable": 0.481060606060606
+        }
+      }
+    },
+    "lopo-Mockito-passing-fusion-10-mean-rank": {
+      "defects": 38,
+      "known_repairable": 4,
+      "known_correct_candidates": 12,
+      "mrr_known_repairable": 0.481060606060606,
+      "mrr_all_defects": 0.05063795853269538,
+      "hits": {
+        "1": 1,
+        "3": 3,
+        "5": 3,
+        "10": 3,
+        "20": 4,
+        "30": 4,
+        "50": 4
+      },
+      "passing_auc": 0.5,
+      "passing_known_count": 16,
+      "compilable_auc": 0.5192307692307692,
+      "compilable_known_count": 142,
+      "full_auc": 0.5104972375690608,
+      "full_known_count": 917,
+      "per_project": {
+        "Mockito": {
+          "defects": 38,
+          "known_repairable": 4,
+          "mrr_known_repairable": 0.481060606060606
+        }
+      }
+    },
+    "lopo-Time-full-edit_large-1-mean-rank": {
+      "defects": 27,
+      "known_repairable": 1,
+      "known_correct_candidates": 1,
+      "mrr_known_repairable": 0.3333333333333333,
+      "mrr_all_defects": 0.012345679012345678,
+      "hits": {
+        "1": 0,
+        "3": 1,
+        "5": 1,
+        "10": 1,
+        "20": 1,
+        "30": 1,
+        "50": 1
+      },
+      "passing_auc": null,
+      "passing_known_count": 1,
+      "compilable_auc": 0.631578947368421,
+      "compilable_known_count": 115,
+      "full_auc": 0.7679640718562875,
+      "full_known_count": 669,
+      "per_project": {
+        "Time": {
+          "defects": 27,
+          "known_repairable": 1,
+          "mrr_known_repairable": 0.3333333333333333
+        }
+      }
+    },
+    "lopo-Time-full-edit_large-10-attention-rank": {
+      "defects": 27,
+      "known_repairable": 1,
+      "known_correct_candidates": 1,
+      "mrr_known_repairable": 0.1111111111111111,
+      "mrr_all_defects": 0.004115226337448559,
+      "hits": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 1,
+        "20": 1,
+        "30": 1,
+        "50": 1
+      },
+      "passing_auc": null,
+      "passing_known_count": 1,
+      "compilable_auc": 0.19298245614035092,
+      "compilable_known_count": 115,
+      "full_auc": 0.2619760479041916,
+      "full_known_count": 669,
+      "per_project": {
+        "Time": {
+          "defects": 27,
+          "known_repairable": 1,
+          "mrr_known_repairable": 0.1111111111111111
+        }
+      }
+    },
+    "lopo-Time-full-edit_large-10-mean-rank": {
+      "defects": 27,
+      "known_repairable": 1,
+      "known_correct_candidates": 1,
+      "mrr_known_repairable": 0.1111111111111111,
+      "mrr_all_defects": 0.004115226337448559,
+      "hits": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 1,
+        "20": 1,
+        "30": 1,
+        "50": 1
+      },
+      "passing_auc": null,
+      "passing_known_count": 1,
+      "compilable_auc": 0.06140350877192979,
+      "compilable_known_count": 115,
+      "full_auc": 0.07035928143712578,
+      "full_known_count": 669,
+      "per_project": {
+        "Time": {
+          "defects": 27,
+          "known_repairable": 1,
+          "mrr_known_repairable": 0.1111111111111111
+        }
+      }
+    },
+    "lopo-Time-full-fusion-1-mean-rank": {
+      "defects": 27,
+      "known_repairable": 1,
+      "known_correct_candidates": 1,
+      "mrr_known_repairable": 0.16666666666666666,
+      "mrr_all_defects": 0.006172839506172839,
+      "hits": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 1,
+        "20": 1,
+        "30": 1,
+        "50": 1
+      },
+      "passing_auc": null,
+      "passing_known_count": 1,
+      "compilable_auc": 0.4649122807017544,
+      "compilable_known_count": 115,
+      "full_auc": 0.6497005988023952,
+      "full_known_count": 669,
+      "per_project": {
+        "Time": {
+          "defects": 27,
+          "known_repairable": 1,
+          "mrr_known_repairable": 0.16666666666666666
+        }
+      }
+    },
+    "lopo-Time-full-fusion-10-attention-rank": {
+      "defects": 27,
+      "known_repairable": 1,
+      "known_correct_candidates": 1,
+      "mrr_known_repairable": 0.1111111111111111,
+      "mrr_all_defects": 0.004115226337448559,
+      "hits": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 1,
+        "20": 1,
+        "30": 1,
+        "50": 1
+      },
+      "passing_auc": null,
+      "passing_known_count": 1,
+      "compilable_auc": 0.16666666666666663,
+      "compilable_known_count": 115,
+      "full_auc": 0.2664670658682635,
+      "full_known_count": 669,
+      "per_project": {
+        "Time": {
+          "defects": 27,
+          "known_repairable": 1,
+          "mrr_known_repairable": 0.1111111111111111
+        }
+      }
+    },
+    "lopo-Time-full-fusion-10-mean-rank": {
+      "defects": 27,
+      "known_repairable": 1,
+      "known_correct_candidates": 1,
+      "mrr_known_repairable": 0.1111111111111111,
+      "mrr_all_defects": 0.004115226337448559,
+      "hits": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 1,
+        "20": 1,
+        "30": 1,
+        "50": 1
+      },
+      "passing_auc": null,
+      "passing_known_count": 1,
+      "compilable_auc": 0.07894736842105265,
+      "compilable_known_count": 115,
+      "full_auc": 0.18413173652694614,
+      "full_known_count": 669,
+      "per_project": {
+        "Time": {
+          "defects": 27,
+          "known_repairable": 1,
+          "mrr_known_repairable": 0.1111111111111111
+        }
+      }
+    },
+    "lopo-Time-passing-edit_large-1-mean-rank": {
+      "defects": 27,
+      "known_repairable": 1,
+      "known_correct_candidates": 1,
+      "mrr_known_repairable": 0.2,
+      "mrr_all_defects": 0.007407407407407408,
+      "hits": {
+        "1": 0,
+        "3": 0,
+        "5": 1,
+        "10": 1,
+        "20": 1,
+        "30": 1,
+        "50": 1
+      },
+      "passing_auc": null,
+      "passing_known_count": 1,
+      "compilable_auc": 0.6008771929824561,
+      "compilable_known_count": 115,
+      "full_auc": 0.562125748502994,
+      "full_known_count": 669,
+      "per_project": {
+        "Time": {
+          "defects": 27,
+          "known_repairable": 1,
+          "mrr_known_repairable": 0.2
+        }
+      }
+    },
+    "lopo-Time-passing-edit_large-10-attention-rank": {
+      "defects": 27,
+      "known_repairable": 1,
+      "known_correct_candidates": 1,
+      "mrr_known_repairable": 0.125,
+      "mrr_all_defects": 0.004629629629629629,
+      "hits": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 1,
+        "20": 1,
+        "30": 1,
+        "50": 1
+      },
+      "passing_auc": null,
+      "passing_known_count": 1,
+      "compilable_auc": 0.14912280701754388,
+      "compilable_known_count": 115,
+      "full_auc": 0.1504491017964072,
+      "full_known_count": 669,
+      "per_project": {
+        "Time": {
+          "defects": 27,
+          "known_repairable": 1,
+          "mrr_known_repairable": 0.125
+        }
+      }
+    },
+    "lopo-Time-passing-edit_large-10-mean-rank": {
+      "defects": 27,
+      "known_repairable": 1,
+      "known_correct_candidates": 1,
+      "mrr_known_repairable": 0.125,
+      "mrr_all_defects": 0.004629629629629629,
+      "hits": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 1,
+        "20": 1,
+        "30": 1,
+        "50": 1
+      },
+      "passing_auc": null,
+      "passing_known_count": 1,
+      "compilable_auc": 0.14035087719298245,
+      "compilable_known_count": 115,
+      "full_auc": 0.08233532934131738,
+      "full_known_count": 669,
+      "per_project": {
+        "Time": {
+          "defects": 27,
+          "known_repairable": 1,
+          "mrr_known_repairable": 0.125
+        }
+      }
+    },
+    "lopo-Time-passing-fusion-1-mean-rank": {
+      "defects": 27,
+      "known_repairable": 1,
+      "known_correct_candidates": 1,
+      "mrr_known_repairable": 0.2,
+      "mrr_all_defects": 0.007407407407407408,
+      "hits": {
+        "1": 0,
+        "3": 0,
+        "5": 1,
+        "10": 1,
+        "20": 1,
+        "30": 1,
+        "50": 1
+      },
+      "passing_auc": null,
+      "passing_known_count": 1,
+      "compilable_auc": 0.6140350877192983,
+      "compilable_known_count": 115,
+      "full_auc": 0.561377245508982,
+      "full_known_count": 669,
+      "per_project": {
+        "Time": {
+          "defects": 27,
+          "known_repairable": 1,
+          "mrr_known_repairable": 0.2
+        }
+      }
+    },
+    "lopo-Time-passing-fusion-10-attention-rank": {
+      "defects": 27,
+      "known_repairable": 1,
+      "known_correct_candidates": 1,
+      "mrr_known_repairable": 0.125,
+      "mrr_all_defects": 0.004629629629629629,
+      "hits": {
+        "1": 0,
+        "3": 0,
+        "5": 0,
+        "10": 1,
+        "20": 1,
+        "30": 1,
+        "50": 1
+      },
+      "passing_auc": null,
+      "passing_known_count": 1,
+      "compilable_auc": 0.16666666666666663,
+      "compilable_known_count": 115,
+      "full_auc": 0.11676646706586824,
+      "full_known_count": 669,
+      "per_project": {
+        "Time": {
+          "defects": 27,
+          "known_repairable": 1,
+          "mrr_known_repairable": 0.125
+        }
+      }
+    },
+    "lopo-Time-passing-fusion-10-mean-rank": {
+      "defects": 27,
+      "known_repairable": 1,
+      "known_correct_candidates": 1,
+      "mrr_known_repairable": 0.2,
+      "mrr_all_defects": 0.007407407407407408,
+      "hits": {
+        "1": 0,
+        "3": 0,
+        "5": 1,
+        "10": 1,
+        "20": 1,
+        "30": 1,
+        "50": 1
+      },
+      "passing_auc": null,
+      "passing_known_count": 1,
+      "compilable_auc": 0.5657894736842105,
+      "compilable_known_count": 115,
+      "full_auc": 0.5576347305389222,
+      "full_known_count": 669,
+      "per_project": {
+        "Time": {
+          "defects": 27,
+          "known_repairable": 1,
+          "mrr_known_repairable": 0.2
+        }
+      }
+    }
+  },
+  "paired": [
+    {
+      "left": "primary-full-fusion-10-attention-rank",
+      "right": "primary-full-fusion-10-mean-rank",
+      "rr": {
+        "defects": 23,
+        "mean": -0.05412404092071611,
+        "descriptive95": [
+          -0.15286249644785452,
+          0.04457276570048311
+        ]
+      }
+    },
+    {
+      "left": "primary-full-fusion-10-attention-rank",
+      "right": "primary-full-fusion-5-attention-rank",
+      "rr": {
+        "defects": 23,
+        "mean": -0.051512439453279414,
+        "descriptive95": [
+          -0.15171788633454908,
+          0.025928113522296802
+        ]
+      }
+    },
+    {
+      "left": "primary-full-fusion-10-attention-rank",
+      "right": "primary-full-fusion-10-attention-no_rank",
+      "rr": {
+        "defects": 23,
+        "mean": -0.010119831858962293,
+        "descriptive95": [
+          -0.05935300207039338,
+          0.04806763285024155
+        ]
+      }
+    },
+    {
+      "left": "primary-full-fusion-10-attention-rank",
+      "right": "primary-full-edit_large-10-attention-rank",
+      "rr": {
+        "defects": 23,
+        "mean": -0.0128080678911881,
+        "descriptive95": [
+          -0.08406687098423031,
+          0.05490503315950892
+        ]
+      }
+    },
+    {
+      "left": "primary-full-fusion-10-attention-rank",
+      "right": "primary-passing-fusion-10-attention-rank",
+      "rr": {
+        "defects": 23,
+        "mean": -0.02290206241612891,
+        "descriptive95": [
+          -0.1559557605473526,
+          0.10850635111904297
+        ]
+      }
+    },
+    {
+      "left": "primary-full-fusion-10-attention-rank",
+      "right": "generation",
+      "rr": {
+        "defects": 23,
+        "mean": -0.04967002874931264,
+        "descriptive95": [
+          -0.24225537481132112,
+          0.13126392671693193
+        ]
+      }
+    },
+    {
+      "left": "primary-full-fusion-10-attention-rank",
+      "right": "entropy_adapted",
+      "rr": {
+        "defects": 23,
+        "mean": 0.026171792210655753,
+        "descriptive95": [
+          -0.15020757924492084,
+          0.19934958726716903
+        ]
+      }
+    },
+    {
+      "left": "primary-full-fusion-10-attention-rank",
+      "right": "apostle_adapted",
+      "rr": {
+        "defects": 23,
+        "mean": -0.04967002874931264,
+        "descriptive95": [
+          -0.24225537481132112,
+          0.13126392671693193
+        ]
+      }
+    },
+    {
+      "left": "primary-full-fusion-10-attention-rank",
+      "right": "compass_adapted",
+      "rr": {
+        "defects": 23,
+        "mean": 0.10826069679483445,
+        "descriptive95": [
+          -0.02481936898893144,
+          0.2348869917920151
+        ]
+      }
+    },
+    {
+      "left": "primary-full-fusion-10-attention-rank",
+      "right": "compass_passing_adapted",
+      "rr": {
+        "defects": 23,
+        "mean": 0.04994537999653089,
+        "descriptive95": [
+          -0.1081997207644586,
+          0.20281023031742346
+        ]
+      }
+    }
+  ],
+  "limitations": [
+    "Exploratory reused candidate pool; five-seed ensembles; MRR conditional on known-repairable defects; live timing incomplete."
+  ],
+  "ods_records": 9321,
+  "ods": {
+    "ensemble": {
+      "defects": 197,
+      "known_repairable": 23,
+      "known_correct_candidates": 58,
+      "mrr_known_repairable": 0.3296411318150448,
+      "mrr_all_defects": 0.0384860204657159,
+      "hits": {
+        "1": 3,
+        "3": 9,
+        "5": 15,
+        "10": 19,
+        "20": 23,
+        "30": 23,
+        "50": 23
+      },
+      "passing_auc": 0.11206896551724138,
+      "passing_known_count": 73,
+      "compilable_auc": 0.4902415543497286,
+      "compilable_known_count": 846,
+      "full_auc": 0.4616481129513983,
+      "full_known_count": 3741,
+      "per_project": {
+        "Chart": {
+          "defects": 26,
+          "known_repairable": 4,
+          "mrr_known_repairable": 0.29166666666666663
+        },
+        "Lang": {
+          "defects": 65,
+          "known_repairable": 7,
+          "mrr_known_repairable": 0.4333333333333334
+        },
+        "Math": {
+          "defects": 106,
+          "known_repairable": 12,
+          "mrr_known_repairable": 0.2818121693121693
+        }
+      }
+    },
+    "retention": [
+      {
+        "goal": 0.9,
+        "k": 19,
+        "development": {
+          "known_correct_patch_retention": 0.9444444444444444,
+          "known_correct_kept": 17,
+          "known_correct_total": 18,
+          "known_repairable_defect_coverage": 1.0,
+          "known_repairable_defects": 4,
+          "selected_candidates": 681
+        },
+        "target": {
+          "known_correct_patch_retention": 0.9655172413793104,
+          "known_correct_kept": 56,
+          "known_correct_total": 58,
+          "known_repairable_defect_coverage": 1.0,
+          "known_repairable_defects": 23,
+          "selected_candidates": 3220
+        },
+        "selection": "development labels only"
+      },
+      {
+        "goal": 0.95,
+        "k": 20,
+        "development": {
+          "known_correct_patch_retention": 1.0,
+          "known_correct_kept": 18,
+          "known_correct_total": 18,
+          "known_repairable_defect_coverage": 1.0,
+          "known_repairable_defects": 4,
+          "selected_candidates": 708
+        },
+        "target": {
+          "known_correct_patch_retention": 0.9827586206896551,
+          "known_correct_kept": 57,
+          "known_correct_total": 58,
+          "known_repairable_defect_coverage": 1.0,
+          "known_repairable_defects": 23,
+          "selected_candidates": 3335
+        },
+        "selection": "development labels only"
+      },
+      {
+        "goal": 0.99,
+        "k": 20,
+        "development": {
+          "known_correct_patch_retention": 1.0,
+          "known_correct_kept": 18,
+          "known_correct_total": 18,
+          "known_repairable_defect_coverage": 1.0,
+          "known_repairable_defects": 4,
+          "selected_candidates": 708
+        },
+        "target": {
+          "known_correct_patch_retention": 0.9827586206896551,
+          "known_correct_kept": 57,
+          "known_correct_total": 58,
+          "known_repairable_defect_coverage": 1.0,
+          "known_repairable_defects": 23,
+          "selected_candidates": 3335
+        },
+        "selection": "development labels only"
+      }
+    ],
+    "target_supported": 3863,
+    "target_candidates": 4493,
+    "global_supported": 7746
+  },
+  "apostle_coverage": {
+    "target_candidates": 4493,
+    "target_supported": 0,
+    "all_candidates": 9321,
+    "all_supported": 75,
+    "valid_effectiveness_comparison": false
+  },
+  "live": {
+    "planned": 360,
+    "finished": 228,
+    "statuses": {
+      "completed": 228
+    },
+    "by_method": {
+      "apostle_adapted": 46,
+      "compass_adapted": 46,
+      "generation": 49,
+      "primary-full-fusion-10-attention-rank": 42,
+      "primary-passing-fusion-10-attention-rank": 45
+    },
+    "retry_count": 0,
+    "completed_job_seconds": 38810.12144888239,
+    "all_attempt_seconds": 38810.12144888239,
+    "failures": []
+  }
+}

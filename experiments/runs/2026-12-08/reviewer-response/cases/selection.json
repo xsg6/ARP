@@ -1,0 +1,272 @@
+{
+  "rule": "Largest improvement and largest regression in first-correct candidate rank, ties by defect and candidate IDs. All eligible pairs retained and fitting/validation/target membership explicit; no new human correctness adjudication or held-out case availability implied.",
+  "improvements": [
+    {
+      "defect": "Closure-73",
+      "split": "validation",
+      "candidates": [
+        {
+          "id": "00ade05674dbee663b0bc9a94c73f96d62db5b770aff35576280d2cca4719303",
+          "known_correct": 1,
+          "label_basis": "same_reference_text_after_common_indent_and_green_tests",
+          "diff": "--- src/com/google/javascript/jscomp/CodeGenerator.java (buggy)\n+++ src/com/google/javascript/jscomp/CodeGenerator.java (candidate)\n@@ -1 +1 @@\n-            if (c > 0x1f && c <= 0x7f) {+if (c > 0x1f && c < 0x7f) {",
+          "scores": {
+            "generation": -0.09302630506183208,
+            "primary-full-fusion-10-attention-rank": 0.10799221694469452,
+            "primary-full-fusion-1-mean-rank": 0.0027520579751580954,
+            "primary-full-fusion-10-mean-rank": 0.41425666213035583
+          },
+          "ranks": {
+            "generation": 1,
+            "primary-full-fusion-10-attention-rank": 7,
+            "primary-full-fusion-1-mean-rank": 9,
+            "primary-full-fusion-10-mean-rank": 8
+          }
+        },
+        {
+          "id": "c576a26ba103d7e15cac05ac9ad4fa1c5289bc5e24e94d34951c1699c58dc743",
+          "known_correct": 0,
+          "label_basis": "exhaustive_java_guard_review",
+          "diff": "--- src/com/google/javascript/jscomp/CodeGenerator.java (buggy)\n+++ src/com/google/javascript/jscomp/CodeGenerator.java (candidate)\n@@ -1 +1 @@\n-            if (c > 0x1f && c <= 0x7f) {+if (c >= 0x1f && c <= 0x7e) {",
+          "scores": {
+            "generation": -0.31860167249997967,
+            "primary-full-fusion-10-attention-rank": 0.22091703116893768,
+            "primary-full-fusion-1-mean-rank": 0.053677998483181,
+            "primary-full-fusion-10-mean-rank": 0.5323657393455505
+          },
+          "ranks": {
+            "generation": 7,
+            "primary-full-fusion-10-attention-rank": 2,
+            "primary-full-fusion-1-mean-rank": 4,
+            "primary-full-fusion-10-mean-rank": 5
+          }
+        }
+      ],
+      "ranking_change": 2,
+      "ten_position_puts_wrong_first": true
+    },
+    {
+      "defect": "Closure-73",
+      "split": "validation",
+      "candidates": [
+        {
+          "id": "83661bdec064aa71e66f905c2b1ffca877edf0e7acebaa796903163bd4e229f9",
+          "known_correct": 1,
+          "label_basis": "exhaustive_java_guard_review",
+          "diff": "--- src/com/google/javascript/jscomp/CodeGenerator.java (buggy)\n+++ src/com/google/javascript/jscomp/CodeGenerator.java (candidate)\n@@ -1 +1 @@\n-            if (c > 0x1f && c <= 0x7f) {+if (c >= 0x20 && c <= 0x7e) {",
+          "scores": {
+            "generation": -0.15907331118199616,
+            "primary-full-fusion-10-attention-rank": 0.16570577025413513,
+            "primary-full-fusion-1-mean-rank": 0.048476409167051315,
+            "primary-full-fusion-10-mean-rank": 0.5579186081886292
+          },
+          "ranks": {
+            "generation": 3,
+            "primary-full-fusion-10-attention-rank": 6,
+            "primary-full-fusion-1-mean-rank": 7,
+            "primary-full-fusion-10-mean-rank": 3
+          }
+        },
+        {
+          "id": "c576a26ba103d7e15cac05ac9ad4fa1c5289bc5e24e94d34951c1699c58dc743",
+          "known_correct": 0,
+          "label_basis": "exhaustive_java_guard_review",
+          "diff": "--- src/com/google/javascript/jscomp/CodeGenerator.java (buggy)\n+++ src/com/google/javascript/jscomp/CodeGenerator.java (candidate)\n@@ -1 +1 @@\n-            if (c > 0x1f && c <= 0x7f) {+if (c >= 0x1f && c <= 0x7e) {",
+          "scores": {
+            "generation": -0.31860167249997967,
+            "primary-full-fusion-10-attention-rank": 0.22091703116893768,
+            "primary-full-fusion-1-mean-rank": 0.053677998483181,
+            "primary-full-fusion-10-mean-rank": 0.5323657393455505
+          },
+          "ranks": {
+            "generation": 7,
+            "primary-full-fusion-10-attention-rank": 2,
+            "primary-full-fusion-1-mean-rank": 4,
+            "primary-full-fusion-10-mean-rank": 5
+          }
+        }
+      ],
+      "ranking_change": 1,
+      "ten_position_puts_wrong_first": true
+    },
+    {
+      "defect": "Mockito-29",
+      "split": "fitting",
+      "candidates": [
+        {
+          "id": "55ac1276be3955d9d0a17e9c8d436d50c42cd7aef9d7534eb0ed414ae6eb7ae0",
+          "known_correct": 1,
+          "label_basis": "independent_review",
+          "diff": "--- src/org/mockito/internal/matchers/Same.java (buggy)\n+++ src/org/mockito/internal/matchers/Same.java (candidate)\n@@ -1 +1,5 @@\n-        description.appendText(wanted.toString());+if (wanted != null) {\n+    description.appendText(wanted.toString());\n+} else {\n+    description.appendText(\"null\");\n+}",
+          "scores": {
+            "generation": -0.1361338420077137,
+            "primary-full-fusion-10-attention-rank": 0.9956930875778198,
+            "primary-full-fusion-1-mean-rank": 0.9894484281539917,
+            "primary-full-fusion-10-mean-rank": 0.807940661907196
+          },
+          "ranks": {
+            "generation": 3,
+            "primary-full-fusion-10-attention-rank": 3,
+            "primary-full-fusion-1-mean-rank": 4,
+            "primary-full-fusion-10-mean-rank": 5
+          }
+        },
+        {
+          "id": "02b3ca34486dcea3c73bd1f9e80c5bad49eb99f34216b6f33df694f600203986",
+          "known_correct": 0,
+          "label_basis": "independent_review",
+          "diff": "--- src/org/mockito/internal/matchers/Same.java (buggy)\n+++ src/org/mockito/internal/matchers/Same.java (candidate)\n@@ -1 +1,3 @@\n-        description.appendText(wanted.toString());+if (wanted != null) {\n+    description.appendText(wanted.toString());\n+}",
+          "scores": {
+            "generation": -0.1407139277587504,
+            "primary-full-fusion-10-attention-rank": 3.6014156648889184e-05,
+            "primary-full-fusion-1-mean-rank": 5.29531007487094e-06,
+            "primary-full-fusion-10-mean-rank": 0.002498381305485964
+          },
+          "ranks": {
+            "generation": 4,
+            "primary-full-fusion-10-attention-rank": 7,
+            "primary-full-fusion-1-mean-rank": 7,
+            "primary-full-fusion-10-mean-rank": 7
+          }
+        }
+      ],
+      "ranking_change": 1,
+      "ten_position_puts_wrong_first": false
+    }
+  ],
+  "regressions": [
+    {
+      "defect": "Closure-73",
+      "split": "validation",
+      "candidates": [
+        {
+          "id": "cab42b6d66911bfaa517e4361c721073559039062599d48c43de7a3d97c1c996",
+          "known_correct": 1,
+          "label_basis": "exhaustive_java_guard_review",
+          "diff": "--- src/com/google/javascript/jscomp/CodeGenerator.java (buggy)\n+++ src/com/google/javascript/jscomp/CodeGenerator.java (candidate)\n@@ -1 +1 @@\n-            if (c > 0x1f && c <= 0x7f) {+            if (c >= 0x20 && c <= 0x7e) {",
+          "scores": {
+            "generation": -0.16770347217472667,
+            "primary-full-fusion-10-attention-rank": 0.1783749908208847,
+            "primary-full-fusion-1-mean-rank": 0.21212904155254364,
+            "primary-full-fusion-10-mean-rank": 0.6472901105880737
+          },
+          "ranks": {
+            "generation": 4,
+            "primary-full-fusion-10-attention-rank": 4,
+            "primary-full-fusion-1-mean-rank": 1,
+            "primary-full-fusion-10-mean-rank": 1
+          }
+        },
+        {
+          "id": "c576a26ba103d7e15cac05ac9ad4fa1c5289bc5e24e94d34951c1699c58dc743",
+          "known_correct": 0,
+          "label_basis": "exhaustive_java_guard_review",
+          "diff": "--- src/com/google/javascript/jscomp/CodeGenerator.java (buggy)\n+++ src/com/google/javascript/jscomp/CodeGenerator.java (candidate)\n@@ -1 +1 @@\n-            if (c > 0x1f && c <= 0x7f) {+if (c >= 0x1f && c <= 0x7e) {",
+          "scores": {
+            "generation": -0.31860167249997967,
+            "primary-full-fusion-10-attention-rank": 0.22091703116893768,
+            "primary-full-fusion-1-mean-rank": 0.053677998483181,
+            "primary-full-fusion-10-mean-rank": 0.5323657393455505
+          },
+          "ranks": {
+            "generation": 7,
+            "primary-full-fusion-10-attention-rank": 2,
+            "primary-full-fusion-1-mean-rank": 4,
+            "primary-full-fusion-10-mean-rank": 5
+          }
+        }
+      ],
+      "ranking_change": -3,
+      "ten_position_puts_wrong_first": true
+    },
+    {
+      "defect": "Closure-73",
+      "split": "validation",
+      "candidates": [
+        {
+          "id": "f0584538323d53f7872fe3cf4bb3f96385aa3137b11449337db2ef5637d63953",
+          "known_correct": 1,
+          "label_basis": "exhaustive_java_guard_review",
+          "diff": "--- src/com/google/javascript/jscomp/CodeGenerator.java (buggy)\n+++ src/com/google/javascript/jscomp/CodeGenerator.java (candidate)\n@@ -1 +1 @@\n-            if (c > 0x1f && c <= 0x7f) {+if (c > 0x1f && c <= 0x7e) {",
+          "scores": {
+            "generation": -0.10066671174694342,
+            "primary-full-fusion-10-attention-rank": 0.06030736118555069,
+            "primary-full-fusion-1-mean-rank": 0.031514428555965424,
+            "primary-full-fusion-10-mean-rank": 0.4018675684928894
+          },
+          "ranks": {
+            "generation": 2,
+            "primary-full-fusion-10-attention-rank": 10,
+            "primary-full-fusion-1-mean-rank": 8,
+            "primary-full-fusion-10-mean-rank": 9
+          }
+        },
+        {
+          "id": "c576a26ba103d7e15cac05ac9ad4fa1c5289bc5e24e94d34951c1699c58dc743",
+          "known_correct": 0,
+          "label_basis": "exhaustive_java_guard_review",
+          "diff": "--- src/com/google/javascript/jscomp/CodeGenerator.java (buggy)\n+++ src/com/google/javascript/jscomp/CodeGenerator.java (candidate)\n@@ -1 +1 @@\n-            if (c > 0x1f && c <= 0x7f) {+if (c >= 0x1f && c <= 0x7e) {",
+          "scores": {
+            "generation": -0.31860167249997967,
+            "primary-full-fusion-10-attention-rank": 0.22091703116893768,
+            "primary-full-fusion-1-mean-rank": 0.053677998483181,
+            "primary-full-fusion-10-mean-rank": 0.5323657393455505
+          },
+          "ranks": {
+            "generation": 7,
+            "primary-full-fusion-10-attention-rank": 2,
+            "primary-full-fusion-1-mean-rank": 4,
+            "primary-full-fusion-10-mean-rank": 5
+          }
+        }
+      ],
+      "ranking_change": -2,
+      "ten_position_puts_wrong_first": true
+    },
+    {
+      "defect": "Mockito-29",
+      "split": "fitting",
+      "candidates": [
+        {
+          "id": "3ce237d4d9cc0105e42af6a949da286887bf6d26b974420ec5de49f9d321b1c9",
+          "known_correct": 1,
+          "label_basis": "independent_review",
+          "diff": "--- src/org/mockito/internal/matchers/Same.java (buggy)\n+++ src/org/mockito/internal/matchers/Same.java (candidate)\n@@ -1 +1 @@\n-        description.appendText(wanted.toString());+description.appendText(String.valueOf(wanted));",
+          "scores": {
+            "generation": -0.47078167114543135,
+            "primary-full-fusion-10-attention-rank": 0.9835306406021118,
+            "primary-full-fusion-1-mean-rank": 0.9907498359680176,
+            "primary-full-fusion-10-mean-rank": 0.9798042178153992
+          },
+          "ranks": {
+            "generation": 5,
+            "primary-full-fusion-10-attention-rank": 4,
+            "primary-full-fusion-1-mean-rank": 3,
+            "primary-full-fusion-10-mean-rank": 2
+          }
+        },
+        {
+          "id": "02b3ca34486dcea3c73bd1f9e80c5bad49eb99f34216b6f33df694f600203986",
+          "known_correct": 0,
+          "label_basis": "independent_review",
+          "diff": "--- src/org/mockito/internal/matchers/Same.java (buggy)\n+++ src/org/mockito/internal/matchers/Same.java (candidate)\n@@ -1 +1,3 @@\n-        description.appendText(wanted.toString());+if (wanted != null) {\n+    description.appendText(wanted.toString());\n+}",
+          "scores": {
+            "generation": -0.1407139277587504,
+            "primary-full-fusion-10-attention-rank": 3.6014156648889184e-05,
+            "primary-full-fusion-1-mean-rank": 5.29531007487094e-06,
+            "primary-full-fusion-10-mean-rank": 0.002498381305485964
+          },
+          "ranks": {
+            "generation": 4,
+            "primary-full-fusion-10-attention-rank": 7,
+            "primary-full-fusion-1-mean-rank": 7,
+            "primary-full-fusion-10-mean-rank": 7
+          }
+        }
+      ],
+      "ranking_change": -1,
+      "ten_position_puts_wrong_first": false
+    }
+  ],
+  "annotation_agreement": null
+}
