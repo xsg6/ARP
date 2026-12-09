@@ -1,0 +1,84 @@
+{
+  "utc": "2026-12-09T14:08:44.555914+00:00",
+  "pid": 3898660,
+  "alive": true,
+  "status": {
+    "phase": "running",
+    "pid": 3898660,
+    "utc": "2026-12-09T14:08:06.721865+00:00",
+    "completed": 0,
+    "planned": 1970,
+    "current": "Lang-38-compass_adapted-k20-r0",
+    "attempt": 1,
+    "resource": "/home/keyan/TYY/thesis-experiments/full-target-timing-20261209/live/logs/Lang-38-compass_adapted-k20-r0-attempt1/resource.json"
+  },
+  "canary_passed": true,
+  "resources": {
+    "utc": "2026-12-09T14:08:06.720723+00:00",
+    "inventory": [
+      {
+        "index": 0,
+        "uuid": "GPU-3dfa1740-51cc-33f7-9e70-074569e560d8",
+        "free": 3541
+      },
+      {
+        "index": 1,
+        "uuid": "GPU-699bf5b3-548a-5dd9-fe25-7958574e40b3",
+        "free": 16141
+      },
+      {
+        "index": 2,
+        "uuid": "GPU-afa01960-1178-03fa-4c26-6b6eb65d11bf",
+        "free": 4179
+      },
+      {
+        "index": 3,
+        "uuid": "GPU-505566aa-7c8f-73dc-0ef8-326b0a3a3de4",
+        "free": 7611
+      },
+      {
+        "index": 4,
+        "uuid": "GPU-3e94ac29-3468-af39-afcf-6ec38723ec5f",
+        "free": 7599
+      },
+      {
+        "index": 5,
+        "uuid": "GPU-f1988c49-df3f-3886-163e-f7df100701bd",
+        "free": 617
+      }
+    ],
+    "visible": [
+      {
+        "index": 1,
+        "uuid": "GPU-699bf5b3-548a-5dd9-fe25-7958574e40b3",
+        "free": 16141
+      },
+      {
+        "index": 3,
+        "uuid": "GPU-505566aa-7c8f-73dc-0ef8-326b0a3a3de4",
+        "free": 7611
+      },
+      {
+        "index": 4,
+        "uuid": "GPU-3e94ac29-3468-af39-afcf-6ec38723ec5f",
+        "free": 7599
+      },
+      {
+        "index": 2,
+        "uuid": "GPU-afa01960-1178-03fa-4c26-6b6eb65d11bf",
+        "free": 4179
+      }
+    ],
+    "reserve_gb": 3,
+    "cpu_only": false
+  },
+  "worker": {
+    "pid": 3914204,
+    "utc": "2026-12-09T14:08:06.972963+00:00",
+    "cuda_visible": "GPU-699bf5b3-548a-5dd9-fe25-7958574e40b3,GPU-505566aa-7c8f-73dc-0ef8-326b0a3a3de4,GPU-3e94ac29-3468-af39-afcf-6ec38723ec5f,GPU-afa01960-1178-03fa-4c26-6b6eb65d11bf",
+    "attempt": 1
+  },
+  "error": null,
+  "completed_candidate_validations": 0,
+  "worker_tail": ""
+}
