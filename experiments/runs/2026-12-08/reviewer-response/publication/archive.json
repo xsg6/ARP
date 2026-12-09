@@ -1,0 +1,5 @@
+{
+  "sha256": "8eb5ece5cf79b2e076fef3fd7ac012f84bccaba0db3a654a95229eaa15886aea",
+  "files": 31761,
+  "scope": "Text records and logs; model weights, prediction arrays and feature caches remain on server. Publication to GitHub at next chat check."
+}

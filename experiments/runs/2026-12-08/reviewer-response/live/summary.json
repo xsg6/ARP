@@ -1,0 +1,48 @@
+{
+  "expected_jobs": 360,
+  "by_method": {
+    "generation": {
+      "jobs": 72,
+      "completed": 72,
+      "seconds": 12641.36404841626,
+      "known_correct_test_passes": 0,
+      "unknown_test_passes": 8,
+      "censored": 0
+    },
+    "compass_adapted": {
+      "jobs": 72,
+      "completed": 72,
+      "seconds": 12792.495458235964,
+      "known_correct_test_passes": 0,
+      "unknown_test_passes": 8,
+      "censored": 0
+    },
+    "apostle_adapted": {
+      "jobs": 72,
+      "completed": 72,
+      "seconds": 13300.699080414604,
+      "known_correct_test_passes": 0,
+      "unknown_test_passes": 8,
+      "censored": 0
+    },
+    "primary-full-fusion-10-attention-rank": {
+      "jobs": 72,
+      "completed": 72,
+      "seconds": 11941.455376033206,
+      "known_correct_test_passes": 0,
+      "unknown_test_passes": 8,
+      "censored": 0
+    },
+    "primary-passing-fusion-10-attention-rank": {
+      "jobs": 72,
+      "completed": 72,
+      "seconds": 12681.09580877889,
+      "known_correct_test_passes": 0,
+      "unknown_test_passes": 6,
+      "censored": 0
+    }
+  },
+  "pilot_defects": 18,
+  "all_candidates_validated": true,
+  "utc": "2026-12-09T09:06:46.005519+00:00"
+}

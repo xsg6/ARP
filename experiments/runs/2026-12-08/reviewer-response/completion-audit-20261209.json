@@ -1,0 +1,272 @@
+{
+  "utc": "2026-12-09T10:59:43.974222+00:00",
+  "pipeline": {
+    "phase": "completed",
+    "pid": 2973676,
+    "utc": "2026-12-09T09:06:59.323029+00:00",
+    "stages": {
+      "training": true,
+      "test-inputs": true,
+      "download": true,
+      "apostle": true,
+      "compass": true,
+      "analysis": true,
+      "canary": true,
+      "live": true,
+      "final-analysis": true
+    },
+    "remaining": [
+      "Cross-generator fresh candidate generation and subsequent correctness assessment",
+      "Chronologically newer bugs whose fixes are after a verified generator training cutoff",
+      "Human annotation agreement and original unrecoverable study records",
+      "Native unchanged APOSTLE/ComPass reproduction; this run explicitly uses same-pool adaptations"
+    ],
+    "github_result_sync": "pending_next_chat_check"
+  },
+  "completed_jobs": 360,
+  "planned_jobs": 360,
+  "cohort_defects": 18,
+  "cohort_candidates": 408,
+  "cohort_known_correct": 0,
+  "cohort_known_correct_defects": [],
+  "job_statuses": {
+    "completed": 360
+  },
+  "retry_count": 0,
+  "validation_attempt_statuses": {
+    "compile_failed": 5338,
+    "tests_failed": 640,
+    "passed": 38
+  },
+  "known_correct_attempt_statuses": {},
+  "historical_passed_vs_fresh": {
+    "passed -> passed": 38
+  },
+  "goals": [
+    {
+      "goal": 0.9,
+      "method": "apostle_adapted",
+      "jobs": 36,
+      "seconds": 6723.51079028612,
+      "seconds_reduction_vs_generation": -0.06876585100349386,
+      "paired_mean_difference_seconds": 12.016662354348227,
+      "paired_descriptive95": [
+        6.660283935372072,
+        17.209786356211083
+      ],
+      "selected_candidates": 658,
+      "known_correct_selected": 0,
+      "fresh_known_correct_passes": 0
+    },
+    {
+      "goal": 0.9,
+      "method": "compass_adapted",
+      "jobs": 36,
+      "seconds": 6199.1102004935965,
+      "seconds_reduction_vs_generation": 0.014592599677670237,
+      "paired_mean_difference_seconds": -2.550020695444093,
+      "paired_descriptive95": [
+        -14.261071586439114,
+        8.944185765683912
+      ],
+      "selected_candidates": 590,
+      "known_correct_selected": 0,
+      "fresh_known_correct_passes": 0
+    },
+    {
+      "goal": 0.9,
+      "method": "generation",
+      "jobs": 36,
+      "seconds": 6290.910945529584,
+      "seconds_reduction_vs_generation": 0.0,
+      "paired_mean_difference_seconds": 0.0,
+      "paired_descriptive95": [
+        0.0,
+        0.0
+      ],
+      "selected_candidates": 658,
+      "known_correct_selected": 0,
+      "fresh_known_correct_passes": 0
+    },
+    {
+      "goal": 0.9,
+      "method": "primary-full-fusion-10-attention-rank",
+      "jobs": 36,
+      "seconds": 5079.644963670056,
+      "seconds_reduction_vs_generation": 0.1925422235900941,
+      "paired_mean_difference_seconds": -33.64627727387577,
+      "paired_descriptive95": [
+        -51.614505254009664,
+        -16.56019917560269
+      ],
+      "selected_candidates": 386,
+      "known_correct_selected": 0,
+      "fresh_known_correct_passes": 0
+    },
+    {
+      "goal": 0.9,
+      "method": "primary-passing-fusion-10-attention-rank",
+      "jobs": 36,
+      "seconds": 5964.671450808644,
+      "seconds_reduction_vs_generation": 0.05185886393015471,
+      "paired_mean_difference_seconds": -9.062208186692764,
+      "paired_descriptive95": [
+        -21.52211310554574,
+        2.5407755832210497
+      ],
+      "selected_candidates": 510,
+      "known_correct_selected": 0,
+      "fresh_known_correct_passes": 0
+    },
+    {
+      "goal": 0.95,
+      "method": "apostle_adapted",
+      "jobs": 36,
+      "seconds": 6577.188290128484,
+      "seconds_reduction_vs_generation": -0.03570378106386496,
+      "paired_mean_difference_seconds": 6.2981996456057665,
+      "paired_descriptive95": [
+        -0.7926376013440959,
+        12.978036787166557
+      ],
+      "selected_candidates": 674,
+      "known_correct_selected": 0,
+      "fresh_known_correct_passes": 0
+    },
+    {
+      "goal": 0.95,
+      "method": "compass_adapted",
+      "jobs": 36,
+      "seconds": 6593.385257742368,
+      "seconds_reduction_vs_generation": -0.03825430263318741,
+      "paired_mean_difference_seconds": 6.7481154126580805,
+      "paired_descriptive95": [
+        -3.5878423433789672,
+        18.13550317182187
+      ],
+      "selected_candidates": 638,
+      "known_correct_selected": 0,
+      "fresh_known_correct_passes": 0
+    },
+    {
+      "goal": 0.95,
+      "method": "generation",
+      "jobs": 36,
+      "seconds": 6350.453102886677,
+      "seconds_reduction_vs_generation": 0.0,
+      "paired_mean_difference_seconds": 0.0,
+      "paired_descriptive95": [
+        0.0,
+        0.0
+      ],
+      "selected_candidates": 674,
+      "known_correct_selected": 0,
+      "fresh_known_correct_passes": 0
+    },
+    {
+      "goal": 0.95,
+      "method": "primary-full-fusion-10-attention-rank",
+      "jobs": 36,
+      "seconds": 6861.810412363149,
+      "seconds_reduction_vs_generation": -0.08052296445493456,
+      "paired_mean_difference_seconds": 14.20436970767979,
+      "paired_descriptive95": [
+        2.2294630582179202,
+        29.283682644703536
+      ],
+      "selected_candidates": 638,
+      "known_correct_selected": 0,
+      "fresh_known_correct_passes": 0
+    },
+    {
+      "goal": 0.95,
+      "method": "primary-passing-fusion-10-attention-rank",
+      "jobs": 36,
+      "seconds": 6716.424357970245,
+      "seconds_reduction_vs_generation": -0.05762915640101518,
+      "paired_mean_difference_seconds": 10.16586819676579,
+      "paired_descriptive95": [
+        -4.513699976871268,
+        28.357512550542985
+      ],
+      "selected_candidates": 590,
+      "known_correct_selected": 0,
+      "fresh_known_correct_passes": 0
+    },
+    {
+      "goal": 0.99,
+      "method": "apostle_adapted",
+      "jobs": 36,
+      "seconds": 6577.188290128484,
+      "seconds_reduction_vs_generation": -0.03570378106386496,
+      "paired_mean_difference_seconds": 6.2981996456057665,
+      "paired_descriptive95": [
+        -0.7926376013440959,
+        12.978036787166557
+      ],
+      "selected_candidates": 674,
+      "known_correct_selected": 0,
+      "fresh_known_correct_passes": 0
+    },
+    {
+      "goal": 0.99,
+      "method": "compass_adapted",
+      "jobs": 36,
+      "seconds": 6593.385257742368,
+      "seconds_reduction_vs_generation": -0.03825430263318741,
+      "paired_mean_difference_seconds": 6.7481154126580805,
+      "paired_descriptive95": [
+        -3.5878423433789672,
+        18.13550317182187
+      ],
+      "selected_candidates": 638,
+      "known_correct_selected": 0,
+      "fresh_known_correct_passes": 0
+    },
+    {
+      "goal": 0.99,
+      "method": "generation",
+      "jobs": 36,
+      "seconds": 6350.453102886677,
+      "seconds_reduction_vs_generation": 0.0,
+      "paired_mean_difference_seconds": 0.0,
+      "paired_descriptive95": [
+        0.0,
+        0.0
+      ],
+      "selected_candidates": 674,
+      "known_correct_selected": 0,
+      "fresh_known_correct_passes": 0
+    },
+    {
+      "goal": 0.99,
+      "method": "primary-full-fusion-10-attention-rank",
+      "jobs": 36,
+      "seconds": 6861.810412363149,
+      "seconds_reduction_vs_generation": -0.08052296445493456,
+      "paired_mean_difference_seconds": 14.20436970767979,
+      "paired_descriptive95": [
+        2.2294630582179202,
+        29.283682644703536
+      ],
+      "selected_candidates": 638,
+      "known_correct_selected": 0,
+      "fresh_known_correct_passes": 0
+    },
+    {
+      "goal": 0.99,
+      "method": "primary-passing-fusion-10-attention-rank",
+      "jobs": 36,
+      "seconds": 6716.424357970245,
+      "seconds_reduction_vs_generation": -0.05762915640101518,
+      "paired_mean_difference_seconds": 10.16586819676579,
+      "paired_descriptive95": [
+        -4.513699976871268,
+        28.357512550542985
+      ],
+      "selected_candidates": 590,
+      "known_correct_selected": 0,
+      "fresh_known_correct_passes": 0
+    }
+  ]
+}

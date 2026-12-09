@@ -1,0 +1,23 @@
+{
+  "phase": "completed",
+  "pid": 2973676,
+  "utc": "2026-12-09T09:06:59.323029+00:00",
+  "stages": {
+    "training": true,
+    "test-inputs": true,
+    "download": true,
+    "apostle": true,
+    "compass": true,
+    "analysis": true,
+    "canary": true,
+    "live": true,
+    "final-analysis": true
+  },
+  "remaining": [
+    "Cross-generator fresh candidate generation and subsequent correctness assessment",
+    "Chronologically newer bugs whose fixes are after a verified generator training cutoff",
+    "Human annotation agreement and original unrecoverable study records",
+    "Native unchanged APOSTLE/ComPass reproduction; this run explicitly uses same-pool adaptations"
+  ],
+  "github_result_sync": "pending_next_chat_check"
+}
