@@ -1,0 +1,10 @@
+{
+  "phase": "running",
+  "pid": 3898660,
+  "utc": "2026-12-13T04:34:00.065616+00:00",
+  "completed": 1136,
+  "planned": 1970,
+  "current": "Math-51-primary-full-fusion-1-mean-rank-k19-r1",
+  "attempt": 1,
+  "resource": "/home/keyan/TYY/thesis-experiments/full-target-timing-20261209/live/logs/Math-51-primary-full-fusion-1-mean-rank-k19-r1-attempt1/resource.json"
+}

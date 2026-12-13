@@ -1,0 +1,1152 @@
+{
+  "utc": "2026-12-13T04:33:59.735414+00:00",
+  "expected": 1970,
+  "finished": 1136,
+  "statuses": {
+    "completed": 1136
+  },
+  "exploratory": true,
+  "known_correct_denominator": 58,
+  "known_repairable_denominator": 23,
+  "methods": {
+    "generation": {
+      "jobs": 227,
+      "completed": 227,
+      "seconds_including_retries": 60536.67315617204,
+      "retry_count": 0,
+      "candidate_statuses": {
+        "compile_failed": 3089,
+        "tests_failed": 796,
+        "passed": 182,
+        "test_timeout": 28,
+        "source_span_mismatch": 1
+      },
+      "repetitions": [
+        {
+          "repetition": 0,
+          "completed_defects": 197,
+          "selected_known_correct": 56,
+          "fresh_known_correct_passed": 56,
+          "fresh_unknown_passed": 84,
+          "retained_defects": 22,
+          "observed_known_correct_denominator": 58,
+          "full_cohort_retention": 0.9655172413793104
+        },
+        {
+          "repetition": 1,
+          "completed_defects": 30,
+          "selected_known_correct": 16,
+          "fresh_known_correct_passed": 16,
+          "fresh_unknown_passed": 11,
+          "retained_defects": 4,
+          "observed_known_correct_denominator": 18,
+          "full_cohort_retention": null
+        }
+      ]
+    },
+    "primary-full-fusion-10-attention-rank": {
+      "jobs": 227,
+      "completed": 227,
+      "seconds_including_retries": 65173.76300053578,
+      "retry_count": 0,
+      "candidate_statuses": {
+        "tests_failed": 803,
+        "compile_failed": 2839,
+        "passed": 178,
+        "test_timeout": 29,
+        "checkout_timeout": 1,
+        "source_span_mismatch": 1
+      },
+      "repetitions": [
+        {
+          "repetition": 0,
+          "completed_defects": 197,
+          "selected_known_correct": 56,
+          "fresh_known_correct_passed": 56,
+          "fresh_unknown_passed": 82,
+          "retained_defects": 23,
+          "observed_known_correct_denominator": 58,
+          "full_cohort_retention": 0.9655172413793104
+        },
+        {
+          "repetition": 1,
+          "completed_defects": 30,
+          "selected_known_correct": 16,
+          "fresh_known_correct_passed": 16,
+          "fresh_unknown_passed": 12,
+          "retained_defects": 5,
+          "observed_known_correct_denominator": 18,
+          "full_cohort_retention": null
+        }
+      ]
+    },
+    "primary-passing-fusion-10-attention-rank": {
+      "jobs": 227,
+      "completed": 227,
+      "seconds_including_retries": 59566.685745604336,
+      "retry_count": 0,
+      "candidate_statuses": {
+        "passed": 160,
+        "compile_failed": 2661,
+        "tests_failed": 723,
+        "test_timeout": 30,
+        "source_span_mismatch": 1,
+        "checkout_timeout": 1
+      },
+      "repetitions": [
+        {
+          "repetition": 0,
+          "completed_defects": 197,
+          "selected_known_correct": 52,
+          "fresh_known_correct_passed": 52,
+          "fresh_unknown_passed": 75,
+          "retained_defects": 23,
+          "observed_known_correct_denominator": 58,
+          "full_cohort_retention": 0.896551724137931
+        },
+        {
+          "repetition": 1,
+          "completed_defects": 30,
+          "selected_known_correct": 13,
+          "fresh_known_correct_passed": 13,
+          "fresh_unknown_passed": 12,
+          "retained_defects": 5,
+          "observed_known_correct_denominator": 18,
+          "full_cohort_retention": null
+        }
+      ]
+    },
+    "primary-full-fusion-1-mean-rank": {
+      "jobs": 227,
+      "completed": 227,
+      "seconds_including_retries": 62905.5860071918,
+      "retry_count": 1,
+      "candidate_statuses": {
+        "compile_failed": 2757,
+        "tests_failed": 768,
+        "passed": 164,
+        "test_timeout": 28,
+        "source_span_mismatch": 1
+      },
+      "repetitions": [
+        {
+          "repetition": 0,
+          "completed_defects": 197,
+          "selected_known_correct": 51,
+          "fresh_known_correct_passed": 51,
+          "fresh_unknown_passed": 76,
+          "retained_defects": 21,
+          "observed_known_correct_denominator": 58,
+          "full_cohort_retention": 0.8793103448275862
+        },
+        {
+          "repetition": 1,
+          "completed_defects": 30,
+          "selected_known_correct": 13,
+          "fresh_known_correct_passed": 13,
+          "fresh_unknown_passed": 11,
+          "retained_defects": 5,
+          "observed_known_correct_denominator": 18,
+          "full_cohort_retention": null
+        }
+      ]
+    },
+    "compass_adapted": {
+      "jobs": 228,
+      "completed": 228,
+      "seconds_including_retries": 61051.00684721023,
+      "retry_count": 0,
+      "candidate_statuses": {
+        "tests_failed": 729,
+        "passed": 156,
+        "compile_failed": 2955,
+        "test_timeout": 30,
+        "source_span_mismatch": 1
+      },
+      "repetitions": [
+        {
+          "repetition": 0,
+          "completed_defects": 197,
+          "selected_known_correct": 53,
+          "fresh_known_correct_passed": 53,
+          "fresh_unknown_passed": 67,
+          "retained_defects": 20,
+          "observed_known_correct_denominator": 58,
+          "full_cohort_retention": 0.9137931034482759
+        },
+        {
+          "repetition": 1,
+          "completed_defects": 31,
+          "selected_known_correct": 16,
+          "fresh_known_correct_passed": 16,
+          "fresh_unknown_passed": 7,
+          "retained_defects": 5,
+          "observed_known_correct_denominator": 18,
+          "full_cohort_retention": null
+        }
+      ]
+    }
+  },
+  "paired": [
+    {
+      "method": "primary-full-fusion-10-attention-rank",
+      "stratum": "all_target",
+      "paired_defects": 30,
+      "expected_defects": 197,
+      "complete": false,
+      "mean_difference": 34.40334870199052,
+      "descriptive95": [
+        16.37343790288898,
+        55.944082658890814
+      ],
+      "seconds_reduction": -0.14902128345460808,
+      "pairs": [
+        {
+          "defect": "Chart-12",
+          "generation": 99.72184162354097,
+          "method": 119.37485222844407,
+          "difference": 19.653010604903102
+        },
+        {
+          "defect": "Chart-14",
+          "generation": 300.3001199779101,
+          "method": 273.086663054768,
+          "difference": -27.213456923142076
+        },
+        {
+          "defect": "Chart-26",
+          "generation": 215.7089989632368,
+          "method": 224.60086825024337,
+          "difference": 8.891869287006557
+        },
+        {
+          "defect": "Lang-12",
+          "generation": 100.75401298888028,
+          "method": 155.44418212398887,
+          "difference": 54.69016913510859
+        },
+        {
+          "defect": "Lang-13",
+          "generation": 159.5563076082617,
+          "method": 199.4111237875186,
+          "difference": 39.854816179256886
+        },
+        {
+          "defect": "Lang-38",
+          "generation": 152.38198504177853,
+          "method": 147.758446670603,
+          "difference": -4.623538371175528
+        },
+        {
+          "defect": "Lang-47",
+          "generation": 158.25219743745402,
+          "method": 177.72215420659631,
+          "difference": 19.4699567691423
+        },
+        {
+          "defect": "Lang-50",
+          "generation": 180.56187633052468,
+          "method": 184.2767149922438,
+          "difference": 3.7148386617191136
+        },
+        {
+          "defect": "Lang-51",
+          "generation": 245.54549195244908,
+          "method": 264.6724269175902,
+          "difference": 19.126934965141118
+        },
+        {
+          "defect": "Lang-58",
+          "generation": 42.55959398671985,
+          "method": 73.48326297150925,
+          "difference": 30.9236689847894
+        },
+        {
+          "defect": "Lang-8",
+          "generation": 57.10787226911634,
+          "method": 87.60956792486832,
+          "difference": 30.501695655751973
+        },
+        {
+          "defect": "Lang-9",
+          "generation": 363.4548179563135,
+          "method": 337.0842762286775,
+          "difference": -26.37054172763601
+        },
+        {
+          "defect": "Math-106",
+          "generation": 226.7974762977101,
+          "method": 247.5151830050163,
+          "difference": 20.717706707306206
+        },
+        {
+          "defect": "Math-12",
+          "generation": 143.52078632917255,
+          "method": 171.13287167204544,
+          "difference": 27.612085342872888
+        },
+        {
+          "defect": "Math-15",
+          "generation": 195.92534324433655,
+          "method": 429.28740330133587,
+          "difference": 233.36206005699933
+        },
+        {
+          "defect": "Math-18",
+          "generation": 138.63934782426804,
+          "method": 249.3958568223752,
+          "difference": 110.75650899810717
+        },
+        {
+          "defect": "Math-19",
+          "generation": 177.0487798685208,
+          "method": 179.63012819550931,
+          "difference": 2.5813483269885182
+        },
+        {
+          "defect": "Math-25",
+          "generation": 374.77096861368045,
+          "method": 455.6564385718666,
+          "difference": 80.88546995818615
+        },
+        {
+          "defect": "Math-4",
+          "generation": 1312.896502984222,
+          "method": 1333.9726005797274,
+          "difference": 21.076097595505416
+        },
+        {
+          "defect": "Math-41",
+          "generation": 127.35164498863742,
+          "method": 154.39843997871503,
+          "difference": 27.046794990077615
+        },
+        {
+          "defect": "Math-48",
+          "generation": 320.85823026904836,
+          "method": 517.9081190321594,
+          "difference": 197.04988876311108
+        },
+        {
+          "defect": "Math-57",
+          "generation": 353.25903700850904,
+          "method": 354.35900260461494,
+          "difference": 1.0999655961059034
+        },
+        {
+          "defect": "Math-59",
+          "generation": 442.0560613726266,
+          "method": 455.543299024459,
+          "difference": 13.487237651832402
+        },
+        {
+          "defect": "Math-66",
+          "generation": 108.21354853315279,
+          "method": 131.4936997378245,
+          "difference": 23.28015120467171
+        },
+        {
+          "defect": "Math-67",
+          "generation": 98.54147125268355,
+          "method": 139.8856056011282,
+          "difference": 41.34413434844464
+        },
+        {
+          "defect": "Math-70",
+          "generation": 157.0597026287578,
+          "method": 152.37331552803516,
+          "difference": -4.686387100722641
+        },
+        {
+          "defect": "Math-73",
+          "generation": 213.91284092189744,
+          "method": 220.65665872814134,
+          "difference": 6.7438178062438965
+        },
+        {
+          "defect": "Math-80",
+          "generation": 183.99117413908243,
+          "method": 211.37946860445663,
+          "difference": 27.3882944653742
+        },
+        {
+          "defect": "Math-81",
+          "generation": 152.59729948220775,
+          "method": 160.18265696801245,
+          "difference": 7.585357485804707
+        },
+        {
+          "defect": "Math-93",
+          "generation": 122.51409659488127,
+          "method": 148.66460223682225,
+          "difference": 26.15050564194098
+        }
+      ]
+    },
+    {
+      "method": "primary-full-fusion-10-attention-rank",
+      "stratum": "known_repairable",
+      "paired_defects": 5,
+      "expected_defects": 23,
+      "complete": false,
+      "mean_difference": 15.210135620366781,
+      "descriptive95": [
+        4.838941725622862,
+        23.140744043514132
+      ],
+      "seconds_reduction": -0.03328389211893401,
+      "pairs": [
+        {
+          "defect": "Lang-51",
+          "generation": 245.54549195244908,
+          "method": 264.6724269175902,
+          "difference": 19.126934965141118
+        },
+        {
+          "defect": "Math-4",
+          "generation": 1312.896502984222,
+          "method": 1333.9726005797274,
+          "difference": 21.076097595505416
+        },
+        {
+          "defect": "Math-41",
+          "generation": 127.35164498863742,
+          "method": 154.39843997871503,
+          "difference": 27.046794990077615
+        },
+        {
+          "defect": "Math-59",
+          "generation": 442.0560613726266,
+          "method": 455.543299024459,
+          "difference": 13.487237651832402
+        },
+        {
+          "defect": "Math-70",
+          "generation": 157.0597026287578,
+          "method": 152.37331552803516,
+          "difference": -4.686387100722641
+        }
+      ]
+    },
+    {
+      "method": "primary-passing-fusion-10-attention-rank",
+      "stratum": "all_target",
+      "paired_defects": 30,
+      "expected_defects": 197,
+      "complete": false,
+      "mean_difference": -3.200267644179985,
+      "descriptive95": [
+        -31.61834505193828,
+        19.01699257562442
+      ],
+      "seconds_reduction": 0.01386225497596294,
+      "pairs": [
+        {
+          "defect": "Chart-12",
+          "generation": 99.72184162354097,
+          "method": 114.15392719907686,
+          "difference": 14.432085575535893
+        },
+        {
+          "defect": "Chart-14",
+          "generation": 300.3001199779101,
+          "method": 264.40785449929535,
+          "difference": -35.89226547861472
+        },
+        {
+          "defect": "Chart-26",
+          "generation": 215.7089989632368,
+          "method": 215.09305806970224,
+          "difference": -0.6159408935345709
+        },
+        {
+          "defect": "Lang-12",
+          "generation": 100.75401298888028,
+          "method": 126.62409539846703,
+          "difference": 25.870082409586757
+        },
+        {
+          "defect": "Lang-13",
+          "generation": 159.5563076082617,
+          "method": 162.5461762114428,
+          "difference": 2.989868603181094
+        },
+        {
+          "defect": "Lang-38",
+          "generation": 152.38198504177853,
+          "method": 207.15682460181415,
+          "difference": 54.774839560035616
+        },
+        {
+          "defect": "Lang-47",
+          "generation": 158.25219743745402,
+          "method": 165.02772433776408,
+          "difference": 6.775526900310069
+        },
+        {
+          "defect": "Lang-50",
+          "generation": 180.56187633052468,
+          "method": 177.7348251803778,
+          "difference": -2.827051150146872
+        },
+        {
+          "defect": "Lang-51",
+          "generation": 245.54549195244908,
+          "method": 202.75565511872992,
+          "difference": -42.789836833719164
+        },
+        {
+          "defect": "Lang-58",
+          "generation": 42.55959398671985,
+          "method": 52.952162192203104,
+          "difference": 10.392568205483258
+        },
+        {
+          "defect": "Lang-8",
+          "generation": 57.10787226911634,
+          "method": 76.99153627734631,
+          "difference": 19.88366400822997
+        },
+        {
+          "defect": "Lang-9",
+          "generation": 363.4548179563135,
+          "method": 289.21829993557185,
+          "difference": -74.23651802074164
+        },
+        {
+          "defect": "Math-106",
+          "generation": 226.7974762977101,
+          "method": 241.37650458933786,
+          "difference": 14.579028291627765
+        },
+        {
+          "defect": "Math-12",
+          "generation": 143.52078632917255,
+          "method": 134.27085545100272,
+          "difference": -9.249930878169835
+        },
+        {
+          "defect": "Math-15",
+          "generation": 195.92534324433655,
+          "method": 155.41250550793484,
+          "difference": -40.51283773640171
+        },
+        {
+          "defect": "Math-18",
+          "generation": 138.63934782426804,
+          "method": 149.6854525669478,
+          "difference": 11.046104742679745
+        },
+        {
+          "defect": "Math-19",
+          "generation": 177.0487798685208,
+          "method": 185.90605740854517,
+          "difference": 8.85727754002437
+        },
+        {
+          "defect": "Math-25",
+          "generation": 374.77096861368045,
+          "method": 486.6009033769369,
+          "difference": 111.82993476325646
+        },
+        {
+          "defect": "Math-4",
+          "generation": 1312.896502984222,
+          "method": 963.8679478992708,
+          "difference": -349.0285550849512
+        },
+        {
+          "defect": "Math-41",
+          "generation": 127.35164498863742,
+          "method": 161.12869567191228,
+          "difference": 33.777050683274865
+        },
+        {
+          "defect": "Math-48",
+          "generation": 320.85823026904836,
+          "method": 409.6651777047664,
+          "difference": 88.80694743571803
+        },
+        {
+          "defect": "Math-57",
+          "generation": 353.25903700850904,
+          "method": 365.9606382576749,
+          "difference": 12.701601249165833
+        },
+        {
+          "defect": "Math-59",
+          "generation": 442.0560613726266,
+          "method": 449.3055591052398,
+          "difference": 7.249497732613236
+        },
+        {
+          "defect": "Math-66",
+          "generation": 108.21354853315279,
+          "method": 110.58620449434966,
+          "difference": 2.3726559611968696
+        },
+        {
+          "defect": "Math-67",
+          "generation": 98.54147125268355,
+          "method": 121.14222101122141,
+          "difference": 22.60074975853786
+        },
+        {
+          "defect": "Math-70",
+          "generation": 157.0597026287578,
+          "method": 162.83089794032276,
+          "difference": 5.771195311564952
+        },
+        {
+          "defect": "Math-73",
+          "generation": 213.91284092189744,
+          "method": 201.97135405568406,
+          "difference": -11.941486866213381
+        },
+        {
+          "defect": "Math-80",
+          "generation": 183.99117413908243,
+          "method": 172.92991555202752,
+          "difference": -11.061258587054908
+        },
+        {
+          "defect": "Math-81",
+          "generation": 152.59729948220775,
+          "method": 147.90059575019404,
+          "difference": -4.696703732013702
+        },
+        {
+          "defect": "Math-93",
+          "generation": 122.51409659488127,
+          "method": 154.6477737990208,
+          "difference": 32.13367720413953
+        }
+      ]
+    },
+    {
+      "method": "primary-passing-fusion-10-attention-rank",
+      "stratum": "known_repairable",
+      "paired_defects": 5,
+      "expected_defects": 23,
+      "complete": false,
+      "mean_difference": -69.00412963824347,
+      "descriptive95": [
+        -211.2196902810596,
+        17.56485842866823
+      ],
+      "seconds_reduction": 0.15099970598321666,
+      "pairs": [
+        {
+          "defect": "Lang-51",
+          "generation": 245.54549195244908,
+          "method": 202.75565511872992,
+          "difference": -42.789836833719164
+        },
+        {
+          "defect": "Math-4",
+          "generation": 1312.896502984222,
+          "method": 963.8679478992708,
+          "difference": -349.0285550849512
+        },
+        {
+          "defect": "Math-41",
+          "generation": 127.35164498863742,
+          "method": 161.12869567191228,
+          "difference": 33.777050683274865
+        },
+        {
+          "defect": "Math-59",
+          "generation": 442.0560613726266,
+          "method": 449.3055591052398,
+          "difference": 7.249497732613236
+        },
+        {
+          "defect": "Math-70",
+          "generation": 157.0597026287578,
+          "method": 162.83089794032276,
+          "difference": 5.771195311564952
+        }
+      ]
+    },
+    {
+      "method": "primary-full-fusion-1-mean-rank",
+      "stratum": "all_target",
+      "paired_defects": 30,
+      "expected_defects": 197,
+      "complete": false,
+      "mean_difference": 16.985319678392262,
+      "descriptive95": [
+        -10.63697042371806,
+        50.012407103245316
+      ],
+      "seconds_reduction": -0.07357348147374898,
+      "pairs": [
+        {
+          "defect": "Chart-12",
+          "generation": 99.72184162354097,
+          "method": 108.8550731674768,
+          "difference": 9.133231543935835
+        },
+        {
+          "defect": "Chart-14",
+          "generation": 300.3001199779101,
+          "method": 247.83580206381157,
+          "difference": -52.4643179140985
+        },
+        {
+          "defect": "Chart-26",
+          "generation": 215.7089989632368,
+          "method": 230.85217626113445,
+          "difference": 15.143177297897637
+        },
+        {
+          "defect": "Lang-12",
+          "generation": 100.75401298888028,
+          "method": 122.09278213698417,
+          "difference": 21.338769148103893
+        },
+        {
+          "defect": "Lang-13",
+          "generation": 159.5563076082617,
+          "method": 170.2897713012062,
+          "difference": 10.733463692944497
+        },
+        {
+          "defect": "Lang-38",
+          "generation": 152.38198504177853,
+          "method": 143.65620136028156,
+          "difference": -8.725783681496978
+        },
+        {
+          "defect": "Lang-47",
+          "generation": 158.25219743745402,
+          "method": 164.5579153392464,
+          "difference": 6.305717901792377
+        },
+        {
+          "defect": "Lang-50",
+          "generation": 180.56187633052468,
+          "method": 169.71294414112344,
+          "difference": -10.84893218940124
+        },
+        {
+          "defect": "Lang-51",
+          "generation": 245.54549195244908,
+          "method": 213.29856553673744,
+          "difference": -32.24692641571164
+        },
+        {
+          "defect": "Lang-58",
+          "generation": 42.55959398671985,
+          "method": 52.720678843557835,
+          "difference": 10.161084856837988
+        },
+        {
+          "defect": "Lang-8",
+          "generation": 57.10787226911634,
+          "method": 81.36355330469087,
+          "difference": 24.255681035574526
+        },
+        {
+          "defect": "Lang-9",
+          "generation": 363.4548179563135,
+          "method": 284.3906307532452,
+          "difference": -79.06418720306829
+        },
+        {
+          "defect": "Math-106",
+          "generation": 226.7974762977101,
+          "method": 236.5456864493899,
+          "difference": 9.748210151679814
+        },
+        {
+          "defect": "Math-12",
+          "generation": 143.52078632917255,
+          "method": 156.7535918429494,
+          "difference": 13.232805513776839
+        },
+        {
+          "defect": "Math-15",
+          "generation": 195.92534324433655,
+          "method": 519.1144807781093,
+          "difference": 323.18913753377274
+        },
+        {
+          "defect": "Math-18",
+          "generation": 138.63934782426804,
+          "method": 151.23200922552496,
+          "difference": 12.592661401256919
+        },
+        {
+          "defect": "Math-19",
+          "generation": 177.0487798685208,
+          "method": 173.03986951243132,
+          "difference": -4.008910356089473
+        },
+        {
+          "defect": "Math-25",
+          "generation": 374.77096861368045,
+          "method": 611.4027934581973,
+          "difference": 236.6318248445168
+        },
+        {
+          "defect": "Math-4",
+          "generation": 1312.896502984222,
+          "method": 1128.5200000102632,
+          "difference": -184.37650297395885
+        },
+        {
+          "defect": "Math-41",
+          "generation": 127.35164498863742,
+          "method": 154.7605483965017,
+          "difference": 27.408903407864273
+        },
+        {
+          "defect": "Math-48",
+          "generation": 320.85823026904836,
+          "method": 407.8968517095782,
+          "difference": 87.03862144052982
+        },
+        {
+          "defect": "Math-57",
+          "generation": 353.25903700850904,
+          "method": 368.75310605950654,
+          "difference": 15.494069050997496
+        },
+        {
+          "defect": "Math-59",
+          "generation": 442.0560613726266,
+          "method": 467.29512551240623,
+          "difference": 25.239064139779657
+        },
+        {
+          "defect": "Math-66",
+          "generation": 108.21354853315279,
+          "method": 127.16747618187219,
+          "difference": 18.9539276487194
+        },
+        {
+          "defect": "Math-67",
+          "generation": 98.54147125268355,
+          "method": 139.86007154919207,
+          "difference": 41.31860029650852
+        },
+        {
+          "defect": "Math-70",
+          "generation": 157.0597026287578,
+          "method": 159.41927685309201,
+          "difference": 2.35957422433421
+        },
+        {
+          "defect": "Math-73",
+          "generation": 213.91284092189744,
+          "method": 199.37220297614112,
+          "difference": -14.540637945756316
+        },
+        {
+          "defect": "Math-80",
+          "generation": 183.99117413908243,
+          "method": 153.60944398958236,
+          "difference": -30.381730149500072
+        },
+        {
+          "defect": "Math-81",
+          "generation": 152.59729948220775,
+          "method": 154.3037649076432,
+          "difference": 1.7064654254354537
+        },
+        {
+          "defect": "Math-93",
+          "generation": 122.51409659488127,
+          "method": 136.74662521947175,
+          "difference": 14.232528624590486
+        }
+      ]
+    },
+    {
+      "method": "primary-full-fusion-1-mean-rank",
+      "stratum": "known_repairable",
+      "paired_defects": 5,
+      "expected_defects": 23,
+      "complete": false,
+      "mean_difference": -32.32317752353847,
+      "descriptive95": [
+        -111.59350638594478,
+        21.107983206647955
+      ],
+      "seconds_reduction": 0.07073185805089255,
+      "pairs": [
+        {
+          "defect": "Lang-51",
+          "generation": 245.54549195244908,
+          "method": 213.29856553673744,
+          "difference": -32.24692641571164
+        },
+        {
+          "defect": "Math-4",
+          "generation": 1312.896502984222,
+          "method": 1128.5200000102632,
+          "difference": -184.37650297395885
+        },
+        {
+          "defect": "Math-41",
+          "generation": 127.35164498863742,
+          "method": 154.7605483965017,
+          "difference": 27.408903407864273
+        },
+        {
+          "defect": "Math-59",
+          "generation": 442.0560613726266,
+          "method": 467.29512551240623,
+          "difference": 25.239064139779657
+        },
+        {
+          "defect": "Math-70",
+          "generation": 157.0597026287578,
+          "method": 159.41927685309201,
+          "difference": 2.35957422433421
+        }
+      ]
+    },
+    {
+      "method": "compass_adapted",
+      "stratum": "all_target",
+      "paired_defects": 30,
+      "expected_defects": 197,
+      "complete": false,
+      "mean_difference": -7.973984770632039,
+      "descriptive95": [
+        -21.778138824538715,
+        5.356661373216971
+      ],
+      "seconds_reduction": 0.034540051756599244,
+      "pairs": [
+        {
+          "defect": "Chart-12",
+          "generation": 99.72184162354097,
+          "method": 106.07009451696649,
+          "difference": 6.348252893425524
+        },
+        {
+          "defect": "Chart-14",
+          "generation": 300.3001199779101,
+          "method": 281.2930648806505,
+          "difference": -19.00705509725958
+        },
+        {
+          "defect": "Chart-26",
+          "generation": 215.7089989632368,
+          "method": 150.5163235096261,
+          "difference": -65.19267545361072
+        },
+        {
+          "defect": "Lang-12",
+          "generation": 100.75401298888028,
+          "method": 113.5096977665089,
+          "difference": 12.75568477762863
+        },
+        {
+          "defect": "Lang-13",
+          "generation": 159.5563076082617,
+          "method": 153.93534141313285,
+          "difference": -5.620966195128858
+        },
+        {
+          "defect": "Lang-38",
+          "generation": 152.38198504177853,
+          "method": 150.76307645300403,
+          "difference": -1.6189085887745023
+        },
+        {
+          "defect": "Lang-47",
+          "generation": 158.25219743745402,
+          "method": 156.59047884866595,
+          "difference": -1.6617185887880623
+        },
+        {
+          "defect": "Lang-50",
+          "generation": 180.56187633052468,
+          "method": 170.74765208689496,
+          "difference": -9.814224243629724
+        },
+        {
+          "defect": "Lang-51",
+          "generation": 245.54549195244908,
+          "method": 180.26765075325966,
+          "difference": -65.27784119918942
+        },
+        {
+          "defect": "Lang-58",
+          "generation": 42.55959398671985,
+          "method": 58.01760369585827,
+          "difference": 15.458009709138423
+        },
+        {
+          "defect": "Lang-8",
+          "generation": 57.10787226911634,
+          "method": 77.63528451602906,
+          "difference": 20.527412246912718
+        },
+        {
+          "defect": "Lang-9",
+          "generation": 363.4548179563135,
+          "method": 319.4582295976579,
+          "difference": -43.99658835865557
+        },
+        {
+          "defect": "Math-106",
+          "generation": 226.7974762977101,
+          "method": 223.0246901717037,
+          "difference": -3.7727861260063946
+        },
+        {
+          "defect": "Math-12",
+          "generation": 143.52078632917255,
+          "method": 146.36244978848845,
+          "difference": 2.841663459315896
+        },
+        {
+          "defect": "Math-15",
+          "generation": 195.92534324433655,
+          "method": 145.75622940715402,
+          "difference": -50.16911383718252
+        },
+        {
+          "defect": "Math-18",
+          "generation": 138.63934782426804,
+          "method": 140.73978713573888,
+          "difference": 2.1004393114708364
+        },
+        {
+          "defect": "Math-19",
+          "generation": 177.0487798685208,
+          "method": 164.53690093569458,
+          "difference": -12.511878932826221
+        },
+        {
+          "defect": "Math-25",
+          "generation": 374.77096861368045,
+          "method": 269.9009614652023,
+          "difference": -104.87000714847818
+        },
+        {
+          "defect": "Math-4",
+          "generation": 1312.896502984222,
+          "method": 1222.1316445334814,
+          "difference": -90.76485845074058
+        },
+        {
+          "defect": "Math-41",
+          "generation": 127.35164498863742,
+          "method": 145.85641713626683,
+          "difference": 18.50477214762941
+        },
+        {
+          "defect": "Math-48",
+          "generation": 320.85823026904836,
+          "method": 410.20270295487717,
+          "difference": 89.3444726858288
+        },
+        {
+          "defect": "Math-57",
+          "generation": 353.25903700850904,
+          "method": 357.5421655732207,
+          "difference": 4.28312856471166
+        },
+        {
+          "defect": "Math-59",
+          "generation": 442.0560613726266,
+          "method": 456.28551617404446,
+          "difference": 14.229454801417887
+        },
+        {
+          "defect": "Math-66",
+          "generation": 108.21354853315279,
+          "method": 122.66539265820757,
+          "difference": 14.451844125054777
+        },
+        {
+          "defect": "Math-67",
+          "generation": 98.54147125268355,
+          "method": 113.47066416963935,
+          "difference": 14.929192916955799
+        },
+        {
+          "defect": "Math-70",
+          "generation": 157.0597026287578,
+          "method": 173.83146761870012,
+          "difference": 16.771764989942312
+        },
+        {
+          "defect": "Math-73",
+          "generation": 213.91284092189744,
+          "method": 221.89833023026586,
+          "difference": 7.985489308368415
+        },
+        {
+          "defect": "Math-80",
+          "generation": 183.99117413908243,
+          "method": 189.89183068741113,
+          "difference": 5.900656548328698
+        },
+        {
+          "defect": "Math-81",
+          "generation": 152.59729948220775,
+          "method": 132.25950413336977,
+          "difference": -20.33779534883797
+        },
+        {
+          "defect": "Math-93",
+          "generation": 122.51409659488127,
+          "method": 131.47873255889863,
+          "difference": 8.964635964017361
+        }
+      ]
+    },
+    {
+      "method": "compass_adapted",
+      "stratum": "known_repairable",
+      "paired_defects": 5,
+      "expected_defects": 23,
+      "complete": false,
+      "mean_difference": -21.307341542188077,
+      "descriptive95": [
+        -64.16013031229377,
+        16.956505815312266
+      ],
+      "seconds_reduction": 0.04662622838693453,
+      "pairs": [
+        {
+          "defect": "Lang-51",
+          "generation": 245.54549195244908,
+          "method": 180.26765075325966,
+          "difference": -65.27784119918942
+        },
+        {
+          "defect": "Math-4",
+          "generation": 1312.896502984222,
+          "method": 1222.1316445334814,
+          "difference": -90.76485845074058
+        },
+        {
+          "defect": "Math-41",
+          "generation": 127.35164498863742,
+          "method": 145.85641713626683,
+          "difference": 18.50477214762941
+        },
+        {
+          "defect": "Math-59",
+          "generation": 442.0560613726266,
+          "method": 456.28551617404446,
+          "difference": 14.229454801417887
+        },
+        {
+          "defect": "Math-70",
+          "generation": 157.0597026287578,
+          "method": 173.83146761870012,
+          "difference": 16.771764989942312
+        }
+      ]
+    }
+  ]
+}

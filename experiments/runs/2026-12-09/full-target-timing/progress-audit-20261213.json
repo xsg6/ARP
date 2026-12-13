@@ -1,0 +1,374 @@
+{
+  "utc": "2026-12-13T04:52:37.440458+00:00",
+  "status": {
+    "phase": "running",
+    "pid": 3898660,
+    "utc": "2026-12-13T04:34:00.065616+00:00",
+    "completed": 1136,
+    "planned": 1970,
+    "current": "Math-51-primary-full-fusion-1-mean-rank-k19-r1",
+    "attempt": 1,
+    "resource": "/home/keyan/TYY/thesis-experiments/full-target-timing-20261209/live/logs/Math-51-primary-full-fusion-1-mean-rank-k19-r1-attempt1/resource.json"
+  },
+  "finished": 1136,
+  "first_repetition": {
+    "generation": {
+      "jobs": 197,
+      "hours": 14.878420057118507,
+      "seconds": 53562.31220562663,
+      "change_vs_generation": 0.0,
+      "paired_mean_difference_seconds": 0.0,
+      "paired_descriptive95": [
+        0.0,
+        0.0
+      ],
+      "selected_candidates": 3546,
+      "known_correct_selected": 56,
+      "known_correct_passed": 56,
+      "known_correct_denominator": 58,
+      "known_repairable_covered": 22,
+      "unknown_passed": 84,
+      "candidate_statuses": {
+        "compile_failed": 2643,
+        "tests_failed": 719,
+        "passed": 155,
+        "test_timeout": 28,
+        "source_span_mismatch": 1
+      },
+      "feature_seconds": 0.5834971992298961,
+      "retry_count": 0
+    },
+    "primary-full-fusion-10-attention-rank": {
+      "jobs": 197,
+      "hours": 15.913445826565278,
+      "seconds": 57288.404975635,
+      "change_vs_generation": 0.06956556983021644,
+      "paired_mean_difference_seconds": 18.914176497504418,
+      "paired_descriptive95": [
+        4.978340252897073,
+        32.223425287640836
+      ],
+      "selected_candidates": 3335,
+      "known_correct_selected": 56,
+      "known_correct_passed": 56,
+      "known_correct_denominator": 58,
+      "known_repairable_covered": 23,
+      "unknown_passed": 82,
+      "candidate_statuses": {
+        "tests_failed": 721,
+        "compile_failed": 2433,
+        "passed": 150,
+        "test_timeout": 29,
+        "checkout_timeout": 1,
+        "source_span_mismatch": 1
+      },
+      "feature_seconds": 4349.335657463409,
+      "retry_count": 0
+    },
+    "primary-passing-fusion-10-attention-rank": {
+      "jobs": 197,
+      "hours": 14.681275014312318,
+      "seconds": 52852.59005152434,
+      "change_vs_generation": -0.013250401726080274,
+      "paired_mean_difference_seconds": -3.6026505284380113,
+      "paired_descriptive95": [
+        -17.713633222196744,
+        9.527332869689761
+      ],
+      "selected_candidates": 3098,
+      "known_correct_selected": 52,
+      "known_correct_passed": 52,
+      "known_correct_denominator": 58,
+      "known_repairable_covered": 23,
+      "unknown_passed": 75,
+      "candidate_statuses": {
+        "passed": 135,
+        "compile_failed": 2278,
+        "tests_failed": 653,
+        "test_timeout": 30,
+        "source_span_mismatch": 1,
+        "checkout_timeout": 1
+      },
+      "feature_seconds": 4549.400124434382,
+      "retry_count": 0
+    },
+    "primary-full-fusion-1-mean-rank": {
+      "jobs": 197,
+      "hours": 15.402861675698983,
+      "seconds": 55450.30203251634,
+      "change_vs_generation": 0.035248475077806374,
+      "paired_mean_difference_seconds": 9.583704705023901,
+      "paired_descriptive95": [
+        -5.507186317662614,
+        23.70542610579331
+      ],
+      "selected_candidates": 3220,
+      "known_correct_selected": 51,
+      "known_correct_passed": 51,
+      "known_correct_denominator": 58,
+      "known_repairable_covered": 21,
+      "unknown_passed": 76,
+      "candidate_statuses": {
+        "compile_failed": 2360,
+        "passed": 140,
+        "tests_failed": 691,
+        "test_timeout": 28,
+        "source_span_mismatch": 1
+      },
+      "feature_seconds": 4489.912832917646,
+      "retry_count": 1
+    },
+    "compass_adapted": {
+      "jobs": 197,
+      "hours": 14.682995758679075,
+      "seconds": 52858.78473124467,
+      "change_vs_generation": -0.013134748023593712,
+      "paired_mean_difference_seconds": -3.5712054537155375,
+      "paired_descriptive95": [
+        -14.206040289960825,
+        6.450156528926056
+      ],
+      "selected_candidates": 3335,
+      "known_correct_selected": 53,
+      "known_correct_passed": 53,
+      "known_correct_denominator": 58,
+      "known_repairable_covered": 20,
+      "unknown_passed": 67,
+      "candidate_statuses": {
+        "tests_failed": 649,
+        "passed": 133,
+        "compile_failed": 2522,
+        "test_timeout": 30,
+        "source_span_mismatch": 1
+      },
+      "feature_seconds": 2234.1694164769724,
+      "retry_count": 0
+    }
+  },
+  "retries": [
+    {
+      "key": "Math-4-primary-full-fusion-1-mean-rank-k19-r0",
+      "total_seconds": 1140.9576378539205,
+      "attempts": [
+        {
+          "number": 1,
+          "status": "infrastructure_error",
+          "returncode": 1,
+          "seconds": 24.90377587080002,
+          "logs": "/home/keyan/TYY/thesis-experiments/full-target-timing-20261209/live/logs/Math-4-primary-full-fusion-1-mean-rank-k19-r0-attempt1",
+          "worker_tail": "*kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/keyan/TYY/.venv/lib/python3.12/site-packages/accelerate/hooks.py\", line 175, in new_forward\n    output = module._old_forward(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/keyan/TYY/.venv/lib/python3.12/site-packages/transformers/models/qwen2/modeling_qwen2.py\", line 46, in forward\n    down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))\n                                                                ^^^^^^^^^^^^^^^\n  File \"/home/keyan/TYY/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/keyan/TYY/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/keyan/TYY/.venv/lib/python3.12/site-packages/accelerate/hooks.py\", line 170, in new_forward\n    args, kwargs = module._hf_hook.pre_forward(module, *args, **kwargs)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/keyan/TYY/.venv/lib/python3.12/site-packages/accelerate/hooks.py\", line 360, in pre_forward\n    set_module_tensor_to_device(\n  File \"/home/keyan/TYY/.venv/lib/python3.12/site-packages/accelerate/utils/modeling.py\", line 343, in set_module_tensor_to_device\n    new_value = value.to(device, non_blocking=non_blocking)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 130.00 MiB. GPU 0 has a total capacity of 23.52 GiB of which 50.81 MiB is free. Including non-PyTorch memory, this process has 2.96 GiB memory in use. Process 3433746 has 20.48 GiB memory in use. Of the allocated memory 2.38 GiB is allocated by PyTorch, and 119.94 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)\n",
+          "resource": {
+            "utc": "2026-12-09T20:54:15.178299+00:00",
+            "inventory": [
+              {
+                "index": 0,
+                "uuid": "GPU-3dfa1740-51cc-33f7-9e70-074569e560d8",
+                "free": 3357
+              },
+              {
+                "index": 1,
+                "uuid": "GPU-699bf5b3-548a-5dd9-fe25-7958574e40b3",
+                "free": 24062
+              },
+              {
+                "index": 2,
+                "uuid": "GPU-afa01960-1178-03fa-4c26-6b6eb65d11bf",
+                "free": 4179
+              },
+              {
+                "index": 3,
+                "uuid": "GPU-505566aa-7c8f-73dc-0ef8-326b0a3a3de4",
+                "free": 7611
+              },
+              {
+                "index": 4,
+                "uuid": "GPU-3e94ac29-3468-af39-afcf-6ec38723ec5f",
+                "free": 7599
+              },
+              {
+                "index": 5,
+                "uuid": "GPU-f1988c49-df3f-3886-163e-f7df100701bd",
+                "free": 13145
+              }
+            ],
+            "visible": [
+              {
+                "index": 1,
+                "uuid": "GPU-699bf5b3-548a-5dd9-fe25-7958574e40b3",
+                "free": 24062
+              },
+              {
+                "index": 5,
+                "uuid": "GPU-f1988c49-df3f-3886-163e-f7df100701bd",
+                "free": 13145
+              },
+              {
+                "index": 3,
+                "uuid": "GPU-505566aa-7c8f-73dc-0ef8-326b0a3a3de4",
+                "free": 7611
+              },
+              {
+                "index": 4,
+                "uuid": "GPU-3e94ac29-3468-af39-afcf-6ec38723ec5f",
+                "free": 7599
+              },
+              {
+                "index": 2,
+                "uuid": "GPU-afa01960-1178-03fa-4c26-6b6eb65d11bf",
+                "free": 4179
+              }
+            ],
+            "reserve_gb": 3,
+            "cpu_only": false
+          }
+        },
+        {
+          "number": 2,
+          "status": "completed",
+          "returncode": 0,
+          "seconds": 1116.0538619831204,
+          "logs": "/home/keyan/TYY/thesis-experiments/full-target-timing-20261209/live/logs/Math-4-primary-full-fusion-1-mean-rank-k19-r0-attempt2",
+          "worker_tail": "`torch_dtype` is deprecated! Use `dtype` instead!\n\nLoading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]\nLoading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.77it/s]\nLoading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  2.19it/s]\nLoading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  4.17it/s]\nSome parameters are on the meta device because they were offloaded to the cpu.\n",
+          "resource": {
+            "utc": "2026-12-09T20:54:40.143278+00:00",
+            "inventory": [
+              {
+                "index": 0,
+                "uuid": "GPU-3dfa1740-51cc-33f7-9e70-074569e560d8",
+                "free": 3357
+              },
+              {
+                "index": 1,
+                "uuid": "GPU-699bf5b3-548a-5dd9-fe25-7958574e40b3",
+                "free": 24062
+              },
+              {
+                "index": 2,
+                "uuid": "GPU-afa01960-1178-03fa-4c26-6b6eb65d11bf",
+                "free": 4179
+              },
+              {
+                "index": 3,
+                "uuid": "GPU-505566aa-7c8f-73dc-0ef8-326b0a3a3de4",
+                "free": 7611
+              },
+              {
+                "index": 4,
+                "uuid": "GPU-3e94ac29-3468-af39-afcf-6ec38723ec5f",
+                "free": 7599
+              },
+              {
+                "index": 5,
+                "uuid": "GPU-f1988c49-df3f-3886-163e-f7df100701bd",
+                "free": 13145
+              }
+            ],
+            "visible": [
+              {
+                "index": 1,
+                "uuid": "GPU-699bf5b3-548a-5dd9-fe25-7958574e40b3",
+                "free": 24062
+              },
+              {
+                "index": 5,
+                "uuid": "GPU-f1988c49-df3f-3886-163e-f7df100701bd",
+                "free": 13145
+              },
+              {
+                "index": 3,
+                "uuid": "GPU-505566aa-7c8f-73dc-0ef8-326b0a3a3de4",
+                "free": 7611
+              },
+              {
+                "index": 4,
+                "uuid": "GPU-3e94ac29-3468-af39-afcf-6ec38723ec5f",
+                "free": 7599
+              }
+            ],
+            "reserve_gb": 6,
+            "cpu_only": false
+          }
+        }
+      ]
+    }
+  ],
+  "exceptional_candidates": [
+    {
+      "id": "7edb680fa0059af0fb2585b6da7f24dfe4eb24aa280eff38d51a4a24b2a3afe9",
+      "status": "source_span_mismatch",
+      "defect": "Lang-62",
+      "correct": null,
+      "historical_status": "source_span_mismatch",
+      "observations": 5,
+      "stages": {
+        "checkout": {
+          "seconds": 8.577079929411411,
+          "returncode": 0
+        },
+        "apply": {
+          "seconds": 0.0020518898963928223
+        },
+        "cleanup": {
+          "seconds": 0.048911855556070805
+        }
+      },
+      "details_summary": {
+        "type": "UnicodeEncodeError",
+        "tail": "               \\n            } else {\\n                writer.write(c);\\n            }\\n        }\\n    }\\n    \\n}\\n', 36382, 36383, 'ordinal not in range(256)')",
+        "interpretation": "Encoding failure while writing the existing candidate; historical record has the same status. Correctness remains unknown. Original apply-error.json retained."
+      }
+    },
+    {
+      "id": "7e3db2915b4791052da1b911055a3384ec94504cbf729edffa5dfa2865eb7dfe",
+      "status": "checkout_timeout",
+      "defect": "Lang-55",
+      "correct": 0,
+      "historical_status": "tests_failed",
+      "observations": 1,
+      "details": null,
+      "stages": {
+        "checkout": {
+          "seconds": 180.02886655461043,
+          "returncode": 124
+        },
+        "cleanup": {
+          "seconds": 1.6627815151587129
+        }
+      }
+    },
+    {
+      "id": "b56ff6e6a464d9ec16ddece3cd7d5bed0e508cb6e37e6fe0419110a797fa6dc4",
+      "status": "checkout_timeout",
+      "defect": "Math-18",
+      "correct": 0,
+      "historical_status": "compile_failed",
+      "observations": 1,
+      "details": null,
+      "stages": {
+        "checkout": {
+          "seconds": 192.75257843453437,
+          "returncode": 124
+        },
+        "cleanup": {
+          "seconds": 0.030764734372496605
+        }
+      }
+    }
+  ],
+  "all_attempt_statuses": {
+    "tests_failed": 3819,
+    "compile_failed": 14301,
+    "passed": 840,
+    "test_timeout": 145,
+    "source_span_mismatch": 5,
+    "checkout_timeout": 2
+  },
+  "timeout_audit": {
+    "observations": 147,
+    "unique_candidates": 36,
+    "known_correct_observations": 0,
+    "unknown_observations": 136,
+    "note": "Timeouts retained as censored, not failed correctness labels. Completed job means execution finished, not every candidate produced a decisive test outcome."
+  },
+  "snapshot_note": "First-repetition table is complete across all 197 defects for each method. Second-repetition and two-repeat paired estimates remain incomplete. No running code, K, weights or candidate labels changed during this check."
+}
