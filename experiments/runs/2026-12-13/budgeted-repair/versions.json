@@ -1,0 +1,1 @@
+{"torch": "2.9.1+cu128", "transformers": "4.57.3", "numpy": "2.2.6", "scikit-learn": "1.7.2", "accelerate": "1.12.0"}
