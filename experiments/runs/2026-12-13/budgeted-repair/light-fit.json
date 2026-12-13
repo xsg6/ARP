@@ -1,0 +1,1 @@
+{"utc": "2026-12-13T06:01:04.505764+00:00", "fit_rows": 3823, "passing": 41, "validation_bugs": 40, "gate_gap": 0.20221414143254873, "parameters": {"n_estimators": 150, "min_samples_leaf": 6, "random_state": 20261213, "n_jobs": 1}, "uses_observed_cost_at_inference": false}
