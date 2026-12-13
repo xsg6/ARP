@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-13",
+  "purpose": "Additional external baselines, exploratory on reused targets. Do not change the original nine-arm experiment.",
+  "population": "Frozen historical 158 fit / 40 validation / 197 target defects. 4493 target candidates. Separately 406 fit and 1215 target passing-patch records (deduplicated). New generator pools only after their frozen replay is available.",
+  "entropy": "Yang et al., https://arxiv.org/abs/2404.15236 §III-B. Adaptation with Qwen2.5-Coder-1.5B-Instruct FIM. Mask each localized region using the same original context on both sides, up to 384 tokens each. Before minus after mean token NLL (nats, newline appended including empty span), averaged equally over regions. Unchanged regions contribute 0. Cap span at 512 tokens incl newline, log truncations. No special-token or path headers in target. This is not their original model.",
+  "apostle": "https://github.com/zel2023/APOSTLE . Preserve expanded official-threshold adaptation (0.8) and original zero-coverage result. Sensitivity only: top five nearest fitting failing tests without a threshold, applying the previous UniXcoder patch vectors, penalties, and mean for one matched test or similarity-weighted centroids for multiple. Fit references are developer fixes, not target fixes. No tuning using target labels.",
+  "compass": "https://github.com/iSEngLab/ComPass . Retain the prior full-known and passing-only adapted models. Additionally load the five prior fit-only contrastive BERT initializations and retrain each with identical 406 normalized fitting windows as the semantic head. Use identical validation windows for checkpointing. Balanced batches 16, 5e-5 AdamW, up to 30 epochs, validation AUC patience 5. Report 5-seed ensemble AUC/AP on all and nondeveloper subsets. This is an adaptation with local contrastive pretraining, not an exact reproduction.",
+  "comparisons": "Historical full pool: generation, light, single, mean, multi, gate_cost, light_cost, ODS, ComPass, APOSTLE, entropy. Same tie-break by ID. Unsupported candidates last then generation. Also restrict every arm to intersection with ODS support for sensitivity. All-zero coverage invalid, no effectiveness estimate.",
+  "metrics": "First known-correct reciprocal rank and Top-1/5/10 per repairable defect; all target defects in budget denominators. Unknown labels retained but never counted as hits. Paired by defect, 3000 draws, percentile 95% intervals, exploratory. K=1,5,10,20. Per-method K=minimum meeting 95% of known validation positives (only with complete validation scores or documented fallback). Historical validation-only cost replay at 180/600/1800 s for every arm, no model overhead for any arm. Not live timing, no speedup claim. Separate semantic AUC and pairable defect MRR.",
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "bootstrap_seed": 20261213
+}
