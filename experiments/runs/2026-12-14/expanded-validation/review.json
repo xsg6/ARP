@@ -1,0 +1,1 @@
+{"total": 148, "positive": 6, "negative": 7, "unknown": 135, "basis": {"guarded_logical_equivalence": 4, "reproducible_counterexample": 7, "unresolved": 135, "normalized_compiled_artifacts_match": 2}, "utc": "2026-12-14T07:37:51.327210+00:00", "type": "automated evidence and rule-based equivalence review; no independent human adjudication"}
