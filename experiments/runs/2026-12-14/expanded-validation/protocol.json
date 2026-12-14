@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-14",
+  "purpose": "Frozen extension. Primary confirmation concerns unseen Defects4J projects, not independence from LLM pretraining. No supervised tuning or selection on the new projects. Project partitions and control eligibility are determined without candidate labels.",
+  "roles": {
+    "independent": "323 active defects from Cli, Collections, Compress, JacksonDatabind, JacksonXml, Jsoup, JxPath. Projects absent from prior training, validation and historical/transfer evaluations.",
+    "development": "78 prior transfer defects, separate fresh draws for diagnostics. Two prior prompt canaries are not used as observations.",
+    "seen_project": "43 remaining active Closure defects, reported separately. No mixing with project holdout."
+  },
+  "population": "Include all assigned defects in hit-rate denominator, including absent candidates, unsupported edits, failed controls, oversized prompts and zero positives. Eligible requires failing buggy version and passing developer version. Fixed source localization by official patch hunks only, with buggy code and failure diagnostics visible. No developer replacement in prompts.",
+  "generation": {
+    "names": [
+      "Qwen2.5-Coder-7B-Instruct",
+      "deepseek-coder-6.7b-instruct"
+    ],
+    "fresh_draws_per_model_eligible_defect": 50,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "top_k": 0,
+    "repetition_penalty": 1,
+    "max_new_tokens": 384,
+    "max_prompt_tokens": 4096,
+    "rule": "Native chat template with common assistant prefix, unique complete Java fence or validated JSON map. Mean raw log probability over generated tokens incl EOS, excluding forced prefix. Exact replacement tuple deduplicated within generator and defect, retain first score. No selection from old draws. Batch checkpoints of 2, batch size reduced to 1 on memory retry. SHA256 seed from model, defect, draw offset."
+  },
+  "scoring": "Fixed 2026-12-13 classifier, runtime regressor, multi/mean/single five-head ensembles and matched ComPass. Model inputs exclude outcomes and real costs. Validation/fit lexical collisions reported with exclusion sensitivity. Main comparison multi vs single for MRR within defects with >=1 validated reference match. Secondary mean, light, generation, light_compass406. Generator pools never combined. No metric when denominator zero.",
+  "cost": "gate_cost vs light_cost on coverage over all assigned defects within 600 seconds per defect. gate_multi controls the cost component. 180/1800 seconds are replay sensitivities. Replay: measured archival verification time including retries, 180 s per attempt; estimated resident scoring (feature extraction + head, no loading), validation-only shown separately. Real cold serial checkout/compile/test on up to six preselected defects per new project per generator, 40 defects x 4 arms x 2 generators; start after existing serial jobs. Report deadline and incomplete records. No claim of live speedup from replay.",
+  "labels": "Primary positive requires passing tests and reference edit match after indent normalization. Failed compilation or tests rejected; unknown and infrastructure failures cannot count as hits. Secondary only: passing candidate compiled output equivalent to localized official edit after debug metadata normalization. Differences alone are inconclusive. Review of 148 prior unresolved records is separate from new labels and all training.",
+  "statistics": "Within-defect paired bootstrap, 3000 draws, seed 20261214, percentile intervals, wins/ties/losses. Report estimates and uncertainty separately by model and phase. No family-wise claims. Do not convert unknown passing candidates to semantic negatives. No optional stopping by outcome.",
+  "operational": "Continue by immutable per-stage and per-draw checkpoints. Recoverable allocation errors retry with rescanned GPU inventory and smaller batches, then CPU. Independent metrics are only aggregated after full processing. Real-timing and replay stored separately."
+}
