@@ -1,0 +1,31 @@
+{
+  "phase": "development",
+  "utc": "2026-12-15T14:07:00.369608+00:00",
+  "name": "D2",
+  "parent": "D1 dev70",
+  "python": "3.12.3",
+  "device": "CPU",
+  "nice": 15,
+  "env": {
+    "CUDA_VISIBLE_DEVICES": "",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "commands": [
+    "python3 -B audit.py test",
+    "python3 -B audit.py run"
+  ],
+  "status": "ok",
+  "summary_sha256": "415f9cb7a798b5d4b9b468796e92dc738d2221d7b3a490e89e2aa0acdbdc3830",
+  "local_check": {
+    "command": "python -B verify.py",
+    "exit_code": 0,
+    "per_generator": {
+      "defects": 70,
+      "orders": 15,
+      "projects": 4
+    }
+  },
+  "decision": "stop_first_slot_protection",
+  "next": "Check whether pre-validation cost estimates identify budget pressure on development data. No further tuning of D2."
+}
