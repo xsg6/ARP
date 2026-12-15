@@ -1,0 +1,33 @@
+{
+  "run_id": "run_20261215_fc5c5cac",
+  "round": 1,
+  "max_rounds": 4,
+  "agent_id": "/root/aris_result_review",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "host-default",
+    "model": "gpt-6-astra",
+    "effort": "xhigh",
+    "transport": "native",
+    "fresh_tool": "spawn_agent",
+    "continuation_tool": "send_input"
+  },
+  "reviewer_session_id": "/root/aris_result_review",
+  "reviewer_cwd": "work/aris-dev-20261215",
+  "requested_model": "gpt-6-astra",
+  "reported_model": null,
+  "effort": "xhigh",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "status": "in_progress",
+  "last_score": 6,
+  "last_verdict": "not ready",
+  "trace_id": "auto-review-loop/2026-12-15_run01",
+  "pending_experiments": [],
+  "next_action": "复核已补充的廉价对照胜负、语义调用数与首次命中前缀。检查是否可复原历史验证代价和分组校正状态，不能倒推伪造遗漏的逐步计时。无新的独立证据时保持不追加 O4 实测的判断。",
+  "stop_rule": "四轮为限。6 分及以上且 verdict 为 ready 或 almost 才可暂定通过。无可行改进可据实结束并注明未通过。",
+  "timestamp": "2026-12-15T10:12:24Z"
+}
