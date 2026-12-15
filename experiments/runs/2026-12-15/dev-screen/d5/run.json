@@ -1,0 +1,23 @@
+{
+  "phase": "development",
+  "name": "D5",
+  "utc": "2026-12-15T17:10:24.357785+00:00",
+  "python": "3.12.3",
+  "device": "CPU",
+  "threads": 1,
+  "nice": 15,
+  "commands": [
+    "python -B stages.py test",
+    "python -B stages.py run"
+  ],
+  "exit_code": 0,
+  "summary_sha256": "209e39bf49f84f02fd437f214b2db6d06659eb79a4746852aa401cd2b0b9ef12",
+  "verification": {
+    "command": "python -B verify.py",
+    "exit_code": 0,
+    "defects": 70,
+    "candidates": 2773
+  },
+  "decision": "reject_timing_boundary_as_sole_explanation_and_no_common_majority_phase",
+  "next": "Check pre-generation buggy-only control stage durations as predictive information in development with leave-one-project-out comparison. No reference repair or target candidate outcomes in predictions. Report overhead separately."
+}
