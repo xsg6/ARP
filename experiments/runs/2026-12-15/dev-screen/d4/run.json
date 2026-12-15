@@ -1,0 +1,25 @@
+{
+  "phase": "development",
+  "name": "D4",
+  "utc": "2026-12-15T16:10:32.475644+00:00",
+  "python": "3.12.3",
+  "sklearn": "1.7.2",
+  "cpu_threads": 1,
+  "nice": 15,
+  "visible_gpu_count": 0,
+  "commands": [
+    "python -B forecast.py test",
+    "python -B forecast.py run"
+  ],
+  "exit_code": 0,
+  "summary_sha256": "214bb00c1d73ffefd77eb2489027a39d69f8b1d3d3d5deabd7648acc7e637f23",
+  "verification": {
+    "command": "python -B verify.py",
+    "exit_code": 0,
+    "generators": 2,
+    "projects": 4,
+    "development_defects": 70
+  },
+  "decision": "stop_uniform_scaling",
+  "next": "Check timing definitions in existing source and stage breakdown of dev70 validation logs only. No further scalar or budget tuning."
+}
