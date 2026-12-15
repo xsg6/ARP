@@ -1,0 +1,30 @@
+{
+  "stage": "development",
+  "name": "D3",
+  "utc": "2026-12-15T15:07:28.459304+00:00",
+  "nice": 15,
+  "device": "CPU",
+  "python": "3.12.3",
+  "sklearn": "1.7.2",
+  "threads": 1,
+  "commands": [
+    "python -B pressure.py test",
+    "python -B pressure.py run"
+  ],
+  "exit_code": 0,
+  "output_sha256": "62d1efa85458cb22ac86f1c80dc85b6a82d5664ef6cd0fd1afaca6d703071c0c",
+  "verification": {
+    "command": "python -B verify.py",
+    "exit_code": 0,
+    "models": 2,
+    "development_defects_per_model": 70,
+    "scorers": 2,
+    "policies": 3,
+    "budgets": [
+      180,
+      600
+    ]
+  },
+  "decision": "stop_budget_switch",
+  "next": "Attribute forecast error by project, compile status and pool size on dev70 only. No budget tuning or post-execution inputs to any ordering."
+}
