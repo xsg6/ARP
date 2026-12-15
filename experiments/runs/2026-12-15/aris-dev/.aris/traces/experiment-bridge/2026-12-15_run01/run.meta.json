@@ -1,0 +1,18 @@
+{
+  "skill": "experiment-bridge",
+  "run_id": "run_20261215_fc5c5cac",
+  "timestamp": "2026-12-15T18:03:40+08:00",
+  "executor": "codex",
+  "reviewer_backend": "codex",
+  "project_dir": "work/aris-dev-20261215",
+  "resolver": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "host-default",
+    "model": "gpt-6-astra",
+    "effort": "xhigh",
+    "transport": "native",
+    "fresh_tool": "spawn_agent",
+    "continuation_tool": "send_input"
+  }
+}

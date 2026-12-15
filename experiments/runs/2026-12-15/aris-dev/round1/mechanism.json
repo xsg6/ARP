@@ -1,0 +1,1196 @@
+{
+  "deepseek-coder-6.7b-instruct": {
+    "30": {
+      "O4-B3": {
+        "call_defects": 16,
+        "observed_prefix_reordered": 19,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 6
+      },
+      "O4-B2": {
+        "call_defects": 16,
+        "observed_prefix_reordered": 15,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 6
+      },
+      "O4-O3": {
+        "call_defects": 16,
+        "observed_prefix_reordered": 7,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 6
+      },
+      "O3-CLOCK": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 0,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 6
+      },
+      "O4-MEAN": {
+        "call_defects": 16,
+        "observed_prefix_reordered": 4,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 6
+      },
+      "O1-B2": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 15,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 6
+      }
+    },
+    "60": {
+      "O4-B3": {
+        "call_defects": 16,
+        "observed_prefix_reordered": 19,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 2
+      },
+      "O4-B2": {
+        "call_defects": 16,
+        "observed_prefix_reordered": 15,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 2
+      },
+      "O4-O3": {
+        "call_defects": 16,
+        "observed_prefix_reordered": 8,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 2
+      },
+      "O3-CLOCK": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 0,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 2
+      },
+      "O4-MEAN": {
+        "call_defects": 16,
+        "observed_prefix_reordered": 4,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 2
+      },
+      "O1-B2": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 15,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 2
+      }
+    },
+    "90": {
+      "O4-B3": {
+        "call_defects": 16,
+        "observed_prefix_reordered": 19,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0
+      },
+      "O4-B2": {
+        "call_defects": 16,
+        "observed_prefix_reordered": 15,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0
+      },
+      "O4-O3": {
+        "call_defects": 16,
+        "observed_prefix_reordered": 8,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0
+      },
+      "O3-CLOCK": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 0,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0
+      },
+      "O4-MEAN": {
+        "call_defects": 16,
+        "observed_prefix_reordered": 4,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0
+      },
+      "O1-B2": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 15,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0
+      }
+    },
+    "120": {
+      "O4-B3": {
+        "call_defects": 16,
+        "observed_prefix_reordered": 19,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0
+      },
+      "O4-B2": {
+        "call_defects": 16,
+        "observed_prefix_reordered": 15,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0
+      },
+      "O4-O3": {
+        "call_defects": 16,
+        "observed_prefix_reordered": 8,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0
+      },
+      "O3-CLOCK": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 0,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0
+      },
+      "O4-MEAN": {
+        "call_defects": 16,
+        "observed_prefix_reordered": 4,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0
+      },
+      "O1-B2": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 15,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0
+      }
+    },
+    "180": {
+      "O4-B3": {
+        "call_defects": 16,
+        "observed_prefix_reordered": 19,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0
+      },
+      "O4-B2": {
+        "call_defects": 16,
+        "observed_prefix_reordered": 15,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0
+      },
+      "O4-O3": {
+        "call_defects": 16,
+        "observed_prefix_reordered": 8,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0
+      },
+      "O3-CLOCK": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 0,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0
+      },
+      "O4-MEAN": {
+        "call_defects": 16,
+        "observed_prefix_reordered": 4,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0
+      },
+      "O1-B2": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 15,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0
+      }
+    },
+    "600": {
+      "O4-B3": {
+        "call_defects": 16,
+        "observed_prefix_reordered": 19,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0
+      },
+      "O4-B2": {
+        "call_defects": 16,
+        "observed_prefix_reordered": 15,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0
+      },
+      "O4-O3": {
+        "call_defects": 16,
+        "observed_prefix_reordered": 7,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0
+      },
+      "O3-CLOCK": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 0,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0
+      },
+      "O4-MEAN": {
+        "call_defects": 16,
+        "observed_prefix_reordered": 3,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0
+      },
+      "O1-B2": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 15,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0
+      }
+    }
+  },
+  "historical": {
+    "30": {
+      "O4-B3": {
+        "call_defects": 157,
+        "observed_prefix_reordered": 147,
+        "hit_gain": 5,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 197,
+        "paired_hits": 2,
+        "fewer_attempts": 2,
+        "more_attempts": 0,
+        "same_prefix_to_first": 0
+      },
+      "O4-B2": {
+        "call_defects": 157,
+        "observed_prefix_reordered": 128,
+        "hit_gain": 4,
+        "hit_loss": 2,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 197,
+        "paired_hits": 3,
+        "fewer_attempts": 0,
+        "more_attempts": 0,
+        "same_prefix_to_first": 3
+      },
+      "O4-O3": {
+        "call_defects": 157,
+        "observed_prefix_reordered": 86,
+        "hit_gain": 4,
+        "hit_loss": 1,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 197,
+        "paired_hits": 3,
+        "fewer_attempts": 0,
+        "more_attempts": 0,
+        "same_prefix_to_first": 3
+      },
+      "O3-CLOCK": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 3,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 197,
+        "paired_hits": 4,
+        "fewer_attempts": 0,
+        "more_attempts": 0,
+        "same_prefix_to_first": 4
+      },
+      "O4-MEAN": {
+        "call_defects": 157,
+        "observed_prefix_reordered": 60,
+        "hit_gain": 3,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 197,
+        "paired_hits": 4,
+        "fewer_attempts": 0,
+        "more_attempts": 0,
+        "same_prefix_to_first": 4
+      },
+      "O1-B2": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 125,
+        "hit_gain": 1,
+        "hit_loss": 1,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 197,
+        "paired_hits": 4,
+        "fewer_attempts": 0,
+        "more_attempts": 0,
+        "same_prefix_to_first": 4
+      }
+    },
+    "60": {
+      "O4-B3": {
+        "call_defects": 157,
+        "observed_prefix_reordered": 167,
+        "hit_gain": 4,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 190,
+        "paired_hits": 9,
+        "fewer_attempts": 6,
+        "more_attempts": 0,
+        "same_prefix_to_first": 2
+      },
+      "O4-B2": {
+        "call_defects": 157,
+        "observed_prefix_reordered": 158,
+        "hit_gain": 1,
+        "hit_loss": 1,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 190,
+        "paired_hits": 12,
+        "fewer_attempts": 4,
+        "more_attempts": 2,
+        "same_prefix_to_first": 4
+      },
+      "O4-O3": {
+        "call_defects": 157,
+        "observed_prefix_reordered": 109,
+        "hit_gain": 1,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 190,
+        "paired_hits": 12,
+        "fewer_attempts": 3,
+        "more_attempts": 2,
+        "same_prefix_to_first": 7
+      },
+      "O3-CLOCK": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 14,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 190,
+        "paired_hits": 12,
+        "fewer_attempts": 0,
+        "more_attempts": 0,
+        "same_prefix_to_first": 12
+      },
+      "O4-MEAN": {
+        "call_defects": 157,
+        "observed_prefix_reordered": 83,
+        "hit_gain": 0,
+        "hit_loss": 1,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 190,
+        "paired_hits": 13,
+        "fewer_attempts": 3,
+        "more_attempts": 1,
+        "same_prefix_to_first": 9
+      },
+      "O1-B2": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 156,
+        "hit_gain": 1,
+        "hit_loss": 1,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 190,
+        "paired_hits": 12,
+        "fewer_attempts": 3,
+        "more_attempts": 0,
+        "same_prefix_to_first": 7
+      }
+    },
+    "90": {
+      "O4-B3": {
+        "call_defects": 157,
+        "observed_prefix_reordered": 177,
+        "hit_gain": 3,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 175,
+        "paired_hits": 13,
+        "fewer_attempts": 9,
+        "more_attempts": 0,
+        "same_prefix_to_first": 2
+      },
+      "O4-B2": {
+        "call_defects": 157,
+        "observed_prefix_reordered": 170,
+        "hit_gain": 3,
+        "hit_loss": 2,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 175,
+        "paired_hits": 13,
+        "fewer_attempts": 4,
+        "more_attempts": 2,
+        "same_prefix_to_first": 5
+      },
+      "O4-O3": {
+        "call_defects": 157,
+        "observed_prefix_reordered": 121,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 175,
+        "paired_hits": 16,
+        "fewer_attempts": 4,
+        "more_attempts": 2,
+        "same_prefix_to_first": 9
+      },
+      "O3-CLOCK": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 19,
+        "hit_gain": 0,
+        "hit_loss": 1,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 175,
+        "paired_hits": 16,
+        "fewer_attempts": 0,
+        "more_attempts": 0,
+        "same_prefix_to_first": 16
+      },
+      "O4-MEAN": {
+        "call_defects": 157,
+        "observed_prefix_reordered": 102,
+        "hit_gain": 0,
+        "hit_loss": 1,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 175,
+        "paired_hits": 16,
+        "fewer_attempts": 5,
+        "more_attempts": 1,
+        "same_prefix_to_first": 10
+      },
+      "O1-B2": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 169,
+        "hit_gain": 2,
+        "hit_loss": 1,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 175,
+        "paired_hits": 14,
+        "fewer_attempts": 3,
+        "more_attempts": 1,
+        "same_prefix_to_first": 8
+      }
+    },
+    "120": {
+      "O4-B3": {
+        "call_defects": 157,
+        "observed_prefix_reordered": 185,
+        "hit_gain": 3,
+        "hit_loss": 1,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 155,
+        "paired_hits": 18,
+        "fewer_attempts": 14,
+        "more_attempts": 1,
+        "same_prefix_to_first": 2
+      },
+      "O4-B2": {
+        "call_defects": 157,
+        "observed_prefix_reordered": 179,
+        "hit_gain": 2,
+        "hit_loss": 1,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 155,
+        "paired_hits": 19,
+        "fewer_attempts": 7,
+        "more_attempts": 4,
+        "same_prefix_to_first": 6
+      },
+      "O4-O3": {
+        "call_defects": 157,
+        "observed_prefix_reordered": 131,
+        "hit_gain": 3,
+        "hit_loss": 1,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 155,
+        "paired_hits": 18,
+        "fewer_attempts": 6,
+        "more_attempts": 2,
+        "same_prefix_to_first": 9
+      },
+      "O3-CLOCK": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 24,
+        "hit_gain": 0,
+        "hit_loss": 1,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 155,
+        "paired_hits": 19,
+        "fewer_attempts": 0,
+        "more_attempts": 1,
+        "same_prefix_to_first": 18
+      },
+      "O4-MEAN": {
+        "call_defects": 157,
+        "observed_prefix_reordered": 104,
+        "hit_gain": 1,
+        "hit_loss": 1,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 155,
+        "paired_hits": 20,
+        "fewer_attempts": 5,
+        "more_attempts": 2,
+        "same_prefix_to_first": 13
+      },
+      "O1-B2": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 177,
+        "hit_gain": 1,
+        "hit_loss": 1,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 155,
+        "paired_hits": 19,
+        "fewer_attempts": 6,
+        "more_attempts": 1,
+        "same_prefix_to_first": 10
+      }
+    },
+    "180": {
+      "O4-B3": {
+        "call_defects": 157,
+        "observed_prefix_reordered": 187,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 116,
+        "paired_hits": 22,
+        "fewer_attempts": 18,
+        "more_attempts": 2,
+        "same_prefix_to_first": 2
+      },
+      "O4-B2": {
+        "call_defects": 157,
+        "observed_prefix_reordered": 184,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 116,
+        "paired_hits": 22,
+        "fewer_attempts": 9,
+        "more_attempts": 4,
+        "same_prefix_to_first": 7
+      },
+      "O4-O3": {
+        "call_defects": 157,
+        "observed_prefix_reordered": 132,
+        "hit_gain": 1,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 116,
+        "paired_hits": 21,
+        "fewer_attempts": 7,
+        "more_attempts": 2,
+        "same_prefix_to_first": 10
+      },
+      "O3-CLOCK": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 26,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 116,
+        "paired_hits": 21,
+        "fewer_attempts": 0,
+        "more_attempts": 1,
+        "same_prefix_to_first": 19
+      },
+      "O4-MEAN": {
+        "call_defects": 157,
+        "observed_prefix_reordered": 111,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 116,
+        "paired_hits": 22,
+        "fewer_attempts": 6,
+        "more_attempts": 2,
+        "same_prefix_to_first": 14
+      },
+      "O1-B2": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 183,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 116,
+        "paired_hits": 22,
+        "fewer_attempts": 8,
+        "more_attempts": 2,
+        "same_prefix_to_first": 10
+      }
+    },
+    "600": {
+      "O4-B3": {
+        "call_defects": 157,
+        "observed_prefix_reordered": 189,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 33,
+        "paired_hits": 23,
+        "fewer_attempts": 18,
+        "more_attempts": 2,
+        "same_prefix_to_first": 2
+      },
+      "O4-B2": {
+        "call_defects": 157,
+        "observed_prefix_reordered": 188,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 33,
+        "paired_hits": 23,
+        "fewer_attempts": 11,
+        "more_attempts": 3,
+        "same_prefix_to_first": 7
+      },
+      "O4-O3": {
+        "call_defects": 157,
+        "observed_prefix_reordered": 139,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 33,
+        "paired_hits": 23,
+        "fewer_attempts": 9,
+        "more_attempts": 2,
+        "same_prefix_to_first": 10
+      },
+      "O3-CLOCK": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 35,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 33,
+        "paired_hits": 23,
+        "fewer_attempts": 1,
+        "more_attempts": 1,
+        "same_prefix_to_first": 20
+      },
+      "O4-MEAN": {
+        "call_defects": 157,
+        "observed_prefix_reordered": 116,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 33,
+        "paired_hits": 23,
+        "fewer_attempts": 5,
+        "more_attempts": 2,
+        "same_prefix_to_first": 13
+      },
+      "O1-B2": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 190,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 33,
+        "paired_hits": 23,
+        "fewer_attempts": 9,
+        "more_attempts": 2,
+        "same_prefix_to_first": 10
+      }
+    }
+  },
+  "Qwen2.5-Coder-7B-Instruct": {
+    "30": {
+      "O4-B3": {
+        "call_defects": 51,
+        "observed_prefix_reordered": 71,
+        "hit_gain": 0,
+        "hit_loss": 3,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 55,
+        "paired_hits": 5,
+        "fewer_attempts": 0,
+        "more_attempts": 1,
+        "same_prefix_to_first": 4
+      },
+      "O4-B2": {
+        "call_defects": 51,
+        "observed_prefix_reordered": 65,
+        "hit_gain": 0,
+        "hit_loss": 1,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 55,
+        "paired_hits": 5,
+        "fewer_attempts": 0,
+        "more_attempts": 1,
+        "same_prefix_to_first": 4
+      },
+      "O4-O3": {
+        "call_defects": 51,
+        "observed_prefix_reordered": 39,
+        "hit_gain": 0,
+        "hit_loss": 1,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 55,
+        "paired_hits": 5,
+        "fewer_attempts": 0,
+        "more_attempts": 0,
+        "same_prefix_to_first": 5
+      },
+      "O3-CLOCK": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 8,
+        "hit_gain": 0,
+        "hit_loss": 1,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 55,
+        "paired_hits": 6,
+        "fewer_attempts": 0,
+        "more_attempts": 0,
+        "same_prefix_to_first": 6
+      },
+      "O4-MEAN": {
+        "call_defects": 51,
+        "observed_prefix_reordered": 27,
+        "hit_gain": 0,
+        "hit_loss": 1,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 55,
+        "paired_hits": 5,
+        "fewer_attempts": 0,
+        "more_attempts": 0,
+        "same_prefix_to_first": 5
+      },
+      "O1-B2": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 60,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 55,
+        "paired_hits": 6,
+        "fewer_attempts": 0,
+        "more_attempts": 1,
+        "same_prefix_to_first": 5
+      }
+    },
+    "60": {
+      "O4-B3": {
+        "call_defects": 51,
+        "observed_prefix_reordered": 74,
+        "hit_gain": 0,
+        "hit_loss": 1,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 29,
+        "paired_hits": 7,
+        "fewer_attempts": 1,
+        "more_attempts": 2,
+        "same_prefix_to_first": 4
+      },
+      "O4-B2": {
+        "call_defects": 51,
+        "observed_prefix_reordered": 71,
+        "hit_gain": 0,
+        "hit_loss": 1,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 29,
+        "paired_hits": 7,
+        "fewer_attempts": 0,
+        "more_attempts": 3,
+        "same_prefix_to_first": 4
+      },
+      "O4-O3": {
+        "call_defects": 51,
+        "observed_prefix_reordered": 44,
+        "hit_gain": 0,
+        "hit_loss": 1,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 29,
+        "paired_hits": 7,
+        "fewer_attempts": 0,
+        "more_attempts": 2,
+        "same_prefix_to_first": 5
+      },
+      "O3-CLOCK": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 13,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 29,
+        "paired_hits": 8,
+        "fewer_attempts": 0,
+        "more_attempts": 1,
+        "same_prefix_to_first": 7
+      },
+      "O4-MEAN": {
+        "call_defects": 51,
+        "observed_prefix_reordered": 29,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 29,
+        "paired_hits": 7,
+        "fewer_attempts": 0,
+        "more_attempts": 1,
+        "same_prefix_to_first": 6
+      },
+      "O1-B2": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 67,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 29,
+        "paired_hits": 8,
+        "fewer_attempts": 0,
+        "more_attempts": 2,
+        "same_prefix_to_first": 5
+      }
+    },
+    "90": {
+      "O4-B3": {
+        "call_defects": 51,
+        "observed_prefix_reordered": 74,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 18,
+        "paired_hits": 8,
+        "fewer_attempts": 1,
+        "more_attempts": 3,
+        "same_prefix_to_first": 4
+      },
+      "O4-B2": {
+        "call_defects": 51,
+        "observed_prefix_reordered": 71,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 18,
+        "paired_hits": 8,
+        "fewer_attempts": 0,
+        "more_attempts": 4,
+        "same_prefix_to_first": 4
+      },
+      "O4-O3": {
+        "call_defects": 51,
+        "observed_prefix_reordered": 45,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 18,
+        "paired_hits": 8,
+        "fewer_attempts": 0,
+        "more_attempts": 3,
+        "same_prefix_to_first": 5
+      },
+      "O3-CLOCK": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 13,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 18,
+        "paired_hits": 8,
+        "fewer_attempts": 0,
+        "more_attempts": 1,
+        "same_prefix_to_first": 7
+      },
+      "O4-MEAN": {
+        "call_defects": 51,
+        "observed_prefix_reordered": 30,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 18,
+        "paired_hits": 8,
+        "fewer_attempts": 0,
+        "more_attempts": 1,
+        "same_prefix_to_first": 7
+      },
+      "O1-B2": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 69,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 18,
+        "paired_hits": 8,
+        "fewer_attempts": 0,
+        "more_attempts": 2,
+        "same_prefix_to_first": 5
+      }
+    },
+    "120": {
+      "O4-B3": {
+        "call_defects": 51,
+        "observed_prefix_reordered": 74,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 7,
+        "paired_hits": 8,
+        "fewer_attempts": 1,
+        "more_attempts": 3,
+        "same_prefix_to_first": 4
+      },
+      "O4-B2": {
+        "call_defects": 51,
+        "observed_prefix_reordered": 71,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 7,
+        "paired_hits": 8,
+        "fewer_attempts": 0,
+        "more_attempts": 4,
+        "same_prefix_to_first": 4
+      },
+      "O4-O3": {
+        "call_defects": 51,
+        "observed_prefix_reordered": 45,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 7,
+        "paired_hits": 8,
+        "fewer_attempts": 0,
+        "more_attempts": 3,
+        "same_prefix_to_first": 5
+      },
+      "O3-CLOCK": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 12,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 7,
+        "paired_hits": 8,
+        "fewer_attempts": 0,
+        "more_attempts": 1,
+        "same_prefix_to_first": 7
+      },
+      "O4-MEAN": {
+        "call_defects": 51,
+        "observed_prefix_reordered": 31,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 7,
+        "paired_hits": 8,
+        "fewer_attempts": 0,
+        "more_attempts": 1,
+        "same_prefix_to_first": 7
+      },
+      "O1-B2": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 70,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 7,
+        "paired_hits": 8,
+        "fewer_attempts": 0,
+        "more_attempts": 2,
+        "same_prefix_to_first": 5
+      }
+    },
+    "180": {
+      "O4-B3": {
+        "call_defects": 51,
+        "observed_prefix_reordered": 74,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 1,
+        "paired_hits": 8,
+        "fewer_attempts": 1,
+        "more_attempts": 3,
+        "same_prefix_to_first": 4
+      },
+      "O4-B2": {
+        "call_defects": 51,
+        "observed_prefix_reordered": 71,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 1,
+        "paired_hits": 8,
+        "fewer_attempts": 0,
+        "more_attempts": 4,
+        "same_prefix_to_first": 4
+      },
+      "O4-O3": {
+        "call_defects": 51,
+        "observed_prefix_reordered": 46,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 1,
+        "paired_hits": 8,
+        "fewer_attempts": 0,
+        "more_attempts": 3,
+        "same_prefix_to_first": 5
+      },
+      "O3-CLOCK": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 13,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 1,
+        "paired_hits": 8,
+        "fewer_attempts": 0,
+        "more_attempts": 1,
+        "same_prefix_to_first": 7
+      },
+      "O4-MEAN": {
+        "call_defects": 51,
+        "observed_prefix_reordered": 32,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 1,
+        "paired_hits": 8,
+        "fewer_attempts": 0,
+        "more_attempts": 1,
+        "same_prefix_to_first": 7
+      },
+      "O1-B2": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 70,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 1,
+        "paired_hits": 8,
+        "fewer_attempts": 0,
+        "more_attempts": 2,
+        "same_prefix_to_first": 5
+      }
+    },
+    "600": {
+      "O4-B3": {
+        "call_defects": 51,
+        "observed_prefix_reordered": 74,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0,
+        "paired_hits": 8,
+        "fewer_attempts": 1,
+        "more_attempts": 3,
+        "same_prefix_to_first": 4
+      },
+      "O4-B2": {
+        "call_defects": 51,
+        "observed_prefix_reordered": 72,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0,
+        "paired_hits": 8,
+        "fewer_attempts": 0,
+        "more_attempts": 4,
+        "same_prefix_to_first": 4
+      },
+      "O4-O3": {
+        "call_defects": 51,
+        "observed_prefix_reordered": 45,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0,
+        "paired_hits": 8,
+        "fewer_attempts": 0,
+        "more_attempts": 3,
+        "same_prefix_to_first": 5
+      },
+      "O3-CLOCK": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 13,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0,
+        "paired_hits": 8,
+        "fewer_attempts": 0,
+        "more_attempts": 1,
+        "same_prefix_to_first": 7
+      },
+      "O4-MEAN": {
+        "call_defects": 51,
+        "observed_prefix_reordered": 32,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0,
+        "paired_hits": 8,
+        "fewer_attempts": 0,
+        "more_attempts": 1,
+        "same_prefix_to_first": 7
+      },
+      "O1-B2": {
+        "call_defects": 0,
+        "observed_prefix_reordered": 70,
+        "hit_gain": 0,
+        "hit_loss": 0,
+        "historical_timeouts": 0,
+        "deadline_interruptions": 0,
+        "paired_hits": 8,
+        "fewer_attempts": 0,
+        "more_attempts": 2,
+        "same_prefix_to_first": 5
+      }
+    }
+  }
+}
