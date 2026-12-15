@@ -1,0 +1,28 @@
+{
+  "phase": "development",
+  "name": "D6",
+  "utc": "2026-12-15T18:13:15.008252+00:00",
+  "python": "3.12.3",
+  "device": "CPU",
+  "threads": 1,
+  "nice": 15,
+  "commands": [
+    "python -B control_times.py test",
+    "python -B control_times.py run"
+  ],
+  "exit_code": 0,
+  "summary_sha256": "8e88e2585422f3b61982bb1c4618b592235de74aff427a2d8a6a44a68c820837",
+  "verification": {
+    "command": "python -B verify.py",
+    "exit_code": 0,
+    "defects": 70,
+    "candidates": 2773,
+    "unique_buggy_controls": 68,
+    "nonempty": {
+      "qwen": 68,
+      "deepseek": 65
+    }
+  },
+  "decision": "stop_local_control_extrapolation_higher_mae_and_new_180s_overrun_misses",
+  "next": "Keep timing jobs unchanged. No further development replay until a distinct hypothesis is supported by new development evidence available before validation."
+}
