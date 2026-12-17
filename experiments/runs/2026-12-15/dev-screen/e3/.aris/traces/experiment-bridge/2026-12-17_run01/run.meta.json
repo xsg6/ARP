@@ -1,0 +1,13 @@
+{
+  "run_id": "run_20261217_781a60f8",
+  "trace_id": "experiment-bridge/2026-12-17_run01",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "host-default",
+    "model": "gpt-6-astra",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e3codeaudit"
+}

@@ -1,0 +1,7 @@
+M0 OK 2026-12-17T13:42:18.915850+00:00
+M1 OK 2026-12-17T13:42:22.497259+00:00
+M2 OK stop 2026-12-17T13:42:22.607804+00:00
+qwen 1509 candidates 120 stationary fits (16 reused) 560 replay rows OK
+deepseek 1264 candidates 120 stationary fits (16 reused) 560 replay rows OK
+M3 OK stop
+E3 accounting OK
