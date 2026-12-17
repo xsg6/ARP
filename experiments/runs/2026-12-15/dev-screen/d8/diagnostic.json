@@ -1,0 +1,144 @@
+{
+  "deepseek": {
+    "all_above_one": 10,
+    "all_below_one": 7,
+    "earlier": 50,
+    "internal_changes": 27,
+    "known": [
+      {
+        "defect": "Codec-7",
+        "ranks": [
+          1,
+          1
+        ],
+        "ratio_range": [
+          0.9225894212722778,
+          0.9774719476699829
+        ],
+        "same_first_known": true,
+        "unselected_ahead": [
+          0,
+          0
+        ],
+        "within_selected": [
+          1,
+          1
+        ]
+      },
+      {
+        "defect": "JacksonCore-8",
+        "ranks": [
+          9,
+          12
+        ],
+        "ratio_range": [
+          0.7539093494415283,
+          0.9019188880920409
+        ],
+        "same_first_known": true,
+        "unselected_ahead": [
+          6,
+          9
+        ],
+        "within_selected": [
+          3,
+          3
+        ]
+      },
+      {
+        "defect": "Codec-18",
+        "ranks": [
+          3,
+          3
+        ],
+        "ratio_range": [
+          0.8626062273979187,
+          1.2319483757019043
+        ],
+        "same_first_known": true,
+        "unselected_ahead": [
+          1,
+          1
+        ],
+        "within_selected": [
+          2,
+          2
+        ]
+      }
+    ],
+    "later": 53,
+    "occupied_ranks_changed": 24,
+    "triggered": 40
+  },
+  "qwen": {
+    "all_above_one": 10,
+    "all_below_one": 11,
+    "earlier": 54,
+    "internal_changes": 33,
+    "known": [
+      {
+        "defect": "Codec-7",
+        "ranks": [
+          3,
+          3
+        ],
+        "ratio_range": [
+          0.8980414271354675,
+          1.2129982709884646
+        ],
+        "same_first_known": true,
+        "unselected_ahead": [
+          0,
+          0
+        ],
+        "within_selected": [
+          3,
+          3
+        ]
+      },
+      {
+        "defect": "JacksonCore-25",
+        "ranks": [
+          3,
+          6
+        ],
+        "ratio_range": [
+          0.7593605518341064,
+          0.9561896324157716
+        ],
+        "same_first_known": true,
+        "unselected_ahead": [
+          2,
+          5
+        ],
+        "within_selected": [
+          1,
+          1
+        ]
+      },
+      {
+        "defect": "JacksonCore-5",
+        "ranks": [
+          14,
+          14
+        ],
+        "ratio_range": [
+          0.9765450358390808,
+          1.179471492767334
+        ],
+        "same_first_known": true,
+        "unselected_ahead": [
+          9,
+          9
+        ],
+        "within_selected": [
+          5,
+          5
+        ]
+      }
+    ],
+    "later": 66,
+    "occupied_ranks_changed": 27,
+    "triggered": 45
+  }
+}
