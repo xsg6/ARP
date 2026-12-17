@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS experiment-bridge E12 predeployment review. Read only work/dev-screen-20261215/e12/{PLAN.md,pooled.py,report.py,verify.py} and if needed prior Python scripts within dev-screen. No events, rule data, network, SSH, replay, writing or other directories. Check isolation of both generators in same held-out project, pre-registration, order and fees, failure/timeout handling, bounds, audit code, possible runtime blockers. Answer in Chinese within 350 characters with verdict and concrete fixes if needed. Avoid private details and absolute paths. State model only if known."
+}

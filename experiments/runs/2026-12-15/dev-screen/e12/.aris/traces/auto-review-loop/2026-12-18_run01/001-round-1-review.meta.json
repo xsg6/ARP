@@ -1,0 +1,30 @@
+{
+  "run_id": "run_20261218_e4d69bb5",
+  "trace_id": "auto-review-loop/2026-12-18_run01",
+  "round": 1,
+  "agent_id": "/root/e12results",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e12results",
+  "reviewer_cwd": "work/dev-screen-20261215/e12",
+  "requested_model": "host-default",
+  "reported_model": null,
+  "effort": "xhigh",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "timestamp": "2026-12-17T22:54:10Z",
+  "verdict": "ready",
+  "score": 9,
+  "publication_verdict": "not ready",
+  "publication_score": 5,
+  "scope": "E12 development screening only",
+  "memory_update": "触发 count 前均无超时，现有轨迹与按折固定 15／20 项上限相容，须直接比较固定上限并独立验证，不能据此声称反馈有预测力。"
+}

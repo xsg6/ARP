@@ -1,0 +1,26 @@
+{
+  "run_id": "run_20261218_e4d69bb5",
+  "trace_id": "experiment-bridge/2026-12-18_run01",
+  "round": 1,
+  "agent_id": "/root/e12codeaudit",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e12codeaudit",
+  "reviewer_cwd": "work/dev-screen-20261215/e12",
+  "requested_model": "host-default",
+  "reported_model": null,
+  "effort": "xhigh",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "timestamp": "2026-12-17T22:47:33Z",
+  "scope": "E12 preflight",
+  "fixes": "执行前已在独立核验脚本内固定登记文件的 SHA-256 摘要，核对运行产物、脚本清单及分层配对输出完整性。合成用例同时检测两个来源的留出隔离和空集合，确认禁用断言及未封存时相应入口会中止。"
+}
