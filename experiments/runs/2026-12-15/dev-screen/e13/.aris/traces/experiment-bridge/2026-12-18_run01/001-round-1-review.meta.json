@@ -1,0 +1,26 @@
+{
+  "run_id": "run_20261218_e52fbbbf",
+  "trace_id": "experiment-bridge/2026-12-18_run01",
+  "round": 1,
+  "agent_id": "/root/e13codeaudit",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e13codeaudit",
+  "reviewer_cwd": "work/dev-screen-20261215/e13",
+  "requested_model": "host-default",
+  "reported_model": null,
+  "effort": "xhigh",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "timestamp": "2026-12-17T23:45:01Z",
+  "scope": "E13 preflight",
+  "fixes": "未发现执行阻断项。报告按预登记同时核对完成序列、中断编号和扣除控制开销后的轨迹费用，不以微秒差异主张优势。"
+}
