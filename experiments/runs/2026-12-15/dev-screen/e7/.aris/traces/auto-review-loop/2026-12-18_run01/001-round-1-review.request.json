@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS auto-review-loop medium 1/4. Read-only local work/dev-screen-20261215/e7 PLAN.md README.md syntax.py ParseOnly.java replay.py verify.py overlap.py plans.json summary.json and raw anonymized results as needed. Independently check the E7 development claims and limitations, window negative versus all positive, cost fairness, case attribution, coverage and first-hit interpretation, controls, and next direction. Give minimum necessary fixes, score and ready/almost ready/not ready for development versus publication, brief reviewer memory. No edits, network or agents. Reply in Chinese under 450 characters with actual model if known."
+}

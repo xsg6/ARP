@@ -1,0 +1,26 @@
+{
+  "run_id": "run_20261218_74429a97",
+  "trace_id": "experiment-bridge/2026-12-18_run01",
+  "round": 1,
+  "agent_id": "/root/e7codeaudit",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e7codeaudit",
+  "reviewer_cwd": "work/dev-screen-20261215/e7",
+  "requested_model": "host-default",
+  "reported_model": "GPT-6",
+  "effort": "xhigh",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "timestamp": "2026-12-17T17:52:38Z",
+  "scope": "E7 preflight",
+  "fixes": "核查构建链，比较异常诊断，分离审计副本，单独记录送检、有效诊断、配对和删一。"
+}

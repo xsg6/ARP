@@ -1,0 +1,3 @@
+{
+  "prompt": "Before M1 I updated syntax.py and replay.py for all 4 items. Review changed functions read-only for any remaining blockers. The D4J framework templates observed import the workdir build.xml (gson/build.xml for Gson) with compile target delegating to maven-build.xml, except unsupported legacy files which must be kept. M0 and input digest checks passed before edits and will be repeated. Report within 200 Chinese characters, no edits or additional agents."
+}

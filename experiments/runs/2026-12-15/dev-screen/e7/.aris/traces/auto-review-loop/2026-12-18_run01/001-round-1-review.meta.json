@@ -1,0 +1,31 @@
+{
+  "run_id": "run_20261218_74429a97",
+  "trace_id": "auto-review-loop/2026-12-18_run01",
+  "round": 1,
+  "agent_id": "/root/e7results",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e7results",
+  "reviewer_cwd": "work/dev-screen-20261215/e7",
+  "requested_model": "host-default",
+  "reported_model": "GPT-6",
+  "effort": "xhigh",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "timestamp": "2026-12-17T18:09:30Z",
+  "verdict": "almost ready",
+  "score": 8,
+  "publication_verdict": "not ready",
+  "publication_score": 5,
+  "scope": "E7 development screening only",
+  "memory_update": "窗口独有触发对 7 对中 6 对来自未确认配置的 Codec。",
+  "fixes": "修复列表回读，补充项目级费用、命中均值以及最大退化原因。"
+}
