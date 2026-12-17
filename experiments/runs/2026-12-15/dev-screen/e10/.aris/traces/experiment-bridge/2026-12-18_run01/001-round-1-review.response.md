@@ -1,0 +1,1 @@
+静态审查有条件通过，未读事件或回放。`inputs/freeze` 的封存时序、名单与费用一致，`trial/observe` 的截止和停判逻辑正确，`bounds` 与 `possible` 的共享未知真值配对界限一致，遗漏按完成集核算。报告前需补齐 `row/total` 的首次通过截尾均时及 `verify` 复核，目前仅已知正确计入截尾。`analyze` 未汇总跨生成器、预算及删项的优势判据，结论需另核。`run` 依赖 Unix 的 `os.nice`，需 Python 3.9 以上。

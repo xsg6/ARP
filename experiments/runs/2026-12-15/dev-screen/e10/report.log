@@ -1,0 +1,6 @@
+qwen 180 win vs lex {'saved': 13.970142225119458, 'capped_saved': -0.0266493049999994, 'd_pass': 0, 'd_known': 0, 'low': 0, 'high': 0, 'pass_loss': 0, 'known_loss': 0, 'possible_loss': 0, 'possible_gain': 0, 'n_capped': 70}
+qwen 600 win vs lex {'saved': 13.970139103119598, 'capped_saved': -0.026649333999994695, 'd_pass': 0, 'd_known': 0, 'low': 0, 'high': 0, 'pass_loss': 0, 'known_loss': 0, 'possible_loss': 0, 'possible_gain': 0, 'n_capped': 70}
+qwen full win vs lex {'saved': 13.97014025211945, 'capped_saved': -0.026649301999997377, 'd_pass': 0, 'd_known': 0, 'low': 0, 'high': 0, 'pass_loss': 0, 'known_loss': 0, 'possible_loss': 0, 'possible_gain': 0, 'n_capped': 7}
+deepseek 180 win vs lex {'saved': 2.7548491618861606, 'capped_saved': -0.020289874999995128, 'd_pass': 0, 'd_known': 0, 'low': 0, 'high': 0, 'pass_loss': 0, 'known_loss': 0, 'possible_loss': 0, 'possible_gain': 0, 'n_capped': 70}
+deepseek 600 win vs lex {'saved': 2.74062062288621, 'capped_saved': -0.02028988100000273, 'd_pass': 0, 'd_known': 0, 'low': 0, 'high': 0, 'pass_loss': 0, 'known_loss': 0, 'possible_loss': 0, 'possible_gain': 0, 'n_capped': 70}
+deepseek full win vs lex {'saved': 2.740620332886218, 'capped_saved': -0.020289858999999133, 'd_pass': 0, 'd_known': 0, 'low': 0, 'high': 0, 'pass_loss': 0, 'known_loss': 0, 'possible_loss': 0, 'possible_gain': 0, 'n_capped': 5}

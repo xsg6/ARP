@@ -1,0 +1,26 @@
+{
+  "run_id": "run_20261218_acf43bf6",
+  "trace_id": "experiment-bridge/2026-12-18_run01",
+  "round": 1,
+  "agent_id": "/root/e10codeaudit",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e10codeaudit",
+  "reviewer_cwd": "work/dev-screen-20261215/e10",
+  "requested_model": "host-default",
+  "reported_model": null,
+  "effort": "xhigh",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "timestamp": "2026-12-17T20:49:46Z",
+  "scope": "E10 preflight",
+  "fixes": "已补充首次通过及已知正确两种截尾均值。增加独立核算的 gate.json，核对每一组四个有限预算条件与两种删除检验。报告读取入口要求封存和运行均已完成。补充合成测试验证通过但正确性未知时两个截尾值不同。三份脚本均要求启用断言。使用原服务器的 Linux 环境运行。"
+}

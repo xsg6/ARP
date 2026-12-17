@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS experiment-bridge E10 pre-deployment audit. Read only work/dev-screen-20261215/e10/PLAN.md, first.py, report.py, verify.py and if needed prior script sources in dev-screen, no event data, network, SSH, replay, writing or other directories. Check data isolation, frozen fees and orders, deadline logic, correctness of paired bounds for shared unknowns, omission and censoring, potential runtime failures. Report in Chinese under 350 characters with verdict, specific blocking fixes if any and relevant functions. Avoid absolute paths or private data. State model only if known."
+}
