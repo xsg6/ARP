@@ -1,0 +1,694 @@
+{
+  "qwen": {
+    "known": {
+      "Csv-12": {
+        "prefixes": {
+          "gate_cost": [
+            3,
+            2
+          ],
+          "light_cost": [
+            3,
+            2
+          ],
+          "gate_multi": [
+            3,
+            2
+          ],
+          "light": [
+            3,
+            2
+          ],
+          "d9": [
+            3,
+            2
+          ],
+          "light_d9": [
+            3,
+            2
+          ]
+        },
+        "first_id": 2,
+        "inserted": [],
+        "dropped": [],
+        "inserted_quality_ranks": [],
+        "inserted_s": 0.0,
+        "dropped_s": 0.0
+      },
+      "Codec-7": {
+        "prefixes": {
+          "gate_cost": [
+            1,
+            6,
+            3
+          ],
+          "light_cost": [
+            1,
+            6,
+            3
+          ],
+          "gate_multi": [
+            1,
+            6,
+            3
+          ],
+          "light": [
+            1,
+            6,
+            3
+          ],
+          "d9": [
+            1,
+            6,
+            3
+          ],
+          "light_d9": [
+            1,
+            6,
+            3
+          ]
+        },
+        "first_id": 3,
+        "inserted": [],
+        "dropped": [],
+        "inserted_quality_ranks": [],
+        "inserted_s": 0.0,
+        "dropped_s": 0.0
+      },
+      "JacksonCore-8": {
+        "prefixes": {
+          "gate_cost": [
+            7,
+            0
+          ],
+          "light_cost": [
+            7,
+            0
+          ],
+          "gate_multi": [
+            0
+          ],
+          "light": [
+            0
+          ],
+          "d9": [
+            7,
+            0
+          ],
+          "light_d9": [
+            7,
+            0
+          ]
+        },
+        "first_id": 0,
+        "inserted": [
+          7
+        ],
+        "dropped": [],
+        "inserted_quality_ranks": [
+          [
+            13,
+            13
+          ]
+        ],
+        "inserted_s": 2.5931055638939142,
+        "dropped_s": 0.0
+      },
+      "Csv-5": {
+        "prefixes": {
+          "gate_cost": [
+            6
+          ],
+          "light_cost": [
+            6
+          ],
+          "gate_multi": [
+            6
+          ],
+          "light": [
+            6
+          ],
+          "d9": [
+            6
+          ],
+          "light_d9": [
+            6
+          ]
+        },
+        "first_id": 6,
+        "inserted": [],
+        "dropped": [],
+        "inserted_quality_ranks": [],
+        "inserted_s": 0.0,
+        "dropped_s": 0.0
+      },
+      "JacksonCore-25": {
+        "prefixes": {
+          "gate_cost": [
+            9,
+            2,
+            3,
+            8,
+            0,
+            1
+          ],
+          "light_cost": [
+            9,
+            2,
+            1
+          ],
+          "gate_multi": [
+            1
+          ],
+          "light": [
+            1
+          ],
+          "d9": [
+            9,
+            2,
+            1
+          ],
+          "light_d9": [
+            9,
+            2,
+            1
+          ]
+        },
+        "first_id": 1,
+        "inserted": [
+          2,
+          9
+        ],
+        "dropped": [],
+        "inserted_quality_ranks": [
+          [
+            11,
+            11
+          ],
+          [
+            7,
+            5
+          ]
+        ],
+        "inserted_s": 4.438232592307031,
+        "dropped_s": 0.0
+      },
+      "Codec-9": {
+        "prefixes": {
+          "gate_cost": [
+            5
+          ],
+          "light_cost": [
+            5
+          ],
+          "gate_multi": [
+            5
+          ],
+          "light": [
+            5
+          ],
+          "d9": [
+            5
+          ],
+          "light_d9": [
+            5
+          ]
+        },
+        "first_id": 5,
+        "inserted": [],
+        "dropped": [],
+        "inserted_quality_ranks": [],
+        "inserted_s": 0.0,
+        "dropped_s": 0.0
+      },
+      "JacksonCore-5": {
+        "prefixes": {
+          "gate_cost": [
+            24,
+            3,
+            19,
+            20,
+            14,
+            4,
+            9,
+            16,
+            12,
+            7,
+            11,
+            1,
+            5,
+            2
+          ],
+          "light_cost": [
+            3,
+            24,
+            19,
+            20,
+            14,
+            4,
+            9,
+            16,
+            12,
+            7,
+            11,
+            1,
+            5,
+            2
+          ],
+          "gate_multi": [
+            19,
+            24,
+            3,
+            2
+          ],
+          "light": [
+            19,
+            3,
+            24,
+            2
+          ],
+          "d9": [
+            24,
+            3,
+            19,
+            20,
+            14,
+            4,
+            9,
+            16,
+            12,
+            7,
+            11,
+            1,
+            5,
+            2
+          ],
+          "light_d9": [
+            3,
+            24,
+            19,
+            20,
+            14,
+            4,
+            9,
+            16,
+            12,
+            7,
+            11,
+            1,
+            5,
+            2
+          ]
+        },
+        "first_id": 2,
+        "inserted": [
+          1,
+          4,
+          5,
+          7,
+          9,
+          11,
+          12,
+          14,
+          16,
+          20
+        ],
+        "dropped": [],
+        "inserted_quality_ranks": [
+          [
+            14,
+            14
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            19,
+            19
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "inserted_s": 73.78579103574157,
+        "dropped_s": 0.0
+      }
+    },
+    "extra_count": 13,
+    "extra_below_both": 13,
+    "slower_vs_quality": 3,
+    "same_set_light_cost": 7,
+    "same_set_gate_multi": 7,
+    "missing_from_light_prefix": 0,
+    "common_before_light": 6,
+    "extra_seconds": 80.81712919194251,
+    "missing_seconds": 0.0
+  },
+  "deepseek": {
+    "known": {
+      "Csv-12": {
+        "prefixes": {
+          "gate_cost": [
+            1,
+            0
+          ],
+          "light_cost": [
+            1,
+            0
+          ],
+          "gate_multi": [
+            1,
+            0
+          ],
+          "light": [
+            1,
+            0
+          ],
+          "d9": [
+            1,
+            0
+          ],
+          "light_d9": [
+            1,
+            0
+          ]
+        },
+        "first_id": 0,
+        "inserted": [],
+        "dropped": [],
+        "inserted_quality_ranks": [],
+        "inserted_s": 0.0,
+        "dropped_s": 0.0
+      },
+      "Codec-7": {
+        "prefixes": {
+          "gate_cost": [
+            2
+          ],
+          "light_cost": [
+            2
+          ],
+          "gate_multi": [
+            0,
+            3,
+            2
+          ],
+          "light": [
+            2
+          ],
+          "d9": [
+            2
+          ],
+          "light_d9": [
+            2
+          ]
+        },
+        "first_id": 2,
+        "inserted": [],
+        "dropped": [],
+        "inserted_quality_ranks": [],
+        "inserted_s": 0.0,
+        "dropped_s": 0.0
+      },
+      "JacksonCore-8": {
+        "prefixes": {
+          "gate_cost": [
+            15,
+            1,
+            12,
+            10,
+            7,
+            9,
+            6,
+            25,
+            22,
+            19,
+            30,
+            3
+          ],
+          "light_cost": [
+            15,
+            1,
+            12,
+            10,
+            7,
+            30,
+            22,
+            9,
+            3
+          ],
+          "gate_multi": [
+            28,
+            17,
+            3
+          ],
+          "light": [
+            17,
+            28,
+            3
+          ],
+          "d9": [
+            15,
+            1,
+            12,
+            10,
+            7,
+            22,
+            30,
+            9,
+            3
+          ],
+          "light_d9": [
+            15,
+            1,
+            12,
+            10,
+            7,
+            30,
+            22,
+            9,
+            3
+          ]
+        },
+        "first_id": 3,
+        "inserted": [
+          1,
+          7,
+          9,
+          10,
+          12,
+          15,
+          22,
+          30
+        ],
+        "dropped": [
+          17,
+          28
+        ],
+        "inserted_quality_ranks": [
+          [
+            8,
+            8
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "inserted_s": 89.87385737057775,
+        "dropped_s": 18.39836902078241
+      },
+      "JacksonCore-5": {
+        "prefixes": {
+          "gate_cost": [
+            13,
+            10,
+            4,
+            14,
+            12,
+            6,
+            15
+          ],
+          "light_cost": [
+            13,
+            10,
+            4,
+            14,
+            12,
+            6,
+            15
+          ],
+          "gate_multi": [
+            15
+          ],
+          "light": [
+            15
+          ],
+          "d9": [
+            13,
+            10,
+            4,
+            14,
+            12,
+            6,
+            15
+          ],
+          "light_d9": [
+            13,
+            10,
+            4,
+            14,
+            12,
+            6,
+            15
+          ]
+        },
+        "first_id": 15,
+        "inserted": [
+          4,
+          6,
+          10,
+          12,
+          13,
+          14
+        ],
+        "dropped": [],
+        "inserted_quality_ranks": [
+          [
+            5,
+            5
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            12,
+            12
+          ]
+        ],
+        "inserted_s": 74.3327989783138,
+        "dropped_s": 0.0
+      },
+      "Codec-18": {
+        "prefixes": {
+          "gate_cost": [
+            8,
+            16,
+            2
+          ],
+          "light_cost": [
+            8,
+            16,
+            2
+          ],
+          "gate_multi": [
+            2
+          ],
+          "light": [
+            2
+          ],
+          "d9": [
+            8,
+            16,
+            2
+          ],
+          "light_d9": [
+            8,
+            16,
+            2
+          ]
+        },
+        "first_id": 2,
+        "inserted": [
+          8,
+          16
+        ],
+        "dropped": [],
+        "inserted_quality_ranks": [
+          [
+            5,
+            5
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "inserted_s": 5.37093064468354,
+        "dropped_s": 0.0
+      }
+    },
+    "extra_count": 16,
+    "extra_below_both": 16,
+    "slower_vs_quality": 3,
+    "same_set_light_cost": 5,
+    "same_set_gate_multi": 4,
+    "missing_from_light_prefix": 2,
+    "common_before_light": 3,
+    "extra_seconds": 169.5775869935751,
+    "missing_seconds": 18.39836902078241
+  }
+}

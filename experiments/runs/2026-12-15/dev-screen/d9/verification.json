@@ -1,0 +1,29 @@
+{
+  "phase": "development",
+  "run_sha256": "bb774dc77d72f8e1fd29948614ad87cea6512f1744bb541bd724b607a1b4865e",
+  "models": {
+    "qwen": {
+      "defects": 70,
+      "candidates": 1509,
+      "complete_orders": 420,
+      "fixed_score_recovered": 70,
+      "orders_changed_vs_gate": 27,
+      "known_defects": 7,
+      "budget_checks": 840,
+      "leave_one_out": 700,
+      "advance": false
+    },
+    "deepseek": {
+      "defects": 70,
+      "candidates": 1264,
+      "complete_orders": 420,
+      "fixed_score_recovered": 70,
+      "orders_changed_vs_gate": 24,
+      "known_defects": 5,
+      "budget_checks": 840,
+      "leave_one_out": 700,
+      "advance": false
+    }
+  },
+  "decision": "stop"
+}
