@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS experiment-bridge E9 pre-deployment audit. Work read-only, without SSH, credentials, network, events, execution or other directories. Inspect work/dev-screen-20261215/e9/PLAN.md, static.py, report.py, verify.py and if needed ../e8/feedback.py for data isolation before sealing, group and ordering parity, temporal leakage, fees, omission versus censoring, counterexamples, verification and possible crash paths. Do not run replay. Report in Chinese within 350 characters, concrete blocking defects or nonblocking caveats and verdict, cite relevant functions. Do not include absolute paths or personal details. State model only if known."
+}

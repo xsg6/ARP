@@ -1,0 +1,1 @@
+静态审查结论为有条件通过，未执行回放。`static.run/unique` 先封存两生成器名单，再读事件，按 E7 顺序选首项并计费。`feedback.schedule` 仅用已完成的失败反馈。`report.row/diff` 区分跳过与超时，保留双向反例。部署前建议补两处保护。`report.case` 在仅首份名单写完时即可读事件，应先核验封存和运行完成。`verify.main` 与 `static.run` 的断言在 Python 优化模式下全部失效，可能误报通过，应显式拒绝 `-O`。

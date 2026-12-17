@@ -1,0 +1,3 @@
+{
+  "prompt": "## Your Reviewer Memory (persistent across rounds)\n\n# 评审记忆\n\n## 第一轮\n\n开发归档 9/10，小修后通过。投稿 4/10，暂不支持。两项核验通过，预登记、封存顺序、费用、候选去向和删一分析一致。README 中 DeepSeek 两档截尾均时应由 168.217、558.217 改为 168.216、558.216 秒，原值小数均约 .216483。建议直接从汇总取值。静态 win 最快，但 DeepSeek 去掉 Codec 后优势反转。Qwen 180 秒动态独得 14 项、静态独得 1 项，缺陷覆盖不变。两生成器共用开发缺陷，600 秒与不限时复用事件，不能视为独立验证。\n\n记忆更新：下轮以静态 lex 首次通过即停为对照，报告未知标注下可能漏掉的缺陷范围。\n\nARIS auto-review-loop round 2/4. Under the same read-only scope in work/dev-screen-20261215/e9, check the corrected README and both EXPERIMENT_RESULTS copies against summary.json without rerunning trials. Confirm or correct your archival verdict and publication verdict with scores, any blocking issue and memory update in Chinese under 200 characters."
+}

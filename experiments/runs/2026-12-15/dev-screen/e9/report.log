@@ -1,0 +1,6 @@
+qwen 180 static, dynamic lex 3872.3905 3959.8701
+qwen 600 static, dynamic lex 4100.2306 4308.4667
+qwen full static, dynamic lex 4100.2306 4308.4667
+deepseek 180 static, dynamic lex 2631.4758 2649.6168
+deepseek 600 static, dynamic lex 2747.4787 2765.6197
+deepseek full static, dynamic lex 2747.4787 2765.6197
