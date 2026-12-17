@@ -1,0 +1,10 @@
+None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+qwen frozen input equivalence classes checked 1509
+deepseek frozen input equivalence classes checked 1264
+Traceback (most recent call last):
+  File "alignment.py", line 39, in <module>
+    assert read('alignment')==out
+           ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Recheck serialized pairs as JSON lists
+E5 aligned costs OK

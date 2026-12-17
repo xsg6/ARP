@@ -1,0 +1,31 @@
+{
+  "run_id": "run_20261217_3b6b9202",
+  "trace_id": "auto-review-loop/2026-12-17_run01",
+  "round": 1,
+  "agent_id": "/root/e5results",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "host-default",
+    "model": "gpt-6-astra",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e5results",
+  "reviewer_cwd": "work/dev-screen-20261215/e5",
+  "requested_model": "gpt-6-astra",
+  "reported_model": "GPT-6",
+  "effort": "xhigh",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "timestamp": "2026-12-17T15:57:53Z",
+  "verdict": "ready",
+  "score": 9,
+  "scope": "E5 development screening only",
+  "publication_verdict": "not ready",
+  "publication_score": 4,
+  "fixes": "补充同批开发数据和预算重复说明，核验独立窗口与词元来源及费用对齐。",
+  "memory_update": "优先验证 win。"
+}

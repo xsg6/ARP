@@ -1,0 +1,26 @@
+{
+  "run_id": "run_20261217_3b6b9202",
+  "trace_id": "experiment-bridge/2026-12-17_run01",
+  "round": 1,
+  "agent_id": "/root/e5codeaudit",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "host-default",
+    "model": "gpt-6-astra",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e5codeaudit",
+  "reviewer_cwd": "work/dev-screen-20261215/e5",
+  "requested_model": "gpt-6-astra",
+  "reported_model": null,
+  "effort": "xhigh",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "timestamp": "2026-12-17T15:47:08Z",
+  "verdict": "no blocking issue",
+  "fixes": "将事件文件校验推迟到分组封存后。单列输入窗口转换用时，在主要结果外做同口径费用核对。另检查组内冲突和删项目结果。"
+}

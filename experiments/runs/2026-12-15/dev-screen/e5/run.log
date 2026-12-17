@@ -1,0 +1,8 @@
+M0 OK 2026-12-17T15:47:18.687387+00:00
+None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+M1 OK 2026-12-17T15:47:28.900681+00:00
+M2 OK candidate 2026-12-17T15:47:29.050533+00:00
+qwen 1509 candidates, 1890 rows OK
+deepseek 1264 candidates, 1890 rows OK
+M3 OK candidate False
+E5 diagnostics OK
