@@ -1,0 +1,26 @@
+{
+  "run_id": "run_20261218_23369129",
+  "trace_id": "experiment-bridge/2026-12-18_run01",
+  "round": 1,
+  "agent_id": "/root/e8codeaudit",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e8codeaudit",
+  "reviewer_cwd": "work/dev-screen-20261215/e8",
+  "requested_model": "host-default",
+  "reported_model": "GPT-6",
+  "effort": "xhigh",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "timestamp": "2026-12-17T18:37:42Z",
+  "scope": "E8 preflight",
+  "fixes": "统一按累加耗时是否超过预算判定，补充恰好完成与略超时两组边界单测。"
+}

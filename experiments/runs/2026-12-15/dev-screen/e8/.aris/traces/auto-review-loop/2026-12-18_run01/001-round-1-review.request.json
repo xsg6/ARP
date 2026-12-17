@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS auto-review-loop medium 1/4. Independently read local work/dev-screen-20261215/e8 PLAN.md, README.md, feedback.py, report.py, verify.py, details.py, anonymous raw results, neighboring E5-E7 data as needed. Check failure feedback vs all and incremental vs lex, strata, costs, timing, triggers, limitations and a static deduplication followup. No edits, no network or agents. Score/ready for development and separately publication, minimum fixes, memory, actual model if known, Chinese under 420 characters."
+}

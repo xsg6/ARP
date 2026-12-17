@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS experiment-bridge. Read-only local work/dev-screen-20261215/e8/PLAN.md, feedback.py and report.py. Check implementation and controls against E7 all costs, E5/E6 groups, time truncation, no lookahead and predeclared comparisons. Identify blockers or minimum fixes before M1. No edits, network or agents. Return concise Chinese under 350 characters, actual model if known."
+}

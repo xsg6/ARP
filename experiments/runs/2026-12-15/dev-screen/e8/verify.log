@@ -1,0 +1,3 @@
+qwen 1509 inputs, 840 feedback decisions, 630 controls, 5040 paired differences verified
+deepseek 1264 inputs, 840 feedback decisions, 630 controls, 5040 paired differences verified
+M3 OK {'general': True, 'window_increment': False}
