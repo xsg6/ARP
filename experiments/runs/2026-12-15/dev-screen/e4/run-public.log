@@ -1,0 +1,16 @@
+M0 OK 2026-12-17T14:43:31.462219+00:00
+M1 OK 2026-12-17T14:43:34.031816+00:00
+M2 OK stop 2026-12-17T14:43:34.098340+00:00
+Traceback (most recent call last):
+  File "verify.py", line 112, in <module>
+    p=[prob(params['outer'],v) for v in vectors(b,m)]
+       ^^^^^^^^^^^^^^^^^^^^^^^
+  File "verify.py", line 16, in prob
+    def prob(f,q):return 1/(1+math.exp(-sum(u*v for u,v in zip(z(f,q),f['coef']))))
+                                                               ^^^^^^
+TypeError: 'dict' object is not callable
+M3 check after renaming the shadowed normalization function in verify.py
+qwen 1509 candidates 32 stationary fits 560 replay rows OK
+deepseek 1264 candidates 32 stationary fits 560 replay rows OK
+M3 OK stop
+E4 accounting OK

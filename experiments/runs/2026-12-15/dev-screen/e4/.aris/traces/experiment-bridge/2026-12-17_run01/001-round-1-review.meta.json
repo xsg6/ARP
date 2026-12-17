@@ -1,0 +1,27 @@
+{
+  "run_id": "run_20261217_de53f729",
+  "trace_id": "experiment-bridge/2026-12-17_run01",
+  "round": 1,
+  "agent_id": "/root/e4codeaudit",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "host-default",
+    "model": "gpt-6-astra",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e4codeaudit",
+  "reviewer_cwd": "work/dev-screen-20261215/e4",
+  "requested_model": "gpt-6-astra",
+  "reported_model": "GPT-6 Codex",
+  "effort": "xhigh",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "timestamp": "2026-12-17T14:43:27Z",
+  "verdict": "no blocking issue",
+  "fixes": "新增 all_removed 记录所有符合条件的封存名单的误删，并将其中的已知误删纳入原停止判据。复算程序单独核对所有名单。",
+  "followup": "Please finalize now based on current evidence. No further probes needed."
+}
