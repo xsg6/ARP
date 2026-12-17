@@ -1,0 +1,30 @@
+{
+  "run_id": "run_20261218_8be1914f",
+  "trace_id": "auto-review-loop/2026-12-18_run01",
+  "round": 1,
+  "agent_id": "/root/e11results",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e11results",
+  "reviewer_cwd": "work/dev-screen-20261215/e11",
+  "requested_model": "host-default",
+  "reported_model": null,
+  "effort": "xhigh",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "timestamp": "2026-12-17T21:54:03Z",
+  "verdict": "almost",
+  "score": 9,
+  "publication_verdict": "not ready",
+  "publication_score": 5,
+  "scope": "E11 development screening only",
+  "memory_update": "仅 pair 对 count 达标。两法相对三个冻结对照均漏掉 Qwen 的 4 个 Csv 和 DeepSeek 的 1 个 Gson 首过项，正确性均未知。全池校准与筛后应用存在差异，删项目未重拟合。"
+}

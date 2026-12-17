@@ -1,0 +1,26 @@
+{
+  "run_id": "run_20261218_8be1914f",
+  "trace_id": "experiment-bridge/2026-12-18_run01",
+  "round": 1,
+  "agent_id": "/root/e11codeaudit",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e11codeaudit",
+  "reviewer_cwd": "work/dev-screen-20261215/e11",
+  "requested_model": "host-default",
+  "reported_model": null,
+  "effort": "xhigh",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "timestamp": "2026-12-17T21:47:08Z",
+  "scope": "E11 preflight",
+  "fixes": "无阻断项。按意见报告各折正例数量与应用范围，并写明无预算下的配对分母。执行前已核对合成边界、留出编号拦截、关闭断言时拒绝执行及封存检查。"
+}

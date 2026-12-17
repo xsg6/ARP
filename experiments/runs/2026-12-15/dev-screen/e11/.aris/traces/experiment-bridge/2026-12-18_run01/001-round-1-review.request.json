@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS experiment-bridge E11 predeployment review. Read only work/dev-screen-20261215/e11/{PLAN.md,failure.py,report.py,verify.py} and if needed prior Python script sources within dev-screen. No event data, network, SSH, credentials, edits or replay. Check pre-registration, fold leakage and project isolation, time and failure triggers, truncation, paired unknown bounds, likely run or reporting errors. Give verdict and concrete fixes if any in Chinese under 350 characters. Avoid absolute paths and private details. State model only if known."
+}
