@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS experiment-bridge Phase 2.5. Read-only local pre-deployment code review of work/dev-screen-20261215/e2/PLAN.md and risk.py. Check reused e1/stop.py, work/budgeted-repair-20261213/policy.py and live.py as needed. Check protocol, nested project leakage, numerical fitting, metric, accounting and reproducibility issues on actual inputs. No proposed hash schemes or speculative machinery. No network, remote, editing, subagents, or running real experiments. Concise Chinese BLOCKING / NON-BLOCKING response under 350 characters, actual model identity if known. No absolute paths, credentials, private identifiers."
+}

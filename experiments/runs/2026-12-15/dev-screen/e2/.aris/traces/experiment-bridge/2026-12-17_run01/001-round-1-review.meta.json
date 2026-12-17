@@ -1,0 +1,27 @@
+{
+  "run_id": "run_20261217_06168b92",
+  "trace_id": "experiment-bridge/2026-12-17_run01",
+  "round": 1,
+  "agent_id": "/root/e2codeaudit",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "host-default",
+    "model": "gpt-6-astra",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e2codeaudit",
+  "reviewer_cwd": "work/dev-screen-20261215/e2",
+  "requested_model": "gpt-6-astra",
+  "reported_model": "GPT-6 (Codex)",
+  "effort": "xhigh",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "timestamp": "2026-12-17T12:39:26Z",
+  "verdict": "no blocking issue",
+  "fixes": "复算程序从原始准备时间重新计算可扣除的时间。空池和单类缺陷保留在回放中。",
+  "followup": "Please finalize now with concise results based on code inspected so far, no further probes needed."
+}
