@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS experiment-bridge. Review local work/dev-screen-20261215/e6/PLAN.md, prepare.py, replay.py, and inherited ../e5/repeat.py. Check frozen membership, Java lexical errors, ambiguity, leakage, cost accounting, controls, E5 retrieval versus rerun. Identify any blocking fixes before M1. Sanity has passed on server. Local read only. Do not use network or other agents. No edits, no private paths or code data in response. Return concise Chinese findings under 400 characters with model if known."
+}

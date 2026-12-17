@@ -1,0 +1,26 @@
+{
+  "run_id": "run_20261218_7384e290",
+  "trace_id": "experiment-bridge/2026-12-18_run01",
+  "round": 1,
+  "agent_id": "/root/e6codeaudit",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e6codeaudit",
+  "reviewer_cwd": "work/dev-screen-20261215/e6",
+  "requested_model": "host-default",
+  "reported_model": "GPT-6",
+  "effort": "xhigh",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "timestamp": "2026-12-17T16:48:59Z",
+  "scope": "E6 source and replay code",
+  "fixes": "复算候选编号，审计使用独立副本且文件读取失败回退为单例，锁定原验证器与回放脚本。"
+}

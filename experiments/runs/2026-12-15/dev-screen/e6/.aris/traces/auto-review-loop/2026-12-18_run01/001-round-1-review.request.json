@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS auto-review-loop medium round 1/4. Independent read-only local review in work/dev-screen-20261215/e6. Check PLAN.md, README.md, prepare.py, replay.py, verify.py, crosscheck.py and raw membership, per-generator results, E5 and E1 files. Check reported 82 of 318 overlap versus pair counts, error categories, aggregate savings and risks, guard versus direct, limits of parse-only followup and strongest cheap alternative. Independently check conclusions. Provide score and ready/almost/not ready for bounded development report and separately publication, concrete minimum fixes and memory. No edits, no network or other agents, no private paths. Return concise Chinese under 450 characters and actual model if known."
+}

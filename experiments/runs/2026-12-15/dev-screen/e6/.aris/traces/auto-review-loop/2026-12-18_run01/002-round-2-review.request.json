@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS auto-review-loop 2/4. Check the edited e6/README.md and new coverage.py with coverage.json in work/dev-screen-20261215. Verify both minimum fixes and the limits of lex coverage. Provide score, verdict for development only, publication status and memory in Chinese within 220 characters. Same read-only scope, no network, edits or agents."
+}
