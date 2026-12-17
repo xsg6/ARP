@@ -1,0 +1,1089 @@
+{
+  "qwen": {
+    "known": {
+      "Csv-12": {
+        "target": {
+          "defect": "Csv-12",
+          "index": 2,
+          "selected": false,
+          "predicted": 31.55686617146291,
+          "actual": 6.253017749637365,
+          "scores": {
+            "gate_cost": 0.002580746180952209,
+            "light_cost": 0.002580746180952209,
+            "gate_multi": 0.08144026185482287,
+            "light": 0.08144026185482287,
+            "generation": -0.06538096482691458
+          }
+        },
+        "orders_to_hit": {
+          "gate_cost": [
+            3,
+            2
+          ],
+          "light_cost": [
+            3,
+            2
+          ],
+          "gate_multi": [
+            3,
+            2
+          ],
+          "light": [
+            3,
+            2
+          ],
+          "d10": [
+            3,
+            2
+          ],
+          "light_d10": [
+            3,
+            2
+          ]
+        },
+        "light_prefix_predicted": 67.5678674147944
+      },
+      "Codec-7": {
+        "target": {
+          "defect": "Codec-7",
+          "index": 3,
+          "selected": true,
+          "predicted": 29.838758620837304,
+          "actual": 4.308750486932695,
+          "scores": {
+            "gate_cost": 0.003530055724406972,
+            "light_cost": 0.0038262477793631344,
+            "gate_multi": 0.10533248067868461,
+            "light": 0.11417048391193131,
+            "generation": -0.053690777750588836
+          }
+        },
+        "orders_to_hit": {
+          "gate_cost": [
+            1,
+            6,
+            3
+          ],
+          "light_cost": [
+            1,
+            6,
+            3
+          ],
+          "gate_multi": [
+            1,
+            6,
+            3
+          ],
+          "light": [
+            1,
+            6,
+            3
+          ],
+          "d10": [
+            1,
+            6,
+            3
+          ],
+          "light_d10": [
+            1,
+            6,
+            3
+          ]
+        },
+        "light_prefix_predicted": 103.00068010962971
+      },
+      "JacksonCore-8": {
+        "target": {
+          "defect": "JacksonCore-8",
+          "index": 0,
+          "selected": false,
+          "predicted": 54.3768716698298,
+          "actual": 25.662625652737916,
+          "scores": {
+            "gate_cost": 0.0031605208261861815,
+            "light_cost": 0.0031605208261861815,
+            "gate_multi": 0.17185923537535044,
+            "light": 0.17185923537535044,
+            "generation": -0.1535971953025733
+          }
+        },
+        "orders_to_hit": {
+          "gate_cost": [
+            7,
+            0
+          ],
+          "light_cost": [
+            7,
+            0
+          ],
+          "gate_multi": [
+            0
+          ],
+          "light": [
+            0
+          ],
+          "d10": [
+            0
+          ],
+          "light_d10": [
+            0
+          ]
+        },
+        "light_prefix_predicted": 54.3768716698298
+      },
+      "Csv-5": {
+        "target": {
+          "defect": "Csv-5",
+          "index": 6,
+          "selected": false,
+          "predicted": 18.235840828637453,
+          "actual": 5.974400130100548,
+          "scores": {
+            "gate_cost": 0.009175525664773554,
+            "light_cost": 0.009175525664773554,
+            "gate_multi": 0.1673234255418884,
+            "light": 0.1673234255418884,
+            "generation": -0.0627030896941793
+          }
+        },
+        "orders_to_hit": {
+          "gate_cost": [
+            6
+          ],
+          "light_cost": [
+            6
+          ],
+          "gate_multi": [
+            6
+          ],
+          "light": [
+            6
+          ],
+          "d10": [
+            6
+          ],
+          "light_d10": [
+            6
+          ]
+        },
+        "light_prefix_predicted": 18.235840828637453
+      },
+      "JacksonCore-25": {
+        "target": {
+          "defect": "JacksonCore-25",
+          "index": 1,
+          "selected": true,
+          "predicted": 50.02533522656243,
+          "actual": 16.390963559038937,
+          "scores": {
+            "gate_cost": 0.002134456705274185,
+            "light_cost": 0.0025697049248758056,
+            "gate_multi": 0.10677691220792505,
+            "light": 0.1285503503002606,
+            "generation": -0.15499659903707652
+          }
+        },
+        "orders_to_hit": {
+          "gate_cost": [
+            9,
+            2,
+            3,
+            8,
+            0,
+            1
+          ],
+          "light_cost": [
+            9,
+            2,
+            1
+          ],
+          "gate_multi": [
+            1
+          ],
+          "light": [
+            1
+          ],
+          "d10": [
+            9,
+            2,
+            0,
+            1
+          ],
+          "light_d10": [
+            9,
+            2,
+            1
+          ]
+        },
+        "light_prefix_predicted": 50.02533522656243
+      },
+      "Codec-9": {
+        "target": {
+          "defect": "Codec-9",
+          "index": 5,
+          "selected": false,
+          "predicted": 29.694671601728267,
+          "actual": 4.661343304440379,
+          "scores": {
+            "gate_cost": 0.003827706743029827,
+            "light_cost": 0.003827706743029827,
+            "gate_multi": 0.11366249472199161,
+            "light": 0.11366249472199161,
+            "generation": -0.1279596223434828
+          }
+        },
+        "orders_to_hit": {
+          "gate_cost": [
+            5
+          ],
+          "light_cost": [
+            5
+          ],
+          "gate_multi": [
+            5
+          ],
+          "light": [
+            5
+          ],
+          "d10": [
+            5
+          ],
+          "light_d10": [
+            5
+          ]
+        },
+        "light_prefix_predicted": 29.694671601728267
+      },
+      "JacksonCore-5": {
+        "target": {
+          "defect": "JacksonCore-5",
+          "index": 2,
+          "selected": true,
+          "predicted": 55.563406342606434,
+          "actual": 9.422766217030585,
+          "scores": {
+            "gate_cost": 0.0017148724789881565,
+            "light_cost": 0.0016410220574511866,
+            "gate_multi": 0.09528415637577176,
+            "light": 0.09118077539534032,
+            "generation": -0.40442283921220223
+          }
+        },
+        "orders_to_hit": {
+          "gate_cost": [
+            24,
+            3,
+            19,
+            20,
+            14,
+            4,
+            9,
+            16,
+            12,
+            7,
+            11,
+            1,
+            5,
+            2
+          ],
+          "light_cost": [
+            3,
+            24,
+            19,
+            20,
+            14,
+            4,
+            9,
+            16,
+            12,
+            7,
+            11,
+            1,
+            5,
+            2
+          ],
+          "gate_multi": [
+            19,
+            24,
+            3,
+            2
+          ],
+          "light": [
+            19,
+            3,
+            24,
+            2
+          ],
+          "d10": [
+            24,
+            3,
+            19,
+            20,
+            14,
+            4,
+            9,
+            16,
+            12,
+            11,
+            1,
+            7,
+            2
+          ],
+          "light_d10": [
+            3,
+            24,
+            19,
+            20,
+            14,
+            4,
+            9,
+            16,
+            12,
+            11,
+            1,
+            7,
+            2
+          ]
+        },
+        "light_prefix_predicted": 109.04837838810647
+      }
+    },
+    "extras": [
+      {
+        "defect": "JacksonCore-25",
+        "index": 0,
+        "selected": false,
+        "predicted": 7.370711998457172,
+        "actual": 2.2444008700549603,
+        "scores": {
+          "gate_cost": 0.0022179934541885996,
+          "light_cost": 0.0022179934541885996,
+          "gate_multi": 0.01634819096528738,
+          "light": 0.01634819096528738,
+          "generation": -0.12349895130435991
+        },
+        "higher_generation": true,
+        "lower_light": true,
+        "lower_gate": true,
+        "cheaper": true
+      },
+      {
+        "defect": "JacksonCore-25",
+        "index": 2,
+        "selected": false,
+        "predicted": 8.33167195397145,
+        "actual": 2.193627585656941,
+        "scores": {
+          "gate_cost": 0.006212211668615938,
+          "light_cost": 0.006212211668615938,
+          "gate_multi": 0.051758109731541595,
+          "light": 0.051758109731541595,
+          "generation": -0.10668884213548692
+        },
+        "higher_generation": true,
+        "lower_light": true,
+        "lower_gate": true,
+        "cheaper": true
+      },
+      {
+        "defect": "JacksonCore-25",
+        "index": 9,
+        "selected": false,
+        "predicted": 9.864551774671648,
+        "actual": 2.24460500665009,
+        "scores": {
+          "gate_cost": 0.009226694221324161,
+          "light_cost": 0.009226694221324161,
+          "gate_multi": 0.09101720285531589,
+          "light": 0.09101720285531589,
+          "generation": -0.12442547788427155
+        },
+        "higher_generation": true,
+        "lower_light": true,
+        "lower_gate": true,
+        "cheaper": true
+      },
+      {
+        "defect": "JacksonCore-5",
+        "index": 1,
+        "selected": false,
+        "predicted": 21.721045573631216,
+        "actual": 9.5240619154647,
+        "scores": {
+          "gate_cost": 0.0020440003445924377,
+          "light_cost": 0.0020440003445924377,
+          "gate_multi": 0.04439782463741025,
+          "light": 0.04439782463741025,
+          "generation": -0.1830552367638979
+        },
+        "higher_generation": true,
+        "lower_light": true,
+        "lower_gate": true,
+        "cheaper": true
+      },
+      {
+        "defect": "JacksonCore-5",
+        "index": 4,
+        "selected": false,
+        "predicted": 19.464385249258203,
+        "actual": 2.543861197307706,
+        "scores": {
+          "gate_cost": 0.003464935198786258,
+          "light_cost": 0.003464935198786258,
+          "gate_multi": 0.06744283357289078,
+          "light": 0.06744283357289078,
+          "generation": -0.21532387283778834
+        },
+        "higher_generation": true,
+        "lower_light": true,
+        "lower_gate": true,
+        "cheaper": true
+      },
+      {
+        "defect": "JacksonCore-5",
+        "index": 7,
+        "selected": false,
+        "predicted": 15.652533214678625,
+        "actual": 9.623843418434262,
+        "scores": {
+          "gate_cost": 0.0026502446221448013,
+          "light_cost": 0.0026502446221448013,
+          "gate_multi": 0.04148304197514491,
+          "light": 0.04148304197514491,
+          "generation": -0.18849093303015252
+        },
+        "higher_generation": true,
+        "lower_light": true,
+        "lower_gate": true,
+        "cheaper": true
+      },
+      {
+        "defect": "JacksonCore-5",
+        "index": 9,
+        "selected": false,
+        "predicted": 16.478364031258216,
+        "actual": 2.544341506436467,
+        "scores": {
+          "gate_cost": 0.00344985628726131,
+          "light_cost": 0.00344985628726131,
+          "gate_multi": 0.056847987757016785,
+          "light": 0.056847987757016785,
+          "generation": -0.2728716217206266
+        },
+        "higher_generation": true,
+        "lower_light": true,
+        "lower_gate": true,
+        "cheaper": true
+      },
+      {
+        "defect": "JacksonCore-5",
+        "index": 11,
+        "selected": false,
+        "predicted": 15.75767756379756,
+        "actual": 9.274507814086974,
+        "scores": {
+          "gate_cost": 0.002188048058601632,
+          "light_cost": 0.002188048058601632,
+          "gate_multi": 0.03447855580153775,
+          "light": 0.03447855580153775,
+          "generation": -0.18248597325967353
+        },
+        "higher_generation": true,
+        "lower_light": true,
+        "lower_gate": true,
+        "cheaper": true
+      },
+      {
+        "defect": "JacksonCore-5",
+        "index": 12,
+        "selected": false,
+        "predicted": 19.16176907529963,
+        "actual": 2.5935703590512276,
+        "scores": {
+          "gate_cost": 0.0026531823951767832,
+          "light_cost": 0.0026531823951767832,
+          "gate_multi": 0.050839668371027893,
+          "light": 0.050839668371027893,
+          "generation": -0.21472225898155142
+        },
+        "higher_generation": true,
+        "lower_light": true,
+        "lower_gate": true,
+        "cheaper": true
+      },
+      {
+        "defect": "JacksonCore-5",
+        "index": 14,
+        "selected": false,
+        "predicted": 20.3061735074932,
+        "actual": 12.785014795139432,
+        "scores": {
+          "gate_cost": 0.004211163118164164,
+          "light_cost": 0.004211163118164164,
+          "gate_multi": 0.0855126089457976,
+          "light": 0.0855126089457976,
+          "generation": -0.17653292322637526
+        },
+        "higher_generation": true,
+        "lower_light": true,
+        "lower_gate": true,
+        "cheaper": true
+      },
+      {
+        "defect": "JacksonCore-5",
+        "index": 16,
+        "selected": false,
+        "predicted": 15.390520092077793,
+        "actual": 13.077210056595504,
+        "scores": {
+          "gate_cost": 0.003319774662537065,
+          "light_cost": 0.003319774662537065,
+          "gate_multi": 0.051093058644947474,
+          "light": 0.051093058644947474,
+          "generation": -0.18553137244452955
+        },
+        "higher_generation": true,
+        "lower_light": true,
+        "lower_gate": true,
+        "cheaper": true
+      },
+      {
+        "defect": "JacksonCore-5",
+        "index": 20,
+        "selected": true,
+        "predicted": 16.088161793219232,
+        "actual": 9.275004267692566,
+        "scores": {
+          "gate_cost": 0.005514583350682349,
+          "light_cost": 0.005647034338712326,
+          "gate_multi": 0.08871950916797065,
+          "light": 0.09085040209306867,
+          "generation": -0.17990617331840972
+        },
+        "higher_generation": true,
+        "lower_light": true,
+        "lower_gate": true,
+        "cheaper": true
+      }
+    ],
+    "removed": [],
+    "vs_light_d10": [
+      {
+        "defect": "JacksonCore-25",
+        "index": 0,
+        "selected": false,
+        "predicted": 7.370711998457172,
+        "actual": 2.2444008700549603,
+        "scores": {
+          "gate_cost": 0.0022179934541885996,
+          "light_cost": 0.0022179934541885996,
+          "gate_multi": 0.01634819096528738,
+          "light": 0.01634819096528738,
+          "generation": -0.12349895130435991
+        }
+      }
+    ],
+    "predicted_range": [
+      5.71559171995343,
+      96.92314820474711
+    ],
+    "cost_max_discrepancy": 7.105427357601002e-15,
+    "multiple_candidates": 68,
+    "changed_light": 62,
+    "extra_mechanism": 12,
+    "extra_seconds": 77.92404879257083,
+    "removed_seconds": 0,
+    "conditional_mean_first_s": {
+      "gate_cost": 30.606556137757142,
+      "light_cost": 27.19862674912857,
+      "gate_multi": 15.710793380428573,
+      "light": 15.646503802057143,
+      "d10": 26.850024796757143,
+      "light_d10": 26.46474801627143
+    },
+    "largest_light_prefix_prediction": 109.04837838810647
+  },
+  "deepseek": {
+    "known": {
+      "Csv-12": {
+        "target": {
+          "defect": "Csv-12",
+          "index": 0,
+          "selected": false,
+          "predicted": 31.551610627000972,
+          "actual": 6.844014227390289,
+          "scores": {
+            "gate_cost": 0.002742832750391919,
+            "light_cost": 0.002742832750391919,
+            "gate_multi": 0.08654079095535197,
+            "light": 0.08654079095535197,
+            "generation": -0.08779349390250957
+          }
+        },
+        "orders_to_hit": {
+          "gate_cost": [
+            1,
+            0
+          ],
+          "light_cost": [
+            1,
+            0
+          ],
+          "gate_multi": [
+            1,
+            0
+          ],
+          "light": [
+            1,
+            0
+          ],
+          "d10": [
+            1,
+            0
+          ],
+          "light_d10": [
+            1,
+            0
+          ]
+        },
+        "light_prefix_predicted": 67.56261187033246
+      },
+      "Codec-7": {
+        "target": {
+          "defect": "Codec-7",
+          "index": 2,
+          "selected": true,
+          "predicted": 29.8387586208373,
+          "actual": 4.411077035591006,
+          "scores": {
+            "gate_cost": 0.0037911508729003606,
+            "light_cost": 0.004109250318166723,
+            "gate_multi": 0.1131232357916505,
+            "light": 0.12261492835637573,
+            "generation": -0.08230340666209202
+          }
+        },
+        "orders_to_hit": {
+          "gate_cost": [
+            2
+          ],
+          "light_cost": [
+            2
+          ],
+          "gate_multi": [
+            0,
+            3,
+            2
+          ],
+          "light": [
+            2
+          ],
+          "d10": [
+            2
+          ],
+          "light_d10": [
+            2
+          ]
+        },
+        "light_prefix_predicted": 29.8387586208373
+      },
+      "JacksonCore-8": {
+        "target": {
+          "defect": "JacksonCore-8",
+          "index": 3,
+          "selected": true,
+          "predicted": 54.07251777303415,
+          "actual": 9.574794087558985,
+          "scores": {
+            "gate_cost": 0.002594260954591157,
+            "light_cost": 0.0028936733862443935,
+            "gate_multi": 0.14027822157501887,
+            "light": 0.15646820560705588,
+            "generation": -0.18597517244051195
+          }
+        },
+        "orders_to_hit": {
+          "gate_cost": [
+            15,
+            1,
+            12,
+            10,
+            7,
+            9,
+            6,
+            25,
+            22,
+            19,
+            30,
+            3
+          ],
+          "light_cost": [
+            15,
+            1,
+            12,
+            10,
+            7,
+            30,
+            22,
+            9,
+            3
+          ],
+          "gate_multi": [
+            28,
+            17,
+            3
+          ],
+          "light": [
+            17,
+            28,
+            3
+          ],
+          "d10": [
+            7,
+            9,
+            22,
+            19,
+            3
+          ],
+          "light_d10": [
+            7,
+            22,
+            9,
+            3
+          ]
+        },
+        "light_prefix_predicted": 196.34350132697455
+      },
+      "JacksonCore-5": {
+        "target": {
+          "defect": "JacksonCore-5",
+          "index": 15,
+          "selected": false,
+          "predicted": 53.650345060356386,
+          "actual": 9.57324749790132,
+          "scores": {
+            "gate_cost": 0.0025600514451910566,
+            "light_cost": 0.0025600514451910566,
+            "gate_multi": 0.13734764340676422,
+            "light": 0.13734764340676422,
+            "generation": -0.1547313520335852
+          }
+        },
+        "orders_to_hit": {
+          "gate_cost": [
+            13,
+            10,
+            4,
+            14,
+            12,
+            6,
+            15
+          ],
+          "light_cost": [
+            13,
+            10,
+            4,
+            14,
+            12,
+            6,
+            15
+          ],
+          "gate_multi": [
+            15
+          ],
+          "light": [
+            15
+          ],
+          "d10": [
+            13,
+            10,
+            4,
+            14,
+            12,
+            15
+          ],
+          "light_d10": [
+            13,
+            10,
+            4,
+            14,
+            12,
+            15
+          ]
+        },
+        "light_prefix_predicted": 53.650345060356386
+      },
+      "Codec-18": {
+        "target": {
+          "defect": "Codec-18",
+          "index": 2,
+          "selected": true,
+          "predicted": 39.14926520938,
+          "actual": 11.453808127902448,
+          "scores": {
+            "gate_cost": 0.001861167956662044,
+            "light_cost": 0.0017442844188468862,
+            "gate_multi": 0.07286335793456222,
+            "light": 0.06828745331402601,
+            "generation": -0.11101633025383961
+          }
+        },
+        "orders_to_hit": {
+          "gate_cost": [
+            8,
+            16,
+            2
+          ],
+          "light_cost": [
+            8,
+            16,
+            2
+          ],
+          "gate_multi": [
+            2
+          ],
+          "light": [
+            2
+          ],
+          "d10": [
+            2
+          ],
+          "light_d10": [
+            2
+          ]
+        },
+        "light_prefix_predicted": 39.14926520938
+      }
+    },
+    "extras": [
+      {
+        "defect": "JacksonCore-8",
+        "index": 7,
+        "selected": false,
+        "predicted": 25.822026627734147,
+        "actual": 9.82322980929166,
+        "scores": {
+          "gate_cost": 0.003563213518078129,
+          "light_cost": 0.003563213518078129,
+          "gate_multi": 0.09200939434411572,
+          "light": 0.09200939434411572,
+          "generation": -0.17269709704776232
+        },
+        "higher_generation": true,
+        "lower_light": true,
+        "lower_gate": true,
+        "cheaper": true
+      },
+      {
+        "defect": "JacksonCore-8",
+        "index": 9,
+        "selected": false,
+        "predicted": 23.184903642234268,
+        "actual": 9.622075969353318,
+        "scores": {
+          "gate_cost": 0.003009931999857784,
+          "light_cost": 0.003009931999857784,
+          "gate_multi": 0.0697849833863802,
+          "light": 0.0697849833863802,
+          "generation": -0.16950278534698154
+        },
+        "higher_generation": true,
+        "lower_light": true,
+        "lower_gate": true,
+        "cheaper": true
+      },
+      {
+        "defect": "JacksonCore-8",
+        "index": 19,
+        "selected": false,
+        "predicted": 21.597137688475573,
+        "actual": 2.0912722311913967,
+        "scores": {
+          "gate_cost": 0.0026592506543011833,
+          "light_cost": 0.0026592506543011833,
+          "gate_multi": 0.05743220252911141,
+          "light": 0.05743220252911141,
+          "generation": -0.027439136092606158
+        },
+        "higher_generation": true,
+        "lower_light": true,
+        "lower_gate": true,
+        "cheaper": true
+      },
+      {
+        "defect": "JacksonCore-8",
+        "index": 22,
+        "selected": true,
+        "predicted": 46.89187053598651,
+        "actual": 15.984075237996876,
+        "scores": {
+          "gate_cost": 0.002694809438227794,
+          "light_cost": 0.003281248663626497,
+          "gate_multi": 0.12636465529653226,
+          "light": 0.15386388753115246,
+          "generation": -0.17508720636757857
+        },
+        "higher_generation": true,
+        "lower_light": true,
+        "lower_gate": true,
+        "cheaper": true
+      },
+      {
+        "defect": "JacksonCore-5",
+        "index": 4,
+        "selected": false,
+        "predicted": 16.221692222745123,
+        "actual": 10.073445855639875,
+        "scores": {
+          "gate_cost": 0.005696931345468215,
+          "light_cost": 0.005696931345468215,
+          "gate_multi": 0.09241386690029466,
+          "light": 0.09241386690029466,
+          "generation": -0.12538255054482147
+        },
+        "higher_generation": true,
+        "lower_light": true,
+        "lower_gate": true,
+        "cheaper": true
+      },
+      {
+        "defect": "JacksonCore-5",
+        "index": 10,
+        "selected": false,
+        "predicted": 16.19654644494688,
+        "actual": 30.452558748424053,
+        "scores": {
+          "gate_cost": 0.006096208941612758,
+          "light_cost": 0.006096208941612758,
+          "gate_multi": 0.09873753126093149,
+          "light": 0.09873753126093149,
+          "generation": -0.14076002086851172
+        },
+        "higher_generation": true,
+        "lower_light": true,
+        "lower_gate": true,
+        "cheaper": true
+      },
+      {
+        "defect": "JacksonCore-5",
+        "index": 12,
+        "selected": false,
+        "predicted": 19.718931475472708,
+        "actual": 8.90530074108392,
+        "scores": {
+          "gate_cost": 0.003149518135840311,
+          "light_cost": 0.003149518135840311,
+          "gate_multi": 0.06210513230139363,
+          "light": 0.06210513230139363,
+          "generation": -0.105151419277088
+        },
+        "higher_generation": true,
+        "lower_light": true,
+        "lower_gate": true,
+        "cheaper": true
+      },
+      {
+        "defect": "JacksonCore-5",
+        "index": 13,
+        "selected": false,
+        "predicted": 15.80851482080901,
+        "actual": 9.423956637270749,
+        "scores": {
+          "gate_cost": 0.006108972661983151,
+          "light_cost": 0.006108972661983151,
+          "gate_multi": 0.09657378486687772,
+          "light": 0.09657378486687772,
+          "generation": -0.1007103875285075
+        },
+        "higher_generation": true,
+        "lower_light": true,
+        "lower_gate": true,
+        "cheaper": true
+      },
+      {
+        "defect": "JacksonCore-5",
+        "index": 14,
+        "selected": false,
+        "predicted": 15.575823624177357,
+        "actual": 9.374591123312712,
+        "scores": {
+          "gate_cost": 0.0033081538553270673,
+          "light_cost": 0.0033081538553270673,
+          "gate_multi": 0.051527220972216736,
+          "light": 0.051527220972216736,
+          "generation": -0.103592911216894
+        },
+        "higher_generation": true,
+        "lower_light": true,
+        "lower_gate": true,
+        "cheaper": true
+      }
+    ],
+    "removed": [
+      {
+        "defect": "JacksonCore-8",
+        "index": 17,
+        "selected": true,
+        "predicted": 66.3305869740147,
+        "actual": 9.27597894705832,
+        "scores": {
+          "gate_cost": 0.0021357507971095165,
+          "light_cost": 0.002832901327847455,
+          "gate_multi": 0.14166560400249398,
+          "light": 0.18790800791558732,
+          "generation": -0.2803503071466222
+        }
+      },
+      {
+        "defect": "JacksonCore-8",
+        "index": 28,
+        "selected": true,
+        "predicted": 75.94039657992569,
+        "actual": 9.122390073724091,
+        "scores": {
+          "gate_cost": 0.0019328118400551062,
+          "light_cost": 0.0021429996262123546,
+          "gate_multi": 0.14677849764816067,
+          "light": 0.16274024148519872,
+          "generation": -0.233226077045515
+        }
+      }
+    ],
+    "vs_light_d10": [
+      {
+        "defect": "JacksonCore-8",
+        "index": 19,
+        "selected": false,
+        "predicted": 21.597137688475573,
+        "actual": 2.0912722311913967,
+        "scores": {
+          "gate_cost": 0.0026592506543011833,
+          "light_cost": 0.0026592506543011833,
+          "gate_multi": 0.05743220252911141,
+          "light": 0.05743220252911141,
+          "generation": -0.027439136092606158
+        }
+      }
+    ],
+    "predicted_range": [
+      5.627762695852282,
+      98.30959192787178
+    ],
+    "cost_max_discrepancy": 7.105427357601002e-15,
+    "multiple_candidates": 63,
+    "changed_light": 51,
+    "extra_mechanism": 9,
+    "extra_seconds": 105.75050635356456,
+    "removed_seconds": 18.39836902078241,
+    "conditional_mean_first_s": {
+      "gate_cost": 48.1749426146,
+      "light_cost": 43.63137417054,
+      "gate_multi": 14.692745848500001,
+      "light": 13.389128365260001,
+      "d10": 31.041749528199997,
+      "light_d10": 30.44775662414
+    },
+    "largest_light_prefix_prediction": 196.34350132697455
+  }
+}
