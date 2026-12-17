@@ -1,0 +1,43 @@
+{
+  "phase": "development",
+  "run_sha256": "67cf73c954bba3de701568ae26477e0a5ade432ea7a5f0300e891f9a39bf7256",
+  "checks": {
+    "qwen": {
+      "180": {
+        "defects": 70,
+        "candidates": 1509,
+        "wait_bounds_rechecked": 3018,
+        "orders_and_budget_rows": 420,
+        "leave_one_out": 350,
+        "advance": false
+      },
+      "600": {
+        "defects": 70,
+        "candidates": 1509,
+        "wait_bounds_rechecked": 3018,
+        "orders_and_budget_rows": 420,
+        "leave_one_out": 350,
+        "advance": false
+      }
+    },
+    "deepseek": {
+      "180": {
+        "defects": 70,
+        "candidates": 1264,
+        "wait_bounds_rechecked": 2528,
+        "orders_and_budget_rows": 420,
+        "leave_one_out": 350,
+        "advance": false
+      },
+      "600": {
+        "defects": 70,
+        "candidates": 1264,
+        "wait_bounds_rechecked": 2528,
+        "orders_and_budget_rows": 420,
+        "leave_one_out": 350,
+        "advance": false
+      }
+    }
+  },
+  "decision": "stop"
+}

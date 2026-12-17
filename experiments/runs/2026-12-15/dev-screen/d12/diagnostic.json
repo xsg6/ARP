@@ -1,0 +1,784 @@
+{
+  "qwen": {
+    "known": {
+      "Csv-12": {
+        "prefixes": {
+          "gate_cost": [
+            3,
+            2
+          ],
+          "light_cost": [
+            3,
+            2
+          ],
+          "gate_multi": [
+            3,
+            2
+          ],
+          "light": [
+            3,
+            2
+          ],
+          "d12": [
+            3,
+            2
+          ],
+          "light_d12": [
+            3,
+            2
+          ]
+        },
+        "hits": [
+          2
+        ],
+        "eligible": [
+          {
+            "candidate": 2,
+            "predecessors": [
+              3
+            ],
+            "rank": 2,
+            "seconds": 12.360677905380726
+          }
+        ],
+        "earliest": 2,
+        "min_validation_s": 12.360677905380726,
+        "light_validation_s": 12.36067791,
+        "d12_extra_s": 0.0,
+        "extra": [],
+        "skipped": [],
+        "waits_until_first": {
+          "gate_cost": 0,
+          "d12": 0,
+          "light_cost": 0,
+          "light_d12": 0
+        }
+      },
+      "Codec-7": {
+        "prefixes": {
+          "gate_cost": [
+            1,
+            6,
+            3
+          ],
+          "light_cost": [
+            1,
+            6,
+            3
+          ],
+          "gate_multi": [
+            1,
+            6,
+            3
+          ],
+          "light": [
+            1,
+            6,
+            3
+          ],
+          "d12": [
+            1,
+            6,
+            3
+          ],
+          "light_d12": [
+            1,
+            6,
+            3
+          ]
+        },
+        "hits": [
+          3
+        ],
+        "eligible": [
+          {
+            "candidate": 3,
+            "predecessors": [
+              1,
+              6
+            ],
+            "rank": 3,
+            "seconds": 6.7833060985431075
+          }
+        ],
+        "earliest": 3,
+        "min_validation_s": 6.7833060985431075,
+        "light_validation_s": 6.7833061,
+        "d12_extra_s": 0.0,
+        "extra": [],
+        "skipped": [],
+        "waits_until_first": {
+          "gate_cost": 0,
+          "d12": 0,
+          "light_cost": 0,
+          "light_d12": 0
+        }
+      },
+      "JacksonCore-8": {
+        "prefixes": {
+          "gate_cost": [
+            7,
+            0
+          ],
+          "light_cost": [
+            7,
+            0
+          ],
+          "gate_multi": [
+            0
+          ],
+          "light": [
+            0
+          ],
+          "d12": [
+            7,
+            0
+          ],
+          "light_d12": [
+            7,
+            0
+          ]
+        },
+        "hits": [
+          0
+        ],
+        "eligible": [
+          {
+            "candidate": 0,
+            "predecessors": [],
+            "rank": 1,
+            "seconds": 25.662625652737916
+          }
+        ],
+        "earliest": 1,
+        "min_validation_s": 25.662625652737916,
+        "light_validation_s": 25.66262565,
+        "d12_extra_s": 2.5931055700000023,
+        "extra": [
+          7
+        ],
+        "skipped": [],
+        "waits_until_first": {
+          "gate_cost": 1,
+          "d12": 1,
+          "light_cost": 1,
+          "light_d12": 1
+        }
+      },
+      "Csv-5": {
+        "prefixes": {
+          "gate_cost": [
+            6
+          ],
+          "light_cost": [
+            6
+          ],
+          "gate_multi": [
+            6
+          ],
+          "light": [
+            6
+          ],
+          "d12": [
+            6
+          ],
+          "light_d12": [
+            6
+          ]
+        },
+        "hits": [
+          1,
+          4,
+          6
+        ],
+        "eligible": [
+          {
+            "candidate": 6,
+            "predecessors": [],
+            "rank": 1,
+            "seconds": 5.974400130100548
+          }
+        ],
+        "earliest": 1,
+        "min_validation_s": 5.974400130100548,
+        "light_validation_s": 5.97440013,
+        "d12_extra_s": 0.0,
+        "extra": [],
+        "skipped": [],
+        "waits_until_first": {
+          "gate_cost": 0,
+          "d12": 0,
+          "light_cost": 0,
+          "light_d12": 0
+        }
+      },
+      "JacksonCore-25": {
+        "prefixes": {
+          "gate_cost": [
+            9,
+            2,
+            3,
+            8,
+            0,
+            1
+          ],
+          "light_cost": [
+            9,
+            2,
+            1
+          ],
+          "gate_multi": [
+            1
+          ],
+          "light": [
+            1
+          ],
+          "d12": [
+            9,
+            1
+          ],
+          "light_d12": [
+            9,
+            1
+          ]
+        },
+        "hits": [
+          1,
+          5
+        ],
+        "eligible": [
+          {
+            "candidate": 1,
+            "predecessors": [],
+            "rank": 1,
+            "seconds": 16.390963559038937
+          }
+        ],
+        "earliest": 1,
+        "min_validation_s": 16.390963559038937,
+        "light_validation_s": 16.39096356,
+        "d12_extra_s": 2.244605010000001,
+        "extra": [
+          9
+        ],
+        "skipped": [],
+        "waits_until_first": {
+          "gate_cost": 5,
+          "d12": 1,
+          "light_cost": 2,
+          "light_d12": 1
+        }
+      },
+      "Codec-9": {
+        "prefixes": {
+          "gate_cost": [
+            5
+          ],
+          "light_cost": [
+            5
+          ],
+          "gate_multi": [
+            5
+          ],
+          "light": [
+            5
+          ],
+          "d12": [
+            5
+          ],
+          "light_d12": [
+            5
+          ]
+        },
+        "hits": [
+          0,
+          5
+        ],
+        "eligible": [
+          {
+            "candidate": 5,
+            "predecessors": [],
+            "rank": 1,
+            "seconds": 4.661343304440379
+          }
+        ],
+        "earliest": 1,
+        "min_validation_s": 4.661343304440379,
+        "light_validation_s": 4.6613433,
+        "d12_extra_s": 0.0,
+        "extra": [],
+        "skipped": [],
+        "waits_until_first": {
+          "gate_cost": 0,
+          "d12": 0,
+          "light_cost": 0,
+          "light_d12": 0
+        }
+      },
+      "JacksonCore-5": {
+        "prefixes": {
+          "gate_cost": [
+            24,
+            3,
+            19,
+            20,
+            14,
+            4,
+            9,
+            16,
+            12,
+            7,
+            11,
+            1,
+            5,
+            2
+          ],
+          "light_cost": [
+            3,
+            24,
+            19,
+            20,
+            14,
+            4,
+            9,
+            16,
+            12,
+            7,
+            11,
+            1,
+            5,
+            2
+          ],
+          "gate_multi": [
+            19,
+            24,
+            3,
+            2
+          ],
+          "light": [
+            19,
+            3,
+            24,
+            2
+          ],
+          "d12": [
+            24,
+            19,
+            3,
+            20,
+            2
+          ],
+          "light_d12": [
+            3,
+            19,
+            24,
+            20,
+            2
+          ]
+        },
+        "hits": [
+          2,
+          22
+        ],
+        "eligible": [
+          {
+            "candidate": 2,
+            "predecessors": [
+              3,
+              19,
+              24
+            ],
+            "rank": 4,
+            "seconds": 37.6446244455874
+          }
+        ],
+        "earliest": 4,
+        "min_validation_s": 37.6446244455874,
+        "light_validation_s": 37.64462445,
+        "d12_extra_s": 9.275004259999996,
+        "extra": [
+          20
+        ],
+        "skipped": [],
+        "waits_until_first": {
+          "gate_cost": 10,
+          "d12": 1,
+          "light_cost": 10,
+          "light_d12": 1
+        }
+      }
+    },
+    "strict_room": [],
+    "time_room": [],
+    "nonempty": 68,
+    "unanimous_pairs": 17085,
+    "wait": {
+      "gate_cost": {
+        "pools_with_wait": 64,
+        "pools_repeated": 60,
+        "worst": 15,
+        "total": 813
+      },
+      "d12": {
+        "pools_with_wait": 64,
+        "pools_repeated": 0,
+        "worst": 1,
+        "total": 506
+      },
+      "light_cost": {
+        "pools_with_wait": 63,
+        "pools_repeated": 60,
+        "worst": 13,
+        "total": 808
+      },
+      "light_d12": {
+        "pools_with_wait": 63,
+        "pools_repeated": 0,
+        "worst": 1,
+        "total": 505
+      }
+    },
+    "equal_sets_vs_paired_light": 7,
+    "identical_sequences_vs_paired_light": 6,
+    "max_possible_total_validation_gain_s": 0
+  },
+  "deepseek": {
+    "known": {
+      "Csv-12": {
+        "prefixes": {
+          "gate_cost": [
+            1,
+            0
+          ],
+          "light_cost": [
+            1,
+            0
+          ],
+          "gate_multi": [
+            1,
+            0
+          ],
+          "light": [
+            1,
+            0
+          ],
+          "d12": [
+            1,
+            0
+          ],
+          "light_d12": [
+            1,
+            0
+          ]
+        },
+        "hits": [
+          0
+        ],
+        "eligible": [
+          {
+            "candidate": 0,
+            "predecessors": [
+              1
+            ],
+            "rank": 2,
+            "seconds": 13.494635754264891
+          }
+        ],
+        "earliest": 2,
+        "min_validation_s": 13.494635754264891,
+        "light_validation_s": 13.49463575,
+        "d12_extra_s": 0.0,
+        "extra": [],
+        "skipped": [],
+        "waits_until_first": {
+          "gate_cost": 0,
+          "d12": 0,
+          "light_cost": 0,
+          "light_d12": 0
+        }
+      },
+      "Codec-7": {
+        "prefixes": {
+          "gate_cost": [
+            2
+          ],
+          "light_cost": [
+            2
+          ],
+          "gate_multi": [
+            0,
+            3,
+            2
+          ],
+          "light": [
+            2
+          ],
+          "d12": [
+            2
+          ],
+          "light_d12": [
+            2
+          ]
+        },
+        "hits": [
+          2,
+          6
+        ],
+        "eligible": [
+          {
+            "candidate": 2,
+            "predecessors": [],
+            "rank": 1,
+            "seconds": 4.411077035591006
+          }
+        ],
+        "earliest": 1,
+        "min_validation_s": 4.411077035591006,
+        "light_validation_s": 4.41107704,
+        "d12_extra_s": 0.0,
+        "extra": [],
+        "skipped": [],
+        "waits_until_first": {
+          "gate_cost": 0,
+          "d12": 0,
+          "light_cost": 0,
+          "light_d12": 0
+        }
+      },
+      "JacksonCore-8": {
+        "prefixes": {
+          "gate_cost": [
+            15,
+            1,
+            12,
+            10,
+            7,
+            9,
+            6,
+            25,
+            22,
+            19,
+            30,
+            3
+          ],
+          "light_cost": [
+            15,
+            1,
+            12,
+            10,
+            7,
+            30,
+            22,
+            9,
+            3
+          ],
+          "gate_multi": [
+            28,
+            17,
+            3
+          ],
+          "light": [
+            17,
+            28,
+            3
+          ],
+          "d12": [
+            15,
+            28,
+            1,
+            17,
+            12,
+            3
+          ],
+          "light_d12": [
+            15,
+            17,
+            1,
+            28,
+            12,
+            3
+          ]
+        },
+        "hits": [
+          3
+        ],
+        "eligible": [
+          {
+            "candidate": 3,
+            "predecessors": [],
+            "rank": 1,
+            "seconds": 9.574794087558985
+          }
+        ],
+        "earliest": 1,
+        "min_validation_s": 9.574794087558985,
+        "light_validation_s": 27.97316311,
+        "d12_extra_s": 25.326132109999996,
+        "extra": [
+          1,
+          12,
+          15
+        ],
+        "skipped": [],
+        "waits_until_first": {
+          "gate_cost": 0,
+          "d12": 1,
+          "light_cost": 0,
+          "light_d12": 1
+        }
+      },
+      "JacksonCore-5": {
+        "prefixes": {
+          "gate_cost": [
+            13,
+            10,
+            4,
+            14,
+            12,
+            6,
+            15
+          ],
+          "light_cost": [
+            13,
+            10,
+            4,
+            14,
+            12,
+            6,
+            15
+          ],
+          "gate_multi": [
+            15
+          ],
+          "light": [
+            15
+          ],
+          "d12": [
+            13,
+            15
+          ],
+          "light_d12": [
+            13,
+            15
+          ]
+        },
+        "hits": [
+          0,
+          15
+        ],
+        "eligible": [
+          {
+            "candidate": 15,
+            "predecessors": [],
+            "rank": 1,
+            "seconds": 9.57324749790132
+          }
+        ],
+        "earliest": 1,
+        "min_validation_s": 9.57324749790132,
+        "light_validation_s": 9.5732475,
+        "d12_extra_s": 9.42395664,
+        "extra": [
+          13
+        ],
+        "skipped": [],
+        "waits_until_first": {
+          "gate_cost": 6,
+          "d12": 1,
+          "light_cost": 6,
+          "light_d12": 1
+        }
+      },
+      "Codec-18": {
+        "prefixes": {
+          "gate_cost": [
+            8,
+            16,
+            2
+          ],
+          "light_cost": [
+            8,
+            16,
+            2
+          ],
+          "gate_multi": [
+            2
+          ],
+          "light": [
+            2
+          ],
+          "d12": [
+            8,
+            2
+          ],
+          "light_d12": [
+            8,
+            2
+          ]
+        },
+        "hits": [
+          2
+        ],
+        "eligible": [
+          {
+            "candidate": 2,
+            "predecessors": [],
+            "rank": 1,
+            "seconds": 11.453808127902448
+          }
+        ],
+        "earliest": 1,
+        "min_validation_s": 11.453808127902448,
+        "light_validation_s": 11.45380813,
+        "d12_extra_s": 2.653984809999999,
+        "extra": [
+          8
+        ],
+        "skipped": [],
+        "waits_until_first": {
+          "gate_cost": 2,
+          "d12": 1,
+          "light_cost": 2,
+          "light_d12": 1
+        }
+      }
+    },
+    "strict_room": [
+      "JacksonCore-8"
+    ],
+    "time_room": [
+      "JacksonCore-8"
+    ],
+    "nonempty": 65,
+    "unanimous_pairs": 12964,
+    "wait": {
+      "gate_cost": {
+        "pools_with_wait": 59,
+        "pools_repeated": 50,
+        "worst": 18,
+        "total": 591
+      },
+      "d12": {
+        "pools_with_wait": 59,
+        "pools_repeated": 0,
+        "worst": 1,
+        "total": 368
+      },
+      "light_cost": {
+        "pools_with_wait": 60,
+        "pools_repeated": 51,
+        "worst": 14,
+        "total": 601
+      },
+      "light_d12": {
+        "pools_with_wait": 60,
+        "pools_repeated": 0,
+        "worst": 1,
+        "total": 372
+      }
+    },
+    "equal_sets_vs_paired_light": 5,
+    "identical_sequences_vs_paired_light": 4,
+    "max_possible_total_validation_gain_s": 18.398369022441017
+  }
+}
