@@ -1,0 +1,6 @@
+M0 OK 2026-12-17T12:08:12.382110+00:00
+M1 OK 2026-12-17T12:08:12.951784+00:00
+M2 OK stop 2026-12-17T12:08:13.033958+00:00
+qwen 1509 70 defects 4 folds 11 arms 1540 rows OK
+deepseek 1264 70 defects 4 folds 11 arms 1540 rows OK
+M3 OK stop
