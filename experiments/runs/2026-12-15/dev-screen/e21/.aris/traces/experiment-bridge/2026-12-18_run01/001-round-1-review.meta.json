@@ -1,0 +1,31 @@
+{
+  "run_id": "run_20261218_57bcb463",
+  "trace_id": "experiment-bridge/2026-12-18_run01",
+  "round": 1,
+  "agent_id": "/root/e21codeaudit",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e21codeaudit",
+  "reviewer_cwd": "work/dev-screen-20261215/e21",
+  "requested_model": "host-default",
+  "reported_model": null,
+  "effort": "xhigh",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "timestamp": "2026-12-18T12:50:34Z",
+  "scope": "E21 pre-deployment only",
+  "verdict": "conditional",
+  "accepted_fixes": [
+    "trigger list fallback",
+    "failure evidence fallback",
+    "prepare exit check"
+  ]
+}

@@ -1,0 +1,4 @@
+qwen 60 460
+deepseek 57 418
+117 disjoint pools. 7 empty. 468 planned jobs. 3512 attempts. Frozen routes and within-source order OK.
+Synthetic rejection for missing positives, timeouts, differences, budget loss and deletion reversal OK.

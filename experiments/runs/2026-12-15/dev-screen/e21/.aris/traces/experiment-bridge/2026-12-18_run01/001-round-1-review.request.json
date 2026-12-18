@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS experiment-bridge E21 pre-deployment review, same-family provisional. Read only work/dev-screen-20261215/e21 (PLAN.md and scripts), locked sibling E20 scripts and development dependencies as needed. No edits, SSH, network, experiments or private inputs. Verify fixed E20 model reuse, no overlap, short lists, four arms, per-source timing order, fallback, costs, claim tests and deployment. Find real blockers. Answer promptly in Chinese, up to 300 characters, verdict and concrete issues. Do not include private paths."
+}

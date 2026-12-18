@@ -1,0 +1,36 @@
+# E21 产物清单
+
+run_20261218_57bcb463。ARIS 版本 676f77f0b4bb0d6e76a9188517f550d60fe4b1e6。仅归档本轮开发材料。清单不含自身。
+
+|文件|字节|SHA-256|
+|---|---:|---|
+|.aris/traces/experiment-bridge/2026-12-18_run01/001-round-1-review.meta.json|858|db6a6d02197b18f23a14597f151e6e7d02c5200e2c65fba56c227e563ba81d90|
+|.aris/traces/experiment-bridge/2026-12-18_run01/001-round-1-review.request.json|542|0f12270a9f156f77137cb1b1d3a946245929fa143825865b85d92b2e6ff2d7f8|
+|.aris/traces/experiment-bridge/2026-12-18_run01/001-round-1-review.response.md|464|28d62adbac4859de5fb116197d555a1f668e3bb34b4a8ae529ea7286d83a96ea|
+|.aris/traces/experiment-bridge/2026-12-18_run01/002-round-2-review.meta.json|746|50880de6057829f0323366d6435f09905616ba80cc438c5a7d70e4925bcf9805|
+|.aris/traces/experiment-bridge/2026-12-18_run01/002-round-2-review.request.json|386|f39655f997b0ba998667168d7ea5dcd81fb5cbadf4b6421b6d43a244f4fe9226|
+|.aris/traces/experiment-bridge/2026-12-18_run01/002-round-2-review.response.md|265|0504cd6d2bbe731b0b9d2247e9ae3e5507741c841358c3e0d2f3044b798b7669|
+|.aris/traces/experiment-bridge/2026-12-18_run01/run.meta.json|316|8adc5d2c9c0f0c8e99c9afd1ea5896f18da2b64d50b1782ad5ba45000ae7bece|
+|idea-stage/docs/research_contract.md|4491|eda20f0b9cbb3a6dc5d066c683162e090f4ef0365a516ed18b46e1e64d019b65|
+|launch.sh|1166|79cb002ad5f08cdfaa05dac38d55885300a3c2b86b995ab18179626cccb40da2|
+|local_check.log|236|c5b87659150e3cb5e82fdd4a932d00403228b0a8b3157618ada29d2d69d96cb9|
+|local_check.py|2218|8a1e6a8c481fab0d39239fc7cdd4890bc216285a264f3c0d44038c5bde99a151|
+|models.json|16143|7c66f313236d7337d156407b23e3543982602f21a0a39316ea88f836c68a3224|
+|PLAN.md|4491|eda20f0b9cbb3a6dc5d066c683162e090f4ef0365a516ed18b46e1e64d019b65|
+|preflight/prepare.log|178|ed7e1f0aa22565140b011e937df011739f4c1c05f839d515c4423593ef36030b|
+|preflight/ready.json|245|6e95b05aa0d38ace5a97ce5a15ee04c940ea42ac2aec4d8ac79ed51c561755f0|
+|preflight/sealed.json|25143|ae15cf215280f8fdebabcf5543f17aab94535d4c7eb9123857b82668b73da961|
+|preflight/stages.py|10709|8f948509538c4cb62b6eb6e5db3fc138689d3854f4f889ae7e6670ab5564ac40|
+|prepare.log|178|66af541b62f107ac1769b5dd02717b656645471707758d199e238b45aa6bd789|
+|protocol.py|5766|e17784508c00fb0be93e1526925fd3f13eb39221afb05c5f0b86159a507570ee|
+|README.md|2754|c93c5897d2024c04a442960145c0cea278c5eac07000c0e41f3d6b1db2d89f01|
+|ready.json|245|cd918f2b1e5c7611610f977a296768f3547643c905ad2d490f46d9425ac88938|
+|refine-logs/EXPERIMENT_CODE_REVIEW.md|1024|487ed8718ac4490eee2446984bba579c6bd18449017eec92da5fa6b8d075a7a6|
+|refine-logs/EXPERIMENT_CODE_REVIEW_20261218.md|1024|487ed8718ac4490eee2446984bba579c6bd18449017eec92da5fa6b8d075a7a6|
+|refine-logs/EXPERIMENT_PLAN.md|4491|eda20f0b9cbb3a6dc5d066c683162e090f4ef0365a516ed18b46e1e64d019b65|
+|refine-logs/EXPERIMENT_PLAN_20261218.md|4491|eda20f0b9cbb3a6dc5d066c683162e090f4ef0365a516ed18b46e1e64d019b65|
+|refine-logs/EXPERIMENT_TRACKER.md|1417|ba65c382ab3ed032f11d73ed529066e97bd9e6f65bb2afcc4e3759f75357bb88|
+|refine-logs/EXPERIMENT_TRACKER_20261218.md|1417|ba65c382ab3ed032f11d73ed529066e97bd9e6f65bb2afcc4e3759f75357bb88|
+|report.py|7173|cbeffa5b8e7a2ba29eead8cd31d27c517809e6b0dd4adcfe75668dd0e674841e|
+|sealed.json|25143|cad91d19d1f63b09c2c7b04cc69a1cad319f71c376322cda5f54229887f57f16|
+|stages.py|10923|44a8abf74338846cca00872660a699f72ec9713775ba71709fb04643e0da68c2|

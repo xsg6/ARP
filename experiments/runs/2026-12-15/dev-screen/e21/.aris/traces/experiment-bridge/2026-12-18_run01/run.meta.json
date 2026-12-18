@@ -1,0 +1,13 @@
+{
+  "run_id": "run_20261218_57bcb463",
+  "trace_id": "experiment-bridge/2026-12-18_run01",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e21codeaudit"
+}
