@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "report.py", line 109, in <module>
+    if __name__=='__main__':report()
+                            ^^^^^^^^
+  File "report.py", line 102, in report
+    totals[key],details[key],cells[key]=pairs(data,plan['starts'],ev,c)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "report.py", line 68, in pairs
+    full[p]={m:outcomes(r,starts,ev,cap) for m,r in methods.items()}
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "report.py", line 25, in outcomes
+    if j:pmin=min(pmin if pmin is not None else math.inf,(cap*NS-t)/j)
+                                                ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'?
