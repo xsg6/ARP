@@ -1,0 +1,3 @@
+{
+  "prompt": "## Your Reviewer Memory (persistent across rounds)\n\nE18 第一轮。同一缺陷双来源共享时限和名额，正确性未知，已知命中存在上限。\n\nARIS auto-review-loop round 1/4. Inspect work/dev-screen-20261215/e18/PLAN.md, README.md, merge.py, report.py, verify.py and anonymous summaries. Check claim scope, paired bounds, shared budget and overhead. Read-only only, may run python -B verify.py. No edits, new trials, SSH, network or data beyond dev-screen. Report in Chinese promptly under 300 characters with development archive and publication verdicts and scores, corrections and memory update. No private details or absolute paths. Same-family provisional review."
+}
