@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS experiment-bridge E17 predeployment review. Read only work/dev-screen-20261215/e17/{PLAN.md,pool.py,report.py,verify.py}. Check held-out isolation, costs, screening, baselines and unknown labels. No outcome files, network, tests, edits, private details or absolute paths. Give concrete blockers if any, scope and ready/not ready verdict in Chinese under 360 characters. Same-family provisional review."
+}
