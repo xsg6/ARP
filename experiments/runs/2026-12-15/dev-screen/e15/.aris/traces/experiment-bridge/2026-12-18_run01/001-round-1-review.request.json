@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS experiment-bridge E15 predeployment review. Read only work/dev-screen-20261215/e15/{PLAN.md,prefix.py,report.py,verify.py} and if needed adjacent earlier scripts under dev-screen. No events, network, SSH, replay, editing or external data. Verify plan and fee alignment, no future information, post-payment transition, cap, first pass, deadlines, comparison bounds and decision gates. Identify concrete blockers before deployment. Answer in Chinese under 320 characters, avoid private details and absolute paths. State model only if known."
+}

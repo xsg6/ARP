@@ -1,0 +1,27 @@
+{
+  "run_id": "run_20261218_f221bace",
+  "trace_id": "experiment-bridge/2026-12-18_run01",
+  "round": 1,
+  "agent_id": "/root/e15codeaudit",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e15codeaudit",
+  "reviewer_cwd": "work/dev-screen-20261215/e15",
+  "requested_model": "host-default",
+  "reported_model": null,
+  "effort": "xhigh",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "timestamp": "2026-12-18T02:00:39Z",
+  "verdict": "ready",
+  "scope": "E15 development deployment review",
+  "blocking_issues": []
+}
