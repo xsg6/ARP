@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS experiment-bridge E19 predeployment static review. Read only work/dev-screen-20261215/e19/{PLAN.md,audit.py,report.py,verify.py}. Check the uncertainty-width mathematics, held-vector isolation, policies, costs, ties, and any blockers. No execution, data, network, edits or private details. Return a concise ready/not ready verdict in Chinese under 320 characters. Same-family provisional review."
+}
