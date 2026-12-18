@@ -1,0 +1,494 @@
+{
+  "run": "run_20261218_57bcb463",
+  "jobs": 468,
+  "attempts": 3512,
+  "requests": 878,
+  "stage_counts": {
+    "checkout": 2421,
+    "apply": 2421,
+    "compile": 2421,
+    "full": 605,
+    "trigger": 399
+  },
+  "timeouts": [],
+  "discrepancies": [],
+  "config_fallback": [
+    "02_B3",
+    "02_B4",
+    "02_Ours",
+    "03_B3",
+    "03_B4",
+    "03_Ours",
+    "04_B3",
+    "04_B4",
+    "04_Ours",
+    "05_B3",
+    "05_B4",
+    "05_Ours",
+    "101_B3",
+    "102_B3",
+    "103_B3",
+    "103_B4",
+    "103_Ours",
+    "104_B3",
+    "104_B4",
+    "104_Ours",
+    "109_B3",
+    "109_B4",
+    "109_Ours",
+    "110_B3",
+    "110_B4",
+    "110_Ours",
+    "113_B3",
+    "113_B4",
+    "113_Ours",
+    "114_B3",
+    "114_B4",
+    "114_Ours",
+    "12_B3",
+    "12_B4",
+    "12_Ours",
+    "13_B3",
+    "13_B4",
+    "13_Ours",
+    "31_B3",
+    "31_B4",
+    "31_Ours",
+    "69_B3",
+    "69_B4",
+    "69_Ours",
+    "70_B3",
+    "70_B4",
+    "70_Ours",
+    "75_B3",
+    "76_B3",
+    "76_B4",
+    "76_Ours",
+    "77_B3",
+    "78_B3",
+    "78_B4",
+    "78_Ours",
+    "79_B3",
+    "79_B4",
+    "79_Ours",
+    "80_B3",
+    "80_B4",
+    "80_Ours"
+  ],
+  "methods": {
+    "qwen": {
+      "B0": {
+        "total": 3323.1980446277043,
+        "wall": 3322.675493405,
+        "score": 0.522551222704351,
+        "proxy_score": 0.522551222704351,
+        "proxy_total": 3323.1980446277043,
+        "triggers": 0,
+        "timeout": 0,
+        "fallback": 0,
+        "syntax": 0,
+        "wrong": 0,
+        "known": 7,
+        "pass_bugs": 15,
+        "types": {
+          "tests_failed": 106,
+          "passed": 39,
+          "compile_failed": 315
+        },
+        "times": {
+          "checkout": 683.2783474669999,
+          "apply": 0.8309055079999998,
+          "compile": 1431.950697324,
+          "full": 1199.5571508320002
+        },
+        "known_patches": 11,
+        "unknown_patches": 28,
+        "first_mean": 35.42437553009288,
+        "known_mean": 25.96491030705344,
+        "caps": {
+          "180": {
+            "completed": 457,
+            "pass_bugs": 15,
+            "known_bugs": 7,
+            "passed": 38,
+            "known": 11
+          },
+          "600": {
+            "completed": 460,
+            "pass_bugs": 15,
+            "known_bugs": 7,
+            "passed": 39,
+            "known": 11
+          }
+        },
+        "trigger_pass_then_fail": 0,
+        "with_history": 0,
+        "changed_from_prior": 0
+      },
+      "B3": {
+        "total": 2604.5491653027043,
+        "wall": 2604.02661408,
+        "score": 0.522551222704351,
+        "proxy_score": 0.522551222704351,
+        "proxy_total": 2604.5491653027043,
+        "triggers": 145,
+        "timeout": 0,
+        "fallback": 91,
+        "syntax": 60,
+        "wrong": 0,
+        "known": 7,
+        "pass_bugs": 15,
+        "types": {
+          "trigger_failed": 93,
+          "passed": 39,
+          "compile_failed": 157,
+          "tests_failed": 13,
+          "syntax_failed": 158
+        },
+        "times": {
+          "syntax": 148.09987740799997,
+          "checkout": 430.4565447979999,
+          "apply": 0.3016880670000001,
+          "compile": 1191.3541017450004,
+          "trigger": 326.956716177,
+          "full": 502.124251915
+        },
+        "known_patches": 11,
+        "unknown_patches": 28,
+        "first_mean": 35.57329245935954,
+        "known_mean": 26.23302012448201,
+        "caps": {
+          "180": {
+            "completed": 457,
+            "pass_bugs": 15,
+            "known_bugs": 7,
+            "passed": 38,
+            "known": 11
+          },
+          "600": {
+            "completed": 460,
+            "pass_bugs": 15,
+            "known_bugs": 7,
+            "passed": 39,
+            "known": 11
+          }
+        },
+        "trigger_pass_then_fail": 13,
+        "with_history": 0,
+        "changed_from_prior": 0
+      },
+      "B4": {
+        "total": 2671.811389217965,
+        "wall": 2670.845037124,
+        "score": 0.9663520939648151,
+        "proxy_score": 0.522551222704351,
+        "proxy_total": 2671.3675883467045,
+        "triggers": 52,
+        "timeout": 0,
+        "fallback": 72,
+        "syntax": 49,
+        "wrong": 0,
+        "known": 7,
+        "pass_bugs": 15,
+        "types": {
+          "tests_failed": 74,
+          "passed": 39,
+          "compile_failed": 158,
+          "trigger_failed": 32,
+          "syntax_failed": 157
+        },
+        "times": {
+          "checkout": 402.852946798,
+          "apply": 0.302335993,
+          "compile": 1184.66515239,
+          "full": 852.9563075280001,
+          "trigger": 132.526336978,
+          "syntax": 92.767003501
+        },
+        "known_patches": 11,
+        "unknown_patches": 28,
+        "first_mean": 37.730725802029205,
+        "known_mean": 27.037925902565295,
+        "caps": {
+          "180": {
+            "completed": 459,
+            "pass_bugs": 15,
+            "known_bugs": 7,
+            "passed": 38,
+            "known": 11
+          },
+          "600": {
+            "completed": 460,
+            "pass_bugs": 15,
+            "known_bugs": 7,
+            "passed": 39,
+            "known": 11
+          }
+        },
+        "trigger_pass_then_fail": 0,
+        "with_history": 107,
+        "changed_from_prior": 37
+      },
+      "Ours": {
+        "total": 2709.298484525129,
+        "wall": 2657.036728349,
+        "score": 52.26175617612898,
+        "proxy_score": 51.29540408216417,
+        "proxy_total": 2708.332132431164,
+        "triggers": 53,
+        "timeout": 0,
+        "fallback": 72,
+        "syntax": 49,
+        "wrong": 0,
+        "known": 7,
+        "pass_bugs": 15,
+        "types": {
+          "tests_failed": 73,
+          "passed": 39,
+          "compile_failed": 158,
+          "trigger_failed": 33,
+          "syntax_failed": 157
+        },
+        "times": {
+          "checkout": 386.06494424100003,
+          "apply": 0.241064843,
+          "compile": 1177.0463822340002,
+          "full": 861.15851032,
+          "trigger": 133.88345525600002,
+          "syntax": 93.90581218600002
+        },
+        "known_patches": 11,
+        "unknown_patches": 28,
+        "first_mean": 39.71631835864301,
+        "known_mean": 28.024182825485443,
+        "caps": {
+          "180": {
+            "completed": 458,
+            "pass_bugs": 15,
+            "known_bugs": 7,
+            "passed": 38,
+            "known": 11
+          },
+          "600": {
+            "completed": 460,
+            "pass_bugs": 15,
+            "known_bugs": 7,
+            "passed": 39,
+            "known": 11
+          }
+        },
+        "trigger_pass_then_fail": 0,
+        "with_history": 107,
+        "changed_from_prior": 35
+      }
+    },
+    "deepseek": {
+      "B0": {
+        "total": 2053.4623918553475,
+        "wall": 2052.965429607,
+        "score": 0.49696224834769964,
+        "proxy_score": 0.49696224834769964,
+        "proxy_total": 2053.4623918553475,
+        "triggers": 0,
+        "timeout": 0,
+        "fallback": 0,
+        "syntax": 0,
+        "wrong": 0,
+        "known": 5,
+        "pass_bugs": 8,
+        "types": {
+          "compile_failed": 347,
+          "passed": 14,
+          "tests_failed": 57
+        },
+        "times": {
+          "checkout": 574.7543498260002,
+          "apply": 0.6560197309999999,
+          "compile": 1010.589505327,
+          "full": 461.22984304000005
+        },
+        "known_patches": 7,
+        "unknown_patches": 7,
+        "first_mean": 21.846763246762418,
+        "known_mean": 24.258769557663587,
+        "caps": {
+          "180": {
+            "completed": 418,
+            "pass_bugs": 8,
+            "known_bugs": 5,
+            "passed": 14,
+            "known": 7
+          },
+          "600": {
+            "completed": 418,
+            "pass_bugs": 8,
+            "known_bugs": 5,
+            "passed": 14,
+            "known": 7
+          }
+        },
+        "trigger_pass_then_fail": 0,
+        "with_history": 0,
+        "changed_from_prior": 0
+      },
+      "B3": {
+        "total": 1343.9123426543476,
+        "wall": 1343.415380406,
+        "score": 0.49696224834769964,
+        "proxy_score": 0.49696224834769964,
+        "proxy_total": 1343.9123426543476,
+        "triggers": 71,
+        "timeout": 0,
+        "fallback": 78,
+        "syntax": 57,
+        "wrong": 0,
+        "known": 5,
+        "pass_bugs": 8,
+        "types": {
+          "compile_failed": 140,
+          "passed": 14,
+          "trigger_failed": 49,
+          "tests_failed": 8,
+          "syntax_failed": 207
+        },
+        "times": {
+          "syntax": 105.09669868199998,
+          "checkout": 235.05307402700004,
+          "apply": 0.144449255,
+          "compile": 688.6292785620002,
+          "trigger": 143.625696207,
+          "full": 167.976573557
+        },
+        "known_patches": 7,
+        "unknown_patches": 7,
+        "first_mean": 25.283474148012417,
+        "known_mean": 27.283823359063586,
+        "caps": {
+          "180": {
+            "completed": 418,
+            "pass_bugs": 8,
+            "known_bugs": 5,
+            "passed": 14,
+            "known": 7
+          },
+          "600": {
+            "completed": 418,
+            "pass_bugs": 8,
+            "known_bugs": 5,
+            "passed": 14,
+            "known": 7
+          }
+        },
+        "trigger_pass_then_fail": 8,
+        "with_history": 0,
+        "changed_from_prior": 0
+      },
+      "B4": {
+        "total": 1412.0382274087121,
+        "wall": 1411.135388644,
+        "score": 0.9028387647122145,
+        "proxy_score": 0.49696224834769964,
+        "proxy_total": 1411.6323508923476,
+        "triggers": 40,
+        "timeout": 0,
+        "fallback": 77,
+        "syntax": 52,
+        "wrong": 0,
+        "known": 5,
+        "pass_bugs": 8,
+        "types": {
+          "compile_failed": 141,
+          "passed": 14,
+          "tests_failed": 30,
+          "syntax_failed": 206,
+          "trigger_failed": 27
+        },
+        "times": {
+          "checkout": 248.35236963,
+          "apply": 0.180985771,
+          "compile": 689.83665487,
+          "trigger": 80.55758384800001,
+          "full": 296.00899798800003,
+          "syntax": 93.155765821
+        },
+        "known_patches": 7,
+        "unknown_patches": 7,
+        "first_mean": 23.97029284737688,
+        "known_mean": 25.79782406172736,
+        "caps": {
+          "180": {
+            "completed": 418,
+            "pass_bugs": 8,
+            "known_bugs": 5,
+            "passed": 14,
+            "known": 7
+          },
+          "600": {
+            "completed": 418,
+            "pass_bugs": 8,
+            "known_bugs": 5,
+            "passed": 14,
+            "known": 7
+          }
+        },
+        "trigger_pass_then_fail": 4,
+        "with_history": 48,
+        "changed_from_prior": 13
+      },
+      "Ours": {
+        "total": 1458.875886346877,
+        "wall": 1413.760979098,
+        "score": 45.11490724887699,
+        "proxy_score": 44.212068484164774,
+        "proxy_total": 1457.9730475821648,
+        "triggers": 38,
+        "timeout": 0,
+        "fallback": 77,
+        "syntax": 52,
+        "wrong": 0,
+        "known": 5,
+        "pass_bugs": 8,
+        "types": {
+          "compile_failed": 141,
+          "passed": 14,
+          "tests_failed": 32,
+          "syntax_failed": 206,
+          "trigger_failed": 25
+        },
+        "times": {
+          "checkout": 251.86761194299996,
+          "apply": 0.200450501,
+          "compile": 688.8130252579999,
+          "trigger": 75.980780796,
+          "full": 302.662178167,
+          "syntax": 91.27043487199997
+        },
+        "known_patches": 7,
+        "unknown_patches": 7,
+        "first_mean": 25.131796130500817,
+        "known_mean": 26.823932351291624,
+        "caps": {
+          "180": {
+            "completed": 418,
+            "pass_bugs": 8,
+            "known_bugs": 5,
+            "passed": 14,
+            "known": 7
+          },
+          "600": {
+            "completed": 418,
+            "pass_bugs": 8,
+            "known_bugs": 5,
+            "passed": 14,
+            "known": 7
+          }
+        },
+        "trigger_pass_then_fail": 4,
+        "with_history": 48,
+        "changed_from_prior": 14
+      }
+    }
+  },
+  "main": true,
+  "adaptive": false
+}

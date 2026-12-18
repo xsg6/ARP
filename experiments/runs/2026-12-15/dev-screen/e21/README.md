@@ -1,6 +1,8 @@
 # 第四章 E21　多阶段验证扩展试验
 
-**状态为正在运行。** [预登记方案](PLAN.md)已于 2026 年 12 月 18 日北京时间 20 时 45 分 46 秒在原服务器核验。E20 完成后保留了固定双预检在 Qwen 失败请求上节时的结果，但该轮缺少通过项。这一轮要检验两件事。固定双预检能否保住原流程发现的通过项并减少总体时间。调整验证路径时，增加多位置代码特征能否超过固定双预检和轻量自适应。
+**E21 已于 2026 年 12 月 19 日北京时间 01 时 42 分完成。** 固定双预检在 Qwen 和 DeepSeek 中分别节省 21.63% 和 34.55% 的整份名单时间。两种来源的通过集合不变，首次通过平均耗时均略有增加。语义自适应仍慢于固定双预检和轻量自适应。详见[试验结果](RESULTS.md)、[核验记录](audit.json)及[同系列复核](review-stage/AUTO_REVIEW.md)。
+
+本轮[预登记方案](PLAN.md)于 2026 年 12 月 18 日北京时间 20 时 45 分 46 秒核验。原[启动说明](README_START.md)及[启动清单](MANIFEST_START.md)对应提交 f613e36d746e36a19318d9db7a434bc749cbba7b，结题材料见[文件清单](MANIFEST.md)。
 
 ## 对照和数据
 
@@ -18,5 +20,5 @@ E20 的 [训练参数](models.json)按项目留出并直接复用，本轮未拟
 ## 记录与复现
 
 - [抽样与决策](protocol.py)、[执行程序](stages.py)、[汇总和配对](report.py)、[启动入口](launch.sh)与[环境锁](ready.json)一起保留。[合成检查](local_check.py)可用同级开发依赖运行 `python -B local_check.py`。
-- [部署复核](refine-logs/EXPERIMENT_CODE_REVIEW.md)与[启动记录](refine-logs/EXPERIMENT_TRACKER.md)提供复核和执行状态。匿名逐项数据及审查意见在完成后增量归档。
+- [部署复核](refine-logs/EXPERIMENT_CODE_REVIEW.md)与[跟踪记录](refine-logs/EXPERIMENT_TRACKER.md)说明执行情况。全部[匿名阶段计时](jobs/)已按组归档。
 - 需要 E20 对应的冻结开发依赖、Defects4J 2.0.1、Java 8、原有服务器候选与验证器。在隔离的新目录还原时依次执行 `bash launch.sh prepare`、`bash launch.sh run`。原任务运行时不得重复启动。完成后仅用 `bash launch.sh check` 复算。原始代码和编译输出留在本地执行环境，禁止上传。

@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS auto-review-loop round 1 of 4. Fresh same-family provisional review of E21 development archive only after two-stage deployment review. Verify work/dev-screen-20261215/e21 PLAN.md, RESULTS.md, anonymized jobs and summary, scripts, E1 frozen development labels. Independently check costs, paired outcomes, timing, feedback, order and claim limits. No edits, SSH, network or new trials. May run python -B verify.py --replay. Restrict reads to e21 and its frozen development dependencies. Reply promptly in Chinese under 380 characters with an archive verdict (ready, almost or not ready) and score, publication verdict and score, corrections and 记忆更新。No credentials or absolute paths."
+}
