@@ -1,0 +1,4 @@
+OK synthetic tie, empty history, observed-only updates
+FROZEN run_20261219_e0783bd6 2026-12-18T18:50:11.789764+00:00 ea5b9b81e3321be014f60c7bf704de78e4536ce8cfe42dfab5f74df68d79ab1d
+CHECKED run_20261219_e0783bd6 2026-12-18T18:50:11.836449+00:00 2145a036fecc3f4c53084a8b710bf14a9ad25f6be0967a1ca3050d289a3f6b94 False
+OK: 117 pools, six routes, histories, stage splices, envelopes, budgets and deletion checks

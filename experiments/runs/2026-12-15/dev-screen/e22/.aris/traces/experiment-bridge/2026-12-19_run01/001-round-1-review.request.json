@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS experiment-bridge E22 pre-deployment review. Fresh same-family provisional review, read only work/dev-screen-20261215/e22 PLAN.md and replay.py, plus E21 schema if needed. Check replay choices, time splice, bounds, claims, or any concrete blocking defect. No experiments or edits, no network, no SSH. Reply promptly in Chinese under 220 characters with deployment verdict and issues only. Avoid private paths."
+}

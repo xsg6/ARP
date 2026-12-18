@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS auto-review-loop round 1/4. Fresh same-family provisional review, E22 offline feasibility archive only. Read work/dev-screen-20261215/e22 PLAN.md, RESULTS.md, replay.py, verify.py and frozen records. Check online information boundary, matched splices, optimistic bound, scoring costs and conclusions independently. May run python -B verify.py read-only. No edits, new experiments, SSH or network. Scope only e22 and its frozen E21 and E1 development dependencies. Reply promptly in Chinese under 300 characters with archive verdict (ready, almost or not ready) and score, publication verdict and score, corrections and 记忆更新。No private details or absolute paths."
+}

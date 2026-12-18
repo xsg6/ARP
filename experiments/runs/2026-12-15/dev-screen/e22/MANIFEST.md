@@ -1,0 +1,37 @@
+# E22 产物清单
+
+run_20261219_e0783bd6。ARIS 版本 676f77f0b4bb0d6e76a9188517f550d60fe4b1e6。仅归档本轮开发材料。清单不含自身。
+
+|文件|字节|SHA-256|
+|---|---:|---|
+|.aris/traces/auto-review-loop/2026-12-19_run01/001-round-1-review.meta.json|1157|6d1e1c168861efbbc7f06d27415f0f0c4af878930715c1f982d69342be669f36|
+|.aris/traces/auto-review-loop/2026-12-19_run01/001-round-1-review.request.json|695|2dd5bc43dc50cfafaa0b7a24d8a10d3da887c49b8d72264c9ee1657716adace6|
+|.aris/traces/auto-review-loop/2026-12-19_run01/001-round-1-review.response.md|478|22b9f172582c5ade8f470372ccb787fe590a6e6c8363a7011f965cbe2169c8df|
+|.aris/traces/auto-review-loop/2026-12-19_run01/run.meta.json|313|6d3d2aeae58944f5ec3ad930b961e54fac1846f4b2b7874eef5049fcde0bb755|
+|.aris/traces/experiment-bridge/2026-12-19_run01/001-round-1-review.meta.json|862|96807fbaa01917aa9aebe7485b521889ce358eb49e720a628f11ecb0e5ef02df|
+|.aris/traces/experiment-bridge/2026-12-19_run01/001-round-1-review.request.json|433|677ed7915930558a60f072dcb79191c69be6cb0d56162e96a8f11c96f2167b81|
+|.aris/traces/experiment-bridge/2026-12-19_run01/001-round-1-review.response.md|246|17399d6b58307579620f5aaca3e68a1477c20086ed0c9f32d2e5d0f703eb452a|
+|.aris/traces/experiment-bridge/2026-12-19_run01/run.meta.json|316|40e07b9ff707959921adb2b92157f4be4598edbbc2c3c3971e9fae76c8e8b222|
+|idea-stage/docs/research_contract.md|3711|b42757f7767514775f105b2bf62edc2daa705c28866375468806769b0944460c|
+|launch.sh|794|3a7c29e806bb1a91702e91977ebf222e551d9456f64507a6722152a1611eab32|
+|PLAN.md|3711|b42757f7767514775f105b2bf62edc2daa705c28866375468806769b0944460c|
+|README.md|1305|4661b6796a6c438accaac4df7ab432e5914c76564c6c47b66f2caa37e170b51f|
+|refine-logs/EXPERIMENT_CODE_REVIEW.md|473|b59ca5cc7a0b879eded9e0e11a1e9e7edbe9c68b429c8914df7d69477ee2bb98|
+|refine-logs/EXPERIMENT_CODE_REVIEW_20261219.md|473|b59ca5cc7a0b879eded9e0e11a1e9e7edbe9c68b429c8914df7d69477ee2bb98|
+|refine-logs/EXPERIMENT_PLAN.md|3711|b42757f7767514775f105b2bf62edc2daa705c28866375468806769b0944460c|
+|refine-logs/EXPERIMENT_PLAN_20261219.md|3711|b42757f7767514775f105b2bf62edc2daa705c28866375468806769b0944460c|
+|refine-logs/EXPERIMENT_RESULTS.md|5099|24488ea8e1b4c6ec0114f3ceebb36249b4282954090b17d809dc02927f64ca05|
+|refine-logs/EXPERIMENT_RESULTS_20261219.md|5099|24488ea8e1b4c6ec0114f3ceebb36249b4282954090b17d809dc02927f64ca05|
+|refine-logs/EXPERIMENT_TRACKER.md|936|da4a57c343e856dc26741b8bb6e6fd7efc91ced951d5828be9ee12af94ad6af4|
+|refine-logs/EXPERIMENT_TRACKER_20261219.md|936|da4a57c343e856dc26741b8bb6e6fd7efc91ced951d5828be9ee12af94ad6af4|
+|replay.py|9023|b8e85b459a2b669018eac34fd7def60ce5cb1ab597ca39c49751c1dbaecaa24c|
+|RESULTS.md|5078|0e1b5caff68b41e953bdc30cea6fd39f5a98399de399d9b70743361356e43f4b|
+|review-stage/ACQUITTAL_LOG.jsonl|260|c9820186db95617299b79d42475a6879a3840db63a6aef7e2034aca89c626271|
+|review-stage/AUTO_REVIEW.md|805|84ebe223cb45a9f13183cbb1828a01fddfe5763a4880dfd3a2ccc7b0939e1161|
+|review-stage/AUTO_REVIEW_20261219.md|805|84ebe223cb45a9f13183cbb1828a01fddfe5763a4880dfd3a2ccc7b0939e1161|
+|review-stage/REVIEW_STATE.json|1348|db16c92e91c43ef5d484cff6c1ca6eaf1796a58058def83b4966cd949498f7be|
+|review-stage/REVIEWER_MEMORY.md|508|0018f21373e1131789b650bbc58a8a7e405347642594cce2845461bb372c0371|
+|run.log|408|cb3c2ebaaf659775b3313c339bc0e2be6e14f5d3e7d5c89274aedc30528a2d55|
+|schedule.json|52509|ea5b9b81e3321be014f60c7bf704de78e4536ce8cfe42dfab5f74df68d79ab1d|
+|summary.json|266463|2145a036fecc3f4c53084a8b710bf14a9ad25f6be0967a1ca3050d289a3f6b94|
+|verify.py|5789|feb8a0336edd2c3f4c65ee6db052d2f226a1ca2ec435af51645a92d295ddc93c|
