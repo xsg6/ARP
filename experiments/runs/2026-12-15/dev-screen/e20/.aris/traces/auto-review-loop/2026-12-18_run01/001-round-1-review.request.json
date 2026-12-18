@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS auto-review-loop round 1/4. Fresh same-family provisional review for E20 development archive only. Read work/dev-screen-20261215/e20 PLAN.md, RESULTS.md, protocol, stages, report, verify scripts and anonymous results. Check paired identities, warm scoring cost, all stage and outcome claims, feedback, timing and failure caveats. Verify independently, not just author summaries. Read only within e20 and frozen sibling dev dependencies. May run python -B verify.py --replay. No edits, no new trials, SSH or network. Prior memory: first results review after code review. Reply in Chinese within 400 characters, development archive verdict and score out of 10, publication verdict and score, corrections and 记忆更新。No private details or absolute paths."
+}
