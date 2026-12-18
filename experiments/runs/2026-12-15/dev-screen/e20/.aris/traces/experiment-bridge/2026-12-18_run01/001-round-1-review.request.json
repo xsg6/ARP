@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS experiment-bridge E20 predeployment review. Read only work/dev-screen-20261215/e20/{PLAN.md,protocol.py,stages.py,launch.sh,report.py}. Check actual execution, safety and isolation, feedback, billing, decision logic, concrete blockers. Do not use network, execute scripts, access data or edit. Return concise ready/not ready verdict in Chinese under 350 characters as soon as possible. Same-family provisional review. Do not include credentials or private paths."
+}

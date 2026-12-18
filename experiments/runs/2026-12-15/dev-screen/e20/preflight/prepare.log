@@ -1,0 +1,2 @@
+OK synthetic syntax positive, negative, fixed routes and feedback
+ERROR 2026-12-18T11:18:18.168641+00:00 AssertionError [('stages.py', 169, '<module>'), ('stages.py', 143, 'run'), ('stages.py', 20, 'material')]

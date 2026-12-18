@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS E20 deployment review round 2. Read only updated stages.py and report.py under work/dev-screen-20261215/e20. Check that compile_unconfirmed blocks claims, failed syntax restoration falls back, and executable resolution uses PATH constrained to designated tool. No edits, execution, private paths or other reads. Give ready/not ready verdict promptly in Chinese under 220 characters."
+}
