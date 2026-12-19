@@ -1,0 +1,29 @@
+{
+  "run_id": "run_20261219_c9049f49",
+  "trace_id": "experiment-bridge/2026-12-19_run01",
+  "round": 2,
+  "agent_id": "/root/e26codeaudit",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e26codeaudit",
+  "reviewer_cwd": "work/dev-screen-20261215/e26",
+  "requested_model": "host-default",
+  "reported_model": null,
+  "effort": "xhigh",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "timestamp": "2026-12-19T10:57:30Z",
+  "scope": "E26 physical replicas",
+  "verdict": "ready",
+  "limitations": [
+    "A scan may return after the deadline. Application is guarded after the scan."
+  ]
+}

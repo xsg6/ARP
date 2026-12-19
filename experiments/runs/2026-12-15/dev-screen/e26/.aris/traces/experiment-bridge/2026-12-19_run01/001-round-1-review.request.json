@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS experiment-bridge E26 fresh same-family provisional deployment review. Static only. Read work/dev-screen-20261215/e26 PLAN.md replicas.py check.py launch.sh and relevant frozen e25/full.py e24/worker.py or e21/stages.py if necessary. Audit independent copies, hardlink isolation, guard, timings, preflight, reports, recovery and resource caps. No execution, edits, SSH, network or experiments. Respond promptly in Chinese under 300 characters with ready or blocking verdict and concrete corrections. Omit private details or absolute paths."
+}
