@@ -1,0 +1,31 @@
+{
+  "run_id": "run_20261219_10a51695",
+  "trace_id": "experiment-bridge/2026-12-19_run01",
+  "round": 1,
+  "agent_id": "/root/e24codeaudit",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e24codeaudit",
+  "reviewer_cwd": "work/dev-screen-20261215/e24",
+  "requested_model": "host-default",
+  "reported_model": null,
+  "effort": "xhigh",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "timestamp": "2026-12-19T06:54:42Z",
+  "scope": "E24 paired first validation and guard",
+  "verdict": "blocking",
+  "accepted_fixes": [
+    "IO exception detection",
+    "snapshot transition",
+    "persistent abort record"
+  ]
+}

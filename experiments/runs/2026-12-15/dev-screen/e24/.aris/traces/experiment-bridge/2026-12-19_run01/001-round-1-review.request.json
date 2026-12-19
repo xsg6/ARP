@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS experiment-bridge E24, fresh same-family provisional deployment review. Read only work/dev-screen-20261215/e24 PLAN.md, worker.py, check.py, launch.sh and if needed their frozen e21, e7, e6 inputs. Static only. No edits, experiments, SSH or network. Check isolation of the precheck workspace, first eligible comparison, timings and guard, E21 compatibility, aborts, secrecy and resource caps. Give ready or blocking with concrete corrections in Chinese, under 300 characters, no private details or absolute paths."
+}
