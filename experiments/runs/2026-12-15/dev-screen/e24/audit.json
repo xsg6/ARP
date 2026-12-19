@@ -1,0 +1,49 @@
+{
+  "pairs": 117,
+  "paths": 234,
+  "run": "run_20261219_10a51695",
+  "summary": {
+    "deepseek": {
+      "all_rejected": {
+        "n": 24,
+        "net_ns": -4389451603,
+        "wins": 1
+      },
+      "configuration_fallback": 11,
+      "eligible": {
+        "n": 33,
+        "net_ns": 34375634029,
+        "wins": 32
+      },
+      "first_count": {
+        "fresh": 29,
+        "handoff": 28
+      },
+      "inputs": 418,
+      "pools": 57,
+      "saving_pct": 8.451062172210861,
+      "supports": true
+    },
+    "qwen": {
+      "all_rejected": {
+        "n": 7,
+        "net_ns": -1141392205,
+        "wins": 0
+      },
+      "configuration_fallback": 12,
+      "eligible": {
+        "n": 53,
+        "net_ns": 63209545011,
+        "wins": 53
+      },
+      "first_count": {
+        "fresh": 30,
+        "handoff": 30
+      },
+      "inputs": 460,
+      "pools": 60,
+      "saving_pct": 11.533126219590002,
+      "supports": true
+    }
+  }
+}

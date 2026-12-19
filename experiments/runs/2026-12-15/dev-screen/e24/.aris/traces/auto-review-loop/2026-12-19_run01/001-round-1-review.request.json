@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS auto-review-loop 1/4, same-family independent provisional review. Review E24 development phase only. Read work/dev-screen-20261215/e24 PLAN.md, RESULTS.md, worker.py, check.py, verify.py, raw jobs and records as needed. Check paired comparisons, claim scope, arithmetic, ordering, integrity and eligibility. May run python -B verify.py read-only. No edits, network, SSH, new experiments or other datasets. Scope limited to e24 and its pinned e21 development references. Reply promptly in Chinese under 300 characters with archive verdict (ready/almost/not ready) and score, publication verdict and score, needed corrections and 记忆更新：. No private details or absolute paths."
+}
