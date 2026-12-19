@@ -1,0 +1,32 @@
+{
+  "run_id": "run_20261219_c9049f49",
+  "trace_id": "auto-review-loop/2026-12-19_run01",
+  "round": 1,
+  "agent_id": "/root/e26results",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e26results",
+  "reviewer_cwd": "work/dev-screen-20261215/e26",
+  "requested_model": "host-default",
+  "reported_model": null,
+  "effort": "xhigh",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "timestamp": "2026-12-19T13:53:59Z",
+  "scope": "E26 isolated work copies paired development validation",
+  "verdict": "ready",
+  "score": 9,
+  "publication_verdict": "not ready",
+  "publication_score": 4,
+  "accepted_fixes": "记录两档预算中两项 Qwen 候选的结果差别。区分工作目录回退和语法配置回退，列明更慢的池数。",
+  "memory_update": "本轮验证独立工作副本的增量价值。Qwen 与 DeepSeek 分别有 9 和 22 个非空池变慢。模板未回退，语法配置不适用仍影响 91 和 78 项。没有证明语义、反馈或独立集收益。",
+  "rejected_rebuttals": []
+}
