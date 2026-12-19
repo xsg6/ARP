@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS auto-review-loop 1/4, same-family independent provisional review. Review E25 development archive. Read work/dev-screen-20261215/e25 PLAN.md, RESULTS.md, full.py, check.py, diagnosis.json, run.log, summary and jobs. Check zero treatment, budget retention, time differences, hardlink diagnostic scope and conclusions independently. May run python -B check.py check and your own read-only calculations. No edits, network, SSH, new experiments or other datasets. Scope limited to e25 and pinned e21 and e24 refs. Reply promptly in Chinese under 300 characters with archive verdict (ready/almost/not ready) and score, publication verdict and score, corrections and 记忆更新：. No private details or absolute paths."
+}

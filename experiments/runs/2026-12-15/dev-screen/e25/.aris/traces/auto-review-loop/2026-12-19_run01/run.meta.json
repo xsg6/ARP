@@ -1,0 +1,13 @@
+{
+  "run_id": "run_20261219_fac84dc1",
+  "trace_id": "auto-review-loop/2026-12-19_run01",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e25results"
+}

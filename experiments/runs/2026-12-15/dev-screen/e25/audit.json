@@ -1,0 +1,26 @@
+{
+  "by_source": {
+    "deepseek": {
+      "actual_restorations": 0,
+      "checkouts_per_arm": 268,
+      "inputs_per_arm": 418,
+      "net_ns": 9632040045,
+      "pairs_with_multiple": 29,
+      "pools": 57,
+      "restoration_opportunities": 178
+    },
+    "qwen": {
+      "actual_restorations": 0,
+      "checkouts_per_arm": 362,
+      "inputs_per_arm": 460,
+      "net_ns": -4704460176,
+      "pairs_with_multiple": 48,
+      "pools": 60,
+      "restoration_opportunities": 249
+    }
+  },
+  "hardlink_scans": 468,
+  "pairs": 117,
+  "records": 234,
+  "run": "run_20261219_fac84dc1"
+}
