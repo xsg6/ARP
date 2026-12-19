@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS experiment-bridge E23 round 2. Both scripts now reject optimized mode explicitly. verify.py is required and hashed into the seal, and all three executable files will be compared to reviewed SHA-256 digests before deployment. Please review the edits and verify.py in work/dev-screen-20261215/e23, prior read-only restrictions apply. Give deployment verdict and concrete blockers in Chinese under 180 characters."
+}

@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS experiment-bridge E23 pre-deployment code review. Fresh same-family provisional reviewer. Read only work/dev-screen-20261215/e23/PLAN.md replay.py launch.sh and if needed their pinned E21 and E1 development inputs. No edits, SSH, network, model calls or experiments. Audit leave-one-project-out training, information at decision, timing equations, costs, data checks and safety of offline deployment. Report concrete issues and verdict in Chinese within 250 characters. No private details or absolute paths."
+}

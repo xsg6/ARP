@@ -1,0 +1,31 @@
+{
+  "run_id": "run_20261219_6d9c6752",
+  "trace_id": "experiment-bridge/2026-12-19_run01",
+  "round": 2,
+  "agent_id": "/root/e23codeaudit",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e23codeaudit",
+  "reviewer_cwd": "work/dev-screen-20261215/e23",
+  "requested_model": "host-default",
+  "reported_model": null,
+  "effort": "xhigh",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "timestamp": "2026-12-19T05:53:54Z",
+  "scope": "E23 offline code and verifier",
+  "verdict": "ready",
+  "programs": {
+    "launch.sh": "bde36d191a8c0278ef634b0f93ac1cafb22c15752e67001c5cc54595b0e1b84f",
+    "replay.py": "4041431b6a1b31bae2038d96d32b6095534bd73d98c55943fdf5bea27069612e",
+    "verify.py": "bbb2f43e666fa3bdfea6b7f62a21084f51923380d1754b95109629980bf699e3"
+  }
+}

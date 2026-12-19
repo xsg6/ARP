@@ -1,0 +1,4 @@
+OK ridge, no lookahead, tie and three preparation cases
+FROZEN 2026-12-19T05:54:21.958981+00:00 af3797819da7e45a43f54f14d3996809083808e2a74fee4201b828c1e04bc4f4
+CHECKED 2026-12-19T05:54:22.007429+00:00 880ce0fe6752b62b3b70108bddbae3a265e5e486225da89561d8d309860371cd
+OK 234 paired paths, 878 items, 40 ridge fits, 936 schedules, budgets, costs, bounds and gates

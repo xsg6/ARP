@@ -1,0 +1,32 @@
+{
+  "run_id": "run_20261219_6d9c6752",
+  "trace_id": "auto-review-loop/2026-12-19_run01",
+  "round": 1,
+  "agent_id": "/root/e23results",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e23results",
+  "reviewer_cwd": "work/dev-screen-20261215/e23",
+  "requested_model": "host-default",
+  "reported_model": null,
+  "effort": "xhigh",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "timestamp": "2026-12-19T05:58:41Z",
+  "scope": "E23 development replay only",
+  "memory_update": "E23 为开发集离线负结果，MF 两源累计多耗 51.02、56.72 秒，停止实测，不能推断反馈普遍无效。",
+  "verdict": "ready",
+  "score": 9.5,
+  "publication_verdict": "not ready",
+  "publication_score": 4,
+  "accepted_fixes": "已将标题限定为首个已知正确补丁，并注明删除检查沿用冻结的选路，不重新拟合。补充两来源交集与不同缺陷总数。未修改模型、指标或判据。保留负结果并停止本规则，不推断执行反馈在其他场景中无效。",
+  "rejected_rebuttals": []
+}
