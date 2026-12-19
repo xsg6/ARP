@@ -1,0 +1,22 @@
+{
+  "deepseek": {
+    "bugs": 70,
+    "empty": 5,
+    "orders": [
+      "light",
+      "multi"
+    ],
+    "requests": 1264,
+    "sha256": "fb75cbab0a3b8a888b7ea56c6eed0bae841e4abcb06e14d9f934e2abc01d831a"
+  },
+  "qwen": {
+    "bugs": 70,
+    "empty": 2,
+    "orders": [
+      "light",
+      "multi"
+    ],
+    "requests": 1509,
+    "sha256": "36421acc7a6fac48eb5d8e92f433ec141365af1f892d66f00e22bb9f1712a2fb"
+  }
+}
