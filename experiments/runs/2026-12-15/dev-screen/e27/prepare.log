@@ -1,0 +1,6 @@
+OK synthetic syntax positive, negative, fixed routes and feedback
+CHECK Codec-17 True
+CHECK Csv-1 True
+CHECK Gson-8 True
+CHECK JacksonCore-22 True
+READY run_20261219_143ae849 2026-12-19T14:05:58.409680+00:00 133 2773

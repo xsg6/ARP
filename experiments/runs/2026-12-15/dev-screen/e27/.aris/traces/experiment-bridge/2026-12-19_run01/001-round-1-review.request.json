@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS experiment-bridge E27 same-family new-context deployment static review. Only read local work/dev-screen-20261215/e27 PLAN.md, trial.py, check.py, launch.sh and if necessary e21/stages.py, e24/worker.py, e7/syntax.py. No experiments, no network, no executing scripts or edits. Check budget, fair schedule, validation including ASTOR adaptation and test -r, eligibility and error handling, post-run gates, frozen metadata. Reply promptly in Chinese under 350 characters with ready or blocking deployment verdict and exact must-fix issues. No private information."
+}
