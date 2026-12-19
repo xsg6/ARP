@@ -1,0 +1,31 @@
+{
+  "run_id": "run_20261219_fac84dc1",
+  "trace_id": "experiment-bridge/2026-12-19_run01",
+  "round": 2,
+  "agent_id": "/root/e25codeaudit",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e25codeaudit",
+  "reviewer_cwd": "work/dev-screen-20261215/e25",
+  "requested_model": "host-default",
+  "reported_model": null,
+  "effort": "xhigh",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "timestamp": "2026-12-19T07:57:56Z",
+  "scope": "E25 full lists and workspace isolation",
+  "verdict": "ready",
+  "programs": {
+    "check.py": "41d377ea75e1bd4d07fb84ba2ce3232cb42a15df8e4fc452adff0ee79bf72652",
+    "full.py": "26f16302264f7906a97b6f6c71a0a0712a23eb86a05a306e3e8af13dcaafc8bc",
+    "launch.sh": "5b9f7572eb88ab060e3eb47298b4de9c5bd5a67de4975e0136cf63bc72a7526b"
+  }
+}

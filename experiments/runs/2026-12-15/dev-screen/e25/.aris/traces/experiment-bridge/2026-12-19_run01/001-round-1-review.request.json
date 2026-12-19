@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS experiment-bridge E25. Fresh same-family provisional static review. Read only work/dev-screen-20261215/e25 PLAN.md full.py check.py launch.sh and pinned e24/worker.py or e21/stages.py if needed. No execution, edits, network, SSH or experiments. Audit isolation, tree snapshot/restore, timing, resource use, frozen inputs, results and restart safety. Reply in Chinese within 300 characters with ready or blocking and concrete corrections. Omit private details and absolute paths."
+}

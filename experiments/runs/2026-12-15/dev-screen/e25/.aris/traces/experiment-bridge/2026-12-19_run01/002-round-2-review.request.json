@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS experiment-bridge E25 round 2. Static only, same restrictions. Recheck full.py and check.py. Both arms now reject special modes, hard links and unsupported nodes before handoff, both classify snapshot read errors and preserve failure gates. Guard also vetoes unsafe capture. Uncommitted arms from progress are reconciled to mandatory reviewed incidents, and save errors use the same incident path. Give deployment verdict and concrete blockers promptly in Chinese within 200 characters."
+}
