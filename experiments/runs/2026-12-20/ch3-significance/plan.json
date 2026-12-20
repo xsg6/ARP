@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-20",
+  "scope": "Post hoc paired inference on archived chapter 3 rankings. Existing estimates were visible. No changes to labels, model selection or pools.",
+  "parent": "385027f947af796a6fc34c831388f31525beb8ee",
+  "sources": {
+    "replay.zip": "733b8dbc75919d9ccc95f2e51ea1fa97f204f5a3a4f290496b81169c39bab93b",
+    "defects.csv": "62aad2cdd162d8cb8fdbbdde649208e892668bda5e678dd1fd9638cbe7cd0491",
+    "ranking.csv": "9c8585274a6472beadf02fe3448abcf3326b2c96371ec9d2acd3f16aaf667aaf",
+    "paired.csv": "3c899c9625b7049ec70663695160e40fc9ddacafebe0f5c3b718eecf8dc9a334"
+  },
+  "models": [
+    "Qwen2.5-Coder-7B-Instruct",
+    "deepseek-coder-6.7b-instruct"
+  ],
+  "phases": [
+    "validated",
+    "supplement"
+  ],
+  "test_arm": "multi",
+  "primary": "single",
+  "controls": [
+    "single",
+    "mean",
+    "light_compass406",
+    "light",
+    "generation"
+  ],
+  "old_arms": [
+    "multi",
+    "thesis_full"
+  ],
+  "old_extra": [
+    "ods",
+    "apostle_top5",
+    "entropy",
+    "compass_passing",
+    "compass_full",
+    "compass406"
+  ],
+  "unit": "One paired first-hit reciprocal rank per eligible defect. Models, labels and historical cohort always separate. Keep ties. No missing positive assigned an artificial rank.",
+  "mrr": "Two-sided exact paired randomization by swapping method labels within a defect under exchangeability, inclusive tails of absolute mean difference. Sensitivity: swap whole projects together.",
+  "intervals": "Reuse archived pointwise 95% paired bootstrap intervals, not simultaneous intervals. Holdout: 3000 replicates with original seed 20261214.",
+  "topk": "Secondary paired two-sided exact McNemar for Top-1 and Top-5 on the same eligible defects. All-defect denominators recorded too.",
+  "multiplicity": "Holm, alpha 0.05. Two primary MRR comparisons vs single on validated labels; additional common family across all 20 holdout MRR tests (both labels, both generators and five controls). Historical 22 MRR tests separate. Top-k adjusted together for both k in each cohort, 40 and 44 tests. Project sensitivity adjusted over MRR rows by cohort.",
+  "alpha": 0.05
+}

@@ -1,0 +1,7 @@
+Python 3.12.3
+holdout MRR 20 Holm rejections 0 Top-k 40 Holm rejections 0
+original MRR 22 Holm rejections 1 Top-k 44 Holm rejections 0
+mrr 42 3254606ed03c9103242fd0949a3fcd4dce7c670489cdf8e62406e81f9e71d8e9
+topk 84 7bde54d89baed14874aa9e041bab2215a35391fdef2c366d290e87833254485c
+ranks 77 96751efd249e127865eb140f24adf8e2901cc6abeb5df73971ec22f6305abeb4
+Verified 42 MRR, 42 project sensitivities, 84 Top-k and all Holm adjustments.
