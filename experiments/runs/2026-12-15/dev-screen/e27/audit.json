@@ -1,0 +1,1060 @@
+{
+  "claims": {
+    "A_B3": false,
+    "B0_B3": false,
+    "B1_B3": false,
+    "B2_B3": false,
+    "M0_M3": false,
+    "P_B3": false,
+    "R_B3": false,
+    "additional_known_coverage": false
+  },
+  "jobs": 1197,
+  "known_erratum": "DeepSeek R probe_timeout combines probe state and terminal status. One raw timeout, not two.",
+  "processed": 24957,
+  "resamples": 5000,
+  "results": {
+    "deepseek": {
+      "contrasts": {
+        "A_B3": {
+          "by_project": {
+            "Codec": -18.813043561,
+            "Csv": 593.980811487,
+            "Gson": 573.3122439809999,
+            "JacksonCore": 1215.923514838
+          },
+          "faster": 51,
+          "gains": 0,
+          "losses": 0,
+          "pct": 39.926592759252514,
+          "predefined_time_rule": false,
+          "slower": 14
+        },
+        "B0_B3": {
+          "by_project": {
+            "Codec": 184.92585383,
+            "Csv": 702.990136666,
+            "Gson": 850.86419672,
+            "JacksonCore": 1529.455882781
+          },
+          "faster": 57,
+          "gains": 0,
+          "losses": 0,
+          "pct": 47.88126821457425,
+          "predefined_time_rule": false,
+          "slower": 8
+        },
+        "B0_M0": {
+          "by_project": {
+            "Codec": -5.905045061195244,
+            "Csv": 35.474144310044366,
+            "Gson": -118.96193154578458,
+            "JacksonCore": 81.69720300147773
+          },
+          "faster": 27,
+          "gains": 0,
+          "losses": 0,
+          "pct": -0.11274475970644443,
+          "predefined_time_rule": false,
+          "slower": 38
+        },
+        "B0_M3": {
+          "by_project": {
+            "Codec": 162.57201296680475,
+            "Csv": 691.8716753190444,
+            "Gson": 839.5724063002154,
+            "JacksonCore": 1569.3755812534778
+          },
+          "faster": 54,
+          "gains": 0,
+          "losses": 0,
+          "pct": 47.81029545403233,
+          "predefined_time_rule": false,
+          "slower": 11
+        },
+        "B1_B3": {
+          "by_project": {
+            "Codec": 227.099629525,
+            "Csv": 56.613850895000006,
+            "Gson": 177.692622631,
+            "JacksonCore": 372.86134428099996
+          },
+          "faster": 40,
+          "gains": 0,
+          "losses": 0,
+          "pct": 18.996283051958716,
+          "predefined_time_rule": false,
+          "slower": 25
+        },
+        "B2_A": {
+          "by_project": {
+            "Codec": 206.404079916,
+            "Csv": 99.200406976,
+            "Gson": 4.858599522000006,
+            "JacksonCore": -197.672546721
+          },
+          "faster": 31,
+          "gains": 0,
+          "losses": 0,
+          "pct": 1.8690432852051186,
+          "predefined_time_rule": false,
+          "slower": 34
+        },
+        "B2_B3": {
+          "by_project": {
+            "Codec": 187.591036355,
+            "Csv": 693.1812184629999,
+            "Gson": 578.170843503,
+            "JacksonCore": 1018.250968117
+          },
+          "faster": 50,
+          "gains": 0,
+          "losses": 0,
+          "pct": 41.049390743479634,
+          "predefined_time_rule": false,
+          "slower": 15
+        },
+        "B3_M3": {
+          "by_project": {
+            "Codec": -22.353840863195245,
+            "Csv": -11.118461346955643,
+            "Gson": -11.29179041978458,
+            "JacksonCore": 39.91969847247768
+          },
+          "faster": 20,
+          "gains": 0,
+          "losses": 0,
+          "pct": -0.13617514876247153,
+          "predefined_time_rule": false,
+          "slower": 45
+        },
+        "M0_M3": {
+          "by_project": {
+            "Codec": 168.477058028,
+            "Csv": 656.397531009,
+            "Gson": 958.534337846,
+            "JacksonCore": 1487.678378252
+          },
+          "faster": 56,
+          "gains": 0,
+          "losses": 0,
+          "pct": 47.86907034540415,
+          "predefined_time_rule": false,
+          "slower": 9
+        },
+        "P_B3": {
+          "by_project": {
+            "Codec": 11.780298400000023,
+            "Csv": 110.19187158199999,
+            "Gson": 93.41451857999998,
+            "JacksonCore": 99.30672583799996
+          },
+          "faster": 56,
+          "gains": 0,
+          "losses": 0,
+          "pct": 8.12706325794059,
+          "predefined_time_rule": false,
+          "slower": 9
+        },
+        "R_B3": {
+          "by_project": {
+            "Codec": 52.267230701999985,
+            "Csv": 663.963595815,
+            "Gson": 676.077400226,
+            "JacksonCore": 1433.729825537
+          },
+          "faster": 58,
+          "gains": 0,
+          "losses": 0,
+          "pct": 44.270904000782835,
+          "predefined_time_rule": false,
+          "slower": 7
+        }
+      },
+      "interactions": {
+        "ranking_validation": {
+          "interval": [
+            -378.93653239199995,
+            416.5663873519997
+          ],
+          "net": 2.8512351379999332
+        },
+        "syntax_trigger": {
+          "interval": [
+            -532.7480273839999,
+            396.45821813400005
+          ],
+          "net": -43.22544377299994
+        }
+      },
+      "methods": {
+        "A": {
+          "failed_after_first_trigger": 0,
+          "known_defects": [
+            "Codec-18",
+            "Codec-7",
+            "Csv-12",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "passed_defects": [
+            "Codec-17",
+            "Codec-18",
+            "Codec-7",
+            "Codec-9",
+            "Csv-12",
+            "Gson-16",
+            "JacksonCore-4",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "terminal": {
+            "compile_failed": 1107,
+            "passed": 21,
+            "probe_failed": 127,
+            "tests_failed": 9
+          },
+          "timeouts_among_returns": {
+            "180": 0,
+            "600": 0
+          }
+        },
+        "B0": {
+          "failed_after_first_trigger": 0,
+          "known_defects": [
+            "Codec-18",
+            "Codec-7",
+            "Csv-12",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "passed_defects": [
+            "Codec-17",
+            "Codec-18",
+            "Codec-7",
+            "Codec-9",
+            "Csv-12",
+            "Gson-16",
+            "JacksonCore-4",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "terminal": {
+            "compile_failed": 1107,
+            "full_timeout": 1,
+            "passed": 21,
+            "tests_failed": 135
+          },
+          "timeouts_among_returns": {
+            "180": 0,
+            "600": 1
+          }
+        },
+        "B1": {
+          "failed_after_first_trigger": 0,
+          "known_defects": [
+            "Codec-18",
+            "Codec-7",
+            "Csv-12",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "passed_defects": [
+            "Codec-17",
+            "Codec-18",
+            "Codec-7",
+            "Codec-9",
+            "Csv-12",
+            "Gson-16",
+            "JacksonCore-4",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "terminal": {
+            "compile_failed": 390,
+            "full_timeout": 1,
+            "passed": 21,
+            "syntax_failed": 717,
+            "tests_failed": 135
+          },
+          "timeouts_among_returns": {
+            "180": 0,
+            "600": 1
+          }
+        },
+        "B2": {
+          "failed_after_first_trigger": 0,
+          "known_defects": [
+            "Codec-18",
+            "Codec-7",
+            "Csv-12",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "passed_defects": [
+            "Codec-17",
+            "Codec-18",
+            "Codec-7",
+            "Codec-9",
+            "Csv-12",
+            "Gson-16",
+            "JacksonCore-4",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "terminal": {
+            "compile_failed": 1107,
+            "passed": 21,
+            "probe_failed": 127,
+            "tests_failed": 9
+          },
+          "timeouts_among_returns": {
+            "180": 0,
+            "600": 0
+          }
+        },
+        "B3": {
+          "failed_after_first_trigger": 0,
+          "known_defects": [
+            "Codec-18",
+            "Codec-7",
+            "Csv-12",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "passed_defects": [
+            "Codec-17",
+            "Codec-18",
+            "Codec-7",
+            "Codec-9",
+            "Csv-12",
+            "Gson-16",
+            "JacksonCore-4",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "terminal": {
+            "compile_failed": 390,
+            "passed": 21,
+            "probe_failed": 127,
+            "syntax_failed": 717,
+            "tests_failed": 9
+          },
+          "timeouts_among_returns": {
+            "180": 0,
+            "600": 0
+          }
+        },
+        "M0": {
+          "failed_after_first_trigger": 0,
+          "known_defects": [
+            "Codec-18",
+            "Codec-7",
+            "Csv-12",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "passed_defects": [
+            "Codec-17",
+            "Codec-18",
+            "Codec-7",
+            "Codec-9",
+            "Csv-12",
+            "Gson-16",
+            "JacksonCore-4",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "terminal": {
+            "compile_failed": 1107,
+            "full_timeout": 1,
+            "passed": 21,
+            "tests_failed": 135
+          },
+          "timeouts_among_returns": {
+            "180": 0,
+            "600": 1
+          }
+        },
+        "M3": {
+          "failed_after_first_trigger": 0,
+          "known_defects": [
+            "Codec-18",
+            "Codec-7",
+            "Csv-12",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "passed_defects": [
+            "Codec-17",
+            "Codec-18",
+            "Codec-7",
+            "Codec-9",
+            "Csv-12",
+            "Gson-16",
+            "JacksonCore-4",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "terminal": {
+            "compile_failed": 390,
+            "passed": 21,
+            "probe_failed": 127,
+            "syntax_failed": 717,
+            "tests_failed": 9
+          },
+          "timeouts_among_returns": {
+            "180": 0,
+            "600": 0
+          }
+        },
+        "P": {
+          "failed_after_first_trigger": 0,
+          "known_defects": [
+            "Codec-18",
+            "Codec-7",
+            "Csv-12",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "passed_defects": [
+            "Codec-17",
+            "Codec-18",
+            "Codec-7",
+            "Codec-9",
+            "Csv-12",
+            "Gson-16",
+            "JacksonCore-4",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "terminal": {
+            "compile_failed": 390,
+            "passed": 21,
+            "probe_failed": 127,
+            "syntax_failed": 717,
+            "tests_failed": 9
+          },
+          "timeouts_among_returns": {
+            "180": 0,
+            "600": 0
+          }
+        },
+        "R": {
+          "failed_after_first_trigger": 0,
+          "known_defects": [
+            "Codec-18",
+            "Codec-7",
+            "Csv-12",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "passed_defects": [
+            "Codec-17",
+            "Codec-18",
+            "Codec-7",
+            "Codec-9",
+            "Csv-12",
+            "Gson-16",
+            "JacksonCore-4",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "terminal": {
+            "compile_failed": 1107,
+            "passed": 21,
+            "probe_failed": 135,
+            "probe_timeout": 1
+          },
+          "timeouts_among_returns": {
+            "180": 0,
+            "600": 1
+          }
+        }
+      }
+    },
+    "qwen": {
+      "contrasts": {
+        "A_B3": {
+          "by_project": {
+            "Codec": -11.25093484499995,
+            "Csv": 646.376448282,
+            "Gson": 631.183870409,
+            "JacksonCore": 1170.524552826
+          },
+          "faster": 47,
+          "gains": 0,
+          "losses": 0,
+          "pct": 26.094401045545002,
+          "predefined_time_rule": true,
+          "slower": 21
+        },
+        "B0_B3": {
+          "by_project": {
+            "Codec": 264.393629124,
+            "Csv": 679.984823593,
+            "Gson": 745.532379868,
+            "JacksonCore": 1604.070265687
+          },
+          "faster": 61,
+          "gains": 0,
+          "losses": 0,
+          "pct": 32.30761888810743,
+          "predefined_time_rule": true,
+          "slower": 7
+        },
+        "B0_M0": {
+          "by_project": {
+            "Codec": -18.82894316933738,
+            "Csv": -92.95587920114892,
+            "Gson": 15.698774396240182,
+            "JacksonCore": -274.9482185469168
+          },
+          "faster": 36,
+          "gains": 0,
+          "losses": 0,
+          "pct": -3.639132502455047,
+          "predefined_time_rule": false,
+          "slower": 32
+        },
+        "B0_M3": {
+          "by_project": {
+            "Codec": 241.6968669716626,
+            "Csv": 497.0074667378511,
+            "Gson": 736.9639523232402,
+            "JacksonCore": 1611.0857881640832
+          },
+          "faster": 59,
+          "gains": 0,
+          "losses": 0,
+          "pct": 30.275120365074248,
+          "predefined_time_rule": true,
+          "slower": 9
+        },
+        "B1_B3": {
+          "by_project": {
+            "Codec": 332.04336475800005,
+            "Csv": 226.83533278599995,
+            "Gson": 191.84449789900006,
+            "JacksonCore": 783.419158045
+          },
+          "faster": 52,
+          "gains": 0,
+          "losses": 0,
+          "pct": 18.186005378702003,
+          "predefined_time_rule": false,
+          "slower": 16
+        },
+        "B2_A": {
+          "by_project": {
+            "Codec": 32.74666129899997,
+            "Csv": -145.06332850799998,
+            "Gson": -119.01237780799995,
+            "JacksonCore": 4.814179981000059
+          },
+          "faster": 36,
+          "gains": 0,
+          "losses": 0,
+          "pct": -2.485891619135073,
+          "predefined_time_rule": false,
+          "slower": 32
+        },
+        "B2_B3": {
+          "by_project": {
+            "Codec": 21.495726454000017,
+            "Csv": 501.313119774,
+            "Gson": 512.1714926010001,
+            "JacksonCore": 1175.338732807
+          },
+          "faster": 51,
+          "gains": 0,
+          "losses": 0,
+          "pct": 24.25718795506463,
+          "predefined_time_rule": true,
+          "slower": 17
+        },
+        "B3_M3": {
+          "by_project": {
+            "Codec": -22.69676215233737,
+            "Csv": -182.97735685514894,
+            "Gson": -8.568427544759755,
+            "JacksonCore": 7.015522477083186
+          },
+          "faster": 20,
+          "gains": 0,
+          "losses": 0,
+          "pct": -3.002551379709246,
+          "predefined_time_rule": false,
+          "slower": 48
+        },
+        "M0_M3": {
+          "by_project": {
+            "Codec": 260.52581014099997,
+            "Csv": 589.963345939,
+            "Gson": 721.265177927,
+            "JacksonCore": 1886.034006711
+          },
+          "faster": 61,
+          "gains": 0,
+          "losses": 0,
+          "pct": 32.72340480727772,
+          "predefined_time_rule": true,
+          "slower": 7
+        },
+        "P_B3": {
+          "by_project": {
+            "Codec": 13.86029657999999,
+            "Csv": 154.07377116999996,
+            "Gson": 149.847540778,
+            "JacksonCore": 230.2801345430001
+          },
+          "faster": 57,
+          "gains": 0,
+          "losses": 0,
+          "pct": 7.3567708606598625,
+          "predefined_time_rule": true,
+          "slower": 11
+        },
+        "R_B3": {
+          "by_project": {
+            "Codec": 61.89546322500007,
+            "Csv": 901.730101996,
+            "Gson": 741.8781057159999,
+            "JacksonCore": 1981.721016344
+          },
+          "faster": 62,
+          "gains": 0,
+          "losses": 0,
+          "pct": 34.82152857047064,
+          "predefined_time_rule": true,
+          "slower": 6
+        }
+      },
+      "interactions": {
+        "ranking_validation": {
+          "interval": [
+            -364.4769344699999,
+            708.780219853
+          ],
+          "net": 163.80724244600003
+        },
+        "syntax_trigger": {
+          "interval": [
+            -946.115355557,
+            -110.0411638930003
+          ],
+          "net": -450.4803268520001
+        }
+      },
+      "methods": {
+        "A": {
+          "failed_after_first_trigger": 4,
+          "known_defects": [
+            "Codec-7",
+            "Codec-9",
+            "Csv-12",
+            "Csv-5",
+            "JacksonCore-25",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "passed_defects": [
+            "Codec-10",
+            "Codec-16",
+            "Codec-17",
+            "Codec-7",
+            "Codec-9",
+            "Csv-11",
+            "Csv-12",
+            "Csv-2",
+            "Csv-5",
+            "Csv-7",
+            "Csv-8",
+            "Csv-9",
+            "JacksonCore-25",
+            "JacksonCore-4",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "terminal": {
+            "compile_failed": 1150,
+            "passed": 83,
+            "probe_failed": 262,
+            "tests_failed": 14
+          },
+          "timeouts_among_returns": {
+            "180": 0,
+            "600": 0
+          }
+        },
+        "B0": {
+          "failed_after_first_trigger": 0,
+          "known_defects": [
+            "Codec-7",
+            "Codec-9",
+            "Csv-12",
+            "Csv-5",
+            "JacksonCore-25",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "passed_defects": [
+            "Codec-10",
+            "Codec-16",
+            "Codec-17",
+            "Codec-7",
+            "Codec-9",
+            "Csv-11",
+            "Csv-12",
+            "Csv-2",
+            "Csv-5",
+            "Csv-7",
+            "Csv-8",
+            "Csv-9",
+            "JacksonCore-25",
+            "JacksonCore-4",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "terminal": {
+            "compile_failed": 1150,
+            "passed": 83,
+            "tests_failed": 276
+          },
+          "timeouts_among_returns": {
+            "180": 0,
+            "600": 0
+          }
+        },
+        "B1": {
+          "failed_after_first_trigger": 0,
+          "known_defects": [
+            "Codec-7",
+            "Codec-9",
+            "Csv-12",
+            "Csv-5",
+            "JacksonCore-25",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "passed_defects": [
+            "Codec-10",
+            "Codec-16",
+            "Codec-17",
+            "Codec-7",
+            "Codec-9",
+            "Csv-11",
+            "Csv-12",
+            "Csv-2",
+            "Csv-5",
+            "Csv-7",
+            "Csv-8",
+            "Csv-9",
+            "JacksonCore-25",
+            "JacksonCore-4",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "terminal": {
+            "checkout_timeout": 1,
+            "compile_failed": 481,
+            "passed": 82,
+            "syntax_failed": 669,
+            "tests_failed": 276
+          },
+          "timeouts_among_returns": {
+            "180": 0,
+            "600": 1
+          }
+        },
+        "B2": {
+          "failed_after_first_trigger": 0,
+          "known_defects": [
+            "Codec-7",
+            "Codec-9",
+            "Csv-12",
+            "Csv-5",
+            "JacksonCore-25",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "passed_defects": [
+            "Codec-10",
+            "Codec-16",
+            "Codec-17",
+            "Codec-7",
+            "Codec-9",
+            "Csv-11",
+            "Csv-12",
+            "Csv-2",
+            "Csv-5",
+            "Csv-7",
+            "Csv-8",
+            "Csv-9",
+            "JacksonCore-25",
+            "JacksonCore-4",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "terminal": {
+            "compile_failed": 1150,
+            "passed": 83,
+            "probe_failed": 258,
+            "tests_failed": 18
+          },
+          "timeouts_among_returns": {
+            "180": 0,
+            "600": 0
+          }
+        },
+        "B3": {
+          "failed_after_first_trigger": 0,
+          "known_defects": [
+            "Codec-7",
+            "Codec-9",
+            "Csv-12",
+            "Csv-5",
+            "JacksonCore-25",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "passed_defects": [
+            "Codec-10",
+            "Codec-16",
+            "Codec-17",
+            "Codec-7",
+            "Codec-9",
+            "Csv-11",
+            "Csv-12",
+            "Csv-2",
+            "Csv-5",
+            "Csv-7",
+            "Csv-8",
+            "Csv-9",
+            "JacksonCore-25",
+            "JacksonCore-4",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "terminal": {
+            "compile_failed": 481,
+            "passed": 83,
+            "probe_failed": 258,
+            "syntax_failed": 669,
+            "tests_failed": 18
+          },
+          "timeouts_among_returns": {
+            "180": 0,
+            "600": 0
+          }
+        },
+        "M0": {
+          "failed_after_first_trigger": 0,
+          "known_defects": [
+            "Codec-7",
+            "Codec-9",
+            "Csv-12",
+            "Csv-5",
+            "JacksonCore-25",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "passed_defects": [
+            "Codec-10",
+            "Codec-16",
+            "Codec-17",
+            "Codec-7",
+            "Codec-9",
+            "Csv-11",
+            "Csv-12",
+            "Csv-2",
+            "Csv-5",
+            "Csv-7",
+            "Csv-8",
+            "Csv-9",
+            "JacksonCore-25",
+            "JacksonCore-4",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "terminal": {
+            "compile_failed": 1150,
+            "passed": 83,
+            "tests_failed": 276
+          },
+          "timeouts_among_returns": {
+            "180": 0,
+            "600": 0
+          }
+        },
+        "M3": {
+          "failed_after_first_trigger": 0,
+          "known_defects": [
+            "Codec-7",
+            "Codec-9",
+            "Csv-12",
+            "Csv-5",
+            "JacksonCore-25",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "passed_defects": [
+            "Codec-10",
+            "Codec-16",
+            "Codec-17",
+            "Codec-7",
+            "Codec-9",
+            "Csv-11",
+            "Csv-12",
+            "Csv-2",
+            "Csv-5",
+            "Csv-7",
+            "Csv-8",
+            "Csv-9",
+            "JacksonCore-25",
+            "JacksonCore-4",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "terminal": {
+            "compile_failed": 481,
+            "passed": 83,
+            "probe_failed": 258,
+            "syntax_failed": 669,
+            "tests_failed": 18
+          },
+          "timeouts_among_returns": {
+            "180": 0,
+            "600": 0
+          }
+        },
+        "P": {
+          "failed_after_first_trigger": 0,
+          "known_defects": [
+            "Codec-7",
+            "Codec-9",
+            "Csv-12",
+            "Csv-5",
+            "JacksonCore-25",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "passed_defects": [
+            "Codec-10",
+            "Codec-16",
+            "Codec-17",
+            "Codec-7",
+            "Codec-9",
+            "Csv-11",
+            "Csv-12",
+            "Csv-2",
+            "Csv-5",
+            "Csv-7",
+            "Csv-8",
+            "Csv-9",
+            "JacksonCore-25",
+            "JacksonCore-4",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "terminal": {
+            "compile_failed": 481,
+            "passed": 83,
+            "probe_failed": 258,
+            "syntax_failed": 669,
+            "tests_failed": 18
+          },
+          "timeouts_among_returns": {
+            "180": 0,
+            "600": 0
+          }
+        },
+        "R": {
+          "failed_after_first_trigger": 0,
+          "known_defects": [
+            "Codec-7",
+            "Codec-9",
+            "Csv-12",
+            "Csv-5",
+            "JacksonCore-25",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "passed_defects": [
+            "Codec-10",
+            "Codec-16",
+            "Codec-17",
+            "Codec-7",
+            "Codec-9",
+            "Csv-11",
+            "Csv-12",
+            "Csv-2",
+            "Csv-5",
+            "Csv-7",
+            "Csv-8",
+            "Csv-9",
+            "JacksonCore-25",
+            "JacksonCore-4",
+            "JacksonCore-5",
+            "JacksonCore-8"
+          ],
+          "terminal": {
+            "compile_failed": 1150,
+            "passed": 83,
+            "probe_failed": 276
+          },
+          "timeouts_among_returns": {
+            "180": 0,
+            "600": 0
+          }
+        }
+      }
+    }
+  },
+  "run": "run_20261219_143ae849",
+  "seed": 20261219,
+  "sessions": 1,
+  "summary_sha256": "c48f74a23e8d5230820a8362a67b84d64dc866d8d4b7318af1e1b7997a3264d0",
+  "time_limits": [
+    {
+      "arm": "B1",
+      "bug": "JacksonCore-8",
+      "i": 6,
+      "seconds": 186.331334983,
+      "source": "qwen",
+      "terminal": "checkout_timeout"
+    },
+    {
+      "arm": "B1",
+      "bug": "JacksonCore-3",
+      "i": 3,
+      "seconds": 180.00621690100002,
+      "source": "deepseek",
+      "terminal": "full_timeout"
+    },
+    {
+      "arm": "B0",
+      "bug": "JacksonCore-3",
+      "i": 3,
+      "seconds": 180.002799656,
+      "source": "deepseek",
+      "terminal": "full_timeout"
+    },
+    {
+      "arm": "M0",
+      "bug": "JacksonCore-3",
+      "i": 3,
+      "seconds": 180.00231410900003,
+      "source": "deepseek",
+      "terminal": "full_timeout"
+    },
+    {
+      "arm": "R",
+      "bug": "JacksonCore-3",
+      "i": 3,
+      "seconds": 180.00257506600002,
+      "source": "deepseek",
+      "terminal": "probe_timeout"
+    }
+  ]
+}

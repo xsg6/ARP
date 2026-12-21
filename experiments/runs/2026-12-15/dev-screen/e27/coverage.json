@@ -1,0 +1,66 @@
+{
+  "all_identifiers_and_orders_match": true,
+  "empty_pools": 7,
+  "nonempty_pools": 133,
+  "planned_jobs": 1197,
+  "planned_processing": 24957,
+  "run": "run_20261219_143ae849",
+  "scope": "E1 frozen development cohort only",
+  "sealed_sha256": "0442a8fc82006e83b0e5b1e9cc72f3567d7544784e9d5c128d12dca9295713eb",
+  "sources": {
+    "deepseek": {
+      "candidates": 1264,
+      "defects": 70,
+      "projects": {
+        "Codec": {
+          "candidates": 247,
+          "defects": 18,
+          "empty": 3
+        },
+        "Csv": {
+          "candidates": 245,
+          "defects": 15,
+          "empty": 0
+        },
+        "Gson": {
+          "candidates": 283,
+          "defects": 15,
+          "empty": 1
+        },
+        "JacksonCore": {
+          "candidates": 489,
+          "defects": 22,
+          "empty": 1
+        }
+      },
+      "sha256": "fb75cbab0a3b8a888b7ea56c6eed0bae841e4abcb06e14d9f934e2abc01d831a"
+    },
+    "qwen": {
+      "candidates": 1509,
+      "defects": 70,
+      "projects": {
+        "Codec": {
+          "candidates": 272,
+          "defects": 18,
+          "empty": 2
+        },
+        "Csv": {
+          "candidates": 342,
+          "defects": 15,
+          "empty": 0
+        },
+        "Gson": {
+          "candidates": 336,
+          "defects": 15,
+          "empty": 0
+        },
+        "JacksonCore": {
+          "candidates": 559,
+          "defects": 22,
+          "empty": 0
+        }
+      },
+      "sha256": "36421acc7a6fac48eb5d8e92f433ec141365af1f892d66f00e22bb9f1712a2fb"
+    }
+  }
+}

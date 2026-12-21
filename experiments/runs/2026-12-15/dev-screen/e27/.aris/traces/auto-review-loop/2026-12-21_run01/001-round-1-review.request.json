@@ -1,0 +1,6 @@
+{
+  "run_id": "run_20261219_143ae849",
+  "round": 1,
+  "request_summary": "在新上下文只读检查 E27 预登记、执行和汇总程序、原始开发记录及 E1 冻结输入，核对候选完整性、超时、预算、统计区间、外部对照及两章联合结论。分开评价归档与发表。",
+  "scope": "read-only, no reruns, development cohort only"
+}
