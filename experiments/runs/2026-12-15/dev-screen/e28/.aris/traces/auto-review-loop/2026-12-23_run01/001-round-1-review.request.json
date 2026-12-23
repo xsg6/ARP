@@ -1,0 +1,15 @@
+{
+  "run_id": "run_20261223_f982e32f",
+  "trace_id": "auto-review-loop/2026-12-23_run01",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "inherited",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e28results",
+  "reviewer_cwd": "work/dev-screen-20261215/e28",
+  "prompt": "ARIS auto-review-loop 同系列独立上下文暂定复核第一轮。只读检查 work/dev-screen-20261215/e28 的 PLAN、sealed、代码、已完成的 492 份匿名计时和 summary，必要时只读 e27 对应历史记录、e1 冻结标签。独立检查复用映射、时间/超时、阶段、费用、回退、通过和正确、预算、重采样、统计结论与主判据，尤其检查任何不利结果和文稿必须说明的限制。禁止访问服务器、其他数据或独立集、改文件、运行实测及外传。仅本地只读，可用 PowerShell 和 [本地 Python] -B -X utf8。输出中文不超过 550 字，分别给开发数据归档和论文发表评分 /10 与 ready、almost 或 not ready 判决，列关键数字和必须修正项。此时文稿正在撰写，限评实测及汇总证据。"
+}

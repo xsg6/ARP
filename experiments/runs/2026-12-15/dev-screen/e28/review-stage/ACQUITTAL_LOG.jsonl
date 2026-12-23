@@ -1,0 +1,2 @@
+{"run_id": "run_20261223_f982e32f", "round": 1, "verdict": "ready", "score": 9, "effort": "inherited", "review_independence": "same-family", "acceptance_status": "provisional", "trace_id": "auto-review-loop/2026-12-23_run01", "timestamp": "2026-12-23T08:26:31+00:00", "backend": "codex"}
+{"run_id": "run_20261223_f982e32f", "round": 2, "verdict": "ready", "score": 9, "effort": "inherited", "review_independence": "same-family", "acceptance_status": "provisional", "trace_id": "auto-review-loop/2026-12-23_run01", "timestamp": "2026-12-23T08:26:31+00:00", "backend": "codex"}

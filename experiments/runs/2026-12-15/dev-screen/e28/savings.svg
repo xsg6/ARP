@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 671" width="1060" height="671"><title>各生成档的节时率与跨档差值</title><desc>点为整批总量之比，线段为配对 95% 区间。50 次为历史参照。</desc><rect width="100%" height="100%" fill="white"/><g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#182B3C">
+<text x="24" y="36" font-size="23" fill="#182B3C" text-anchor="start" font-weight="bold">(a)  双预检相对标准验证的整批节时率（%）</text>
+<text x="1024" y="36" font-size="18" fill="#536775" text-anchor="end" font-weight="normal">每个来源 70 个开发缺陷</text>
+<path d="M235.0 61 L235.0 354" stroke="#CDDBE4" stroke-width="1" fill="none"/>
+<text x="235.0" y="381" font-size="17" fill="#536775" text-anchor="middle" font-weight="normal">0</text>
+<path d="M320.0 61 L320.0 354" stroke="#CDDBE4" stroke-width="1" fill="none"/>
+<text x="320.0" y="381" font-size="17" fill="#536775" text-anchor="middle" font-weight="normal">10</text>
+<path d="M405.0 61 L405.0 354" stroke="#CDDBE4" stroke-width="1" fill="none"/>
+<text x="405.0" y="381" font-size="17" fill="#536775" text-anchor="middle" font-weight="normal">20</text>
+<path d="M490.0 61 L490.0 354" stroke="#CDDBE4" stroke-width="1" fill="none"/>
+<text x="490.0" y="381" font-size="17" fill="#536775" text-anchor="middle" font-weight="normal">30</text>
+<path d="M575.0 61 L575.0 354" stroke="#CDDBE4" stroke-width="1" fill="none"/>
+<text x="575.0" y="381" font-size="17" fill="#536775" text-anchor="middle" font-weight="normal">40</text>
+<path d="M660.0 61 L660.0 354" stroke="#CDDBE4" stroke-width="1" fill="none"/>
+<text x="660.0" y="381" font-size="17" fill="#536775" text-anchor="middle" font-weight="normal">50</text>
+<path d="M745.0 61 L745.0 354" stroke="#CDDBE4" stroke-width="1" fill="none"/>
+<text x="745.0" y="381" font-size="17" fill="#536775" text-anchor="middle" font-weight="normal">60</text>
+<text x="24" y="137" font-size="20" fill="#175993" text-anchor="start" font-weight="bold">Qwen</text>
+<text x="201" y="92" font-size="18" fill="#182B3C" text-anchor="end" font-weight="normal">10 次</text>
+<path d="M278.26211536914053 86 L498.07731459287845 86" stroke="#175993" stroke-width="2.5" fill="none"/>
+<path d="M278.26211536914053 80 L278.26211536914053 92" stroke="#175993" stroke-width="2" fill="none"/>
+<path d="M498.07731459287845 80 L498.07731459287845 92" stroke="#175993" stroke-width="2" fill="none"/>
+<circle cx="385.1596892793392" cy="86" r="6" stroke="#175993" stroke-width="2.5" fill="#175993"/>
+<text x="1027" y="92" font-size="18" fill="#182B3C" text-anchor="end" font-weight="normal">17.67  [5.09, 30.95]</text>
+<text x="201" y="137" font-size="18" fill="#182B3C" text-anchor="end" font-weight="normal">20 次</text>
+<path d="M403.8908607223502 131 L548.2586321545289 131" stroke="#175993" stroke-width="2.5" fill="none"/>
+<path d="M403.8908607223502 125 L403.8908607223502 137" stroke="#175993" stroke-width="2" fill="none"/>
+<path d="M548.2586321545289 125 L548.2586321545289 137" stroke="#175993" stroke-width="2" fill="none"/>
+<circle cx="473.6001023548364" cy="131" r="6" stroke="#175993" stroke-width="2.5" fill="#175993"/>
+<text x="1027" y="137" font-size="18" fill="#182B3C" text-anchor="end" font-weight="normal">28.07  [19.87, 36.85]</text>
+<text x="201" y="182" font-size="18" fill="#182B3C" text-anchor="end" font-weight="normal">50 次</text>
+<path d="M448.5256575865872 176 L582.0201813954388 176" stroke="#175993" stroke-width="2.5" fill="none"/>
+<path d="M448.5256575865872 170 L448.5256575865872 182" stroke="#175993" stroke-width="2" fill="none"/>
+<path d="M582.0201813954388 170 L582.0201813954388 182" stroke="#175993" stroke-width="2" fill="none"/>
+<circle cx="509.63064116460936" cy="176" r="6" stroke="#175993" stroke-width="2.5" fill="white"/>
+<text x="1027" y="182" font-size="18" fill="#182B3C" text-anchor="end" font-weight="normal">32.31  [25.12, 40.83]</text>
+<text x="24" y="286" font-size="20" fill="#006D62" text-anchor="start" font-weight="bold">DeepSeek</text>
+<text x="201" y="241" font-size="18" fill="#182B3C" text-anchor="end" font-weight="normal">10 次</text>
+<path d="M500.12654918092005 235 L654.444046022983 235" stroke="#006D62" stroke-width="2.5" fill="none"/>
+<path d="M500.12654918092005 229 L500.12654918092005 241" stroke="#006D62" stroke-width="2" fill="none"/>
+<path d="M654.444046022983 229 L654.444046022983 241" stroke="#006D62" stroke-width="2" fill="none"/>
+<circle cx="573.4263289920368" cy="235" r="6" stroke="#006D62" stroke-width="2.5" fill="#006D62"/>
+<text x="1027" y="241" font-size="18" fill="#182B3C" text-anchor="end" font-weight="normal">39.81  [31.19, 49.35]</text>
+<text x="201" y="286" font-size="18" fill="#182B3C" text-anchor="end" font-weight="normal">20 次</text>
+<path d="M532.395592084767 280 L707.4603435715067 280" stroke="#006D62" stroke-width="2.5" fill="none"/>
+<path d="M532.395592084767 274 L532.395592084767 286" stroke="#006D62" stroke-width="2" fill="none"/>
+<path d="M707.4603435715067 274 L707.4603435715067 286" stroke="#006D62" stroke-width="2" fill="none"/>
+<circle cx="620.9948161305921" cy="280" r="6" stroke="#006D62" stroke-width="2.5" fill="#006D62"/>
+<text x="1027" y="286" font-size="18" fill="#182B3C" text-anchor="end" font-weight="normal">45.41  [34.99, 55.58]</text>
+<text x="201" y="331" font-size="18" fill="#182B3C" text-anchor="end" font-weight="normal">50 次</text>
+<path d="M556.1881772432009 325 L727.2666697695522 325" stroke="#006D62" stroke-width="2.5" fill="none"/>
+<path d="M556.1881772432009 319 L556.1881772432009 331" stroke="#006D62" stroke-width="2" fill="none"/>
+<path d="M727.2666697695522 319 L727.2666697695522 331" stroke="#006D62" stroke-width="2" fill="none"/>
+<circle cx="642.0243351787914" cy="325" r="6" stroke="#006D62" stroke-width="2.5" fill="white"/>
+<text x="1027" y="331" font-size="18" fill="#182B3C" text-anchor="end" font-weight="normal">47.89  [37.79, 57.91]</text>
+<path d="M24 205 L1030 205" stroke="#CDDBE4" stroke-width="1" fill="none"/>
+<path d="M24 403 L1030 403" stroke="#182B3C" stroke-width="1" fill="none"/>
+<text x="24" y="444" font-size="23" fill="#182B3C" text-anchor="start" font-weight="bold">(b)  20 次减 10 次的节时率差（百分点）</text>
+<path d="M235.0 464 L235.0 562" stroke="#CDDBE4" stroke-width="1" fill="none"/>
+<text x="235.0" y="588" font-size="17" fill="#536775" text-anchor="middle" font-weight="normal">0</text>
+<path d="M362.5 464 L362.5 562" stroke="#CDDBE4" stroke-width="1" fill="none"/>
+<text x="362.5" y="588" font-size="17" fill="#536775" text-anchor="middle" font-weight="normal">5</text>
+<path d="M490.0 464 L490.0 562" stroke="#CDDBE4" stroke-width="1" fill="none"/>
+<text x="490.0" y="588" font-size="17" fill="#536775" text-anchor="middle" font-weight="normal">10</text>
+<path d="M617.5 464 L617.5 562" stroke="#CDDBE4" stroke-width="1" fill="none"/>
+<text x="617.5" y="588" font-size="17" fill="#536775" text-anchor="middle" font-weight="normal">15</text>
+<path d="M745.0 464 L745.0 562" stroke="#CDDBE4" stroke-width="1" fill="none"/>
+<text x="745.0" y="588" font-size="17" fill="#536775" text-anchor="middle" font-weight="normal">20</text>
+<text x="24" y="492" font-size="20" fill="#175993" text-anchor="start" font-weight="bold">Qwen</text>
+<path d="M346.10735779490574 486 L660.9070145414612 486" stroke="#175993" stroke-width="2.5" fill="none"/>
+<path d="M346.10735779490574 480 L346.10735779490574 492" stroke="#175993" stroke-width="2" fill="none"/>
+<path d="M660.9070145414612 480 L660.9070145414612 492" stroke="#175993" stroke-width="2" fill="none"/>
+<circle cx="500.3212392264916" cy="486" r="6" stroke="#175993" stroke-width="2.5" fill="#175993"/>
+<text x="1027" y="492" font-size="18" fill="#182B3C" text-anchor="end" font-weight="normal">10.40  [4.36, 16.70]</text>
+<text x="24" y="543" font-size="20" fill="#006D62" text-anchor="start" font-weight="bold">DeepSeek</text>
+<path d="M237.71835726774955 537 L540.3265165951198 537" stroke="#006D62" stroke-width="2.5" fill="none"/>
+<path d="M237.71835726774955 531 L237.71835726774955 543" stroke="#006D62" stroke-width="2" fill="none"/>
+<path d="M540.3265165951198 531 L540.3265165951198 543" stroke="#006D62" stroke-width="2" fill="none"/>
+<circle cx="377.7054614156659" cy="537" r="6" stroke="#006D62" stroke-width="2.5" fill="#006D62"/>
+<text x="1027" y="543" font-size="18" fill="#182B3C" text-anchor="end" font-weight="normal">5.60  [0.11, 11.97]</text>
+<text x="24" y="621" font-size="17" fill="#536775" text-anchor="start" font-weight="normal">横线为分项目配对重采样的 95% 区间。空心点为 E27 历史参照，10、20 次含相同清单复用。</text>
+<text x="24" y="652" font-size="17" fill="#99401E" text-anchor="start" font-weight="normal">DeepSeek 在 20 次档出现一次标准全测超时，未满足预登记的逐项核验要求。</text>
+</g></svg>

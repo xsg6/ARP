@@ -1,13 +1,19 @@
-# E28　生成规模与补丁验证成本
+# E28　生成次数与多阶段验证成本
 
-启动快照。2026 年 12 月 23 日 10 时 28 分 16 秒（北京时间）开始实测。当前只记录输入核验、预登记与部署，尚无整轮结果。
+2026 年 12 月 23 日北京时间 15 时 48 分 44 秒完成。四个开发项目 70 个缺陷，两种生成器、246 个新配对、492 份匿名计时、4,080 次候选处理。10 次到 20 次的节时率增量，Qwen 为 10.40 个百分点，DeepSeek 为 5.60 个百分点。DeepSeek 标准流程全测超时一次，两来源联合判据未满足。完整清单通过与已知正确身份一致，首次等待多数变长。
 
-本轮检验同一生成器每个缺陷的尝试次数从 10 增加到 20 时，批量语法预检与首个触发测试优先能否提高相对标准验证的节时率。按生成先后构建名单，两臂使用相同的轻量顺序。早期检查通过后仍需全测。仅使用 E1 的 70 个开发缺陷。50 次沿用 E27 历史计时。没有 100 次真实记录。
+- [实验设计](PLAN.md) · [结果和图表](RESULTS.md) · [逐池数据](pools.csv) · [独立复算](audit.json)
+- [匿名输入](sealed.json) · [处理程序](run.py) · [汇总程序](report.py) · [原始测量](jobs/) · [完成标记](finished.json) · [日志](run.log) · [逐候选汇总](summary.json)
+- [启动快照](README_START.md) · [启动清单](MANIFEST_START.md) · [进度](refine-logs/EXPERIMENT_TRACKER.md) · [代码复核](refine-logs/EXPERIMENT_CODE_REVIEW.md) · [结果复核](review-stage/AUTO_REVIEW.md) · [归档清单](MANIFEST.md)
 
-两来源共 246 个新配对，每对两臂。计划产生 492 份完整计时和 4,080 次候选处理。空池、重复清单、历史路径、异常、费用及分析口径见[预登记](PLAN.md)。所有归档编号均为匿名池内编号，不含候选代码和原始测试文本。
+## 离线复核
 
-- [生成顺序及输入重建](cohort.py) · [匿名清单](sealed.json) · [常驻评分计时](score_ns.json) · [覆盖核验](coverage.json) · [核对程序](verify_inputs.py)
-- [实验执行](run.py) · [启动脚本](launch.sh) · [合成检查](smoke.py) · [四项目自检](preflight.json) · [部署复核](refine-logs/EXPERIMENT_CODE_REVIEW.md)
-- [完成后汇总程序](report.py) · [进度记录](refine-logs/EXPERIMENT_TRACKER.md) · [文件清单](MANIFEST.md)
+保留同层 E1、E27 和预登记依赖。使用 CPython 3.12，在本目录依次运行以下命令。程序核验既有文件，保留原始计时。
 
-汇总须等全部实测完成，先核对文件摘要、封存顺序与事故记录。语法预检、单测、全测和候选的正确性标注分别统计。计时前缀与真实限时运行分开。
+```sh
+python -B report.py
+python -B verify.py
+python -B present.py
+```
+
+旧会话 50 次数据仅作历史参照。无 100 次同协议记录。匿名材料可核对前缀顺序、编号、复用关系、评分费和标签。原文一致性依赖服务器封存时的内容比对。独立确认仍缺合格新样本。

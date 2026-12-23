@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 442" width="1060" height="442"><title>首次已知正确补丁的等待</title><desc>均值按命中缺陷计算，变慢数按逐缺陷差值统计。</desc><rect width="100%" height="100%" fill="white"/><g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#182B3C">
+<text x="24" y="36" font-size="23" fill="#182B3C" text-anchor="start" font-weight="bold">首次已知正确补丁的平均等待（秒）</text>
+<circle cx="643" cy="29" r="6" stroke="#175993" stroke-width="2.5" fill="white"/>
+<text x="658" y="36" font-size="18" fill="#182B3C" text-anchor="start" font-weight="normal">标准验证</text>
+<circle cx="829" cy="29" r="6" stroke="#175993" stroke-width="2.5" fill="#175993"/>
+<text x="844" y="36" font-size="18" fill="#182B3C" text-anchor="start" font-weight="normal">双预检</text>
+<text x="24" y="83" font-size="18" fill="#536775" text-anchor="start" font-weight="normal">来源与档位</text>
+<text x="879" y="83" font-size="18" fill="#536775" text-anchor="end" font-weight="normal">标准 → 双预检</text>
+<text x="1029" y="83" font-size="18" fill="#536775" text-anchor="end" font-weight="normal">变慢 / 命中</text>
+<path d="M231.0 96 L231.0 326" stroke="#CDDBE4" stroke-width="1" fill="none"/>
+<text x="231.0" y="354" font-size="17" fill="#536775" text-anchor="middle" font-weight="normal">15</text>
+<path d="M306.9 96 L306.9 326" stroke="#CDDBE4" stroke-width="1" fill="none"/>
+<text x="306.9" y="354" font-size="17" fill="#536775" text-anchor="middle" font-weight="normal">18</text>
+<path d="M382.8 96 L382.8 326" stroke="#CDDBE4" stroke-width="1" fill="none"/>
+<text x="382.8" y="354" font-size="17" fill="#536775" text-anchor="middle" font-weight="normal">21</text>
+<path d="M458.70000000000005 96 L458.70000000000005 326" stroke="#CDDBE4" stroke-width="1" fill="none"/>
+<text x="458.70000000000005" y="354" font-size="17" fill="#536775" text-anchor="middle" font-weight="normal">24</text>
+<path d="M534.6 96 L534.6 326" stroke="#CDDBE4" stroke-width="1" fill="none"/>
+<text x="534.6" y="354" font-size="17" fill="#536775" text-anchor="middle" font-weight="normal">27</text>
+<path d="M610.5 96 L610.5 326" stroke="#CDDBE4" stroke-width="1" fill="none"/>
+<text x="610.5" y="354" font-size="17" fill="#536775" text-anchor="middle" font-weight="normal">30</text>
+<text x="24" y="130" font-size="19" fill="#182B3C" text-anchor="start" font-weight="normal">Qwen</text>
+<text x="192" y="130" font-size="18" fill="#182B3C" text-anchor="end" font-weight="normal">10 次</text>
+<path d="M375.9203938098715 123 L566.9241143289428 123" stroke="#175993" stroke-width="2.5" fill="none"/>
+<circle cx="375.9203938098715" cy="123" r="6" stroke="#175993" stroke-width="2.5" fill="white"/>
+<circle cx="566.9241143289428" cy="123" r="6" stroke="#175993" stroke-width="2.5" fill="#175993"/>
+<text x="879" y="130" font-size="18" fill="#182B3C" text-anchor="end" font-weight="normal">20.73 → 28.28</text>
+<text x="1006" y="130" font-size="19" fill="#99401E" text-anchor="end" font-weight="normal">6 / 7</text>
+<text x="24" y="186" font-size="19" fill="#182B3C" text-anchor="start" font-weight="normal">Qwen</text>
+<text x="192" y="186" font-size="18" fill="#182B3C" text-anchor="end" font-weight="normal">20 次</text>
+<path d="M529.5851840145428 179 L506.50485640479997 179" stroke="#175993" stroke-width="2.5" fill="none"/>
+<circle cx="529.5851840145428" cy="179" r="6" stroke="#175993" stroke-width="2.5" fill="white"/>
+<circle cx="506.50485640479997" cy="179" r="6" stroke="#175993" stroke-width="2.5" fill="#175993"/>
+<text x="879" y="186" font-size="18" fill="#182B3C" text-anchor="end" font-weight="normal">26.80 → 25.89</text>
+<text x="1006" y="186" font-size="19" fill="#99401E" text-anchor="end" font-weight="normal">6 / 7</text>
+<text x="24" y="242" font-size="19" fill="#182B3C" text-anchor="start" font-weight="normal">DeepSeek</text>
+<text x="192" y="242" font-size="18" fill="#182B3C" text-anchor="end" font-weight="normal">10 次</text>
+<path d="M298.56055818187497 235 L361.83197666852504 235" stroke="#175993" stroke-width="2.5" fill="none"/>
+<circle cx="298.56055818187497" cy="235" r="6" stroke="#175993" stroke-width="2.5" fill="white"/>
+<circle cx="361.83197666852504" cy="235" r="6" stroke="#175993" stroke-width="2.5" fill="#175993"/>
+<text x="879" y="242" font-size="18" fill="#182B3C" text-anchor="end" font-weight="normal">17.67 → 20.17</text>
+<text x="1006" y="242" font-size="19" fill="#99401E" text-anchor="end" font-weight="normal">4 / 4</text>
+<text x="24" y="298" font-size="19" fill="#182B3C" text-anchor="start" font-weight="normal">DeepSeek</text>
+<text x="192" y="298" font-size="18" fill="#182B3C" text-anchor="end" font-weight="normal">20 次</text>
+<path d="M298.04256748722497 291 L368.08017053004994 291" stroke="#175993" stroke-width="2.5" fill="none"/>
+<circle cx="298.04256748722497" cy="291" r="6" stroke="#175993" stroke-width="2.5" fill="white"/>
+<circle cx="368.08017053004994" cy="291" r="6" stroke="#175993" stroke-width="2.5" fill="#175993"/>
+<text x="879" y="298" font-size="18" fill="#182B3C" text-anchor="end" font-weight="normal">17.65 → 20.42</text>
+<text x="1006" y="298" font-size="19" fill="#99401E" text-anchor="end" font-weight="normal">4 / 4</text>
+<path d="M24 208 L1030 208" stroke="#CDDBE4" stroke-width="1" fill="none"/>
+<text x="24" y="395" font-size="17" fill="#536775" text-anchor="start" font-weight="normal">每次计入冻结评分费，均值仅覆盖命中缺陷。变慢数按同一缺陷的配对差值统计。</text>
+<text x="24" y="426" font-size="17" fill="#536775" text-anchor="start" font-weight="normal">Qwen 20 次档的条件均值略降，但 7 个命中缺陷中有 6 个等待更久。</text>
+</g></svg>
