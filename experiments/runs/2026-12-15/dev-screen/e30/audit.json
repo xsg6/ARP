@@ -1,0 +1,41 @@
+{
+  "archive_sha256": "c00be4f2b9531c651d28e16b0a379979ea4c7b8b121a346a3f7d02c0a4a3b5d0",
+  "distinct_files": 758,
+  "intervals_checked": 78,
+  "levels": 420,
+  "no_new_validation": true,
+  "origins": {
+    "E27": 140,
+    "E28": 246,
+    "empty": 28,
+    "share10": 6
+  },
+  "pairing": "same defect across generators and conditions",
+  "run": "run_20261223_c9b9ca7a",
+  "scopes": {
+    "all": 70,
+    "both10": 61,
+    "both20": 62,
+    "both50": 65,
+    "common": 61,
+    "fresh": 52
+  },
+  "timeout_events": [
+    [
+      "deepseek",
+      "20",
+      "JacksonCore-3",
+      3,
+      "B0",
+      "full"
+    ],
+    [
+      "deepseek",
+      "50",
+      "JacksonCore-3",
+      3,
+      "B0",
+      "full"
+    ]
+  ]
+}

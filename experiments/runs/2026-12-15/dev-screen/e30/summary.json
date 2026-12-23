@@ -1,0 +1,10090 @@
+{
+ "coverage": {
+  "10": {
+   "both": 61,
+   "empty": 2,
+   "qwen_only": 7
+  },
+  "20": {
+   "both": 62,
+   "empty": 2,
+   "qwen_only": 6
+  },
+  "50": {
+   "both": 65,
+   "empty": 2,
+   "qwen_only": 3
+  }
+ },
+ "gates": {
+  "consistent": true,
+  "excludes_zero": false,
+  "integrity": false
+ },
+ "groups": {
+  "all": {
+   "by_project": {
+    "Codec": 18,
+    "Csv": 15,
+    "Gson": 15,
+    "JacksonCore": 22
+   },
+   "intervals": {
+    "deepseek10_pct": [
+     31.19135872716707,
+     49.34635835564506
+    ],
+    "deepseek10_s": [
+     6.683186952471428,
+     10.885151719957141
+    ],
+    "deepseek20_pct": [
+     34.98771671585494,
+     55.583569831941965
+    ],
+    "deepseek20_s": [
+     13.312933526042857,
+     26.616230173
+    ],
+    "deepseek50_pct": [
+     37.786844381553045,
+     57.91372585524144
+    ],
+    "deepseek50_s": [
+     35.034489827899996,
+     59.53857508085714
+    ],
+    "deepseek_change_pct": [
+     0.10660224579409316,
+     11.973588886083132
+    ],
+    "deepseek_change_s": [
+     5.9584438979571415,
+     17.076203019557145
+    ],
+    "gap10_pct": [
+     -35.00663965546566,
+     -9.265706888079848
+    ],
+    "gap10_s": [
+     -6.600461968842856,
+     2.716958940242858
+    ],
+    "gap20_pct": [
+     -27.021301173486037,
+     -6.834700448711843
+    ],
+    "gap20_s": [
+     -9.01203609964286,
+     5.430848108342856
+    ],
+    "gap50_pct": [
+     -24.27400458613674,
+     -6.1251122283590576
+    ],
+    "gap50_s": [
+     -14.328903430014293,
+     14.080085691057143
+    ],
+    "gap_change_pct": [
+     -4.862521934050232,
+     14.380745099074662
+    ],
+    "gap_change_s": [
+     -6.80964426362857,
+     6.067648709200001
+    ],
+    "qwen10_pct": [
+     5.089660631663591,
+     30.950272305044525
+    ],
+    "qwen10_s": [
+     2.2068935279285715,
+     11.339961066285714
+    ],
+    "qwen20_pct": [
+     19.86951302615885,
+     36.85395672406222
+    ],
+    "qwen20_s": [
+     13.492685741014286,
+     22.55023680362857
+    ],
+    "qwen50_pct": [
+     25.120665598422015,
+     40.82590369358104
+    ],
+    "qwen50_s": [
+     38.027536019842856,
+     56.84974652737143
+    ],
+    "qwen_change_pct": [
+     4.357151286074743,
+     16.702235864371026
+    ],
+    "qwen_change_s": [
+     8.476423734371428,
+     13.885188259700001
+    ]
+   },
+   "mean_change": {
+    "deepseek": {
+     "b0": 20.007123396871428,
+     "b3": 9.694320236857143,
+     "n": 3.757142857142857
+    },
+    "qwen": {
+     "b0": 24.444968636242855,
+     "b3": 13.46821225275714,
+     "n": 4.242857142857143
+    }
+   },
+   "n": 70,
+   "omit_project": {
+    "Codec": 5.887441332818817,
+    "Csv": 5.352054289777179,
+    "Gson": 4.042894691810314,
+    "JacksonCore": 4.140129344379069
+   },
+   "point": {
+    "deepseek10_pct": 39.81486223435727,
+    "deepseek10_s": 8.731900201057144,
+    "deepseek20_pct": 45.4111548388932,
+    "deepseek20_s": 19.044703361071427,
+    "deepseek50_pct": 47.88521590338722,
+    "deepseek50_s": 46.689086714242855,
+    "deepseek_change_pct": 5.596292604535925,
+    "deepseek_change_s": 10.312803160014283,
+    "gap10_pct": -22.14901643678795,
+    "gap10_s": -1.7453526771142869,
+    "gap20_pct": -17.34055456185362,
+    "gap20_s": -1.081399453642856,
+    "gap50_pct": -15.57572870755083,
+    "gap50_s": 0.3677861182142905,
+    "gap_change_pct": 4.808461874934331,
+    "gap_change_s": 0.6639532234714309,
+    "qwen10_pct": 17.66584579756932,
+    "qwen10_s": 6.986547523942857,
+    "qwen20_pct": 28.070600277039578,
+    "qwen20_s": 17.96330390742857,
+    "qwen50_pct": 32.30948719583639,
+    "qwen50_s": 47.056872832457145,
+    "qwen_change_pct": 10.404754479470256,
+    "qwen_change_s": 10.976756383485714
+   },
+   "totals": {
+    "deepseek10": {
+     "b0": 1535.188067401,
+     "b3": 923.955053327,
+     "fallback": 62,
+     "fee": 0.520752578,
+     "fee_rate": 39.8013611774632,
+     "issues": [],
+     "known": 5,
+     "known_bugs": 4,
+     "n": 336,
+     "origins": {
+      "E27": 1,
+      "E28": 60,
+      "empty": 9
+     },
+     "passed": 8,
+     "passed_bugs": 5,
+     "retained": true,
+     "saved": 611.2330140739999,
+     "slower": 11,
+     "timeout_flags": 0,
+     "timeouts": 0,
+     "unknown": 3,
+     "wrong": 0
+    },
+    "deepseek20": {
+     "b0": 2935.686705182,
+     "b3": 1602.557469907,
+     "fallback": 113,
+     "fee": 0.640135977,
+     "fee_rate": 45.40125494847159,
+     "issues": [
+      "JacksonCore-3"
+     ],
+     "known": 6,
+     "known_bugs": 4,
+     "n": 599,
+     "origins": {
+      "E27": 1,
+      "E28": 57,
+      "empty": 8,
+      "share10": 4
+     },
+     "passed": 11,
+     "passed_bugs": 6,
+     "retained": true,
+     "saved": 1333.129235275,
+     "slower": 7,
+     "timeout_flags": 1,
+     "timeouts": 1,
+     "unknown": 5,
+     "wrong": 0
+    },
+    "deepseek50": {
+     "b0": 6825.146359559,
+     "b3": 3556.910289562,
+     "fallback": 220,
+     "fee": 0.5627159625291824,
+     "fee_rate": 47.881268214574256,
+     "issues": [
+      "JacksonCore-3"
+     ],
+     "known": 7,
+     "known_bugs": 5,
+     "n": 1264,
+     "origins": {
+      "E27": 65,
+      "empty": 5
+     },
+     "passed": 21,
+     "passed_bugs": 9,
+     "retained": true,
+     "saved": 3268.2360699970004,
+     "slower": 8,
+     "timeout_flags": 1,
+     "timeouts": 1,
+     "unknown": 14,
+     "wrong": 0
+    },
+    "qwen10": {
+     "b0": 2768.383310259,
+     "b3": 2279.324983583,
+     "fallback": 68,
+     "fee": 0.608316132,
+     "fee_rate": 17.661964811118636,
+     "issues": [],
+     "known": 11,
+     "known_bugs": 7,
+     "n": 422,
+     "origins": {
+      "E27": 2,
+      "E28": 66,
+      "empty": 2
+     },
+     "passed": 30,
+     "passed_bugs": 15,
+     "retained": true,
+     "saved": 489.058326676,
+     "slower": 17,
+     "timeout_flags": 0,
+     "timeouts": 0,
+     "unknown": 19,
+     "wrong": 0
+    },
+    "qwen20": {
+     "b0": 4479.531114796,
+     "b3": 3222.099841276,
+     "fallback": 121,
+     "fee": 0.774302109,
+     "fee_rate": 28.065749017365764,
+     "issues": [],
+     "known": 11,
+     "known_bugs": 7,
+     "n": 719,
+     "origins": {
+      "E27": 3,
+      "E28": 63,
+      "empty": 2,
+      "share10": 2
+     },
+     "passed": 43,
+     "passed_bugs": 16,
+     "retained": true,
+     "saved": 1257.43127352,
+     "slower": 9,
+     "timeout_flags": 0,
+     "timeouts": 0,
+     "unknown": 32,
+     "wrong": 0
+    },
+    "qwen50": {
+     "b0": 10195.089381352,
+     "b3": 6901.10828308,
+     "fallback": 263,
+     "fee": 0.5895688058808446,
+     "fee_rate": 32.30761888810742,
+     "issues": [],
+     "known": 12,
+     "known_bugs": 7,
+     "n": 1509,
+     "origins": {
+      "E27": 68,
+      "empty": 2
+     },
+     "passed": 83,
+     "passed_bugs": 16,
+     "retained": true,
+     "saved": 3293.981098272,
+     "slower": 7,
+     "timeout_flags": 0,
+     "timeouts": 0,
+     "unknown": 71,
+     "wrong": 0
+    }
+   },
+   "undefined_draws": {
+    "deepseek10_pct": 0,
+    "deepseek10_s": 0,
+    "deepseek20_pct": 0,
+    "deepseek20_s": 0,
+    "deepseek50_pct": 0,
+    "deepseek50_s": 0,
+    "deepseek_change_pct": 0,
+    "deepseek_change_s": 0,
+    "gap10_pct": 0,
+    "gap10_s": 0,
+    "gap20_pct": 0,
+    "gap20_s": 0,
+    "gap50_pct": 0,
+    "gap50_s": 0,
+    "gap_change_pct": 0,
+    "gap_change_s": 0,
+    "qwen10_pct": 0,
+    "qwen10_s": 0,
+    "qwen20_pct": 0,
+    "qwen20_s": 0,
+    "qwen50_pct": 0,
+    "qwen50_s": 0,
+    "qwen_change_pct": 0,
+    "qwen_change_s": 0
+   }
+  },
+  "both10": {
+   "by_project": {
+    "Codec": 13,
+    "Csv": 14,
+    "Gson": 14,
+    "JacksonCore": 20
+   },
+   "intervals": {
+    "deepseek10_pct": [
+     31.504905770485387,
+     49.13503278957269
+    ],
+    "deepseek10_s": [
+     7.74662655657377,
+     12.333607304836065
+    ],
+    "gap10_pct": [
+     -36.19373871523178,
+     -8.407234774832293
+    ],
+    "gap10_s": [
+     -8.568521977360657,
+     2.305271257213116
+    ],
+    "qwen10_pct": [
+     3.337661387480668,
+     31.768194984028817
+    ],
+    "qwen10_s": [
+     1.5778446004918032,
+     12.165058071491803
+    ]
+   },
+   "n": 61,
+   "point": {
+    "deepseek10_pct": 39.81486223435727,
+    "deepseek10_s": 10.02021334547541,
+    "gap10_pct": -22.318279587838106,
+    "gap10_s": -2.674656281983607,
+    "qwen10_pct": 17.496582646519165,
+    "qwen10_s": 7.345557063491803
+   },
+   "totals": {
+    "deepseek10": {
+     "b0": 1535.188067401,
+     "b3": 923.955053327,
+     "fallback": 62,
+     "fee": 0.520752578,
+     "fee_rate": 39.8013611774632,
+     "issues": [],
+     "known": 5,
+     "known_bugs": 4,
+     "n": 336,
+     "origins": {
+      "E27": 1,
+      "E28": 60
+     },
+     "passed": 8,
+     "passed_bugs": 5,
+     "retained": true,
+     "saved": 611.2330140739999,
+     "slower": 11,
+     "timeout_flags": 0,
+     "timeouts": 0,
+     "unknown": 3,
+     "wrong": 0
+    },
+    "qwen10": {
+     "b0": 2560.951415059,
+     "b3": 2112.872434186,
+     "fallback": 51,
+     "fee": 0.531939477,
+     "fee_rate": 17.49294915696093,
+     "issues": [],
+     "known": 8,
+     "known_bugs": 6,
+     "n": 387,
+     "origins": {
+      "E27": 2,
+      "E28": 59
+     },
+     "passed": 26,
+     "passed_bugs": 13,
+     "retained": true,
+     "saved": 448.07898087299964,
+     "slower": 15,
+     "timeout_flags": 0,
+     "timeouts": 0,
+     "unknown": 18,
+     "wrong": 0
+    }
+   },
+   "undefined_draws": {
+    "deepseek10_pct": 0,
+    "deepseek10_s": 0,
+    "gap10_pct": 0,
+    "gap10_s": 0,
+    "qwen10_pct": 0,
+    "qwen10_s": 0
+   }
+  },
+  "both20": {
+   "by_project": {
+    "Codec": 13,
+    "Csv": 15,
+    "Gson": 14,
+    "JacksonCore": 20
+   },
+   "intervals": {
+    "deepseek20_pct": [
+     35.1424533095852,
+     55.100897578357745
+    ],
+    "deepseek20_s": [
+     15.317913671935482,
+     29.993047264596772
+    ],
+    "gap20_pct": [
+     -26.923011636933406,
+     -6.594740209102479
+    ],
+    "gap20_s": [
+     -11.182036856225803,
+     4.6141108395
+    ],
+    "qwen20_pct": [
+     18.74843910622059,
+     37.8072125353503
+    ],
+    "qwen20_s": [
+     13.872368372338709,
+     24.00853460135484
+    ]
+   },
+   "n": 62,
+   "point": {
+    "deepseek20_pct": 45.4111548388932,
+    "deepseek20_s": 21.502084439919354,
+    "gap20_pct": -17.017448638018838,
+    "gap20_s": -2.4610271433709663,
+    "qwen20_pct": 28.39370620087436,
+    "qwen20_s": 19.041057296548388
+   },
+   "totals": {
+    "deepseek20": {
+     "b0": 2935.686705182,
+     "b3": 1602.557469907,
+     "fallback": 113,
+     "fee": 0.640135977,
+     "fee_rate": 45.40125494847159,
+     "issues": [
+      "JacksonCore-3"
+     ],
+     "known": 6,
+     "known_bugs": 4,
+     "n": 599,
+     "origins": {
+      "E27": 1,
+      "E28": 57,
+      "share10": 4
+     },
+     "passed": 11,
+     "passed_bugs": 6,
+     "retained": true,
+     "saved": 1333.129235275,
+     "slower": 7,
+     "timeout_flags": 1,
+     "timeouts": 1,
+     "unknown": 5,
+     "wrong": 0
+    },
+    "qwen20": {
+     "b0": 4157.771951411,
+     "b3": 2977.226399025,
+     "fallback": 86,
+     "fee": 0.677708698,
+     "fee_rate": 28.389078836535834,
+     "issues": [],
+     "known": 11,
+     "known_bugs": 7,
+     "n": 664,
+     "origins": {
+      "E27": 3,
+      "E28": 57,
+      "share10": 2
+     },
+     "passed": 40,
+     "passed_bugs": 15,
+     "retained": true,
+     "saved": 1180.5455523860005,
+     "slower": 9,
+     "timeout_flags": 0,
+     "timeouts": 0,
+     "unknown": 29,
+     "wrong": 0
+    }
+   },
+   "undefined_draws": {
+    "deepseek20_pct": 0,
+    "deepseek20_s": 0,
+    "gap20_pct": 0,
+    "gap20_s": 0,
+    "qwen20_pct": 0,
+    "qwen20_s": 0
+   }
+  },
+  "both50": {
+   "by_project": {
+    "Codec": 15,
+    "Csv": 15,
+    "Gson": 14,
+    "JacksonCore": 21
+   },
+   "intervals": {
+    "deepseek50_pct": [
+     37.4525386082854,
+     58.184780674868385
+    ],
+    "deepseek50_s": [
+     37.611293857153846,
+     63.98777731487693
+    ],
+    "gap50_pct": [
+     -25.10004651568316,
+     -6.449135790383764
+    ],
+    "gap50_s": [
+     -16.447111310092303,
+     13.150904501030773
+    ],
+    "qwen50_pct": [
+     24.21580285042831,
+     40.52489661404022
+    ],
+    "qwen50_s": [
+     38.67216281076923,
+     59.33583928532308
+    ]
+   },
+   "n": 65,
+   "point": {
+    "deepseek50_pct": 47.88521590338722,
+    "deepseek50_s": 50.28055492303077,
+    "gap50_pct": -16.040185070844814,
+    "gap50_s": -1.456670046323083,
+    "qwen50_pct": 31.845030832542406,
+    "qwen50_s": 48.82388487670769
+   },
+   "totals": {
+    "deepseek50": {
+     "b0": 6825.146359559,
+     "b3": 3556.910289562,
+     "fallback": 220,
+     "fee": 0.5627159625291824,
+     "fee_rate": 47.881268214574256,
+     "issues": [
+      "JacksonCore-3"
+     ],
+     "known": 7,
+     "known_bugs": 5,
+     "n": 1264,
+     "origins": {
+      "E27": 65
+     },
+     "passed": 21,
+     "passed_bugs": 9,
+     "retained": true,
+     "saved": 3268.2360699970004,
+     "slower": 8,
+     "timeout_flags": 1,
+     "timeouts": 1,
+     "unknown": 14,
+     "wrong": 0
+    },
+    "qwen50": {
+     "b0": 9965.612951277,
+     "b3": 6792.060434291,
+     "fallback": 250,
+     "fee": 0.5538378283381462,
+     "fee_rate": 31.843261146855536,
+     "issues": [],
+     "known": 12,
+     "known_bugs": 7,
+     "n": 1456,
+     "origins": {
+      "E27": 65
+     },
+     "passed": 83,
+     "passed_bugs": 16,
+     "retained": true,
+     "saved": 3173.5525169860002,
+     "slower": 6,
+     "timeout_flags": 0,
+     "timeouts": 0,
+     "unknown": 71,
+     "wrong": 0
+    }
+   },
+   "undefined_draws": {
+    "deepseek50_pct": 0,
+    "deepseek50_s": 0,
+    "gap50_pct": 0,
+    "gap50_s": 0,
+    "qwen50_pct": 0,
+    "qwen50_s": 0
+   }
+  },
+  "common": {
+   "by_project": {
+    "Codec": 13,
+    "Csv": 14,
+    "Gson": 14,
+    "JacksonCore": 20
+   },
+   "intervals": {
+    "deepseek10_pct": [
+     31.504905770485387,
+     49.13503278957269
+    ],
+    "deepseek10_s": [
+     7.74662655657377,
+     12.333607304836065
+    ],
+    "deepseek20_pct": [
+     35.0788337388649,
+     55.372348483018136
+    ],
+    "deepseek20_s": [
+     15.496046585081968,
+     30.409530074737706
+    ],
+    "deepseek_change_pct": [
+     0.3953794914626485,
+     11.721624845392007
+    ],
+    "deepseek_change_s": [
+     6.897302844803278,
+     19.330841145803277
+    ],
+    "gap10_pct": [
+     -36.19373871523178,
+     -8.407234774832293
+    ],
+    "gap10_s": [
+     -8.568521977360657,
+     2.305271257213116
+    ],
+    "gap20_pct": [
+     -27.115164590514173,
+     -5.895541147151306
+    ],
+    "gap20_s": [
+     -11.587329417704915,
+     4.876963632180328
+    ],
+    "gap_change_pct": [
+     -4.227342858022933,
+     15.079023135709342
+    ],
+    "gap_change_s": [
+     -7.983383683655737,
+     6.446798186032785
+    ],
+    "qwen10_pct": [
+     3.337661387480668,
+     31.768194984028817
+    ],
+    "qwen10_s": [
+     1.5778446004918032,
+     12.165058071491803
+    ],
+    "qwen20_pct": [
+     19.041181751762636,
+     38.221178275479836
+    ],
+    "qwen20_s": [
+     14.02131162357377,
+     24.51843801270492
+    ],
+    "qwen_change_pct": [
+     4.916975354484155,
+     17.882191981576163
+    ],
+    "qwen_change_s": [
+     9.229273755114756,
+     15.26258351260656
+    ]
+   },
+   "mean_change": {
+    "deepseek": {
+     "b0": 22.61040494940984,
+     "b3": 10.828567723524591,
+     "n": 4.278688524590164
+    },
+    "qwen": {
+     "b0": 25.383232282754097,
+     "b3": 13.335092907213113,
+     "n": 4.426229508196721
+    }
+   },
+   "n": 61,
+   "omit_project": {
+    "Codec": 6.13311317197298,
+    "Csv": 6.849567241006497,
+    "Gson": 4.756011048542394,
+    "JacksonCore": 3.9677857904409066
+   },
+   "point": {
+    "deepseek10_pct": 39.81486223435727,
+    "deepseek10_s": 10.02021334547541,
+    "deepseek20_pct": 45.63253824583531,
+    "deepseek20_s": 21.802050571360656,
+    "deepseek_change_pct": 5.817676011478042,
+    "deepseek_change_s": 11.781837225885246,
+    "gap10_pct": -22.318279587838106,
+    "gap10_s": -2.674656281983607,
+    "gap20_pct": -16.844003610304227,
+    "gap20_s": -2.4083541323278688,
+    "gap_change_pct": 5.474275977533878,
+    "gap_change_s": 0.26630214965573806,
+    "qwen10_pct": 17.496582646519165,
+    "qwen10_s": 7.345557063491803,
+    "qwen20_pct": 28.788534635531086,
+    "qwen20_s": 19.393696439032787,
+    "qwen_change_pct": 11.29195198901192,
+    "qwen_change_s": 12.048139375540984
+   },
+   "totals": {
+    "deepseek10": {
+     "b0": 1535.188067401,
+     "b3": 923.955053327,
+     "fallback": 62,
+     "fee": 0.520752578,
+     "fee_rate": 39.8013611774632,
+     "issues": [],
+     "known": 5,
+     "known_bugs": 4,
+     "n": 336,
+     "origins": {
+      "E27": 1,
+      "E28": 60
+     },
+     "passed": 8,
+     "passed_bugs": 5,
+     "retained": true,
+     "saved": 611.2330140739999,
+     "slower": 11,
+     "timeout_flags": 0,
+     "timeouts": 0,
+     "unknown": 3,
+     "wrong": 0
+    },
+    "deepseek20": {
+     "b0": 2914.422769315,
+     "b3": 1584.497684462,
+     "fallback": 113,
+     "fee": 0.633846417,
+     "fee_rate": 45.62261596140706,
+     "issues": [
+      "JacksonCore-3"
+     ],
+     "known": 6,
+     "known_bugs": 4,
+     "n": 597,
+     "origins": {
+      "E27": 1,
+      "E28": 56,
+      "share10": 4
+     },
+     "passed": 11,
+     "passed_bugs": 6,
+     "retained": true,
+     "saved": 1329.925084853,
+     "slower": 7,
+     "timeout_flags": 1,
+     "timeouts": 1,
+     "unknown": 5,
+     "wrong": 0
+    },
+    "qwen10": {
+     "b0": 2560.951415059,
+     "b3": 2112.872434186,
+     "fallback": 51,
+     "fee": 0.531939477,
+     "fee_rate": 17.49294915696093,
+     "issues": [],
+     "known": 8,
+     "known_bugs": 6,
+     "n": 387,
+     "origins": {
+      "E27": 2,
+      "E28": 59
+     },
+     "passed": 26,
+     "passed_bugs": 13,
+     "retained": true,
+     "saved": 448.07898087299964,
+     "slower": 15,
+     "timeout_flags": 0,
+     "timeouts": 0,
+     "unknown": 18,
+     "wrong": 0
+    },
+    "qwen20": {
+     "b0": 4109.328584307,
+     "b3": 2926.313101526,
+     "fallback": 86,
+     "fee": 0.670489266,
+     "fee_rate": 28.783838185942784,
+     "issues": [],
+     "known": 8,
+     "known_bugs": 6,
+     "n": 657,
+     "origins": {
+      "E27": 3,
+      "E28": 56,
+      "share10": 2
+     },
+     "passed": 37,
+     "passed_bugs": 14,
+     "retained": true,
+     "saved": 1183.0154827809997,
+     "slower": 8,
+     "timeout_flags": 0,
+     "timeouts": 0,
+     "unknown": 29,
+     "wrong": 0
+    }
+   },
+   "undefined_draws": {
+    "deepseek10_pct": 0,
+    "deepseek10_s": 0,
+    "deepseek20_pct": 0,
+    "deepseek20_s": 0,
+    "deepseek_change_pct": 0,
+    "deepseek_change_s": 0,
+    "gap10_pct": 0,
+    "gap10_s": 0,
+    "gap20_pct": 0,
+    "gap20_s": 0,
+    "gap_change_pct": 0,
+    "gap_change_s": 0,
+    "qwen10_pct": 0,
+    "qwen10_s": 0,
+    "qwen20_pct": 0,
+    "qwen20_s": 0,
+    "qwen_change_pct": 0,
+    "qwen_change_s": 0
+   }
+  },
+  "fresh": {
+   "by_project": {
+    "Codec": 10,
+    "Csv": 10,
+    "Gson": 13,
+    "JacksonCore": 19
+   },
+   "intervals": {
+    "deepseek10_pct": [
+     33.63286572422493,
+     54.80928888109089
+    ],
+    "deepseek10_s": [
+     8.213157488692307,
+     12.7093598095
+    ],
+    "deepseek20_pct": [
+     38.30325271220939,
+     60.10739825893547
+    ],
+    "deepseek20_s": [
+     17.57517861573077,
+     33.921928748211535
+    ],
+    "deepseek_change_pct": [
+     -0.18588343021864517,
+     11.893599481142232
+    ],
+    "deepseek_change_s": [
+     8.575032874769233,
+     22.371776771442313
+    ],
+    "gap10_pct": [
+     -42.33309546262616,
+     -11.522829074932723
+    ],
+    "gap10_s": [
+     -9.86389453123077,
+     2.4836297176346154
+    ],
+    "gap20_pct": [
+     -30.857323538941454,
+     -9.41932522005068
+    ],
+    "gap20_s": [
+     -14.102689309673075,
+     3.9993409324807736
+    ],
+    "gap_change_pct": [
+     -3.8602368510838545,
+     16.699288512790464
+    ],
+    "gap_change_s": [
+     -9.994812758999997,
+     6.052841516057695
+    ],
+    "qwen10_pct": [
+     1.7342349385992668,
+     33.89305223614317
+    ],
+    "qwen10_s": [
+     0.8230491754038461,
+     12.869772858038461
+    ],
+    "qwen20_pct": [
+     18.387333850738365,
+     40.08296465713629
+    ],
+    "qwen20_s": [
+     14.442463955788462,
+     26.05327184917308
+    ],
+    "qwen_change_pct": [
+     4.462153621870613,
+     19.391817156447846
+    ],
+    "qwen_change_s": [
+     9.879647987653847,
+     16.56821688628846
+    ]
+   },
+   "mean_change": {
+    "deepseek": {
+     "b0": 25.665963593576922,
+     "b3": 11.622837119673076,
+     "n": 4.788461538461538
+    },
+    "qwen": {
+     "b0": 27.280489803769235,
+     "b3": 14.298323910730774,
+     "n": 4.8076923076923075
+    }
+   },
+   "n": 52,
+   "omit_project": {
+    "Codec": 7.01075781786426,
+    "Csv": 7.077733490262293,
+    "Gson": 5.560333090765209,
+    "JacksonCore": 4.661433692576207
+   },
+   "point": {
+    "deepseek10_pct": 43.883542817242386,
+    "deepseek10_s": 10.431707436134616,
+    "deepseek20_pct": 49.50681105027968,
+    "deepseek20_s": 24.47483391003846,
+    "deepseek_change_pct": 5.623268233037294,
+    "deepseek_change_s": 14.043126473903843,
+    "gap10_pct": -26.945409819238638,
+    "gap10_s": -3.1713152872500006,
+    "gap20_pct": -20.64851357316502,
+    "gap20_s": -4.232275868115384,
+    "gap_change_pct": 6.296896246073619,
+    "gap_change_s": -1.060960580865383,
+    "qwen10_pct": 16.93813299800375,
+    "qwen10_s": 7.260392148884615,
+    "qwen20_pct": 28.85829747711466,
+    "qwen20_s": 20.242558041923076,
+    "qwen_change_pct": 11.920164479110912,
+    "qwen_change_s": 12.98216589303846
+   },
+   "totals": {
+    "deepseek10": {
+     "b0": 1236.109830371,
+     "b3": 693.661043692,
+     "fallback": 51,
+     "fee": 0.447712921,
+     "fee_rate": 43.86765416794732,
+     "issues": [],
+     "known": 1,
+     "known_bugs": 1,
+     "n": 298,
+     "origins": {
+      "E28": 52
+     },
+     "passed": 3,
+     "passed_bugs": 2,
+     "retained": true,
+     "saved": 542.448786679,
+     "slower": 9,
+     "timeout_flags": 0,
+     "timeouts": 0,
+     "unknown": 2,
+     "wrong": 0
+    },
+    "deepseek20": {
+     "b0": 2570.739937237,
+     "b3": 1298.048573915,
+     "fallback": 95,
+     "fee": 0.556103079,
+     "fee_rate": 49.49610404119754,
+     "issues": [
+      "JacksonCore-3"
+     ],
+     "known": 2,
+     "known_bugs": 1,
+     "n": 547,
+     "origins": {
+      "E28": 52
+     },
+     "passed": 5,
+     "passed_bugs": 3,
+     "retained": true,
+     "saved": 1272.6913633220001,
+     "slower": 4,
+     "timeout_flags": 1,
+     "timeouts": 1,
+     "unknown": 3,
+     "wrong": 0
+    },
+    "qwen10": {
+     "b0": 2228.937461918,
+     "b3": 1851.397070176,
+     "fallback": 44,
+     "fee": 0.463513027,
+     "fee_rate": 16.934611403913724,
+     "issues": [],
+     "known": 6,
+     "known_bugs": 4,
+     "n": 349,
+     "origins": {
+      "E28": 52
+     },
+     "passed": 23,
+     "passed_bugs": 10,
+     "retained": true,
+     "saved": 377.5403917419999,
+     "slower": 11,
+     "timeout_flags": 0,
+     "timeouts": 0,
+     "unknown": 17,
+     "wrong": 0
+    },
+    "qwen20": {
+     "b0": 3647.522931714,
+     "b3": 2594.909913534,
+     "fallback": 79,
+     "fee": 0.590115869,
+     "fee_rate": 28.853629381835965,
+     "issues": [],
+     "known": 6,
+     "known_bugs": 4,
+     "n": 599,
+     "origins": {
+      "E28": 52
+     },
+     "passed": 34,
+     "passed_bugs": 11,
+     "retained": true,
+     "saved": 1052.61301818,
+     "slower": 5,
+     "timeout_flags": 0,
+     "timeouts": 0,
+     "unknown": 28,
+     "wrong": 0
+    }
+   },
+   "undefined_draws": {
+    "deepseek10_pct": 0,
+    "deepseek10_s": 0,
+    "deepseek20_pct": 0,
+    "deepseek20_s": 0,
+    "deepseek_change_pct": 0,
+    "deepseek_change_s": 0,
+    "gap10_pct": 0,
+    "gap10_s": 0,
+    "gap20_pct": 0,
+    "gap20_s": 0,
+    "gap_change_pct": 0,
+    "gap_change_s": 0,
+    "qwen10_pct": 0,
+    "qwen10_s": 0,
+    "qwen20_pct": 0,
+    "qwen20_s": 0,
+    "qwen_change_pct": 0,
+    "qwen_change_s": 0
+   }
+  }
+ },
+ "missing": [
+  100
+ ],
+ "new_validation": 0,
+ "rows": {
+  "Codec-1": {
+   "deepseek10": {
+    "fallback": 5,
+    "fee": 0.010174835,
+    "issues": [],
+    "known": 0,
+    "n": 5,
+    "ns": [
+     14580838411,
+     13387305254
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 8,
+    "fee": 0.013339899,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     26159194477,
+     23906137752
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 11,
+    "fee": 0.007041852921247482,
+    "issues": [],
+    "known": 0,
+    "n": 11,
+    "ns": [
+     33394350272,
+     43772104903
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 2,
+    "fee": 0.007828643,
+    "issues": [],
+    "known": 0,
+    "n": 2,
+    "ns": [
+     15681534410,
+     13789931022
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 3,
+    "fee": 0.008911542,
+    "issues": [],
+    "known": 0,
+    "n": 3,
+    "ns": [
+     23786217573,
+     20940365798
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 12,
+    "fee": 0.007486863061785698,
+    "issues": [],
+    "known": 0,
+    "n": 12,
+    "ns": [
+     81914755443,
+     88861825501
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Codec-10": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 1,
+    "fee": 0.0059575894847512245,
+    "issues": [],
+    "known": 0,
+    "n": 1,
+    "ns": [
+     11638178649,
+     9191188599
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 6,
+    "fee": 0.008472335,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     60593268093,
+     49507473018
+    ],
+    "origin": "E28",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 1,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 12,
+    "fee": 0.011089134,
+    "issues": [],
+    "known": 0,
+    "n": 12,
+    "ns": [
+     125165494566,
+     102798140247
+    ],
+    "origin": "E28",
+    "passed": 3,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 3,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 23,
+    "fee": 0.008520858362317085,
+    "issues": [],
+    "known": 0,
+    "n": 23,
+    "ns": [
+     277206042778,
+     235809430372
+    ],
+    "origin": "E27",
+    "passed": 5,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 5,
+    "wrong": 0
+   }
+  },
+  "Codec-11": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 2,
+    "fee": 0.009165284,
+    "issues": [],
+    "known": 0,
+    "n": 2,
+    "ns": [
+     3979467680,
+     4244941488
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 7,
+    "fee": 0.017659444,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     15846051766,
+     14121712151
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 13,
+    "fee": 0.010228961706161499,
+    "issues": [],
+    "known": 0,
+    "n": 13,
+    "ns": [
+     24676199940,
+     26527153693
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Codec-12": {
+   "deepseek10": {
+    "fallback": 2,
+    "fee": 0.007388474,
+    "issues": [],
+    "known": 0,
+    "n": 2,
+    "ns": [
+     3932029513,
+     4095016050
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 7,
+    "fee": 0.0114284,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     59544088913,
+     32150190975
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 21,
+    "fee": 0.010778720490634441,
+    "issues": [],
+    "known": 0,
+    "n": 21,
+    "ns": [
+     144769244948,
+     88291366038
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 5,
+    "fee": 0.008596169,
+    "issues": [],
+    "known": 0,
+    "n": 5,
+    "ns": [
+     50914079527,
+     29100925423
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 11,
+    "fee": 0.011662341,
+    "issues": [],
+    "known": 0,
+    "n": 11,
+    "ns": [
+     120185231360,
+     66939573274
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 28,
+    "fee": 0.01100973505526781,
+    "issues": [],
+    "known": 0,
+    "n": 28,
+    "ns": [
+     313929915984,
+     179547922318
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Codec-13": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Codec-14": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Codec-15": {
+   "deepseek10": {
+    "fallback": 7,
+    "fee": 0.008046776,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     12817500197,
+     13344368251
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 11,
+    "fee": 0.009161198,
+    "issues": [],
+    "known": 0,
+    "n": 11,
+    "ns": [
+     19810047055,
+     20893701702
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 15,
+    "fee": 0.007698288187384605,
+    "issues": [],
+    "known": 0,
+    "n": 15,
+    "ns": [
+     32832460947,
+     37265456022
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 5,
+    "fee": 0.007430969,
+    "issues": [],
+    "known": 0,
+    "n": 5,
+    "ns": [
+     8893989857,
+     10227073585
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 8,
+    "fee": 0.008300245,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     15149238293,
+     15831028265
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 19,
+    "fee": 0.007055226713418961,
+    "issues": [],
+    "known": 0,
+    "n": 19,
+    "ns": [
+     44721298981,
+     47843029860
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Codec-16": {
+   "deepseek10": {
+    "fallback": 8,
+    "fee": 0.010954633,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     16593136671,
+     16788734669
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 14,
+    "fee": 0.014693952,
+    "issues": [],
+    "known": 0,
+    "n": 14,
+    "ns": [
+     28341688388,
+     34454191623
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 29,
+    "fee": 0.00807754322886467,
+    "issues": [],
+    "known": 0,
+    "n": 29,
+    "ns": [
+     68477330513,
+     68402407015
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 3,
+    "fee": 0.007608875,
+    "issues": [],
+    "known": 0,
+    "n": 3,
+    "ns": [
+     50543051269,
+     55683870326
+    ],
+    "origin": "E28",
+    "passed": 3,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 3,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 8,
+    "fee": 0.010529729,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     120409131140,
+     112843997291
+    ],
+    "origin": "E28",
+    "passed": 5,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 5,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 13,
+    "fee": 0.00640181265771389,
+    "issues": [],
+    "known": 0,
+    "n": 13,
+    "ns": [
+     204744015618,
+     214474040051
+    ],
+    "origin": "E27",
+    "passed": 8,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 8,
+    "wrong": 0
+   }
+  },
+  "Codec-17": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.006755813,
+    "issues": [],
+    "known": 0,
+    "n": 1,
+    "ns": [
+     3928278014,
+     6115849430
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.007789661,
+    "issues": [],
+    "known": 0,
+    "n": 5,
+    "ns": [
+     52367446916,
+     47545018913
+    ],
+    "origin": "E28",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 1,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.0061004143208265305,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     86046240867,
+     67584591046
+    ],
+    "origin": "E27",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 1,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.007123898,
+    "issues": [],
+    "known": 0,
+    "n": 3,
+    "ns": [
+     66922766717,
+     56537373494
+    ],
+    "origin": "E28",
+    "passed": 2,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 2,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.008078903,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     125003738804,
+     110789055004
+    ],
+    "origin": "E28",
+    "passed": 4,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 4,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.0064436402171850204,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     143369624655,
+     145560389772
+    ],
+    "origin": "E27",
+    "passed": 5,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 5,
+    "wrong": 0
+   }
+  },
+  "Codec-18": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.009250996,
+    "issues": [],
+    "known": 1,
+    "n": 9,
+    "ns": [
+     114733551572,
+     80953633076
+    ],
+    "origin": "E28",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.010124575,
+    "issues": [],
+    "known": 1,
+    "n": 12,
+    "ns": [
+     127420793967,
+     89527594484
+    ],
+    "origin": "E28",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.010764398612082005,
+    "issues": [],
+    "known": 1,
+    "n": 20,
+    "ns": [
+     265031501019,
+     162356559191
+    ],
+    "origin": "E27",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.006928533,
+    "issues": [],
+    "known": 0,
+    "n": 2,
+    "ns": [
+     53060483764,
+     24137784491
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.006672463,
+    "issues": [],
+    "known": 0,
+    "n": 2,
+    "ns": [
+     53060483764,
+     24137784491
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.008077308535575867,
+    "issues": [],
+    "known": 0,
+    "n": 2,
+    "ns": [
+     53060483764,
+     24137784491
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Codec-2": {
+   "deepseek10": {
+    "fallback": 4,
+    "fee": 0.007455751,
+    "issues": [],
+    "known": 0,
+    "n": 4,
+    "ns": [
+     6870531406,
+     7205781306
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 7,
+    "fee": 0.008801464,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     12825179614,
+     12673568797
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 16,
+    "fee": 0.007135060615837574,
+    "issues": [],
+    "known": 0,
+    "n": 16,
+    "ns": [
+     31236277872,
+     33115312678
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 3,
+    "fee": 0.006929639,
+    "issues": [],
+    "known": 0,
+    "n": 3,
+    "ns": [
+     4954526863,
+     5530611304
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 5,
+    "fee": 0.007580647,
+    "issues": [],
+    "known": 0,
+    "n": 5,
+    "ns": [
+     8679186126,
+     9247521142
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 10,
+    "fee": 0.00644918717443943,
+    "issues": [],
+    "known": 0,
+    "n": 10,
+    "ns": [
+     19227672347,
+     20151699139
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Codec-3": {
+   "deepseek10": {
+    "fallback": 8,
+    "fee": 0.009110816,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     27475829260,
+     24977530025
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 13,
+    "fee": 0.011319732,
+    "issues": [],
+    "known": 0,
+    "n": 13,
+    "ns": [
+     56481565670,
+     49812595606
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 18,
+    "fee": 0.008906038478016853,
+    "issues": [],
+    "known": 0,
+    "n": 18,
+    "ns": [
+     113210359419,
+     96845934918
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 4,
+    "fee": 0.007414181,
+    "issues": [],
+    "known": 0,
+    "n": 4,
+    "ns": [
+     29528141874,
+     26691502171
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 6,
+    "fee": 0.008194023,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     32068029167,
+     27578191255
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 9,
+    "fee": 0.008400512859225273,
+    "issues": [],
+    "known": 0,
+    "n": 9,
+    "ns": [
+     53148886186,
+     46400182940
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Codec-4": {
+   "deepseek10": {
+    "fallback": 5,
+    "fee": 0.007227489,
+    "issues": [],
+    "known": 0,
+    "n": 5,
+    "ns": [
+     17121722297,
+     14968678661
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 9,
+    "fee": 0.00853615,
+    "issues": [],
+    "known": 0,
+    "n": 9,
+    "ns": [
+     24625743314,
+     25254672213
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 16,
+    "fee": 0.006908846087753773,
+    "issues": [],
+    "known": 0,
+    "n": 16,
+    "ns": [
+     40509930343,
+     37564250762
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 2,
+    "fee": 0.006448973,
+    "issues": [],
+    "known": 0,
+    "n": 2,
+    "ns": [
+     12478020877,
+     14063219882
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 2,
+    "fee": 0.006316966,
+    "issues": [],
+    "known": 0,
+    "n": 2,
+    "ns": [
+     12478020877,
+     14063219882
+    ],
+    "origin": "share10",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 3,
+    "fee": 0.007453838363289833,
+    "issues": [],
+    "known": 0,
+    "n": 3,
+    "ns": [
+     16867720918,
+     13702535397
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Codec-5": {
+   "deepseek10": {
+    "fallback": 6,
+    "fee": 0.008103314,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     10022082836,
+     10265643936
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 14,
+    "fee": 0.010688966,
+    "issues": [],
+    "known": 0,
+    "n": 14,
+    "ns": [
+     23563179722,
+     23647390044
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 39,
+    "fee": 0.008396162651479244,
+    "issues": [],
+    "known": 0,
+    "n": 39,
+    "ns": [
+     106308579851,
+     103861529043
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 7,
+    "fee": 0.008118432,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     41057207894,
+     35813671571
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 12,
+    "fee": 0.009763089,
+    "issues": [],
+    "known": 0,
+    "n": 12,
+    "ns": [
+     78440730070,
+     66141101106
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 34,
+    "fee": 0.008752936497330666,
+    "issues": [],
+    "known": 0,
+    "n": 34,
+    "ns": [
+     234081756932,
+     205321623836
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Codec-6": {
+   "deepseek10": {
+    "fallback": 5,
+    "fee": 0.009829335,
+    "issues": [],
+    "known": 0,
+    "n": 5,
+    "ns": [
+     8986699448,
+     8708991113
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 8,
+    "fee": 0.011989982,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     13807163136,
+     14913855350
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 15,
+    "fee": 0.008428986184298992,
+    "issues": [],
+    "known": 0,
+    "n": 15,
+    "ns": [
+     30897098553,
+     44328364237
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 7,
+    "fee": 0.0114961,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     15006347386,
+     15151382617
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 13,
+    "fee": 0.016256732,
+    "issues": [],
+    "known": 0,
+    "n": 13,
+    "ns": [
+     29053252046,
+     28487632579
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 32,
+    "fee": 0.009824942797422409,
+    "issues": [],
+    "known": 0,
+    "n": 32,
+    "ns": [
+     97337695520,
+     93680868850
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Codec-7": {
+   "deepseek10": {
+    "fallback": 6,
+    "fee": 0.00734764,
+    "issues": [],
+    "known": 2,
+    "n": 6,
+    "ns": [
+     42612188837,
+     46767124494
+    ],
+    "origin": "E28",
+    "passed": 3,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 1,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 9,
+    "fee": 0.007911747,
+    "issues": [],
+    "known": 2,
+    "n": 9,
+    "ns": [
+     56261883256,
+     75786782622
+    ],
+    "origin": "E28",
+    "passed": 4,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 2,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 13,
+    "fee": 0.006556608714163303,
+    "issues": [],
+    "known": 2,
+    "n": 13,
+    "ns": [
+     99311128639,
+     92818522379
+    ],
+    "origin": "E27",
+    "passed": 5,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 3,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 5,
+    "fee": 0.006994814,
+    "issues": [],
+    "known": 1,
+    "n": 5,
+    "ns": [
+     28733718013,
+     30763293124
+    ],
+    "origin": "E28",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 5,
+    "fee": 0.006951096,
+    "issues": [],
+    "known": 1,
+    "n": 5,
+    "ns": [
+     28733718013,
+     30763293124
+    ],
+    "origin": "share10",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 8,
+    "fee": 0.00619145855307579,
+    "issues": [],
+    "known": 1,
+    "n": 8,
+    "ns": [
+     46842332757,
+     40982066237
+    ],
+    "origin": "E27",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Codec-8": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 5,
+    "fee": 0.008941613137722015,
+    "issues": [],
+    "known": 0,
+    "n": 5,
+    "ns": [
+     10025610681,
+     10434246189
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 9,
+    "fee": 0.011939204,
+    "issues": [],
+    "known": 0,
+    "n": 9,
+    "ns": [
+     39202094023,
+     34593226776
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 16,
+    "fee": 0.016422356,
+    "issues": [],
+    "known": 0,
+    "n": 16,
+    "ns": [
+     83085111788,
+     68391166936
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 37,
+    "fee": 0.012445581145584583,
+    "issues": [],
+    "known": 0,
+    "n": 37,
+    "ns": [
+     172888047178,
+     141383282155
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Codec-9": {
+   "deepseek10": {
+    "fallback": 6,
+    "fee": 0.007787317,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     29743447644,
+     25033768803
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 13,
+    "fee": 0.010082493,
+    "issues": [],
+    "known": 0,
+    "n": 13,
+    "ns": [
+     69077935996,
+     55537158013
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 21,
+    "fee": 0.007160866633057594,
+    "issues": [],
+    "known": 0,
+    "n": 21,
+    "ns": [
+     127032655979,
+     119963261702
+    ],
+    "origin": "E27",
+    "passed": 2,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 2,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 8,
+    "fee": 0.00828441,
+    "issues": [],
+    "known": 2,
+    "n": 8,
+    "ns": [
+     66304099243,
+     63888776773
+    ],
+    "origin": "E28",
+    "passed": 3,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 1,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 13,
+    "fee": 0.010721556,
+    "issues": [],
+    "known": 2,
+    "n": 13,
+    "ns": [
+     97112712499,
+     92460028051
+    ],
+    "origin": "E28",
+    "passed": 3,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 1,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 22,
+    "fee": 0.006720829755067825,
+    "issues": [],
+    "known": 2,
+    "n": 22,
+    "ns": [
+     143301929444,
+     138540914709
+    ],
+    "origin": "E27",
+    "passed": 3,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 1,
+    "wrong": 0
+   }
+  },
+  "Csv-1": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.006829064,
+    "issues": [],
+    "known": 0,
+    "n": 4,
+    "ns": [
+     30123553263,
+     30715074849
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.006945771,
+    "issues": [],
+    "known": 0,
+    "n": 5,
+    "ns": [
+     52362442617,
+     48269243184
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.006287506781518459,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     50765564342,
+     53779641841
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.00758257,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     35688902469,
+     22133207749
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.008197991,
+    "issues": [],
+    "known": 0,
+    "n": 10,
+    "ns": [
+     48194379830,
+     31594580527
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.006509549915790558,
+    "issues": [],
+    "known": 0,
+    "n": 17,
+    "ns": [
+     76388440715,
+     35734163718
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Csv-10": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.00852797,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     21996751902,
+     2029114596
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.010537761,
+    "issues": [],
+    "known": 0,
+    "n": 12,
+    "ns": [
+     44572942514,
+     11684664333
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.00781270395964384,
+    "issues": [],
+    "known": 0,
+    "n": 26,
+    "ns": [
+     159933522114,
+     22177288668
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.009018761,
+    "issues": [],
+    "known": 0,
+    "n": 10,
+    "ns": [
+     38653390639,
+     33479713256
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.01035828,
+    "issues": [],
+    "known": 0,
+    "n": 15,
+    "ns": [
+     63188382948,
+     54073889128
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.006754543632268906,
+    "issues": [],
+    "known": 0,
+    "n": 23,
+    "ns": [
+     94727481478,
+     83016172974
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Csv-11": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.008021318,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     40861744020,
+     37874570206
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.009298189,
+    "issues": [],
+    "known": 0,
+    "n": 11,
+    "ns": [
+     56790039101,
+     56522635457
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.010588610544800758,
+    "issues": [],
+    "known": 0,
+    "n": 22,
+    "ns": [
+     114311928152,
+     107893095432
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.007033806,
+    "issues": [],
+    "known": 0,
+    "n": 4,
+    "ns": [
+     42550490367,
+     38761755765
+    ],
+    "origin": "E28",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 1,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.007119175,
+    "issues": [],
+    "known": 0,
+    "n": 5,
+    "ns": [
+     51052837882,
+     45691665443
+    ],
+    "origin": "E28",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 1,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.007065773010253906,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     89966970486,
+     74993983529
+    ],
+    "origin": "E27",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 1,
+    "wrong": 0
+   }
+  },
+  "Csv-12": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.006498444,
+    "issues": [],
+    "known": 1,
+    "n": 2,
+    "ns": [
+     24371547453,
+     24876564137
+    ],
+    "origin": "E27",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.006429929,
+    "issues": [],
+    "known": 1,
+    "n": 2,
+    "ns": [
+     24371547453,
+     24876564137
+    ],
+    "origin": "E27",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.006758280098438263,
+    "issues": [],
+    "known": 1,
+    "n": 2,
+    "ns": [
+     24371547453,
+     24876564137
+    ],
+    "origin": "E27",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.006309036,
+    "issues": [],
+    "known": 1,
+    "n": 2,
+    "ns": [
+     24371547453,
+     24876564137
+    ],
+    "origin": "E27",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.00636229,
+    "issues": [],
+    "known": 1,
+    "n": 2,
+    "ns": [
+     24371547453,
+     24876564137
+    ],
+    "origin": "E27",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.0064325351268053055,
+    "issues": [],
+    "known": 1,
+    "n": 4,
+    "ns": [
+     50046479775,
+     58113540989
+    ],
+    "origin": "E27",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Csv-13": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.010705163,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     24715418830,
+     2148052905
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.014738933,
+    "issues": [],
+    "known": 0,
+    "n": 15,
+    "ns": [
+     48603330995,
+     2665902918
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.013044639490544796,
+    "issues": [],
+    "known": 0,
+    "n": 31,
+    "ns": [
+     102855041525,
+     3229058174
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.008267074,
+    "issues": [],
+    "known": 0,
+    "n": 4,
+    "ns": [
+     15850154393,
+     2930177763
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.010315714,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     25703325281,
+     2587436140
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.008143893443048,
+    "issues": [],
+    "known": 0,
+    "n": 18,
+    "ns": [
+     85249003926,
+     20526970860
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Csv-14": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.007042219,
+    "issues": [],
+    "known": 0,
+    "n": 3,
+    "ns": [
+     10463026195,
+     2767527815
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.006935901,
+    "issues": [],
+    "known": 0,
+    "n": 3,
+    "ns": [
+     10463026195,
+     2767527815
+    ],
+    "origin": "share10",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.008184623904526234,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     40920696292,
+     15472278946
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.009677534,
+    "issues": [],
+    "known": 0,
+    "n": 10,
+    "ns": [
+     96830829999,
+     59013611555
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.012730023,
+    "issues": [],
+    "known": 0,
+    "n": 18,
+    "ns": [
+     154643722672,
+     96967525170
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.01050480641424656,
+    "issues": [],
+    "known": 0,
+    "n": 35,
+    "ns": [
+     319044368231,
+     163264370856
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Csv-15": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.008836496,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     24643544176,
+     2631174546
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.010779503,
+    "issues": [],
+    "known": 0,
+    "n": 12,
+    "ns": [
+     41324211033,
+     2181343129
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.007744678296148777,
+    "issues": [],
+    "known": 0,
+    "n": 21,
+    "ns": [
+     77961631413,
+     3209042976
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.010254518,
+    "issues": [],
+    "known": 0,
+    "n": 10,
+    "ns": [
+     64664561384,
+     20327301306
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.013733916,
+    "issues": [],
+    "known": 0,
+    "n": 20,
+    "ns": [
+     105614942741,
+     32274637256
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.009764068759977818,
+    "issues": [],
+    "known": 0,
+    "n": 45,
+    "ns": [
+     267764728764,
+     84393468127
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Csv-16": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.00682488,
+    "issues": [],
+    "known": 0,
+    "n": 1,
+    "ns": [
+     3464145230,
+     2150976630
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.009595771,
+    "issues": [],
+    "known": 0,
+    "n": 4,
+    "ns": [
+     11800811905,
+     2513912962
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.010644324123859406,
+    "issues": [],
+    "known": 0,
+    "n": 20,
+    "ns": [
+     74565044972,
+     3025424349
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.006890429,
+    "issues": [],
+    "known": 0,
+    "n": 1,
+    "ns": [
+     3766064885,
+     3028334892
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.011369706,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     17813028449,
+     2138679162
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.010894532315433025,
+    "issues": [],
+    "known": 0,
+    "n": 20,
+    "ns": [
+     73694073574,
+     2700931012
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Csv-2": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.007780183,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     40882457120,
+     30227790143
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.008581226,
+    "issues": [],
+    "known": 0,
+    "n": 9,
+    "ns": [
+     58460309385,
+     45288494978
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.007826222106814384,
+    "issues": [],
+    "known": 0,
+    "n": 16,
+    "ns": [
+     145051079237,
+     99658980048
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.008834254,
+    "issues": [],
+    "known": 0,
+    "n": 10,
+    "ns": [
+     99932144430,
+     98609328532
+    ],
+    "origin": "E28",
+    "passed": 4,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 4,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.009522783,
+    "issues": [],
+    "known": 0,
+    "n": 13,
+    "ns": [
+     129859088633,
+     126079351871
+    ],
+    "origin": "E28",
+    "passed": 5,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 5,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.006952584721148014,
+    "issues": [],
+    "known": 0,
+    "n": 22,
+    "ns": [
+     269657452361,
+     265390362390
+    ],
+    "origin": "E27",
+    "passed": 11,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 11,
+    "wrong": 0
+   }
+  },
+  "Csv-3": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.006980798,
+    "issues": [],
+    "known": 0,
+    "n": 4,
+    "ns": [
+     21074094324,
+     17755500217
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.008124264,
+    "issues": [],
+    "known": 0,
+    "n": 9,
+    "ns": [
+     72321589427,
+     54569477060
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.0074128760024905205,
+    "issues": [],
+    "known": 0,
+    "n": 16,
+    "ns": [
+     118942737390,
+     89486740107
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.007330059,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     24747973514,
+     18525034792
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.008703402,
+    "issues": [],
+    "known": 0,
+    "n": 12,
+    "ns": [
+     71399788428,
+     56389796212
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.009114168584346771,
+    "issues": [],
+    "known": 0,
+    "n": 28,
+    "ns": [
+     169431802798,
+     131316570522
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Csv-4": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.006932483,
+    "issues": [],
+    "known": 0,
+    "n": 4,
+    "ns": [
+     17695684097,
+     15118714645
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.006804266,
+    "issues": [],
+    "known": 0,
+    "n": 4,
+    "ns": [
+     17695684097,
+     15118714645
+    ],
+    "origin": "share10",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.008274433203041553,
+    "issues": [],
+    "known": 0,
+    "n": 5,
+    "ns": [
+     18928951010,
+     17584785507
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.007314942,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     30278406670,
+     27636837599
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.007983435,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     43799223832,
+     35351387833
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.008077755570411682,
+    "issues": [],
+    "known": 0,
+    "n": 11,
+    "ns": [
+     56286673159,
+     46694157321
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Csv-5": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.00628956,
+    "issues": [],
+    "known": 0,
+    "n": 2,
+    "ns": [
+     21263935867,
+     18059785445
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.005836762487888336,
+    "issues": [],
+    "known": 0,
+    "n": 4,
+    "ns": [
+     42801154554,
+     41816572929
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.006548396,
+    "issues": [],
+    "known": 3,
+    "n": 4,
+    "ns": [
+     34162875796,
+     42128613044
+    ],
+    "origin": "E28",
+    "passed": 3,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.007219432,
+    "issues": [],
+    "known": 3,
+    "n": 7,
+    "ns": [
+     48443367104,
+     50913297499
+    ],
+    "origin": "E28",
+    "passed": 3,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.006216718815267086,
+    "issues": [],
+    "known": 3,
+    "n": 11,
+    "ns": [
+     83845352883,
+     82903825071
+    ],
+    "origin": "E27",
+    "passed": 3,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Csv-7": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.010547131,
+    "issues": [],
+    "known": 0,
+    "n": 2,
+    "ns": [
+     6482087563,
+     2827702367
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.007937987,
+    "issues": [],
+    "known": 0,
+    "n": 2,
+    "ns": [
+     6482087563,
+     2827702367
+    ],
+    "origin": "share10",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.0067036887630820274,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     29887720917,
+     2911432793
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.009579171,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     46910168544,
+     47310067152
+    ],
+    "origin": "E28",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 1,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.013771615,
+    "issues": [],
+    "known": 0,
+    "n": 9,
+    "ns": [
+     54408429838,
+     45188316811
+    ],
+    "origin": "E28",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 1,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.009319741278886795,
+    "issues": [],
+    "known": 0,
+    "n": 31,
+    "ns": [
+     193068465145,
+     144551129837
+    ],
+    "origin": "E27",
+    "passed": 5,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 5,
+    "wrong": 0
+   }
+  },
+  "Csv-8": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.013154045,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     25752131861,
+     2061315489
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.016003269,
+    "issues": [],
+    "known": 0,
+    "n": 14,
+    "ns": [
+     44680783842,
+     2821219542
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.008807183243334293,
+    "issues": [],
+    "known": 0,
+    "n": 24,
+    "ns": [
+     85276093368,
+     7348836339
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.011448328,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     33887831120,
+     22420087325
+    ],
+    "origin": "E28",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 1,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.017543855,
+    "issues": [],
+    "known": 0,
+    "n": 13,
+    "ns": [
+     61552341713,
+     48633327717
+    ],
+    "origin": "E28",
+    "passed": 2,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 2,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.010149113833904266,
+    "issues": [],
+    "known": 0,
+    "n": 33,
+    "ns": [
+     182337819033,
+     163526463927
+    ],
+    "origin": "E27",
+    "passed": 7,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 7,
+    "wrong": 0
+   }
+  },
+  "Csv-9": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.009142578,
+    "issues": [],
+    "known": 0,
+    "n": 10,
+    "ns": [
+     30544369763,
+     2435483356
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.011232197,
+    "issues": [],
+    "known": 0,
+    "n": 17,
+    "ns": [
+     50787109392,
+     2188427600
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.008497120812535286,
+    "issues": [],
+    "known": 0,
+    "n": 36,
+    "ns": [
+     111904223039,
+     3017056866
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.007543074,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     36230184848,
+     37737896746
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.010084974,
+    "issues": [],
+    "known": 0,
+    "n": 18,
+    "ns": [
+     99977186178,
+     88149197367
+    ],
+    "origin": "E28",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 1,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.00867565255612135,
+    "issues": [],
+    "known": 0,
+    "n": 37,
+    "ns": [
+     235453125360,
+     209851302962
+    ],
+    "origin": "E27",
+    "passed": 5,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 5,
+    "wrong": 0
+   }
+  },
+  "Gson-1": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.009655451,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     18215998858,
+     1849819792
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.01169892,
+    "issues": [],
+    "known": 0,
+    "n": 9,
+    "ns": [
+     27783611048,
+     6419008969
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.0077097248286008835,
+    "issues": [],
+    "known": 0,
+    "n": 20,
+    "ns": [
+     76435305094,
+     10638915273
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.009627075,
+    "issues": [],
+    "known": 0,
+    "n": 5,
+    "ns": [
+     37126501761,
+     26346100302
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.012446545,
+    "issues": [],
+    "known": 0,
+    "n": 9,
+    "ns": [
+     53323473761,
+     34763018063
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.007899101823568344,
+    "issues": [],
+    "known": 0,
+    "n": 24,
+    "ns": [
+     177510629928,
+     102253982238
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Gson-10": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.00914805,
+    "issues": [],
+    "known": 0,
+    "n": 4,
+    "ns": [
+     56106909517,
+     40084064899
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.014213857,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     66870546734,
+     48359552723
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.009211478754878044,
+    "issues": [],
+    "known": 0,
+    "n": 14,
+    "ns": [
+     151735409965,
+     111969544148
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.00698343,
+    "issues": [],
+    "known": 0,
+    "n": 2,
+    "ns": [
+     33186833286,
+     31723217995
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.008005916,
+    "issues": [],
+    "known": 0,
+    "n": 5,
+    "ns": [
+     68406654557,
+     58271768884
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.007849614135921001,
+    "issues": [],
+    "known": 0,
+    "n": 5,
+    "ns": [
+     68406654557,
+     58271768884
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Gson-11": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.008395009,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     26716255453,
+     1876005536
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.00955102,
+    "issues": [],
+    "known": 0,
+    "n": 13,
+    "ns": [
+     42618959983,
+     1935383291
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.008070209063589573,
+    "issues": [],
+    "known": 0,
+    "n": 26,
+    "ns": [
+     86134850994,
+     11362199821
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.007130371,
+    "issues": [],
+    "known": 0,
+    "n": 5,
+    "ns": [
+     29436621894,
+     21510875890
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.008124154,
+    "issues": [],
+    "known": 0,
+    "n": 10,
+    "ns": [
+     41341684168,
+     29585886730
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.006624853238463402,
+    "issues": [],
+    "known": 0,
+    "n": 22,
+    "ns": [
+     83440367211,
+     54838261952
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Gson-12": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.007867192,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     49315513182,
+     22979713661
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.008758897,
+    "issues": [],
+    "known": 0,
+    "n": 12,
+    "ns": [
+     61864361602,
+     21946560192
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.007350638508796692,
+    "issues": [],
+    "known": 0,
+    "n": 31,
+    "ns": [
+     168433150276,
+     26563994843
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.007339509,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     57645419291,
+     48865762978
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.010349617,
+    "issues": [],
+    "known": 0,
+    "n": 10,
+    "ns": [
+     69648157076,
+     49672004510
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.006605316884815693,
+    "issues": [],
+    "known": 0,
+    "n": 17,
+    "ns": [
+     122405492616,
+     81925837013
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Gson-13": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.00804104,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     20957953546,
+     1972811889
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.008303053,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     23799415549,
+     1899372692
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.010487373918294907,
+    "issues": [],
+    "known": 0,
+    "n": 12,
+    "ns": [
+     44745987296,
+     2109066418
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.007921809,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     21355895188,
+     2186962729
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.008659337,
+    "issues": [],
+    "known": 0,
+    "n": 10,
+    "ns": [
+     30199266472,
+     2051990985
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.008724488317966461,
+    "issues": [],
+    "known": 0,
+    "n": 16,
+    "ns": [
+     51299423284,
+     2184390878
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Gson-14": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.009312704,
+    "issues": [],
+    "known": 0,
+    "n": 5,
+    "ns": [
+     16873621563,
+     1839665669
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.012730152,
+    "issues": [],
+    "known": 0,
+    "n": 11,
+    "ns": [
+     33656607409,
+     2147039786
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.011714931577444077,
+    "issues": [],
+    "known": 0,
+    "n": 28,
+    "ns": [
+     106383397301,
+     18335880249
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.009205649,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     29050106326,
+     34201195244
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.011820563,
+    "issues": [],
+    "known": 0,
+    "n": 11,
+    "ns": [
+     54897286471,
+     47088789034
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.0070602064952254295,
+    "issues": [],
+    "known": 0,
+    "n": 18,
+    "ns": [
+     82150640596,
+     80846425447
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Gson-15": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.006768995,
+    "issues": [],
+    "known": 0,
+    "n": 4,
+    "ns": [
+     25114710209,
+     12044672757
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.007263371,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     31187032874,
+     12087044012
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.00941962655633688,
+    "issues": [],
+    "known": 0,
+    "n": 10,
+    "ns": [
+     64899620589,
+     35530534233
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.007573162,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     23945932540,
+     1962285976
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.00818084,
+    "issues": [],
+    "known": 0,
+    "n": 11,
+    "ns": [
+     33245673902,
+     1897170355
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.008504973724484444,
+    "issues": [],
+    "known": 0,
+    "n": 23,
+    "ns": [
+     74877481787,
+     2249790220
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Gson-16": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.010441636,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     32925423222,
+     29276209021
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.012063644,
+    "issues": [],
+    "known": 0,
+    "n": 15,
+    "ns": [
+     89147313313,
+     68461339248
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.00942581333220005,
+    "issues": [],
+    "known": 0,
+    "n": 26,
+    "ns": [
+     162478135373,
+     131747614513
+    ],
+    "origin": "E27",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 1,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.008616525,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     46592928041,
+     40423430702
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.011732983,
+    "issues": [],
+    "known": 0,
+    "n": 12,
+    "ns": [
+     78364798282,
+     63803883670
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.009784761816263199,
+    "issues": [],
+    "known": 0,
+    "n": 25,
+    "ns": [
+     207582856075,
+     156534726214
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Gson-18": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.007562644,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     53267848501,
+     41586398109
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.008983382,
+    "issues": [],
+    "known": 0,
+    "n": 12,
+    "ns": [
+     88994454742,
+     71588633332
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.008682609535753727,
+    "issues": [],
+    "known": 0,
+    "n": 30,
+    "ns": [
+     329847723514,
+     233584630405
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.009154389,
+    "issues": [],
+    "known": 0,
+    "n": 10,
+    "ns": [
+     45745982217,
+     57319041313
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.01050647,
+    "issues": [],
+    "known": 0,
+    "n": 15,
+    "ns": [
+     77619756822,
+     72653877839
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.007979821413755417,
+    "issues": [],
+    "known": 0,
+    "n": 35,
+    "ns": [
+     280382961721,
+     221728995484
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Gson-2": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.006254433,
+    "issues": [],
+    "known": 0,
+    "n": 2,
+    "ns": [
+     21003776874,
+     16407203159
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.007299412,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     36853246813,
+     25444544852
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.008561561815440655,
+    "issues": [],
+    "known": 0,
+    "n": 14,
+    "ns": [
+     120623448319,
+     79928583435
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.006960989,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     50126618888,
+     45984593835
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.007217898,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     54721758264,
+     46401582041
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.008078920654952526,
+    "issues": [],
+    "known": 0,
+    "n": 14,
+    "ns": [
+     150926739323,
+     119092414687
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Gson-3": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.008890865,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     17074849487,
+     2045213495
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.011287657,
+    "issues": [],
+    "known": 0,
+    "n": 11,
+    "ns": [
+     32851892709,
+     2138250672
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.009275258518755436,
+    "issues": [],
+    "known": 0,
+    "n": 18,
+    "ns": [
+     69475900026,
+     2059795222
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.010791389,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     29250718524,
+     1862474728
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.014633376,
+    "issues": [],
+    "known": 0,
+    "n": 15,
+    "ns": [
+     51637463095,
+     10623974108
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.011484072543680668,
+    "issues": [],
+    "known": 0,
+    "n": 30,
+    "ns": [
+     123256245393,
+     21062179326
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Gson-4": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.017355955,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     17225713951,
+     1969755079
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.024899592,
+    "issues": [],
+    "known": 0,
+    "n": 10,
+    "ns": [
+     30012991309,
+     6363840614
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.015009108930826187,
+    "issues": [],
+    "known": 0,
+    "n": 26,
+    "ns": [
+     84206560914,
+     16069407734
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Gson-5": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.008711287,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     29143332127,
+     25173145808
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.011955904,
+    "issues": [],
+    "known": 0,
+    "n": 11,
+    "ns": [
+     46101098590,
+     39020909803
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.009574991650879383,
+    "issues": [],
+    "known": 0,
+    "n": 22,
+    "ns": [
+     91115285533,
+     61568081226
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.009468374,
+    "issues": [],
+    "known": 0,
+    "n": 9,
+    "ns": [
+     41938716748,
+     43830180071
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.013211024,
+    "issues": [],
+    "known": 0,
+    "n": 14,
+    "ns": [
+     65806866906,
+     69023931520
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.009759792126715183,
+    "issues": [],
+    "known": 0,
+    "n": 34,
+    "ns": [
+     194078464072,
+     190038292000
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Gson-8": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.008781027,
+    "issues": [],
+    "known": 0,
+    "n": 3,
+    "ns": [
+     8598016085,
+     1767155696
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.011536961,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     18608450819,
+     1934251022
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.0083366259932518,
+    "issues": [],
+    "known": 0,
+    "n": 13,
+    "ns": [
+     41822034610,
+     2034297520
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.011514432,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     19050886886,
+     6841167352
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.014377369,
+    "issues": [],
+    "known": 0,
+    "n": 9,
+    "ns": [
+     27381991657,
+     5759824869
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.009584019891917706,
+    "issues": [],
+    "known": 0,
+    "n": 21,
+    "ns": [
+     95157108471,
+     24542754531
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "Gson-9": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.009381182,
+    "issues": [],
+    "known": 0,
+    "n": 4,
+    "ns": [
+     12027105287,
+     2082364852
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.014154325,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     24074911807,
+     2069002454
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.010645121335983276,
+    "issues": [],
+    "known": 0,
+    "n": 19,
+    "ns": [
+     66499474797,
+     2332389661
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.009853207,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     17823225353,
+     2074737344
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.013285757,
+    "issues": [],
+    "known": 0,
+    "n": 11,
+    "ns": [
+     33064306036,
+     2087198044
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.011372694745659828,
+    "issues": [],
+    "known": 0,
+    "n": 26,
+    "ns": [
+     83910935788,
+     2420955260
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "JacksonCore-1": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.008971419,
+    "issues": [],
+    "known": 0,
+    "n": 5,
+    "ns": [
+     14410189033,
+     1855978991
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.012438392,
+    "issues": [],
+    "known": 0,
+    "n": 10,
+    "ns": [
+     29550922644,
+     1990799006
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.009285192005336285,
+    "issues": [],
+    "known": 0,
+    "n": 24,
+    "ns": [
+     78329144402,
+     2245734113
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.011479144,
+    "issues": [],
+    "known": 0,
+    "n": 10,
+    "ns": [
+     29480745387,
+     2147889507
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.017316028,
+    "issues": [],
+    "known": 0,
+    "n": 20,
+    "ns": [
+     58634117981,
+     2056176867
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.011221191845834255,
+    "issues": [],
+    "known": 0,
+    "n": 47,
+    "ns": [
+     152178043324,
+     2319305151
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "JacksonCore-10": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.007333931,
+    "issues": [],
+    "known": 0,
+    "n": 1,
+    "ns": [
+     3116362746,
+     1903468067
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.00824074,
+    "issues": [],
+    "known": 0,
+    "n": 3,
+    "ns": [
+     9188229761,
+     1938033591
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.007822267711162567,
+    "issues": [],
+    "known": 0,
+    "n": 5,
+    "ns": [
+     16086628606,
+     1931883114
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.010059913,
+    "issues": [],
+    "known": 0,
+    "n": 5,
+    "ns": [
+     17539750197,
+     10395435793
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.015441114,
+    "issues": [],
+    "known": 0,
+    "n": 12,
+    "ns": [
+     40655980694,
+     14316220176
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.009334946982562542,
+    "issues": [],
+    "known": 0,
+    "n": 24,
+    "ns": [
+     84374953574,
+     18857801997
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "JacksonCore-11": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.008159551,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     36098492398,
+     11884499542
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.010669213,
+    "issues": [],
+    "known": 0,
+    "n": 14,
+    "ns": [
+     85671123042,
+     25852533855
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.011118401773273945,
+    "issues": [],
+    "known": 0,
+    "n": 31,
+    "ns": [
+     154908279872,
+     38696850582
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.0090117,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     29349563058,
+     16841404193
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.011542345,
+    "issues": [],
+    "known": 0,
+    "n": 15,
+    "ns": [
+     57530411879,
+     32241654710
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.011241806671023369,
+    "issues": [],
+    "known": 0,
+    "n": 36,
+    "ns": [
+     134548796846,
+     49125172100
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "JacksonCore-13": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.008996245,
+    "issues": [],
+    "known": 0,
+    "n": 4,
+    "ns": [
+     12764951055,
+     1799533384
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.008957211,
+    "issues": [],
+    "known": 0,
+    "n": 10,
+    "ns": [
+     30479366287,
+     1838629834
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.007649197243154049,
+    "issues": [],
+    "known": 0,
+    "n": 26,
+    "ns": [
+     171352028675,
+     8130248696
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.008899608,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     26406039471,
+     5973135526
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.010767107,
+    "issues": [],
+    "known": 0,
+    "n": 13,
+    "ns": [
+     43110304179,
+     10367009239
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.006714092567563057,
+    "issues": [],
+    "known": 0,
+    "n": 20,
+    "ns": [
+     70986880461,
+     15888989847
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "JacksonCore-14": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.007739441,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     27002510764,
+     21629003965
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.010089683,
+    "issues": [],
+    "known": 0,
+    "n": 14,
+    "ns": [
+     56459493862,
+     37554637873
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.010510357096791267,
+    "issues": [],
+    "known": 0,
+    "n": 25,
+    "ns": [
+     127667762152,
+     87221982599
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.007616898,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     24420122004,
+     23627023774
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.007846929,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     29512150995,
+     27872824017
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.009005635045468807,
+    "issues": [],
+    "known": 0,
+    "n": 10,
+    "ns": [
+     52162800279,
+     42008227700
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "JacksonCore-15": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.00954511,
+    "issues": [],
+    "known": 0,
+    "n": 9,
+    "ns": [
+     41085851530,
+     44303432060
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.012432315,
+    "issues": [],
+    "known": 0,
+    "n": 17,
+    "ns": [
+     79807771216,
+     78991450926
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.009362874552607536,
+    "issues": [],
+    "known": 0,
+    "n": 40,
+    "ns": [
+     223107869754,
+     205305393350
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.009405608,
+    "issues": [],
+    "known": 0,
+    "n": 10,
+    "ns": [
+     43881694859,
+     29742883673
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.012921878,
+    "issues": [],
+    "known": 0,
+    "n": 20,
+    "ns": [
+     82072255316,
+     65777606462
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.008892890997231007,
+    "issues": [],
+    "known": 0,
+    "n": 47,
+    "ns": [
+     214777413966,
+     184148563598
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "JacksonCore-16": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.009045205,
+    "issues": [],
+    "known": 0,
+    "n": 3,
+    "ns": [
+     9491519499,
+     1929999541
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.008848926,
+    "issues": [],
+    "known": 0,
+    "n": 3,
+    "ns": [
+     9491519499,
+     1929999541
+    ],
+    "origin": "share10",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.0077905431389808655,
+    "issues": [],
+    "known": 0,
+    "n": 9,
+    "ns": [
+     40527455438,
+     2124389650
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.008190017,
+    "issues": [],
+    "known": 0,
+    "n": 2,
+    "ns": [
+     6163944535,
+     1950768075
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.011579593,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     21903851587,
+     1783327660
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.008431418798863888,
+    "issues": [],
+    "known": 0,
+    "n": 18,
+    "ns": [
+     59331305856,
+     1988819956
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "JacksonCore-18": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.007863786,
+    "issues": [],
+    "known": 0,
+    "n": 2,
+    "ns": [
+     7799422183,
+     1992336760
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.011900147,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     23157500892,
+     2049643858
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.010390997864305973,
+    "issues": [],
+    "known": 0,
+    "n": 14,
+    "ns": [
+     48548940230,
+     2393831434
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.011830725,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     35736190215,
+     16181977600
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.013545073,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     42642847157,
+     16510989887
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.012092635966837406,
+    "issues": [],
+    "known": 0,
+    "n": 20,
+    "ns": [
+     139834741338,
+     61639129558
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "JacksonCore-19": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.005915839225053787,
+    "issues": [],
+    "known": 0,
+    "n": 1,
+    "ns": [
+     3175976061,
+     2074996135
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.007719157,
+    "issues": [],
+    "known": 0,
+    "n": 3,
+    "ns": [
+     10339610991,
+     6706730420
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.008213084,
+    "issues": [],
+    "known": 0,
+    "n": 4,
+    "ns": [
+     13859508114,
+     6487095592
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.007578409276902676,
+    "issues": [],
+    "known": 0,
+    "n": 14,
+    "ns": [
+     74423699248,
+     32712943872
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "JacksonCore-2": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0,
+    "issues": [],
+    "known": 0,
+    "n": 0,
+    "ns": [
+     0,
+     0
+    ],
+    "origin": "empty",
+    "passed": 0,
+    "retained": true,
+    "session": null,
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.015176324,
+    "issues": [],
+    "known": 0,
+    "n": 5,
+    "ns": [
+     41928864666,
+     27301809572
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.018309801,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     53790005842,
+     46711486711
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.010492906905710697,
+    "issues": [],
+    "known": 0,
+    "n": 14,
+    "ns": [
+     120593669221,
+     66451287362
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "JacksonCore-20": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.009137146,
+    "issues": [],
+    "known": 0,
+    "n": 9,
+    "ns": [
+     28388348114,
+     2500758984
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.01055779,
+    "issues": [],
+    "known": 0,
+    "n": 13,
+    "ns": [
+     39184860794,
+     1952840348
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.007054544053971767,
+    "issues": [],
+    "known": 0,
+    "n": 31,
+    "ns": [
+     103086488202,
+     2363273551
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.008675299,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     23372868182,
+     1885404769
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.010013371,
+    "issues": [],
+    "known": 0,
+    "n": 12,
+    "ns": [
+     37229119265,
+     1929801379
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.006759225390851498,
+    "issues": [],
+    "known": 0,
+    "n": 24,
+    "ns": [
+     77914481649,
+     2309573922
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "JacksonCore-21": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.008652895,
+    "issues": [],
+    "known": 0,
+    "n": 3,
+    "ns": [
+     9546187065,
+     1825098261
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.009200823,
+    "issues": [],
+    "known": 0,
+    "n": 4,
+    "ns": [
+     12718212145,
+     2077367393
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.008540681563317776,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     21118454716,
+     1899945032
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.012973069,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     29456443443,
+     11501507312
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.017752897,
+    "issues": [],
+    "known": 0,
+    "n": 15,
+    "ns": [
+     51372075097,
+     17259504658
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.011397677473723888,
+    "issues": [],
+    "known": 0,
+    "n": 29,
+    "ns": [
+     128427072703,
+     35125026273
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "JacksonCore-22": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.008815272,
+    "issues": [],
+    "known": 0,
+    "n": 2,
+    "ns": [
+     6134410244,
+     1851970944
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.01149197,
+    "issues": [],
+    "known": 0,
+    "n": 4,
+    "ns": [
+     12882233085,
+     1904811891
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.010658372193574905,
+    "issues": [],
+    "known": 0,
+    "n": 22,
+    "ns": [
+     82334403126,
+     2222146628
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.014754613,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     23225667534,
+     1949023405
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.025426084,
+    "issues": [],
+    "known": 0,
+    "n": 14,
+    "ns": [
+     51898585531,
+     1916592308
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.01192518975585699,
+    "issues": [],
+    "known": 0,
+    "n": 34,
+    "ns": [
+     139799697033,
+     14806671573
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "JacksonCore-25": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.008151105,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     26013604381,
+     1982825175
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.009301705,
+    "issues": [],
+    "known": 0,
+    "n": 12,
+    "ns": [
+     40044944617,
+     2239894980
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.0073885489255189896,
+    "issues": [],
+    "known": 0,
+    "n": 26,
+    "ns": [
+     88024066469,
+     2358303201
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.007283616,
+    "issues": [],
+    "known": 1,
+    "n": 5,
+    "ns": [
+     67607981787,
+     96677177755
+    ],
+    "origin": "E28",
+    "passed": 2,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 1,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.007828399,
+    "issues": [],
+    "known": 1,
+    "n": 7,
+    "ns": [
+     99291879420,
+     83559762142
+    ],
+    "origin": "E28",
+    "passed": 2,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 1,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.006201590411365032,
+    "issues": [],
+    "known": 2,
+    "n": 15,
+    "ns": [
+     336215142387,
+     281381764478
+    ],
+    "origin": "E27",
+    "passed": 7,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 5,
+    "wrong": 0
+   }
+  },
+  "JacksonCore-26": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.009567541,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     22058151344,
+     5586981006
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.011998871,
+    "issues": [],
+    "known": 0,
+    "n": 13,
+    "ns": [
+     70971889268,
+     12773054734
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.012333434075117111,
+    "issues": [],
+    "known": 0,
+    "n": 34,
+    "ns": [
+     216381692617,
+     46756732262
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.00977897,
+    "issues": [],
+    "known": 0,
+    "n": 10,
+    "ns": [
+     56923063532,
+     12455245336
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.012957154,
+    "issues": [],
+    "known": 0,
+    "n": 18,
+    "ns": [
+     82017479531,
+     12969840013
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.009184066206216812,
+    "issues": [],
+    "known": 0,
+    "n": 40,
+    "ns": [
+     263212631751,
+     59339048907
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "JacksonCore-3": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.00867805,
+    "issues": [],
+    "known": 0,
+    "n": 9,
+    "ns": [
+     56586259344,
+     29966413776
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.011210717,
+    "issues": [
+     "B0_status_3",
+     "B0_deadline_3",
+     "B0_timeout_3",
+     "B3_disagreement_3"
+    ],
+    "known": 0,
+    "n": 18,
+    "ns": [
+     306319551119,
+     73196601693
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 1,
+    "timeouts": 1,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.008116279728710651,
+    "issues": [
+     "B0_status_3",
+     "B0_deadline_3",
+     "B0_timeout_3",
+     "B3_disagreement_3"
+    ],
+    "known": 0,
+    "n": 40,
+    "ns": [
+     454121872245,
+     128545497419
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 1,
+    "timeouts": 1,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.00797074,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     87007563762,
+     59927279406
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.009171196,
+    "issues": [],
+    "known": 0,
+    "n": 13,
+    "ns": [
+     129625839190,
+     90119421419
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.006992805749177933,
+    "issues": [],
+    "known": 0,
+    "n": 21,
+    "ns": [
+     237846124208,
+     156860236849
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "JacksonCore-4": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.008050432,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     52759335283,
+     42431013179
+    ],
+    "origin": "E28",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 1,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.010573044,
+    "issues": [],
+    "known": 0,
+    "n": 17,
+    "ns": [
+     93795492295,
+     87069945993
+    ],
+    "origin": "E28",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 1,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.010144299827516079,
+    "issues": [],
+    "known": 0,
+    "n": 36,
+    "ns": [
+     316632448712,
+     240216002945
+    ],
+    "origin": "E27",
+    "passed": 4,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 4,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.008727036,
+    "issues": [],
+    "known": 0,
+    "n": 10,
+    "ns": [
+     238250839378,
+     322745485509
+    ],
+    "origin": "E28",
+    "passed": 4,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 4,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.010708393,
+    "issues": [],
+    "known": 0,
+    "n": 17,
+    "ns": [
+     319876684482,
+     371454378906
+    ],
+    "origin": "E28",
+    "passed": 4,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 4,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.00939722266048193,
+    "issues": [],
+    "known": 0,
+    "n": 36,
+    "ns": [
+     798007482478,
+     761353277134
+    ],
+    "origin": "E27",
+    "passed": 7,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 7,
+    "wrong": 0
+   }
+  },
+  "JacksonCore-5": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.007829462,
+    "issues": [],
+    "known": 1,
+    "n": 6,
+    "ns": [
+     49610838464,
+     53857831612
+    ],
+    "origin": "E28",
+    "passed": 2,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 1,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.008324413,
+    "issues": [],
+    "known": 2,
+    "n": 8,
+    "ns": [
+     86006348256,
+     82381874156
+    ],
+    "origin": "E28",
+    "passed": 3,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 1,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.006284791976213455,
+    "issues": [],
+    "known": 2,
+    "n": 16,
+    "ns": [
+     171301734406,
+     262369575825
+    ],
+    "origin": "E27",
+    "passed": 3,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 1,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.009921072,
+    "issues": [],
+    "known": 2,
+    "n": 10,
+    "ns": [
+     146020013550,
+     112628781292
+    ],
+    "origin": "E28",
+    "passed": 2,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.01106675,
+    "issues": [],
+    "known": 2,
+    "n": 16,
+    "ns": [
+     244465527966,
+     162403024815
+    ],
+    "origin": "E28",
+    "passed": 3,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 1,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.007165912538766861,
+    "issues": [],
+    "known": 2,
+    "n": 25,
+    "ns": [
+     433627439091,
+     322376538692
+    ],
+    "origin": "E27",
+    "passed": 3,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 1,
+    "wrong": 0
+   }
+  },
+  "JacksonCore-6": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.008617692,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     23585912531,
+     1815738180
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.010777317,
+    "issues": [],
+    "known": 0,
+    "n": 14,
+    "ns": [
+     45193833937,
+     1905550479
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.007434495724737644,
+    "issues": [],
+    "known": 0,
+    "n": 24,
+    "ns": [
+     82565152243,
+     2047181390
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.008171323,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     21436441235,
+     1751205702
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.008957069,
+    "issues": [],
+    "known": 0,
+    "n": 10,
+    "ns": [
+     32813559400,
+     1933391054
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.006608046591281891,
+    "issues": [],
+    "known": 0,
+    "n": 15,
+    "ns": [
+     56183653679,
+     3845381427
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "JacksonCore-7": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.008837071,
+    "issues": [],
+    "known": 0,
+    "n": 8,
+    "ns": [
+     26909839200,
+     2296794768
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.009796332,
+    "issues": [],
+    "known": 0,
+    "n": 12,
+    "ns": [
+     42502300297,
+     11362694939
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.007628846913576126,
+    "issues": [],
+    "known": 0,
+    "n": 21,
+    "ns": [
+     77211428580,
+     21017755935
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.008822328,
+    "issues": [],
+    "known": 0,
+    "n": 10,
+    "ns": [
+     36154585354,
+     10577291629
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.009825232,
+    "issues": [],
+    "known": 0,
+    "n": 14,
+    "ns": [
+     54888384034,
+     19636481474
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.008204304613173008,
+    "issues": [],
+    "known": 0,
+    "n": 33,
+    "ns": [
+     120715644502,
+     26055829676
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  },
+  "JacksonCore-8": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.008071299,
+    "issues": [],
+    "known": 0,
+    "n": 6,
+    "ns": [
+     46737302363,
+     41275371423
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.01088223,
+    "issues": [],
+    "known": 0,
+    "n": 12,
+    "ns": [
+     77412108955,
+     67417867870
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.009346216917037964,
+    "issues": [],
+    "known": 1,
+    "n": 31,
+    "ns": [
+     279376203507,
+     253149429268
+    ],
+    "origin": "E27",
+    "passed": 3,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 2,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.008172401,
+    "issues": [],
+    "known": 1,
+    "n": 7,
+    "ns": [
+     88804587482,
+     168646610397
+    ],
+    "origin": "E28",
+    "passed": 1,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.009787362,
+    "issues": [],
+    "known": 1,
+    "n": 12,
+    "ns": [
+     168303084964,
+     172581140083
+    ],
+    "origin": "E28",
+    "passed": 4,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 1,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 3,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.00865646917372942,
+    "issues": [],
+    "known": 1,
+    "n": 23,
+    "ns": [
+     391637164323,
+     376768006074
+    ],
+    "origin": "E27",
+    "passed": 11,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 10,
+    "wrong": 0
+   }
+  },
+  "JacksonCore-9": {
+   "deepseek10": {
+    "fallback": 0,
+    "fee": 0.012222449,
+    "issues": [],
+    "known": 0,
+    "n": 5,
+    "ns": [
+     15258874046,
+     2049572397
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek20": {
+    "fallback": 0,
+    "fee": 0.016540837,
+    "issues": [],
+    "known": 0,
+    "n": 9,
+    "ns": [
+     28171337409,
+     2219870233
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "deepseek50": {
+    "fallback": 0,
+    "fee": 0.016197171062231064,
+    "issues": [],
+    "known": 0,
+    "n": 27,
+    "ns": [
+     89460721529,
+     2791715632
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen10": {
+    "fallback": 0,
+    "fee": 0.009767895,
+    "issues": [],
+    "known": 0,
+    "n": 3,
+    "ns": [
+     8996304742,
+     1965542722
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen20": {
+    "fallback": 0,
+    "fee": 0.015746952,
+    "issues": [],
+    "known": 0,
+    "n": 7,
+    "ns": [
+     26087392560,
+     15719907569
+    ],
+    "origin": "E28",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-23T02:28:16.756703+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   },
+   "qwen50": {
+    "fallback": 0,
+    "fee": 0.009709482081234455,
+    "issues": [],
+    "known": 0,
+    "n": 14,
+    "ns": [
+     54417365566,
+     21784341650
+    ],
+    "origin": "E27",
+    "passed": 0,
+    "retained": true,
+    "session": "2026-12-19T14:06:23.927759+00:00",
+    "slower": 0,
+    "timeout_flags": 0,
+    "timeouts": 0,
+    "unknown": 0,
+    "wrong": 0
+   }
+  }
+ },
+ "run": "run_20261223_c9b9ca7a",
+ "seal": "4b9f3e35bffa14d1765459b3740cfc1ca59b068a15a7219111369e5fdbe62df7",
+ "sets": {
+  "all": [
+   "Codec-1",
+   "Codec-10",
+   "Codec-11",
+   "Codec-12",
+   "Codec-13",
+   "Codec-14",
+   "Codec-15",
+   "Codec-16",
+   "Codec-17",
+   "Codec-18",
+   "Codec-2",
+   "Codec-3",
+   "Codec-4",
+   "Codec-5",
+   "Codec-6",
+   "Codec-7",
+   "Codec-8",
+   "Codec-9",
+   "Csv-1",
+   "Csv-10",
+   "Csv-11",
+   "Csv-12",
+   "Csv-13",
+   "Csv-14",
+   "Csv-15",
+   "Csv-16",
+   "Csv-2",
+   "Csv-3",
+   "Csv-4",
+   "Csv-5",
+   "Csv-7",
+   "Csv-8",
+   "Csv-9",
+   "Gson-1",
+   "Gson-10",
+   "Gson-11",
+   "Gson-12",
+   "Gson-13",
+   "Gson-14",
+   "Gson-15",
+   "Gson-16",
+   "Gson-18",
+   "Gson-2",
+   "Gson-3",
+   "Gson-4",
+   "Gson-5",
+   "Gson-8",
+   "Gson-9",
+   "JacksonCore-1",
+   "JacksonCore-10",
+   "JacksonCore-11",
+   "JacksonCore-13",
+   "JacksonCore-14",
+   "JacksonCore-15",
+   "JacksonCore-16",
+   "JacksonCore-18",
+   "JacksonCore-19",
+   "JacksonCore-2",
+   "JacksonCore-20",
+   "JacksonCore-21",
+   "JacksonCore-22",
+   "JacksonCore-25",
+   "JacksonCore-26",
+   "JacksonCore-3",
+   "JacksonCore-4",
+   "JacksonCore-5",
+   "JacksonCore-6",
+   "JacksonCore-7",
+   "JacksonCore-8",
+   "JacksonCore-9"
+  ],
+  "both10": [
+   "Codec-1",
+   "Codec-12",
+   "Codec-15",
+   "Codec-16",
+   "Codec-17",
+   "Codec-18",
+   "Codec-2",
+   "Codec-3",
+   "Codec-4",
+   "Codec-5",
+   "Codec-6",
+   "Codec-7",
+   "Codec-9",
+   "Csv-1",
+   "Csv-10",
+   "Csv-11",
+   "Csv-12",
+   "Csv-13",
+   "Csv-14",
+   "Csv-15",
+   "Csv-16",
+   "Csv-2",
+   "Csv-3",
+   "Csv-4",
+   "Csv-7",
+   "Csv-8",
+   "Csv-9",
+   "Gson-1",
+   "Gson-10",
+   "Gson-11",
+   "Gson-12",
+   "Gson-13",
+   "Gson-14",
+   "Gson-15",
+   "Gson-16",
+   "Gson-18",
+   "Gson-2",
+   "Gson-3",
+   "Gson-5",
+   "Gson-8",
+   "Gson-9",
+   "JacksonCore-1",
+   "JacksonCore-10",
+   "JacksonCore-11",
+   "JacksonCore-13",
+   "JacksonCore-14",
+   "JacksonCore-15",
+   "JacksonCore-16",
+   "JacksonCore-18",
+   "JacksonCore-20",
+   "JacksonCore-21",
+   "JacksonCore-22",
+   "JacksonCore-25",
+   "JacksonCore-26",
+   "JacksonCore-3",
+   "JacksonCore-4",
+   "JacksonCore-5",
+   "JacksonCore-6",
+   "JacksonCore-7",
+   "JacksonCore-8",
+   "JacksonCore-9"
+  ],
+  "both20": [
+   "Codec-1",
+   "Codec-12",
+   "Codec-15",
+   "Codec-16",
+   "Codec-17",
+   "Codec-18",
+   "Codec-2",
+   "Codec-3",
+   "Codec-4",
+   "Codec-5",
+   "Codec-6",
+   "Codec-7",
+   "Codec-9",
+   "Csv-1",
+   "Csv-10",
+   "Csv-11",
+   "Csv-12",
+   "Csv-13",
+   "Csv-14",
+   "Csv-15",
+   "Csv-16",
+   "Csv-2",
+   "Csv-3",
+   "Csv-4",
+   "Csv-5",
+   "Csv-7",
+   "Csv-8",
+   "Csv-9",
+   "Gson-1",
+   "Gson-10",
+   "Gson-11",
+   "Gson-12",
+   "Gson-13",
+   "Gson-14",
+   "Gson-15",
+   "Gson-16",
+   "Gson-18",
+   "Gson-2",
+   "Gson-3",
+   "Gson-5",
+   "Gson-8",
+   "Gson-9",
+   "JacksonCore-1",
+   "JacksonCore-10",
+   "JacksonCore-11",
+   "JacksonCore-13",
+   "JacksonCore-14",
+   "JacksonCore-15",
+   "JacksonCore-16",
+   "JacksonCore-18",
+   "JacksonCore-20",
+   "JacksonCore-21",
+   "JacksonCore-22",
+   "JacksonCore-25",
+   "JacksonCore-26",
+   "JacksonCore-3",
+   "JacksonCore-4",
+   "JacksonCore-5",
+   "JacksonCore-6",
+   "JacksonCore-7",
+   "JacksonCore-8",
+   "JacksonCore-9"
+  ],
+  "both50": [
+   "Codec-1",
+   "Codec-10",
+   "Codec-12",
+   "Codec-15",
+   "Codec-16",
+   "Codec-17",
+   "Codec-18",
+   "Codec-2",
+   "Codec-3",
+   "Codec-4",
+   "Codec-5",
+   "Codec-6",
+   "Codec-7",
+   "Codec-8",
+   "Codec-9",
+   "Csv-1",
+   "Csv-10",
+   "Csv-11",
+   "Csv-12",
+   "Csv-13",
+   "Csv-14",
+   "Csv-15",
+   "Csv-16",
+   "Csv-2",
+   "Csv-3",
+   "Csv-4",
+   "Csv-5",
+   "Csv-7",
+   "Csv-8",
+   "Csv-9",
+   "Gson-1",
+   "Gson-10",
+   "Gson-11",
+   "Gson-12",
+   "Gson-13",
+   "Gson-14",
+   "Gson-15",
+   "Gson-16",
+   "Gson-18",
+   "Gson-2",
+   "Gson-3",
+   "Gson-5",
+   "Gson-8",
+   "Gson-9",
+   "JacksonCore-1",
+   "JacksonCore-10",
+   "JacksonCore-11",
+   "JacksonCore-13",
+   "JacksonCore-14",
+   "JacksonCore-15",
+   "JacksonCore-16",
+   "JacksonCore-18",
+   "JacksonCore-19",
+   "JacksonCore-20",
+   "JacksonCore-21",
+   "JacksonCore-22",
+   "JacksonCore-25",
+   "JacksonCore-26",
+   "JacksonCore-3",
+   "JacksonCore-4",
+   "JacksonCore-5",
+   "JacksonCore-6",
+   "JacksonCore-7",
+   "JacksonCore-8",
+   "JacksonCore-9"
+  ],
+  "common": [
+   "Codec-1",
+   "Codec-12",
+   "Codec-15",
+   "Codec-16",
+   "Codec-17",
+   "Codec-18",
+   "Codec-2",
+   "Codec-3",
+   "Codec-4",
+   "Codec-5",
+   "Codec-6",
+   "Codec-7",
+   "Codec-9",
+   "Csv-1",
+   "Csv-10",
+   "Csv-11",
+   "Csv-12",
+   "Csv-13",
+   "Csv-14",
+   "Csv-15",
+   "Csv-16",
+   "Csv-2",
+   "Csv-3",
+   "Csv-4",
+   "Csv-7",
+   "Csv-8",
+   "Csv-9",
+   "Gson-1",
+   "Gson-10",
+   "Gson-11",
+   "Gson-12",
+   "Gson-13",
+   "Gson-14",
+   "Gson-15",
+   "Gson-16",
+   "Gson-18",
+   "Gson-2",
+   "Gson-3",
+   "Gson-5",
+   "Gson-8",
+   "Gson-9",
+   "JacksonCore-1",
+   "JacksonCore-10",
+   "JacksonCore-11",
+   "JacksonCore-13",
+   "JacksonCore-14",
+   "JacksonCore-15",
+   "JacksonCore-16",
+   "JacksonCore-18",
+   "JacksonCore-20",
+   "JacksonCore-21",
+   "JacksonCore-22",
+   "JacksonCore-25",
+   "JacksonCore-26",
+   "JacksonCore-3",
+   "JacksonCore-4",
+   "JacksonCore-5",
+   "JacksonCore-6",
+   "JacksonCore-7",
+   "JacksonCore-8",
+   "JacksonCore-9"
+  ],
+  "fresh": [
+   "Codec-1",
+   "Codec-12",
+   "Codec-15",
+   "Codec-16",
+   "Codec-17",
+   "Codec-2",
+   "Codec-3",
+   "Codec-5",
+   "Codec-6",
+   "Codec-9",
+   "Csv-1",
+   "Csv-10",
+   "Csv-11",
+   "Csv-13",
+   "Csv-15",
+   "Csv-16",
+   "Csv-2",
+   "Csv-3",
+   "Csv-8",
+   "Csv-9",
+   "Gson-1",
+   "Gson-11",
+   "Gson-12",
+   "Gson-13",
+   "Gson-14",
+   "Gson-15",
+   "Gson-16",
+   "Gson-18",
+   "Gson-2",
+   "Gson-3",
+   "Gson-5",
+   "Gson-8",
+   "Gson-9",
+   "JacksonCore-1",
+   "JacksonCore-10",
+   "JacksonCore-11",
+   "JacksonCore-13",
+   "JacksonCore-14",
+   "JacksonCore-15",
+   "JacksonCore-18",
+   "JacksonCore-20",
+   "JacksonCore-21",
+   "JacksonCore-22",
+   "JacksonCore-25",
+   "JacksonCore-26",
+   "JacksonCore-3",
+   "JacksonCore-4",
+   "JacksonCore-5",
+   "JacksonCore-6",
+   "JacksonCore-7",
+   "JacksonCore-8",
+   "JacksonCore-9"
+  ]
+ },
+ "supported": false
+}

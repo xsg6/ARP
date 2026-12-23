@@ -1,0 +1,15 @@
+{
+  "run_id": "run_20261223_c9b9ca7a",
+  "trace_id": "experiment-bridge/2026-12-23_run01",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "inherited",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e30codeaudit",
+  "reviewer_cwd": "work/dev-screen-20261215/e30",
+  "prompt": "ARIS experiment-bridge 同系列独立上下文暂定代码检查。只读 work/dev-screen-20261215/e30 的 PLAN.md、lock.json、paired.py，必要时看 e28/report.py 和 e27/check.py 的字段定义。检查配对、交集、付费、空池和不利结果计入、预登记和重采样实现。勿查看真实结果、运行分析、修改文件或访问服务器和其他数据。中文 220 字内，给可执行性 /10 和 ready、almost 或 not ready 判决，报告阻断点。"
+}

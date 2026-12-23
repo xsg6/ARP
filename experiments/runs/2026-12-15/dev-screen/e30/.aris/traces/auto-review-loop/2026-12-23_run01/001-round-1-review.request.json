@@ -1,0 +1,15 @@
+{
+  "run_id": "run_20261223_c9b9ca7a",
+  "trace_id": "auto-review-loop/2026-12-23_run01",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "inherited",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e30results",
+  "reviewer_cwd": "work/dev-screen-20261215/e30",
+  "prompt": "ARIS auto-review-loop 同系列独立上下文暂定复核。仅只读 work/dev-screen-20261215/e30 计划、脚本、配对结果、表和图，必要时只读 e28 已封存开发材料。请核对跨生成器差、配对分母、重采样、费用、全部/交集、历史数据和超时处理及结论。可用本机 Python -B 只读检查。不得修改文件、访问独立数据/其他材料、服务器或外传。请分别给开发归档与发表证据 /10 及 ready、almost 或 not ready，中文 300 字内列出须修正项。"
+}

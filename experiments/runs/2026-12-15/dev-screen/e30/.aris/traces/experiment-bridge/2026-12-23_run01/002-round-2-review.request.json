@@ -1,0 +1,15 @@
+{
+  "run_id": "run_20261223_c9b9ca7a",
+  "trace_id": "experiment-bridge/2026-12-23_run01",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "inherited",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e30codeaudit",
+  "reviewer_cwd": "work/dev-screen-20261215/e30",
+  "prompt": "只读复查修改后的 e30/paired.py。已保留跨会话诊断并限制同会话子集，分列阶段和终态超时，修正单项目删一以及主差为零或缺失。请核对是否还存在阻断点，勿访问其他材料或运行分析。中文 120 字内，给分及判决。"
+}

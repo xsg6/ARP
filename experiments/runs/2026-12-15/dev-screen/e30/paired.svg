@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="888" viewBox="0 0 1140 888"><title>E30 生成器间的节时率配对差</title><desc>同档节时率以 DeepSeek 较高。10 次到 20 次的增幅差在三个范围的区间均跨零。</desc><rect width="100%" height="100%" fill="white"/><g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="26" y="40" font-size="27" text-anchor="start" fill="#1E3548" font-weight="bold">相同缺陷上的节时率差值</text>
+<text x="1100" y="40" font-size="20" text-anchor="end" fill="#496275" font-weight="normal">Qwen 减 DeepSeek  ·  单位为百分点</text>
+<path d="M25 62 L1110 62" stroke="#1E3548" stroke-width="2"/>
+<text x="26" y="103" font-size="22" text-anchor="start" fill="#18598A" font-weight="bold">(a)  同一生成次数下的差值</text>
+<text x="1102" y="103" font-size="18" text-anchor="end" fill="#496275" font-weight="normal">点估计与 95% 区间</text>
+<path d="M340.0 124 L340.0 441" stroke="#C7D5DF" stroke-width="1"/>
+<text x="340.0" y="468" font-size="18" text-anchor="middle" fill="#496275" font-weight="normal">−40</text>
+<path d="M424.0 124 L424.0 441" stroke="#C7D5DF" stroke-width="1"/>
+<text x="424.0" y="468" font-size="18" text-anchor="middle" fill="#496275" font-weight="normal">−30</text>
+<path d="M508.0 124 L508.0 441" stroke="#C7D5DF" stroke-width="1"/>
+<text x="508.0" y="468" font-size="18" text-anchor="middle" fill="#496275" font-weight="normal">−20</text>
+<path d="M592.0 124 L592.0 441" stroke="#C7D5DF" stroke-width="1"/>
+<text x="592.0" y="468" font-size="18" text-anchor="middle" fill="#496275" font-weight="normal">−10</text>
+<path d="M676.0 124 L676.0 441" stroke="#496275" stroke-width="1.8"/>
+<text x="676.0" y="468" font-size="18" text-anchor="middle" fill="#496275" font-weight="normal">0</text>
+<path d="M760.0 124 L760.0 441" stroke="#C7D5DF" stroke-width="1"/>
+<text x="760.0" y="468" font-size="18" text-anchor="middle" fill="#496275" font-weight="normal">10</text>
+<path d="M844.0 124 L844.0 441" stroke="#C7D5DF" stroke-width="1"/>
+<text x="844.0" y="468" font-size="18" text-anchor="middle" fill="#496275" font-weight="normal">20</text>
+<text x="26" y="179" font-size="20" text-anchor="start" fill="#1E3548" font-weight="bold">10 次</text>
+<text x="116" y="158" font-size="18" text-anchor="start" fill="#496275" font-weight="normal">全部（70）</text>
+<path d="M381.94422689408844 151 L598.1680621401292 151" stroke="#18598A" stroke-width="3"/>
+<path d="M381.94422689408844 144 L381.94422689408844 158" stroke="#18598A" stroke-width="2"/>
+<path d="M598.1680621401292 144 L598.1680621401292 158" stroke="#18598A" stroke-width="2"/>
+<circle cx="489.94826193098123" cy="151" r="6" stroke="#18598A" stroke-width="2.5" fill="#18598A"/>
+<text x="1102" y="158" font-size="19" text-anchor="end" fill="#1E3548" font-weight="normal">−22.15 [−35.01, −9.27]</text>
+<text x="116" y="204" font-size="18" text-anchor="start" fill="#496275" font-weight="normal">双方非空（61）</text>
+<path d="M371.97259479205303 197 L605.3792278914088 197" stroke="#18598A" stroke-width="3"/>
+<path d="M371.97259479205303 190 L371.97259479205303 204" stroke="#18598A" stroke-width="2"/>
+<path d="M605.3792278914088 190 L605.3792278914088 204" stroke="#18598A" stroke-width="2"/>
+<circle cx="488.5264514621599" cy="197" r="6" stroke="#18598A" stroke-width="2.5" fill="white"/>
+<text x="1102" y="204" font-size="19" text-anchor="end" fill="#1E3548" font-weight="normal">−22.32 [−36.19, −8.41]</text>
+<path d="M25 228 L1110 228" stroke="#C7D5DF" stroke-width="1"/>
+<text x="26" y="287" font-size="20" text-anchor="start" fill="#1E3548" font-weight="bold">20 次</text>
+<text x="116" y="266" font-size="18" text-anchor="start" fill="#496275" font-weight="normal">全部（70）</text>
+<path d="M449.0210701427173 259 L618.5885162308205 259" stroke="#18598A" stroke-width="3"/>
+<path d="M449.0210701427173 252 L449.0210701427173 266" stroke="#18598A" stroke-width="2"/>
+<path d="M618.5885162308205 252 L618.5885162308205 266" stroke="#18598A" stroke-width="2"/>
+<circle cx="530.3393416804296" cy="259" r="6" stroke="#18598A" stroke-width="2.5" fill="#18598A"/>
+<text x="1102" y="266" font-size="19" text-anchor="end" fill="#1E3548" font-weight="normal">−17.34 [−27.02, −6.83]</text>
+<text x="116" y="312" font-size="18" text-anchor="start" fill="#496275" font-weight="normal">双方非空（62）</text>
+<path d="M449.8467022497594 305 L620.6041822435392 305" stroke="#18598A" stroke-width="3"/>
+<path d="M449.8467022497594 298 L449.8467022497594 312" stroke="#18598A" stroke-width="2"/>
+<path d="M620.6041822435392 298 L620.6041822435392 312" stroke="#18598A" stroke-width="2"/>
+<circle cx="533.0534314406418" cy="305" r="6" stroke="#18598A" stroke-width="2.5" fill="white"/>
+<text x="1102" y="312" font-size="19" text-anchor="end" fill="#1E3548" font-weight="normal">−17.02 [−26.92, −6.59]</text>
+<path d="M25 336 L1110 336" stroke="#C7D5DF" stroke-width="1"/>
+<text x="26" y="395" font-size="20" text-anchor="start" fill="#1E3548" font-weight="bold">50 次</text>
+<text x="116" y="374" font-size="18" text-anchor="start" fill="#496275" font-weight="normal">全部（70）</text>
+<path d="M472.0983614764514 367 L624.5490572817839 367" stroke="#18598A" stroke-width="3"/>
+<path d="M472.0983614764514 360 L472.0983614764514 374" stroke="#18598A" stroke-width="2"/>
+<path d="M624.5490572817839 360 L624.5490572817839 374" stroke="#18598A" stroke-width="2"/>
+<circle cx="545.1638788565731" cy="367" r="6" stroke="#18598A" stroke-width="2.5" fill="#18598A"/>
+<text x="1102" y="374" font-size="19" text-anchor="end" fill="#1E3548" font-weight="normal">−15.58 [−24.27, −6.13]</text>
+<text x="116" y="420" font-size="18" text-anchor="start" fill="#496275" font-weight="normal">双方非空（65）</text>
+<path d="M465.1596092682614 413 L621.8272593607765 413" stroke="#18598A" stroke-width="3"/>
+<path d="M465.1596092682614 406 L465.1596092682614 420" stroke="#18598A" stroke-width="2"/>
+<path d="M621.8272593607765 406 L621.8272593607765 420" stroke="#18598A" stroke-width="2"/>
+<circle cx="541.2624454049036" cy="413" r="6" stroke="#18598A" stroke-width="2.5" fill="white"/>
+<text x="1102" y="420" font-size="19" text-anchor="end" fill="#1E3548" font-weight="normal">−16.04 [−25.10, −6.45]</text>
+<path d="M25 493 L1110 493" stroke="#1E3548" stroke-width="1"/>
+<text x="26" y="534" font-size="22" text-anchor="start" fill="#006B5E" font-weight="bold">(b)  从 10 次到 20 次，两种生成器的节时率增幅之差</text>
+<path d="M340.0 557 L340.0 716" stroke="#C7D5DF" stroke-width="1"/>
+<text x="340.0" y="743" font-size="18" text-anchor="middle" fill="#496275" font-weight="normal">−40</text>
+<path d="M424.0 557 L424.0 716" stroke="#C7D5DF" stroke-width="1"/>
+<text x="424.0" y="743" font-size="18" text-anchor="middle" fill="#496275" font-weight="normal">−30</text>
+<path d="M508.0 557 L508.0 716" stroke="#C7D5DF" stroke-width="1"/>
+<text x="508.0" y="743" font-size="18" text-anchor="middle" fill="#496275" font-weight="normal">−20</text>
+<path d="M592.0 557 L592.0 716" stroke="#C7D5DF" stroke-width="1"/>
+<text x="592.0" y="743" font-size="18" text-anchor="middle" fill="#496275" font-weight="normal">−10</text>
+<path d="M676.0 557 L676.0 716" stroke="#496275" stroke-width="1.8"/>
+<text x="676.0" y="743" font-size="18" text-anchor="middle" fill="#496275" font-weight="normal">0</text>
+<path d="M760.0 557 L760.0 716" stroke="#C7D5DF" stroke-width="1"/>
+<text x="760.0" y="743" font-size="18" text-anchor="middle" fill="#496275" font-weight="normal">10</text>
+<path d="M844.0 557 L844.0 716" stroke="#C7D5DF" stroke-width="1"/>
+<text x="844.0" y="743" font-size="18" text-anchor="middle" fill="#496275" font-weight="normal">20</text>
+<text x="26" y="593" font-size="19" text-anchor="start" fill="#1E3548" font-weight="normal">全部缺陷（70）</text>
+<path d="M635.154815753978 586 L796.7982588322271 586" stroke="#006B5E" stroke-width="3"/>
+<path d="M635.154815753978 579 L635.154815753978 593" stroke="#006B5E" stroke-width="2"/>
+<path d="M796.7982588322271 579 L796.7982588322271 593" stroke="#006B5E" stroke-width="2"/>
+<circle cx="716.3910797494484" cy="586" r="6" stroke="#006B5E" stroke-width="2.5" fill="#006B5E"/>
+<text x="1102" y="593" font-size="19" text-anchor="end" fill="#1E3548" font-weight="normal">4.81 [−4.86, 14.38]</text>
+<text x="26" y="644" font-size="19" text-anchor="start" fill="#1E3548" font-weight="normal">两档共同非空（61）</text>
+<path d="M640.4903199926073 637 L802.6637943399585 637" stroke="#006B5E" stroke-width="3"/>
+<path d="M640.4903199926073 630 L640.4903199926073 644" stroke="#006B5E" stroke-width="2"/>
+<path d="M802.6637943399585 630 L802.6637943399585 644" stroke="#006B5E" stroke-width="2"/>
+<circle cx="721.9839182112846" cy="637" r="6" stroke="#006B5E" stroke-width="2.5" fill="white"/>
+<text x="1102" y="644" font-size="19" text-anchor="end" fill="#1E3548" font-weight="normal">5.47 [−4.23, 15.08]</text>
+<text x="26" y="695" font-size="19" text-anchor="start" fill="#1E3548" font-weight="normal">八臂同会话新测（52）</text>
+<path d="M643.5740104508957 688 L816.2740235074399 688" stroke="#006B5E" stroke-width="3"/>
+<path d="M643.5740104508957 681 L643.5740104508957 695" stroke="#006B5E" stroke-width="2"/>
+<path d="M816.2740235074399 681 L816.2740235074399 695" stroke="#006B5E" stroke-width="2"/>
+<circle cx="728.8939284670184" cy="688" r="6" stroke="#006B5E" stroke-width="2.5" fill="white"/>
+<text x="1102" y="695" font-size="19" text-anchor="end" fill="#1E3548" font-weight="normal">6.30 [−3.86, 16.70]</text>
+<text x="571" y="778" font-size="19" text-anchor="middle" fill="#1E3548" font-weight="normal">差值（百分点）</text>
+<text x="26" y="821" font-size="18" text-anchor="start" fill="#496275" font-weight="normal">括号中为缺陷数。横线为分项目配对重采样的 95% 区间。50 次档来自 E27 历史计时。</text>
+<text x="26" y="858" font-size="18" text-anchor="start" fill="#963F19" font-weight="normal">正值表示 Qwen 对应统计量较高。DeepSeek 20 次档有一次标准全测超时，计入所有适用范围。</text>
+</g></svg>
