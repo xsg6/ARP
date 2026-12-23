@@ -1,0 +1,15 @@
+{
+  "run_id": "run_20261223_0591c20b",
+  "trace_id": "experiment-bridge/2026-12-23_run01",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "inherited",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e31codeaudit",
+  "reviewer_cwd": "work/dev-screen-20261215/e31",
+  "prompt": "ARIS experiment-bridge 同系列独立上下文代码复核。只读 work/dev-screen-20261215/e31 的 PLAN.md、lock.json 和 analyze.py，必要时只读 e28/report.py 的字段定义，禁止运行真实分析、读取实际结果、修改文件或访问服务器。仅核查 E31 的计划、分母、旧分类、重复配对与固定效应、退化处理及区间实现。中文 220 字内，请给代码可用性 /10 及 ready、almost 或 not ready 和必须修正项。"
+}

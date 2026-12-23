@@ -1,0 +1,14 @@
+{
+  "run_id": "run_20261223_0591c20b",
+  "trace_id": "auto-review-loop/2026-12-23_run01",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "inherited",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e31results",
+  "reviewer_cwd": "work/dev-screen-20261215/e31"
+}

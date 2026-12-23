@@ -1,0 +1,15 @@
+{
+  "run_id": "run_20261223_0591c20b",
+  "trace_id": "auto-review-loop/2026-12-23_run01",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "inherited",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e31results",
+  "reviewer_cwd": "work/dev-screen-20261215/e31",
+  "prompt": "ARIS auto-review-loop 同系列独立上下文暂定结果复核。只读 work/dev-screen-20261215/e31 的预登记、脚本、封存结果、表与图，必要时仅访问相邻冻结 E1/E28 开发记录。检查控制变量、原始时间、是否共用计数、缺陷内重复、超时和空池、重采样区间、报告与判据。禁止修改文件、启动实测、访问独立材料、服务器或外传。可用本机 Python -B 只读复算。给开发归档和论文发表证据分别 /10 及 ready、almost 或 not ready，中文 300 字以内，指出必改项。"
+}

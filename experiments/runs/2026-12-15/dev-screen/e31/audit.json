@@ -1,0 +1,37 @@
+{
+  "empty": {
+    "no_candidate": 7,
+    "no_generation": 21
+  },
+  "files": 758,
+  "levels": 420,
+  "origins": {
+    "E27": 140,
+    "E28": 246,
+    "empty": 28,
+    "share10": 6
+  },
+  "run": "run_20261223_0591c20b",
+  "sha256": "3ba0f15c8cf02e3b034a6f299df0fe6814faabc70eb13751d36c6452ebd220f1",
+  "stable": false,
+  "timeout_events": [
+    [
+      "JacksonCore-3",
+      "deepseek",
+      20,
+      3,
+      "B0",
+      "full_timeout"
+    ],
+    [
+      "JacksonCore-3",
+      "deepseek",
+      50,
+      3,
+      "B0",
+      "full_timeout"
+    ]
+  ],
+  "verified_fits": 20,
+  "verified_intervals": 12
+}

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="762" viewBox="0 0 1120 762"><title>E31 生成指标与验证节时的条件关联</title><desc>编译失败占比的主区间跨零。不同来源及档位的系数方向不一致。</desc><rect width="1120" height="762" fill="white"/><g font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+<text x="26" y="40" font-size="26" fill="#182F40" text-anchor="start" font-weight="bold">比例每高 10 个百分点，整批节约时间的估计差（秒）</text>
+<text x="1075" y="39" font-size="19" fill="#586878" text-anchor="end" font-weight="normal">10 次和 20 次档</text>
+<path d="M25 64 L1092 64" stroke="#182F40" stroke-width="2"/>
+<text x="26" y="100" font-size="22" fill="#165C88" text-anchor="start" font-weight="bold">(a)  分别拟合五项指标</text>
+<text x="1075" y="100" font-size="19" fill="#586878" text-anchor="end" font-weight="normal">系数与 95% 区间</text>
+<path d="M251 121 L251 352" stroke="#C9D5DD" stroke-width="1"/>
+<text x="251" y="376" font-size="17" fill="#586878" text-anchor="middle" font-weight="normal">−7</text>
+<path d="M300 121 L300 352" stroke="#C9D5DD" stroke-width="1"/>
+<text x="300" y="376" font-size="17" fill="#586878" text-anchor="middle" font-weight="normal">−6</text>
+<path d="M349 121 L349 352" stroke="#C9D5DD" stroke-width="1"/>
+<text x="349" y="376" font-size="17" fill="#586878" text-anchor="middle" font-weight="normal">−5</text>
+<path d="M398 121 L398 352" stroke="#C9D5DD" stroke-width="1"/>
+<text x="398" y="376" font-size="17" fill="#586878" text-anchor="middle" font-weight="normal">−4</text>
+<path d="M447 121 L447 352" stroke="#C9D5DD" stroke-width="1"/>
+<text x="447" y="376" font-size="17" fill="#586878" text-anchor="middle" font-weight="normal">−3</text>
+<path d="M496 121 L496 352" stroke="#C9D5DD" stroke-width="1"/>
+<text x="496" y="376" font-size="17" fill="#586878" text-anchor="middle" font-weight="normal">−2</text>
+<path d="M545 121 L545 352" stroke="#C9D5DD" stroke-width="1"/>
+<text x="545" y="376" font-size="17" fill="#586878" text-anchor="middle" font-weight="normal">−1</text>
+<path d="M594 121 L594 352" stroke="#586878" stroke-width="1.8"/>
+<text x="594" y="376" font-size="17" fill="#586878" text-anchor="middle" font-weight="normal">0</text>
+<path d="M643 121 L643 352" stroke="#C9D5DD" stroke-width="1"/>
+<text x="643" y="376" font-size="17" fill="#586878" text-anchor="middle" font-weight="normal">1</text>
+<path d="M692 121 L692 352" stroke="#C9D5DD" stroke-width="1"/>
+<text x="692" y="376" font-size="17" fill="#586878" text-anchor="middle" font-weight="normal">2</text>
+<path d="M741 121 L741 352" stroke="#C9D5DD" stroke-width="1"/>
+<text x="741" y="376" font-size="17" fill="#586878" text-anchor="middle" font-weight="normal">3</text>
+<text x="26" y="152" font-size="20" fill="#165C88" text-anchor="start" font-weight="bold">编译失败占比</text>
+<path d="M521.5912471786505 145 L676.7369178235679 145" stroke="#165C88" stroke-width="3"/>
+<path d="M521.5912471786505 138 L521.5912471786505 152" stroke="#165C88" stroke-width="2"/>
+<path d="M676.7369178235679 138 L676.7369178235679 152" stroke="#165C88" stroke-width="2"/>
+<circle cx="599.9593748848586" cy="145" r="6" stroke="#165C88" stroke-width="2" fill="#165C88"/>
+<text x="1075" y="152" font-size="19" fill="#165C88" text-anchor="end" font-weight="bold">0.12 [−1.48, 1.69]</text>
+<text x="26" y="198" font-size="20" fill="#182F40" text-anchor="start" font-weight="normal">测试失败占比</text>
+<path d="M549.584466282429 191 L709.25574053745 191" stroke="#586878" stroke-width="3"/>
+<path d="M549.584466282429 184 L549.584466282429 198" stroke="#586878" stroke-width="2"/>
+<path d="M709.25574053745 184 L709.25574053745 198" stroke="#586878" stroke-width="2"/>
+<circle cx="632.2770938153291" cy="191" r="6" stroke="#586878" stroke-width="2" fill="white"/>
+<text x="1075" y="198" font-size="19" fill="#586878" text-anchor="end" font-weight="normal">0.78 [−0.91, 2.35]</text>
+<text x="26" y="244" font-size="20" fill="#182F40" text-anchor="start" font-weight="normal">通过占比</text>
+<path d="M266.03220250065215 237 L578.5496882431214 237" stroke="#586878" stroke-width="3"/>
+<path d="M266.03220250065215 230 L266.03220250065215 244" stroke="#586878" stroke-width="2"/>
+<path d="M578.5496882431214 230 L578.5496882431214 244" stroke="#586878" stroke-width="2"/>
+<circle cx="460.64673772669073" cy="237" r="6" stroke="#586878" stroke-width="2" fill="white"/>
+<text x="1075" y="244" font-size="19" fill="#586878" text-anchor="end" font-weight="normal">−2.72 [−6.69, −0.32]</text>
+<text x="26" y="290" font-size="20" fill="#182F40" text-anchor="start" font-weight="normal">解析成功率</text>
+<path d="M534.1726546099011 283 L638.226333044132 283" stroke="#586878" stroke-width="3"/>
+<path d="M534.1726546099011 276 L534.1726546099011 290" stroke="#586878" stroke-width="2"/>
+<path d="M638.226333044132 276 L638.226333044132 290" stroke="#586878" stroke-width="2"/>
+<circle cx="584.5061008427788" cy="283" r="6" stroke="#586878" stroke-width="2" fill="white"/>
+<text x="1075" y="290" font-size="19" fill="#586878" text-anchor="end" font-weight="normal">−0.19 [−1.22, 0.90]</text>
+<text x="26" y="336" font-size="20" fill="#182F40" text-anchor="start" font-weight="normal">重复率</text>
+<path d="M536.9950438213493 329 L628.1890400020559 329" stroke="#586878" stroke-width="3"/>
+<path d="M536.9950438213493 322 L536.9950438213493 336" stroke="#586878" stroke-width="2"/>
+<path d="M628.1890400020559 322 L628.1890400020559 336" stroke="#586878" stroke-width="2"/>
+<circle cx="581.6166597854517" cy="329" r="6" stroke="#586878" stroke-width="2" fill="white"/>
+<text x="1075" y="336" font-size="19" fill="#586878" text-anchor="end" font-weight="normal">−0.25 [−1.16, 0.70]</text>
+<path d="M25 401 L1092 401" stroke="#C9D5DD" stroke-width="1"/>
+<text x="26" y="444" font-size="22" fill="#006658" text-anchor="start" font-weight="bold">(b)  编译失败占比在不同样本与权重下的估计</text>
+<path d="M251 463 L251 612" stroke="#C9D5DD" stroke-width="1"/>
+<text x="251" y="636" font-size="17" fill="#586878" text-anchor="middle" font-weight="normal">−7</text>
+<path d="M300 463 L300 612" stroke="#C9D5DD" stroke-width="1"/>
+<text x="300" y="636" font-size="17" fill="#586878" text-anchor="middle" font-weight="normal">−6</text>
+<path d="M349 463 L349 612" stroke="#C9D5DD" stroke-width="1"/>
+<text x="349" y="636" font-size="17" fill="#586878" text-anchor="middle" font-weight="normal">−5</text>
+<path d="M398 463 L398 612" stroke="#C9D5DD" stroke-width="1"/>
+<text x="398" y="636" font-size="17" fill="#586878" text-anchor="middle" font-weight="normal">−4</text>
+<path d="M447 463 L447 612" stroke="#C9D5DD" stroke-width="1"/>
+<text x="447" y="636" font-size="17" fill="#586878" text-anchor="middle" font-weight="normal">−3</text>
+<path d="M496 463 L496 612" stroke="#C9D5DD" stroke-width="1"/>
+<text x="496" y="636" font-size="17" fill="#586878" text-anchor="middle" font-weight="normal">−2</text>
+<path d="M545 463 L545 612" stroke="#C9D5DD" stroke-width="1"/>
+<text x="545" y="636" font-size="17" fill="#586878" text-anchor="middle" font-weight="normal">−1</text>
+<path d="M594 463 L594 612" stroke="#586878" stroke-width="1.8"/>
+<text x="594" y="636" font-size="17" fill="#586878" text-anchor="middle" font-weight="normal">0</text>
+<path d="M643 463 L643 612" stroke="#C9D5DD" stroke-width="1"/>
+<text x="643" y="636" font-size="17" fill="#586878" text-anchor="middle" font-weight="normal">1</text>
+<path d="M692 463 L692 612" stroke="#C9D5DD" stroke-width="1"/>
+<text x="692" y="636" font-size="17" fill="#586878" text-anchor="middle" font-weight="normal">2</text>
+<path d="M741 463 L741 612" stroke="#C9D5DD" stroke-width="1"/>
+<text x="741" y="636" font-size="17" fill="#586878" text-anchor="middle" font-weight="normal">3</text>
+<text x="26" y="496" font-size="20" fill="#006658" text-anchor="start" font-weight="bold">全部非空池</text>
+<path d="M521.5912471786505 489 L676.7369178235679 489" stroke="#006658" stroke-width="3"/>
+<path d="M521.5912471786505 482 L521.5912471786505 496" stroke="#006658" stroke-width="2"/>
+<path d="M676.7369178235679 482 L676.7369178235679 496" stroke="#006658" stroke-width="2"/>
+<circle cx="599.9593748848586" cy="489" r="6" stroke="#006658" stroke-width="2" fill="#006658"/>
+<text x="1075" y="496" font-size="19" fill="#006658" text-anchor="end" font-weight="bold">0.12 [−1.48, 1.69]</text>
+<text x="26" y="544" font-size="20" fill="#182F40" text-anchor="start" font-weight="normal">仅 E28 新测</text>
+<path d="M522.7146637128265 537 L693.2435609911212 537" stroke="#006658" stroke-width="3"/>
+<path d="M522.7146637128265 530 L522.7146637128265 544" stroke="#006658" stroke-width="2"/>
+<path d="M693.2435609911212 530 L693.2435609911212 544" stroke="#006658" stroke-width="2"/>
+<circle cx="607.3801646211239" cy="537" r="6" stroke="#006658" stroke-width="2" fill="white"/>
+<text x="1075" y="544" font-size="19" fill="#006658" text-anchor="end" font-weight="normal">0.27 [−1.45, 2.03]</text>
+<text x="26" y="592" font-size="20" fill="#182F40" text-anchor="start" font-weight="normal">缺陷等权</text>
+<path d="M525.1138970397828 585 L670.6009448423268 585" stroke="#006658" stroke-width="3"/>
+<path d="M525.1138970397828 578 L525.1138970397828 592" stroke="#006658" stroke-width="2"/>
+<path d="M670.6009448423268 578 L670.6009448423268 592" stroke="#006658" stroke-width="2"/>
+<circle cx="598.1383789463143" cy="585" r="6" stroke="#006658" stroke-width="2" fill="white"/>
+<text x="1075" y="592" font-size="19" fill="#006658" text-anchor="end" font-weight="normal">0.08 [−1.41, 1.56]</text>
+<text x="516" y="670" font-size="19" fill="#182F40" text-anchor="middle" font-weight="normal">节约时间差（秒）</text>
+<text x="26" y="709" font-size="17" fill="#586878" text-anchor="start" font-weight="normal">正值表示节约更多。区间按项目分层，以缺陷为单位重采样。各模型控制候选数、项目及来源与档位组合。</text>
+<text x="26" y="741" font-size="17" fill="#993C19" text-anchor="start" font-weight="normal">实心点为预登记主估计。通过占比来自早期执行记录，无法在候选验证前直接观测。</text>
+</g></svg>

@@ -1,0 +1,15 @@
+{
+  "run_id": "run_20261223_0591c20b",
+  "trace_id": "experiment-bridge/2026-12-23_run01",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "inherited",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e31codeaudit",
+  "reviewer_cwd": "work/dev-screen-20261215/e31",
+  "prompt": "只读复查 e31/analyze.py，已显式检查空子组、全零权重及每个加权增广矩阵的秩，并新增空子组合成检查。勿运行分析或查看结果。请给 /10 和 ready、almost 或 not ready 及必要修正项，中文 120 字内。"
+}
