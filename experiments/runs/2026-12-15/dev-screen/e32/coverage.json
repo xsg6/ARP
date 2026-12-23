@@ -1,0 +1,262 @@
+{
+  "run": "run_20261223_32c74bd1",
+  "sealed": "69e6b4eef45cc4a98627688e0f6754626db0520258b0b81eeb890ed8b917edec",
+  "cohorts": {
+    "independent": {
+      "qwen": {
+        "assigned": 323,
+        "generated": 303,
+        "nonempty": 303,
+        "eligible": 310,
+        "draws": 15150,
+        "unparsed": 3595,
+        "duplicates": 4541,
+        "candidates": 7014,
+        "prompt_too_long": 7,
+        "ineligible": 13
+      },
+      "deepseek": {
+        "assigned": 323,
+        "generated": 294,
+        "nonempty": 289,
+        "eligible": 310,
+        "draws": 14700,
+        "unparsed": 5969,
+        "duplicates": 3573,
+        "candidates": 5158,
+        "prompt_too_long": 16,
+        "ineligible": 13
+      }
+    },
+    "seen_project": {
+      "qwen": {
+        "assigned": 43,
+        "generated": 37,
+        "nonempty": 37,
+        "eligible": 42,
+        "draws": 1850,
+        "unparsed": 690,
+        "duplicates": 309,
+        "candidates": 851,
+        "prompt_too_long": 5,
+        "ineligible": 1
+      },
+      "deepseek": {
+        "assigned": 43,
+        "generated": 30,
+        "nonempty": 30,
+        "eligible": 42,
+        "draws": 1500,
+        "unparsed": 762,
+        "duplicates": 245,
+        "candidates": 493,
+        "prompt_too_long": 12,
+        "ineligible": 1
+      }
+    }
+  },
+  "projects": {
+    "Jsoup": {
+      "qwen": {
+        "assigned": 93,
+        "generated": 90,
+        "nonempty": 90,
+        "eligible": 92,
+        "draws": 4500,
+        "unparsed": 1217,
+        "duplicates": 1369,
+        "candidates": 1914,
+        "ineligible": 1,
+        "prompt_too_long": 2
+      },
+      "deepseek": {
+        "assigned": 93,
+        "generated": 88,
+        "nonempty": 85,
+        "eligible": 92,
+        "draws": 4400,
+        "unparsed": 1848,
+        "duplicates": 1061,
+        "candidates": 1491,
+        "ineligible": 1,
+        "prompt_too_long": 4
+      }
+    },
+    "Cli": {
+      "qwen": {
+        "assigned": 39,
+        "generated": 38,
+        "nonempty": 38,
+        "eligible": 38,
+        "draws": 1900,
+        "unparsed": 392,
+        "duplicates": 627,
+        "candidates": 881,
+        "ineligible": 1
+      },
+      "deepseek": {
+        "assigned": 39,
+        "generated": 38,
+        "nonempty": 37,
+        "eligible": 38,
+        "draws": 1900,
+        "unparsed": 793,
+        "duplicates": 455,
+        "candidates": 652,
+        "ineligible": 1
+      }
+    },
+    "JacksonDatabind": {
+      "qwen": {
+        "assigned": 112,
+        "generated": 106,
+        "nonempty": 106,
+        "eligible": 110,
+        "draws": 5300,
+        "unparsed": 1391,
+        "duplicates": 1394,
+        "candidates": 2515,
+        "prompt_too_long": 4,
+        "ineligible": 2
+      },
+      "deepseek": {
+        "assigned": 112,
+        "generated": 101,
+        "nonempty": 101,
+        "eligible": 110,
+        "draws": 5050,
+        "unparsed": 2083,
+        "duplicates": 1242,
+        "candidates": 1725,
+        "prompt_too_long": 9,
+        "ineligible": 2
+      }
+    },
+    "Compress": {
+      "deepseek": {
+        "assigned": 47,
+        "generated": 42,
+        "nonempty": 42,
+        "eligible": 44,
+        "draws": 2100,
+        "unparsed": 790,
+        "duplicates": 486,
+        "candidates": 824,
+        "ineligible": 3,
+        "prompt_too_long": 2
+      },
+      "qwen": {
+        "assigned": 47,
+        "generated": 43,
+        "nonempty": 43,
+        "eligible": 44,
+        "draws": 2150,
+        "unparsed": 339,
+        "duplicates": 642,
+        "candidates": 1169,
+        "ineligible": 3,
+        "prompt_too_long": 1
+      }
+    },
+    "JxPath": {
+      "qwen": {
+        "assigned": 22,
+        "generated": 16,
+        "nonempty": 16,
+        "eligible": 16,
+        "draws": 800,
+        "unparsed": 171,
+        "duplicates": 312,
+        "candidates": 317,
+        "ineligible": 6
+      },
+      "deepseek": {
+        "assigned": 22,
+        "generated": 15,
+        "nonempty": 14,
+        "eligible": 16,
+        "draws": 750,
+        "unparsed": 247,
+        "duplicates": 217,
+        "candidates": 286,
+        "ineligible": 6,
+        "prompt_too_long": 1
+      }
+    },
+    "Collections": {
+      "deepseek": {
+        "assigned": 4,
+        "generated": 4,
+        "nonempty": 4,
+        "eligible": 4,
+        "draws": 200,
+        "unparsed": 41,
+        "duplicates": 50,
+        "candidates": 109
+      },
+      "qwen": {
+        "assigned": 4,
+        "generated": 4,
+        "nonempty": 4,
+        "eligible": 4,
+        "draws": 200,
+        "unparsed": 49,
+        "duplicates": 77,
+        "candidates": 74
+      }
+    },
+    "JacksonXml": {
+      "qwen": {
+        "assigned": 6,
+        "generated": 6,
+        "nonempty": 6,
+        "eligible": 6,
+        "draws": 300,
+        "unparsed": 36,
+        "duplicates": 120,
+        "candidates": 144
+      },
+      "deepseek": {
+        "assigned": 6,
+        "generated": 6,
+        "nonempty": 6,
+        "eligible": 6,
+        "draws": 300,
+        "unparsed": 167,
+        "duplicates": 62,
+        "candidates": 71
+      }
+    },
+    "Closure": {
+      "qwen": {
+        "assigned": 43,
+        "generated": 37,
+        "nonempty": 37,
+        "eligible": 42,
+        "draws": 1850,
+        "unparsed": 690,
+        "duplicates": 309,
+        "candidates": 851,
+        "prompt_too_long": 5,
+        "ineligible": 1
+      },
+      "deepseek": {
+        "assigned": 43,
+        "generated": 30,
+        "nonempty": 30,
+        "eligible": 42,
+        "draws": 1500,
+        "unparsed": 762,
+        "duplicates": 245,
+        "candidates": 493,
+        "prompt_too_long": 12,
+        "ineligible": 1
+      }
+    }
+  },
+  "nonempty": 659,
+  "empty": 73,
+  "arms": 2636,
+  "requests": 13516,
+  "processing": 54064
+}

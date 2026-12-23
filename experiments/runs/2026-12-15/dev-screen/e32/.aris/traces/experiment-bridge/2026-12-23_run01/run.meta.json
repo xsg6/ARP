@@ -1,0 +1,14 @@
+{
+  "run_id": "run_20261223_32c74bd1",
+  "trace_id": "experiment-bridge/2026-12-23_run01",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "inherited",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e32codeaudit",
+  "reviewer_cwd": "work/dev-screen-20261215/e32"
+}
