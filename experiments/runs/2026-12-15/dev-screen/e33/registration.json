@@ -1,0 +1,1344 @@
+{
+ "protocol": "E33",
+ "registered": "2026-12-23",
+ "status": "design_only",
+ "run_permitted_now": false,
+ "dependencies": [
+  "budgeted repair complete and verified",
+  "both expanded wall stages complete and verified",
+  "E32 complete and verified",
+  "ARIS preflight and code review",
+  "hardware and frozen artifact checks"
+ ],
+ "run_id": "run_20261223_3307cde2",
+ "plan": "07cde2999e6fdf1dd442686a52032d00e2fc987a8197e21795ef033dbe8222a8",
+ "e28_input": "f982e32f1f0710828ace3d563fbfc888137613416479e020e0709ca0ebc8edac",
+ "e28_seal": "ac79c3dfbaff0d6b53567efd4f7bc2ea616b7fd4f05847a5c309fc8cdcb67bce",
+ "e27_seal": "0442a8fc82006e83b0e5b1e9cc72f3567d7544784e9d5c128d12dca9295713eb",
+ "freeze": "0c0f75da8090dd823d74b301ada56ef6b43b90b76f308c0233dc061591725f62",
+ "generation": {
+  "names": [
+   "Qwen2.5-Coder-7B-Instruct",
+   "deepseek-coder-6.7b-instruct"
+  ],
+  "fresh_draws_per_model_eligible_defect": 50,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "top_k": 0,
+  "repetition_penalty": 1,
+  "max_new_tokens": 384,
+  "max_prompt_tokens": 4096,
+  "rule": "Native chat template with common assistant prefix, unique complete Java fence or validated JSON map. Mean raw log probability over generated tokens incl EOS, excluding forced prefix. Exact replacement tuple deduplicated within generator and defect, retain first score. No selection from old draws. Batch checkpoints of 2, batch size reduced to 1 on memory retry. SHA256 seed from model, defect, draw offset."
+ },
+ "libraries": {
+  "transformers": "4.57.3",
+  "accelerate": "1.12.0",
+  "torch": "2.9.1+cu128",
+  "numpy": "2.2.6",
+  "scikit-learn": "1.7.2",
+  "javalang": "0.13.0"
+ },
+ "source_sha256": {
+  "models/Qwen2.5-Coder-7B-Instruct/download-manifest.json": "9c9a93224dc77a3bf2bf6f7253d5de9542184d46dee44fe710d82bcf73ebd2d1",
+  "models/deepseek-coder-6.7b-instruct/download-manifest.json": "36167670e04fe6a61d47703cd1f50f115189089b182e0e44c8f1fc46de0ae904",
+  "thesis-experiments/budgeted-repair-20261213/common.py": "2833bc97a125e3d0608c45d14ab4d0e75d9704d7f971fdd2f2b7265c552f9772",
+  "thesis-experiments/budgeted-repair-20261213/light.joblib": "e2fe0694d3d520c39f24b67c03e916ec7dacb1cc080e25ca1f93da7632189e90",
+  "thesis-experiments/budgeted-repair-20261213/policy.py": "047cca93d1ca716482212d15b8a10883258cecf4cfc612d64aaabb87324520db",
+  "thesis-experiments/budgeted-repair-20261213/transfer.py": "d11c78a5e30de59559dbb7167187625ec3cf8925bbb09ba7104db70d22846ff6",
+  "thesis-experiments/expanded-validation-20261214/blocks.json": "2846c60facc26c5c8fe8fa26e6ed4d6aad05c1a09eecd1b139b70c38218613e1",
+  "thesis-experiments/expanded-validation-20261214/formats.py": "ea36b7f6bf9cd2de79d84ed14ce1ffa99f5b35152602c496a8157fb17826c57d",
+  "thesis-experiments/expanded-validation-20261214/generate.py": "0336c64f051ba76eb05a93c9f2801f1cfa56217fc55d0acef5a14ff1f7bc5b75",
+  "thesis-experiments/expanded-validation-20261214/protocol.json": "bdd0a102ee8d8f4c4d179938d8f4c869aa493c8782e1bdb45285c5183f221d15",
+  "thesis-experiments/expanded-validation-20261214/shared.py": "e59fd01e1b2c9d84b1f1352961632399750a6d06bcd920bb10b20dddee7a5bbf",
+  "thesis-experiments/full-analysis-code/full_suite.py": "4fca440255c456c1861204a64e78598572fd8783cf178ee6a8636679c5349c08"
+ },
+ "checked_download_manifest_sizes": [
+  {
+   "model": "Qwen2.5-Coder-7B-Instruct",
+   "files": 12,
+   "shards": 4,
+   "weights_bytes": 15231271864
+  },
+  {
+   "model": "deepseek-coder-6.7b-instruct",
+   "files": 9,
+   "shards": 2,
+   "weights_bytes": 13481059368
+  }
+ ],
+ "full_weight_content_recheck_pending": true,
+ "existing_pairs_of_draws": 3325,
+ "additional_draw_limit": 6650,
+ "planned_ids": [
+  50,
+  99
+ ],
+ "project_counts": {
+  "Gson": 15,
+  "JacksonCore": 22,
+  "Csv": 15,
+  "Codec": 18
+ },
+ "cases": [
+  {
+   "index": 0,
+   "bug": "Gson-16",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 25,
+   "planned_additional": 50
+  },
+  {
+   "index": 1,
+   "bug": "Gson-16",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 26,
+   "planned_additional": 50
+  },
+  {
+   "index": 2,
+   "bug": "JacksonCore-13",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 26,
+   "planned_additional": 50
+  },
+  {
+   "index": 3,
+   "bug": "JacksonCore-13",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 20,
+   "planned_additional": 50
+  },
+  {
+   "index": 4,
+   "bug": "Csv-8",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 33,
+   "planned_additional": 50
+  },
+  {
+   "index": 5,
+   "bug": "Csv-8",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 24,
+   "planned_additional": 50
+  },
+  {
+   "index": 6,
+   "bug": "JacksonCore-2",
+   "gen": "deepseek",
+   "status": "prompt_too_long",
+   "draws_0_49": 0,
+   "candidates_0_49": 0,
+   "planned_additional": 0
+  },
+  {
+   "index": 7,
+   "bug": "JacksonCore-2",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 14,
+   "planned_additional": 50
+  },
+  {
+   "index": 8,
+   "bug": "Gson-5",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 34,
+   "planned_additional": 50
+  },
+  {
+   "index": 9,
+   "bug": "Gson-5",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 22,
+   "planned_additional": 50
+  },
+  {
+   "index": 10,
+   "bug": "Gson-9",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 19,
+   "planned_additional": 50
+  },
+  {
+   "index": 11,
+   "bug": "Gson-9",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 26,
+   "planned_additional": 50
+  },
+  {
+   "index": 12,
+   "bug": "JacksonCore-16",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 18,
+   "planned_additional": 50
+  },
+  {
+   "index": 13,
+   "bug": "JacksonCore-16",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 9,
+   "planned_additional": 50
+  },
+  {
+   "index": 14,
+   "bug": "JacksonCore-10",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 5,
+   "planned_additional": 50
+  },
+  {
+   "index": 15,
+   "bug": "JacksonCore-10",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 24,
+   "planned_additional": 50
+  },
+  {
+   "index": 16,
+   "bug": "JacksonCore-21",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 29,
+   "planned_additional": 50
+  },
+  {
+   "index": 17,
+   "bug": "JacksonCore-21",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 6,
+   "planned_additional": 50
+  },
+  {
+   "index": 18,
+   "bug": "JacksonCore-9",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 27,
+   "planned_additional": 50
+  },
+  {
+   "index": 19,
+   "bug": "JacksonCore-9",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 14,
+   "planned_additional": 50
+  },
+  {
+   "index": 20,
+   "bug": "Codec-12",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 28,
+   "planned_additional": 50
+  },
+  {
+   "index": 21,
+   "bug": "Codec-12",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 21,
+   "planned_additional": 50
+  },
+  {
+   "index": 22,
+   "bug": "Codec-18",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 20,
+   "planned_additional": 50
+  },
+  {
+   "index": 23,
+   "bug": "Codec-18",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 2,
+   "planned_additional": 50
+  },
+  {
+   "index": 24,
+   "bug": "Gson-10",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 5,
+   "planned_additional": 50
+  },
+  {
+   "index": 25,
+   "bug": "Gson-10",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 14,
+   "planned_additional": 50
+  },
+  {
+   "index": 26,
+   "bug": "Csv-7",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 8,
+   "planned_additional": 50
+  },
+  {
+   "index": 27,
+   "bug": "Csv-7",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 31,
+   "planned_additional": 50
+  },
+  {
+   "index": 28,
+   "bug": "JacksonCore-5",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 25,
+   "planned_additional": 50
+  },
+  {
+   "index": 29,
+   "bug": "JacksonCore-5",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 16,
+   "planned_additional": 50
+  },
+  {
+   "index": 30,
+   "bug": "JacksonCore-1",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 24,
+   "planned_additional": 50
+  },
+  {
+   "index": 31,
+   "bug": "JacksonCore-1",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 47,
+   "planned_additional": 50
+  },
+  {
+   "index": 32,
+   "bug": "Codec-14",
+   "gen": "qwen",
+   "status": "ineligible",
+   "draws_0_49": 0,
+   "candidates_0_49": 0,
+   "planned_additional": 0
+  },
+  {
+   "index": 33,
+   "bug": "Codec-14",
+   "gen": "deepseek",
+   "status": "ineligible",
+   "draws_0_49": 0,
+   "candidates_0_49": 0,
+   "planned_additional": 0
+  },
+  {
+   "index": 34,
+   "bug": "Codec-7",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 13,
+   "planned_additional": 50
+  },
+  {
+   "index": 35,
+   "bug": "Codec-7",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 8,
+   "planned_additional": 50
+  },
+  {
+   "index": 36,
+   "bug": "Csv-12",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 4,
+   "planned_additional": 50
+  },
+  {
+   "index": 37,
+   "bug": "Csv-12",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 2,
+   "planned_additional": 50
+  },
+  {
+   "index": 38,
+   "bug": "JacksonCore-14",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 25,
+   "planned_additional": 50
+  },
+  {
+   "index": 39,
+   "bug": "JacksonCore-14",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 10,
+   "planned_additional": 50
+  },
+  {
+   "index": 40,
+   "bug": "Codec-5",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 34,
+   "planned_additional": 50
+  },
+  {
+   "index": 41,
+   "bug": "Codec-5",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 39,
+   "planned_additional": 50
+  },
+  {
+   "index": 42,
+   "bug": "JacksonCore-20",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 31,
+   "planned_additional": 50
+  },
+  {
+   "index": 43,
+   "bug": "JacksonCore-20",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 24,
+   "planned_additional": 50
+  },
+  {
+   "index": 44,
+   "bug": "Csv-2",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 22,
+   "planned_additional": 50
+  },
+  {
+   "index": 45,
+   "bug": "Csv-2",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 16,
+   "planned_additional": 50
+  },
+  {
+   "index": 46,
+   "bug": "Codec-1",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 11,
+   "planned_additional": 50
+  },
+  {
+   "index": 47,
+   "bug": "Codec-1",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 12,
+   "planned_additional": 50
+  },
+  {
+   "index": 48,
+   "bug": "Gson-18",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 35,
+   "planned_additional": 50
+  },
+  {
+   "index": 49,
+   "bug": "Gson-18",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 30,
+   "planned_additional": 50
+  },
+  {
+   "index": 50,
+   "bug": "JacksonCore-8",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 31,
+   "planned_additional": 50
+  },
+  {
+   "index": 51,
+   "bug": "JacksonCore-8",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 23,
+   "planned_additional": 50
+  },
+  {
+   "index": 52,
+   "bug": "Csv-9",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 37,
+   "planned_additional": 50
+  },
+  {
+   "index": 53,
+   "bug": "Csv-9",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 36,
+   "planned_additional": 50
+  },
+  {
+   "index": 54,
+   "bug": "Codec-11",
+   "gen": "deepseek",
+   "status": "prompt_too_long",
+   "draws_0_49": 0,
+   "candidates_0_49": 0,
+   "planned_additional": 0
+  },
+  {
+   "index": 55,
+   "bug": "Codec-11",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 13,
+   "planned_additional": 50
+  },
+  {
+   "index": 56,
+   "bug": "Codec-4",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 3,
+   "planned_additional": 50
+  },
+  {
+   "index": 57,
+   "bug": "Codec-4",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 16,
+   "planned_additional": 50
+  },
+  {
+   "index": 58,
+   "bug": "Gson-1",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 20,
+   "planned_additional": 50
+  },
+  {
+   "index": 59,
+   "bug": "Gson-1",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 24,
+   "planned_additional": 50
+  },
+  {
+   "index": 60,
+   "bug": "Gson-13",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 16,
+   "planned_additional": 50
+  },
+  {
+   "index": 61,
+   "bug": "Gson-13",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 12,
+   "planned_additional": 50
+  },
+  {
+   "index": 62,
+   "bug": "JacksonCore-15",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 40,
+   "planned_additional": 50
+  },
+  {
+   "index": 63,
+   "bug": "JacksonCore-15",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 47,
+   "planned_additional": 50
+  },
+  {
+   "index": 64,
+   "bug": "JacksonCore-22",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 34,
+   "planned_additional": 50
+  },
+  {
+   "index": 65,
+   "bug": "JacksonCore-22",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 22,
+   "planned_additional": 50
+  },
+  {
+   "index": 66,
+   "bug": "JacksonCore-7",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 21,
+   "planned_additional": 50
+  },
+  {
+   "index": 67,
+   "bug": "JacksonCore-7",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 33,
+   "planned_additional": 50
+  },
+  {
+   "index": 68,
+   "bug": "Codec-3",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 9,
+   "planned_additional": 50
+  },
+  {
+   "index": 69,
+   "bug": "Codec-3",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 18,
+   "planned_additional": 50
+  },
+  {
+   "index": 70,
+   "bug": "Csv-5",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 4,
+   "planned_additional": 50
+  },
+  {
+   "index": 71,
+   "bug": "Csv-5",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 11,
+   "planned_additional": 50
+  },
+  {
+   "index": 72,
+   "bug": "Gson-14",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 18,
+   "planned_additional": 50
+  },
+  {
+   "index": 73,
+   "bug": "Gson-14",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 28,
+   "planned_additional": 50
+  },
+  {
+   "index": 74,
+   "bug": "JacksonCore-11",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 31,
+   "planned_additional": 50
+  },
+  {
+   "index": 75,
+   "bug": "JacksonCore-11",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 36,
+   "planned_additional": 50
+  },
+  {
+   "index": 76,
+   "bug": "JacksonCore-3",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 21,
+   "planned_additional": 50
+  },
+  {
+   "index": 77,
+   "bug": "JacksonCore-3",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 40,
+   "planned_additional": 50
+  },
+  {
+   "index": 78,
+   "bug": "Csv-15",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 21,
+   "planned_additional": 50
+  },
+  {
+   "index": 79,
+   "bug": "Csv-15",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 45,
+   "planned_additional": 50
+  },
+  {
+   "index": 80,
+   "bug": "Codec-17",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 7,
+   "planned_additional": 50
+  },
+  {
+   "index": 81,
+   "bug": "Codec-17",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 7,
+   "planned_additional": 50
+  },
+  {
+   "index": 82,
+   "bug": "Csv-4",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 5,
+   "planned_additional": 50
+  },
+  {
+   "index": 83,
+   "bug": "Csv-4",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 11,
+   "planned_additional": 50
+  },
+  {
+   "index": 84,
+   "bug": "Gson-2",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 14,
+   "planned_additional": 50
+  },
+  {
+   "index": 85,
+   "bug": "Gson-2",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 14,
+   "planned_additional": 50
+  },
+  {
+   "index": 86,
+   "bug": "Codec-16",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 29,
+   "planned_additional": 50
+  },
+  {
+   "index": 87,
+   "bug": "Codec-16",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 13,
+   "planned_additional": 50
+  },
+  {
+   "index": 88,
+   "bug": "Codec-2",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 10,
+   "planned_additional": 50
+  },
+  {
+   "index": 89,
+   "bug": "Codec-2",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 16,
+   "planned_additional": 50
+  },
+  {
+   "index": 90,
+   "bug": "Csv-16",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 20,
+   "planned_additional": 50
+  },
+  {
+   "index": 91,
+   "bug": "Csv-16",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 20,
+   "planned_additional": 50
+  },
+  {
+   "index": 92,
+   "bug": "Gson-3",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 30,
+   "planned_additional": 50
+  },
+  {
+   "index": 93,
+   "bug": "Gson-3",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 18,
+   "planned_additional": 50
+  },
+  {
+   "index": 94,
+   "bug": "Gson-15",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 10,
+   "planned_additional": 50
+  },
+  {
+   "index": 95,
+   "bug": "Gson-15",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 23,
+   "planned_additional": 50
+  },
+  {
+   "index": 96,
+   "bug": "Gson-4",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 26,
+   "planned_additional": 50
+  },
+  {
+   "index": 97,
+   "bug": "Gson-4",
+   "gen": "deepseek",
+   "status": "prompt_too_long",
+   "draws_0_49": 0,
+   "candidates_0_49": 0,
+   "planned_additional": 0
+  },
+  {
+   "index": 98,
+   "bug": "Csv-10",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 26,
+   "planned_additional": 50
+  },
+  {
+   "index": 99,
+   "bug": "Csv-10",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 23,
+   "planned_additional": 50
+  },
+  {
+   "index": 100,
+   "bug": "Csv-14",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 35,
+   "planned_additional": 50
+  },
+  {
+   "index": 101,
+   "bug": "Csv-14",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 8,
+   "planned_additional": 50
+  },
+  {
+   "index": 102,
+   "bug": "Gson-8",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 13,
+   "planned_additional": 50
+  },
+  {
+   "index": 103,
+   "bug": "Gson-8",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 21,
+   "planned_additional": 50
+  },
+  {
+   "index": 104,
+   "bug": "Gson-12",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 17,
+   "planned_additional": 50
+  },
+  {
+   "index": 105,
+   "bug": "Gson-12",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 31,
+   "planned_additional": 50
+  },
+  {
+   "index": 106,
+   "bug": "Csv-11",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 22,
+   "planned_additional": 50
+  },
+  {
+   "index": 107,
+   "bug": "Csv-11",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 7,
+   "planned_additional": 50
+  },
+  {
+   "index": 108,
+   "bug": "Codec-6",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 32,
+   "planned_additional": 50
+  },
+  {
+   "index": 109,
+   "bug": "Codec-6",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 15,
+   "planned_additional": 50
+  },
+  {
+   "index": 110,
+   "bug": "JacksonCore-26",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 34,
+   "planned_additional": 50
+  },
+  {
+   "index": 111,
+   "bug": "JacksonCore-26",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 40,
+   "planned_additional": 50
+  },
+  {
+   "index": 112,
+   "bug": "Gson-11",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 22,
+   "planned_additional": 50
+  },
+  {
+   "index": 113,
+   "bug": "Gson-11",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 26,
+   "planned_additional": 50
+  },
+  {
+   "index": 114,
+   "bug": "Csv-3",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 16,
+   "planned_additional": 50
+  },
+  {
+   "index": 115,
+   "bug": "Csv-3",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 28,
+   "planned_additional": 50
+  },
+  {
+   "index": 116,
+   "bug": "Codec-9",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 22,
+   "planned_additional": 50
+  },
+  {
+   "index": 117,
+   "bug": "Codec-9",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 21,
+   "planned_additional": 50
+  },
+  {
+   "index": 118,
+   "bug": "Codec-10",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 1,
+   "planned_additional": 50
+  },
+  {
+   "index": 119,
+   "bug": "Codec-10",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 23,
+   "planned_additional": 50
+  },
+  {
+   "index": 120,
+   "bug": "Csv-1",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 17,
+   "planned_additional": 50
+  },
+  {
+   "index": 121,
+   "bug": "Csv-1",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 6,
+   "planned_additional": 50
+  },
+  {
+   "index": 122,
+   "bug": "JacksonCore-18",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 14,
+   "planned_additional": 50
+  },
+  {
+   "index": 123,
+   "bug": "JacksonCore-18",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 20,
+   "planned_additional": 50
+  },
+  {
+   "index": 124,
+   "bug": "Codec-8",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 37,
+   "planned_additional": 50
+  },
+  {
+   "index": 125,
+   "bug": "Codec-8",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 5,
+   "planned_additional": 50
+  },
+  {
+   "index": 126,
+   "bug": "JacksonCore-19",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 1,
+   "planned_additional": 50
+  },
+  {
+   "index": 127,
+   "bug": "JacksonCore-19",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 14,
+   "planned_additional": 50
+  },
+  {
+   "index": 128,
+   "bug": "JacksonCore-4",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 36,
+   "planned_additional": 50
+  },
+  {
+   "index": 129,
+   "bug": "JacksonCore-4",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 36,
+   "planned_additional": 50
+  },
+  {
+   "index": 130,
+   "bug": "Codec-13",
+   "gen": "deepseek",
+   "status": "ineligible",
+   "draws_0_49": 0,
+   "candidates_0_49": 0,
+   "planned_additional": 0
+  },
+  {
+   "index": 131,
+   "bug": "Codec-13",
+   "gen": "qwen",
+   "status": "ineligible",
+   "draws_0_49": 0,
+   "candidates_0_49": 0,
+   "planned_additional": 0
+  },
+  {
+   "index": 132,
+   "bug": "Csv-13",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 18,
+   "planned_additional": 50
+  },
+  {
+   "index": 133,
+   "bug": "Csv-13",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 31,
+   "planned_additional": 50
+  },
+  {
+   "index": 134,
+   "bug": "JacksonCore-6",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 24,
+   "planned_additional": 50
+  },
+  {
+   "index": 135,
+   "bug": "JacksonCore-6",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 15,
+   "planned_additional": 50
+  },
+  {
+   "index": 136,
+   "bug": "Codec-15",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 19,
+   "planned_additional": 50
+  },
+  {
+   "index": 137,
+   "bug": "Codec-15",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 15,
+   "planned_additional": 50
+  },
+  {
+   "index": 138,
+   "bug": "JacksonCore-25",
+   "gen": "deepseek",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 26,
+   "planned_additional": 50
+  },
+  {
+   "index": 139,
+   "bug": "JacksonCore-25",
+   "gen": "qwen",
+   "status": "generated",
+   "draws_0_49": 50,
+   "candidates_0_49": 15,
+   "planned_additional": 50
+  }
+ ]
+}
