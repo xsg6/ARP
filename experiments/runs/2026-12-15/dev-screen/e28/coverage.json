@@ -1,0 +1,64 @@
+{
+  "all_ordinal_checks": true,
+  "executions": 4080,
+  "jobs": 492,
+  "levels": {
+    "deepseek_10": {
+      "E27": 1,
+      "E28": 60,
+      "defects": 70,
+      "draws": 650,
+      "empty": 9,
+      "parsed": 438,
+      "unique": 336
+    },
+    "deepseek_20": {
+      "E27": 1,
+      "E28": 57,
+      "defects": 70,
+      "draws": 1300,
+      "empty": 8,
+      "parsed": 873,
+      "share10": 4,
+      "unique": 599
+    },
+    "deepseek_50": {
+      "E27": 65,
+      "defects": 70,
+      "draws": 3250,
+      "empty": 5,
+      "parsed": 2229,
+      "unique": 1264
+    },
+    "qwen_10": {
+      "E27": 2,
+      "E28": 66,
+      "defects": 70,
+      "draws": 680,
+      "empty": 2,
+      "parsed": 564,
+      "unique": 422
+    },
+    "qwen_20": {
+      "E27": 3,
+      "E28": 63,
+      "defects": 70,
+      "draws": 1360,
+      "empty": 2,
+      "parsed": 1108,
+      "share10": 2,
+      "unique": 719
+    },
+    "qwen_50": {
+      "E27": 68,
+      "defects": 70,
+      "draws": 3400,
+      "empty": 2,
+      "parsed": 2788,
+      "unique": 1509
+    }
+  },
+  "new_pairs": 246,
+  "run": "run_20261223_f982e32f",
+  "sealed_sha256": "ac79c3dfbaff0d6b53567efd4f7bc2ea616b7fd4f05847a5c309fc8cdcb67bce"
+}

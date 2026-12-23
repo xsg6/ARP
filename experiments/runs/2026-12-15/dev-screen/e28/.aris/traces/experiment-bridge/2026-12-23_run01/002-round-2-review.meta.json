@@ -1,0 +1,26 @@
+{
+  "run_id": "run_20261223_f982e32f",
+  "trace_id": "experiment-bridge/2026-12-23_run01",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "xhigh",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e28codeaudit",
+  "round": 2,
+  "agent_id": "/root/e28codeaudit",
+  "reviewer_cwd": "work/dev-screen-20261215/e28",
+  "requested_model": "host-default",
+  "reported_model": null,
+  "effort": "xhigh",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_completed": true,
+  "review_scope_complete": true,
+  "recorded_at": "2026-12-23 02:24:58 UTC",
+  "scope": "E28 deployment and code",
+  "verdict": "ready"
+}

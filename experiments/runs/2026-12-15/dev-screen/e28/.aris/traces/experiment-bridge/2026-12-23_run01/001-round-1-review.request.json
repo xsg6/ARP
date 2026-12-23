@@ -1,0 +1,3 @@
+{
+  "prompt": "ARIS experiment-bridge E28 same-family fresh deployment review. Read only local work/dev-screen-20261215/e28 PLAN.md, cohort.py, run.py, report.py, smoke.py, launch.sh and if necessary ../e27/trial.py, ../e27/check.py, ../e21/stages.py relative to e28. No network, scripts, edits, external contact or user communication. Review matching of protocol, leakage, identity reuse across conditions, timing, resume and post-run tests. Give a prompt Chinese verdict ready or blocking in up to 420 Chinese characters, with concrete must-fix issues only. No private information."
+}
