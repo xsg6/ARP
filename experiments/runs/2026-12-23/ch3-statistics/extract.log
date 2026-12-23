@@ -1,0 +1,13 @@
+holdout MRR 20 Holm rejections 0 Top-k 40 Holm rejections 0
+original MRR 22 Holm rejections 1 Top-k 44 Holm rejections 0
+mrr 42 3254606ed03c9103242fd0949a3fcd4dce7c670489cdf8e62406e81f9e71d8e9
+topk 84 7bde54d89baed14874aa9e041bab2215a35391fdef2c366d290e87833254485c
+ranks 77 96751efd249e127865eb140f24adf8e2901cc6abeb5df73971ec22f6305abeb4
+Verified 42 MRR, 42 project sensitivities, 84 Top-k and all Holm adjustments.
+generation known/defects 56 22 hours per round 15.0494
+primary-full-fusion-10-attention-rank known/defects 56 23 hours per round 16.1294
+primary-passing-fusion-10-attention-rank known/defects 52 23 hours per round 14.8588
+primary-full-fusion-1-mean-rank known/defects 51 21 hours per round 15.6807
+compass_adapted known/defects 53 20 hours per round 14.837
+Verified 1970 jobs, 8 paired intervals, 303 exception observations and all aggregate counts.
+PAIRED ad28c5dc260a9f6fec9b446c266f2a74fe2ccc387577d2d4b0fef5197877fdc9 22 395 4370 2026-12-23T11:56:22.069771+00:00

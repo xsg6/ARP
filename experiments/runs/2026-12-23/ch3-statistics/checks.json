@@ -1,0 +1,12 @@
+{
+  "verified": true,
+  "tests": 47,
+  "unestimable": 1,
+  "prior": 2,
+  "mc_rows": 199999,
+  "hashes": {
+    "paired.json": "ad28c5dc260a9f6fec9b446c266f2a74fe2ccc387577d2d4b0fef5197877fdc9",
+    "results.json": "5237e8e472e994d2380cb3d5d23fd37eb17cba9f3871749b89fe7c54240b031d",
+    "tests.csv": "f2cb17b9845cfb9cbb250644f5c46a7e046904abba439972612b8dbf14a41e10"
+  }
+}

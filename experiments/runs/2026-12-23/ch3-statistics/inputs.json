@@ -1,0 +1,33 @@
+{
+  "plan": {
+    "PLAN.md": "578cd96f7a80f96ce5db4c4fc84334c1c50c03ad98ee6248c742f87ef9abdaf1"
+  },
+  "prior": {
+    "analyze.py": "b18485c5eea325e2d923b25c8be19c8ca6852cc3d21a88d78ce9c072ba73ab70",
+    "plan.json": "f39293d3cbe85d8a220e865d4cf6c621ded717c4cbbf53bacc7bd5a73e045384",
+    "mrr.csv": "3254606ed03c9103242fd0949a3fcd4dce7c670489cdf8e62406e81f9e71d8e9",
+    "ranks.csv": "96751efd249e127865eb140f24adf8e2901cc6abeb5df73971ec22f6305abeb4",
+    "topk.csv": "7bde54d89baed14874aa9e041bab2215a35391fdef2c366d290e87833254485c",
+    "verify.py": "54ed326716075fb199831409ee5a7bca53746ee442adb67d3125f1173aba3806"
+  },
+  "timing": {
+    "audit.json": "0f5bfbb2a7d6897f65e5e3e4408e314c3157b9db0ffbf6ea9427c84f3838e2b4",
+    "summary.json": "363aad2a35e00913fb8966e253f3e76b9599d50ab0aa8fa47f24d49952293a64",
+    "verify.py": "ec3b0b04fd6e9b1cada9c92e541c4f50861e7f75aad20232b12f5ce5d5b58e0b",
+    "exceptions.json": "8d3a0028694c4de5d96dd45600735dc9bf20f57008ab9219bab6cc8a3d404cbf",
+    "labels.json": "f3d9241ad4daa9d8ac21ef107c0016bbd58e4d5af707b9d56c8a3ff558eca1a9",
+    "known.csv": "92b77ff6dfaa09f8afa137828a76aa8b55d0199ab8c479d1dfbabac57dd31b9a",
+    "jobs-0.csv": "c6867dfc0991e265dc84420a7d7dc7ad083ed9e3b24979bee00df0f47413a0a0",
+    "jobs-1.csv": "9cdfb6bf35417f3fe5b5dbfb12de5aa4d5fb716ac771dcc23c036eab370719a5",
+    "jobs-2.csv": "113466ebfe507251cba370b7ade692a8528c693d8bf2a7a2e073fdf9a32dba74",
+    "jobs-3.csv": "2fe51813b7f9e5e4a71d6df834b2a6b9ffc53d68b16861d82e0b33a5df980128",
+    "jobs-4.csv": "6121c1194be94c2ab002490852600cea93f3e96e1a13b6fdafc086a8fb5c8538"
+  },
+  "rr": {
+    "frozen.json": "064524c010fc2ed0898aca58ed2961f8094febd239ee46d9d04ff28bb35cc6d0",
+    "splits.json": "a324ec84a7bba7d42b992c88824ddf041b99e37c83307011f572e3ee0217d77e",
+    "protocol.json": "b1fd769ab185165db05b6dc34a26cc1d511673f50e93a3663c8bb9ce80304170",
+    "variants.json": "7958692b47784dc2df2a3d00c6df993ce1b81c9f84035fdfa153daca4ed97e5c",
+    "manifest.jsonl": "b930540d8d2518f5b5dd2f7b4926172615e861d79fd9bb0fdb300ee296124b52"
+  }
+}

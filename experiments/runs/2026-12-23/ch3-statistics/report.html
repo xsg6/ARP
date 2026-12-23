@@ -1,0 +1,144 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>第三章 配对检验</title>
+<style>body{color:#1b3345;font:16px/1.75 "Microsoft YaHei",sans-serif;max-width:1190px;margin:auto;padding:2.5vw}h1{font-size:1.8em}h2{color:#075366;font-size:1.25em}small{color:#526a78}svg{width:100%;height:auto}section{overflow:auto;margin:1em 0}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;font-variant-numeric:tabular-nums}td,th{padding:9px;text-align:right;white-space:nowrap;border-bottom:1px solid #dce4ec}td:first-child,th:first-child{text-align:left}th{background:#eff4f6}select{padding:6px;color:#075366;font-size:15px}article{padding:1em 1.4em;border-left:4px solid #075366;background:#f2f6f7}p{margin:.5em 0}@media print{select,label{display:none}table{font-size:10px}tr,svg{break-inside:avoid}tbody tr{display:table-row!important}section{overflow:visible}td,th{white-space:normal}}</style>
+<small>2026 年 12 月 23 日　·　Defects4J　·　冻结候选与评分器</small>
+<h1>第三章　补丁排序与冷启动成本的显著性检验</h1>
+<article><b>七个留出项目的两项主比较均未达到 0.05。</b> 首个已知正确补丁的名次仅在 Qwen 的 5 个缺陷和 DeepSeek 的 2 个缺陷上发生变化。固定这些非平局数，原双侧检验能得到的最小 p 值分别为 0.0625 和 0.50。<p>新增 47 项比较中有 46 项可以计算 p 值。统一校正后，唯一低于 0.05 的是三路全池十位置加权相对生成分数的冷启动耗时增加。每个缺陷多用 19.74 秒，95% 区间为 6.89 至 31.97 秒，校正 p 约为 0.0317。</p></article>
+<h2>一、七项目主比较复核</h2>
+<section><table><tr><th>候选来源</th><th>有效缺陷</th><th>十位置加权 MRR</th><th>单末位 MRR</th><th>差值</th><th>胜 / 平 / 负</th><th>双侧 p</th><th>两项 Holm p</th></tr><tr><td>Qwen</td><td>15</td><td>0.6140</td><td>0.5861</td><td>0.0280</td><td>3 / 10 / 2</td><td>0.625</td><td>1</td></tr><tr><td>DeepSeek</td><td>7</td><td>0.7048</td><td>0.6635</td><td>0.0413</td><td>1 / 5 / 1</td><td>1</td><td>1</td></tr></table></section><p>主标签要求测试通过且与参考修改匹配。候选来自相同的 323 个缺陷，两组不合并。去掉 JacksonDatabind 后 Qwen 的差值为 −0.0275，去掉 Jsoup 后 DeepSeek 的差值为 −0.0022。所有项目均保留在主结果中。</p><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 844" width="1200" height="844"><rect width="100%" height="100%" fill="white"/><g font-family="Arial,Microsoft YaHei,Noto Sans CJK SC,sans-serif"><text x="26" y="34" font-size="23" fill="#1b3345" font-weight="700" text-anchor="start">第三章  /  配对效应与区间估计</text>
+<text x="26" y="60" font-size="15" fill="#526a78" font-weight="400" text-anchor="start">横线表示逐项 95% 配对自助区间。纵线为零差值。各分区横轴单位单独标注。</text>
+<text x="26" y="100" font-size="18" fill="#005969" font-weight="700" text-anchor="start">A　七个留出项目 · 轻量组合，MRR 差</text>
+<text x="920" y="100" font-size="16" fill="#1b3345" font-weight="600" text-anchor="middle">差值 [95% 区间]</text>
+<text x="1165" y="100" font-size="16" fill="#1b3345" font-weight="600" text-anchor="end">组内 Holm p</text>
+<path d="M26 111 L1165 111" stroke="#6c8798" stroke-width="1" fill="none"/>
+<path d="M409.5333333333333 112 L409.5333333333333 200" stroke="#e3ebef" stroke-width="1" fill="none"/>
+<text x="409.5333333333333" y="220" font-size="14" fill="#526a78" font-weight="400" text-anchor="middle">-0.1</text>
+<path d="M470.8666666666667 112 L470.8666666666667 200" stroke="#e3ebef" stroke-width="1" fill="none"/>
+<text x="470.8666666666667" y="220" font-size="14" fill="#526a78" font-weight="400" text-anchor="middle">-0.05</text>
+<path d="M532.2 112 L532.2 200" stroke="#688799" stroke-width="1.7" fill="none"/>
+<text x="532.2" y="220" font-size="14" fill="#526a78" font-weight="400" text-anchor="middle">0</text>
+<path d="M593.5333333333333 112 L593.5333333333333 200" stroke="#e3ebef" stroke-width="1" fill="none"/>
+<text x="593.5333333333333" y="220" font-size="14" fill="#526a78" font-weight="400" text-anchor="middle">0.05</text>
+<path d="M654.8666666666667 112 L654.8666666666667 200" stroke="#e3ebef" stroke-width="1" fill="none"/>
+<text x="654.8666666666667" y="220" font-size="14" fill="#526a78" font-weight="400" text-anchor="middle">0.1</text>
+<path d="M716.2 112 L716.2 200" stroke="#e3ebef" stroke-width="1" fill="none"/>
+<text x="716.2" y="220" font-size="14" fill="#526a78" font-weight="400" text-anchor="middle">0.15</text>
+<text x="26" y="141" font-size="16" fill="#1b3345" font-weight="400" text-anchor="start">Qwen　十位置加权 − 单末位</text>
+<path d="M428.6148148148693 135 L716.4192178195733 135" stroke="#175c81" stroke-width="2.6" fill="none"/>
+<path d="M428.6148148148693 130 L428.6148148148693 140" stroke="#175c81" stroke-width="1.7" fill="none"/>
+<path d="M716.4192178195733 130 L716.4192178195733 140" stroke="#175c81" stroke-width="1.7" fill="none"/>
+<circle cx="566.4932918933066" cy="135" r="5.4" fill="#175c81"/>
+<text x="920" y="141" font-size="16" fill="#1b3345" font-weight="400" text-anchor="middle">+0.0280  [-0.0844, 0.1502]</text>
+<text x="1165" y="141" font-size="16" fill="#1b3345" font-weight="600" text-anchor="end">1</text>
+<text x="26" y="180" font-size="16" fill="#1b3345" font-weight="400" text-anchor="start">DeepSeek　十位置加权 − 单末位</text>
+<path d="M526.358730158736 174 L689.91428571376 174" stroke="#175c81" stroke-width="2.6" fill="none"/>
+<path d="M526.358730158736 169 L526.358730158736 179" stroke="#175c81" stroke-width="1.7" fill="none"/>
+<path d="M689.91428571376 169 L689.91428571376 179" stroke="#175c81" stroke-width="1.7" fill="none"/>
+<circle cx="582.824338624288" cy="174" r="5.4" fill="#175c81"/>
+<text x="920" y="180" font-size="16" fill="#1b3345" font-weight="400" text-anchor="middle">+0.0413  [-0.0048, 0.1286]</text>
+<text x="1165" y="180" font-size="16" fill="#1b3345" font-weight="600" text-anchor="end">1</text>
+<text x="26" y="258" font-size="18" fill="#005969" font-weight="700" text-anchor="start">B　原目标集 · 三路融合，MRR 差</text>
+<text x="920" y="258" font-size="16" fill="#1b3345" font-weight="600" text-anchor="middle">差值 [95% 区间]</text>
+<text x="1165" y="258" font-size="16" fill="#1b3345" font-weight="600" text-anchor="end">组内 Holm p</text>
+<path d="M26 269 L1165 269" stroke="#6c8798" stroke-width="1" fill="none"/>
+<path d="M385.0 270 L385.0 514" stroke="#e3ebef" stroke-width="1" fill="none"/>
+<text x="385.0" y="534" font-size="14" fill="#526a78" font-weight="400" text-anchor="middle">-0.3</text>
+<path d="M466.77777777777777 270 L466.77777777777777 514" stroke="#e3ebef" stroke-width="1" fill="none"/>
+<text x="466.77777777777777" y="534" font-size="14" fill="#526a78" font-weight="400" text-anchor="middle">-0.2</text>
+<path d="M548.5555555555555 270 L548.5555555555555 514" stroke="#e3ebef" stroke-width="1" fill="none"/>
+<text x="548.5555555555555" y="534" font-size="14" fill="#526a78" font-weight="400" text-anchor="middle">-0.1</text>
+<path d="M630.3333333333334 270 L630.3333333333334 514" stroke="#688799" stroke-width="1.7" fill="none"/>
+<text x="630.3333333333334" y="534" font-size="14" fill="#526a78" font-weight="400" text-anchor="middle">0</text>
+<path d="M712.1111111111112 270 L712.1111111111112 514" stroke="#e3ebef" stroke-width="1" fill="none"/>
+<text x="712.1111111111112" y="534" font-size="14" fill="#526a78" font-weight="400" text-anchor="middle">0.1</text>
+<text x="26" y="299" font-size="16" fill="#1b3345" font-weight="400" text-anchor="start">十位置加权 − 单末位</text>
+<path d="M409.63871676616776 293 L588.8170604268644 293" stroke="#994327" stroke-width="2.6" fill="none"/>
+<path d="M409.63871676616776 288 L409.63871676616776 298" stroke="#994327" stroke-width="1.7" fill="none"/>
+<path d="M588.8170604268644 288 L588.8170604268644 298" stroke="#994327" stroke-width="1.7" fill="none"/>
+<circle cx="504.77255279216064" cy="293" r="5.4" fill="#994327"/>
+<text x="920" y="299" font-size="16" fill="#1b3345" font-weight="400" text-anchor="middle">-0.1535  [-0.2699, -0.0508]</text>
+<text x="1165" y="299" font-size="16" fill="#1b3345" font-weight="600" text-anchor="end">0.12589</text>
+<text x="26" y="338" font-size="16" fill="#1b3345" font-weight="400" text-anchor="start">十位置平均 − 单末位</text>
+<path d="M423.9878146544813 332 L673.2492865159534 332" stroke="#994327" stroke-width="2.6" fill="none"/>
+<path d="M423.9878146544813 327 L423.9878146544813 337" stroke="#994327" stroke-width="1.7" fill="none"/>
+<path d="M673.2492865159534 327 L673.2492865159534 337" stroke="#994327" stroke-width="1.7" fill="none"/>
+<circle cx="549.0339907006573" cy="332" r="5.4" fill="#994327"/>
+<text x="920" y="338" font-size="16" fill="#1b3345" font-weight="400" text-anchor="middle">-0.0994  [-0.2523, 0.0525]</text>
+<text x="1165" y="338" font-size="16" fill="#1b3345" font-weight="600" text-anchor="end">1</text>
+<text x="26" y="377" font-size="16" fill="#1b3345" font-weight="400" text-anchor="start">十位置加权 − 十位置平均</text>
+<path d="M505.3257806826434 371 L666.7839506172841 371" stroke="#994327" stroke-width="2.6" fill="none"/>
+<path d="M505.3257806826434 366 L505.3257806826434 376" stroke="#994327" stroke-width="1.7" fill="none"/>
+<path d="M666.7839506172841 366 L666.7839506172841 376" stroke="#994327" stroke-width="1.7" fill="none"/>
+<circle cx="586.0718954248366" cy="371" r="5.4" fill="#994327"/>
+<text x="920" y="377" font-size="16" fill="#1b3345" font-weight="400" text-anchor="middle">-0.0541  [-0.1529, 0.0446]</text>
+<text x="1165" y="377" font-size="16" fill="#1b3345" font-weight="600" text-anchor="end">1</text>
+<text x="26" y="416" font-size="16" fill="#1b3345" font-weight="400" text-anchor="start">十位置加权 − 五位置加权</text>
+<path d="M506.2618173975243 410 L651.5367683915672 410" stroke="#994327" stroke-width="2.6" fill="none"/>
+<path d="M506.2618173975243 405 L506.2618173975243 415" stroke="#994327" stroke-width="1.7" fill="none"/>
+<path d="M651.5367683915672 405 L651.5367683915672 415" stroke="#994327" stroke-width="1.7" fill="none"/>
+<circle cx="588.2076050693182" cy="410" r="5.4" fill="#994327"/>
+<text x="920" y="416" font-size="16" fill="#1b3345" font-weight="400" text-anchor="middle">-0.0515  [-0.1517, 0.0259]</text>
+<text x="1165" y="416" font-size="16" fill="#1b3345" font-weight="600" text-anchor="end">1</text>
+<text x="26" y="455" font-size="16" fill="#1b3345" font-weight="400" text-anchor="start">加入 1.5B 分支</text>
+<path d="M561.5853143951183 449 L675.2334493393319 449" stroke="#994327" stroke-width="2.6" fill="none"/>
+<path d="M561.5853143951183 444 L561.5853143951183 454" stroke="#994327" stroke-width="1.7" fill="none"/>
+<path d="M675.2334493393319 444 L675.2334493393319 454" stroke="#994327" stroke-width="1.7" fill="none"/>
+<circle cx="619.8591800356506" cy="449" r="5.4" fill="#994327"/>
+<text x="920" y="455" font-size="16" fill="#1b3345" font-weight="400" text-anchor="middle">-0.0128  [-0.0841, 0.0549]</text>
+<text x="1165" y="455" font-size="16" fill="#1b3345" font-weight="600" text-anchor="end">1</text>
+<text x="26" y="494" font-size="16" fill="#1b3345" font-weight="400" text-anchor="start">加入排序损失</text>
+<path d="M581.7957671957672 488 L669.641975308642 488" stroke="#994327" stroke-width="2.6" fill="none"/>
+<path d="M581.7957671957672 483 L581.7957671957672 493" stroke="#994327" stroke-width="1.7" fill="none"/>
+<path d="M669.641975308642 483 L669.641975308642 493" stroke="#994327" stroke-width="1.7" fill="none"/>
+<circle cx="622.0575597242264" cy="488" r="5.4" fill="#994327"/>
+<text x="920" y="494" font-size="16" fill="#1b3345" font-weight="400" text-anchor="middle">-0.0101  [-0.0594, 0.0481]</text>
+<text x="1165" y="494" font-size="16" fill="#1b3345" font-weight="600" text-anchor="end">1</text>
+<text x="26" y="572" font-size="18" fill="#005969" font-weight="700" text-anchor="start">C　冷启动 · 相对生成分数的耗时差（秒/缺陷）</text>
+<text x="920" y="572" font-size="16" fill="#1b3345" font-weight="600" text-anchor="middle">差值 [95% 区间]</text>
+<text x="1165" y="572" font-size="16" fill="#1b3345" font-weight="600" text-anchor="end">组内 Holm p</text>
+<path d="M26 583 L1165 583" stroke="#6c8798" stroke-width="1" fill="none"/>
+<path d="M385.0 584 L385.0 750" stroke="#e3ebef" stroke-width="1" fill="none"/>
+<text x="385.0" y="770" font-size="14" fill="#526a78" font-weight="400" text-anchor="middle">-20</text>
+<path d="M450.7142857142857 584 L450.7142857142857 750" stroke="#e3ebef" stroke-width="1" fill="none"/>
+<text x="450.7142857142857" y="770" font-size="14" fill="#526a78" font-weight="400" text-anchor="middle">-10</text>
+<path d="M516.4285714285714 584 L516.4285714285714 750" stroke="#688799" stroke-width="1.7" fill="none"/>
+<text x="516.4285714285714" y="770" font-size="14" fill="#526a78" font-weight="400" text-anchor="middle">0</text>
+<path d="M582.1428571428571 584 L582.1428571428571 750" stroke="#e3ebef" stroke-width="1" fill="none"/>
+<text x="582.1428571428571" y="770" font-size="14" fill="#526a78" font-weight="400" text-anchor="middle">10</text>
+<path d="M647.8571428571429 584 L647.8571428571429 750" stroke="#e3ebef" stroke-width="1" fill="none"/>
+<text x="647.8571428571429" y="770" font-size="14" fill="#526a78" font-weight="400" text-anchor="middle">20</text>
+<path d="M713.5714285714286 584 L713.5714285714286 750" stroke="#e3ebef" stroke-width="1" fill="none"/>
+<text x="713.5714285714286" y="770" font-size="14" fill="#526a78" font-weight="400" text-anchor="middle">30</text>
+<text x="26" y="613" font-size="16" fill="#1b3345" font-weight="400" text-anchor="start">全池十位置加权</text>
+<path d="M561.673627072058 607 L726.5276450473912 607" stroke="#175c81" stroke-width="2.6" fill="none"/>
+<path d="M561.673627072058 602 L561.673627072058 612" stroke="#175c81" stroke-width="1.7" fill="none"/>
+<path d="M726.5276450473912 602 L726.5276450473912 612" stroke="#175c81" stroke-width="1.7" fill="none"/>
+<circle cx="646.122190189735" cy="607" r="5.4" fill="#175c81"/>
+<text x="920" y="613" font-size="16" fill="#1b3345" font-weight="400" text-anchor="middle">+19.7360  [6.8851, 31.9716]</text>
+<text x="1165" y="613" font-size="16" fill="#1b3345" font-weight="600" text-anchor="end">0.0027</text>
+<text x="26" y="652" font-size="16" fill="#1b3345" font-weight="400" text-anchor="start">通过集十位置加权</text>
+<path d="M407.07585307802634 646 L574.219842521428 646" stroke="#994327" stroke-width="2.6" fill="none"/>
+<path d="M407.07585307802634 641 L407.07585307802634 651" stroke="#994327" stroke-width="1.7" fill="none"/>
+<path d="M574.219842521428 641 L574.219842521428 651" stroke="#994327" stroke-width="1.7" fill="none"/>
+<circle cx="493.5322369809362" cy="646" r="5.4" fill="#994327"/>
+<text x="920" y="652" font-size="16" fill="#1b3345" font-weight="400" text-anchor="middle">-3.4842  [-16.6406, 8.7943]</text>
+<text x="1165" y="652" font-size="16" fill="#1b3345" font-weight="600" text-anchor="end">0.80985</text>
+<text x="26" y="691" font-size="16" fill="#1b3345" font-weight="400" text-anchor="start">全池单末位</text>
+<path d="M496.20632236999074 685 L682.3943470612924 685" stroke="#175c81" stroke-width="2.6" fill="none"/>
+<path d="M496.20632236999074 680 L496.20632236999074 690" stroke="#175c81" stroke-width="1.7" fill="none"/>
+<path d="M682.3943470612924 680 L682.3943470612924 690" stroke="#175c81" stroke-width="1.7" fill="none"/>
+<circle cx="592.2401855785731" cy="685" r="5.4" fill="#175c81"/>
+<text x="920" y="691" font-size="16" fill="#1b3345" font-weight="400" text-anchor="middle">+11.5365  [-3.0773, 25.2557]</text>
+<text x="1165" y="691" font-size="16" fill="#1b3345" font-weight="600" text-anchor="end">0.34952</text>
+<text x="26" y="730" font-size="16" fill="#1b3345" font-weight="400" text-anchor="start">ComPass 适配</text>
+<path d="M431.5520703501628 724 L546.6510592259657 724" stroke="#994327" stroke-width="2.6" fill="none"/>
+<path d="M431.5520703501628 719 L431.5520703501628 729" stroke="#994327" stroke-width="1.7" fill="none"/>
+<path d="M546.6510592259657 719 L546.6510592259657 729" stroke="#994327" stroke-width="1.7" fill="none"/>
+<circle cx="490.91434983493036" cy="724" r="5.4" fill="#994327"/>
+<text x="920" y="730" font-size="16" fill="#1b3345" font-weight="400" text-anchor="middle">-3.8826  [-12.9160, 4.5991]</text>
+<text x="1165" y="730" font-size="16" fill="#1b3345" font-weight="600" text-anchor="end">0.80985</text>
+<text x="26" y="800" font-size="15" fill="#425c6b" font-weight="400" text-anchor="start">A、B 中正值表示排序改善。C 中正值表示耗时增加。分组校正分别覆盖 2、11、4 项，B 仅展示其中 6 项。</text>
+<text x="26" y="825" font-size="15" fill="#425c6b" font-weight="400" text-anchor="start">A 按生成器分别有 15 和 7 个可评价缺陷。B 为 23 个缺陷。C 为 197 个缺陷，先在每个缺陷内平均两轮时间。</text></g></svg><h2>二、六个项目的新增检验</h2><p>原目标集和留一项目实验使用既有开发材料。下表是事后比较，分组与统一校正同时给出。结果方向按左侧减右侧。MRR、AUC、覆盖率和命中率越高越好，时间越低越好。Top-k 和覆盖率均为比例差。</p><label>查看分组　<select onchange="for(let row of document.querySelectorAll(&quot;#new tr[data-group]&quot;))row.hidden=!!this.value &amp;&amp; row.dataset.group!==this.value"><option value="">全部 47 项</option><option value="auc">判别 AUC</option><option value="mrr">原目标集 MRR</option><option value="topk">原目标集 Top-k</option><option value="lopo">留一项目 MRR</option><option value="seconds">冷启动秒数</option><option value="coverage">已知正确缺陷覆盖率</option></select></label><section><table id="new"><thead><tr><th>比较</th><th>分组</th><th>n</th><th>差值</th><th>逐项 95% 区间</th><th>双侧 p</th><th>分组 Holm</th><th>47 项 Holm</th></tr></thead><tbody><tr data-group="auc"><td>通过测试｜十位置加权，全池训练 − 通过集训练</td><td>判别 AUC</td><td>24</td><td>-0.3799</td><td>[-0.6032，-0.0735]</td><td>—</td><td>—</td><td>—</td></tr><tr data-group="auc"><td>可编译｜十位置加权，全池训练 − 通过集训练</td><td>判别 AUC</td><td>144</td><td>-0.1174</td><td>[-0.3482，0.1765]</td><td>0.499901</td><td>1</td><td>1</td></tr><tr data-group="auc"><td>全池已知标签｜十位置加权，全池训练 − 通过集训练</td><td>判别 AUC</td><td>197</td><td>-0.0680</td><td>[-0.3014，0.2003]</td><td>0.693302</td><td>1</td><td>1</td></tr><tr data-group="mrr"><td>全池单末位 − 通过集单末位</td><td>原目标集 MRR</td><td>23</td><td>+0.0850</td><td>[-0.0176，0.1915]</td><td>0.137817</td><td>1</td><td>1</td></tr><tr data-group="mrr"><td>全池十位置加权 − 通过集十位置加权</td><td>原目标集 MRR</td><td>23</td><td>-0.0229</td><td>[-0.1560，0.1085]</td><td>0.747946</td><td>1</td><td>1</td></tr><tr data-group="mrr"><td>全池十位置加权 − 全池单末位</td><td>原目标集 MRR</td><td>23</td><td>-0.1535</td><td>[-0.2699，-0.0508]</td><td>0.011444</td><td>0.125885</td><td>0.526428</td></tr><tr data-group="mrr"><td>全池十位置平均 − 全池单末位</td><td>原目标集 MRR</td><td>23</td><td>-0.0994</td><td>[-0.2523，0.0525]</td><td>0.230118</td><td>1</td><td>1</td></tr><tr data-group="mrr"><td>全池十位置加权 − 全池十位置平均</td><td>原目标集 MRR</td><td>23</td><td>-0.0541</td><td>[-0.1529，0.0446]</td><td>0.311768</td><td>1</td><td>1</td></tr><tr data-group="mrr"><td>全池十位置加权 − 全池五位置加权</td><td>原目标集 MRR</td><td>23</td><td>-0.0515</td><td>[-0.1517，0.0259]</td><td>0.304688</td><td>1</td><td>1</td></tr><tr data-group="mrr"><td>全池十位置平均 − 全池五位置平均</td><td>原目标集 MRR</td><td>23</td><td>-0.0104</td><td>[-0.1083，0.0981]</td><td>0.86499</td><td>1</td><td>1</td></tr><tr data-group="mrr"><td>全池五位置加权 − 全池二位置加权</td><td>原目标集 MRR</td><td>23</td><td>+0.0022</td><td>[-0.1484，0.1500]</td><td>0.975872</td><td>1</td><td>1</td></tr><tr data-group="mrr"><td>全池五位置平均 − 全池二位置平均</td><td>原目标集 MRR</td><td>23</td><td>-0.0020</td><td>[-0.1537，0.1594]</td><td>0.981689</td><td>1</td><td>1</td></tr><tr data-group="mrr"><td>全池十位置加权 − 全池十位置加权（去除 1.5B）</td><td>原目标集 MRR</td><td>23</td><td>-0.0128</td><td>[-0.0841，0.0549]</td><td>0.727173</td><td>1</td><td>1</td></tr><tr data-group="mrr"><td>全池十位置加权 − 全池十位置加权（去除排序损失）</td><td>原目标集 MRR</td><td>23</td><td>-0.0101</td><td>[-0.0594，0.0481]</td><td>0.773438</td><td>1</td><td>1</td></tr><tr data-group="topk"><td>Top-1｜全池单末位 − 通过集单末位</td><td>原目标集 Top-k</td><td>23</td><td>+0.0870</td><td>—</td><td>0.625</td><td>1</td><td>1</td></tr><tr data-group="topk"><td>Top-5｜全池单末位 − 通过集单末位</td><td>原目标集 Top-k</td><td>23</td><td>-0.0435</td><td>—</td><td>1</td><td>1</td><td>1</td></tr><tr data-group="topk"><td>Top-1｜全池十位置加权 − 通过集十位置加权</td><td>原目标集 Top-k</td><td>23</td><td>-0.0870</td><td>—</td><td>0.6875</td><td>1</td><td>1</td></tr><tr data-group="topk"><td>Top-5｜全池十位置加权 − 通过集十位置加权</td><td>原目标集 Top-k</td><td>23</td><td>+0.1739</td><td>—</td><td>0.125</td><td>1</td><td>1</td></tr><tr data-group="topk"><td>Top-1｜全池十位置加权 − 全池单末位</td><td>原目标集 Top-k</td><td>23</td><td>-0.1739</td><td>—</td><td>0.125</td><td>1</td><td>1</td></tr><tr data-group="topk"><td>Top-5｜全池十位置加权 − 全池单末位</td><td>原目标集 Top-k</td><td>23</td><td>+0.0000</td><td>—</td><td>1</td><td>1</td><td>1</td></tr><tr data-group="topk"><td>Top-1｜全池十位置平均 − 全池单末位</td><td>原目标集 Top-k</td><td>23</td><td>-0.1304</td><td>—</td><td>0.453125</td><td>1</td><td>1</td></tr><tr data-group="topk"><td>Top-5｜全池十位置平均 − 全池单末位</td><td>原目标集 Top-k</td><td>23</td><td>-0.0435</td><td>—</td><td>1</td><td>1</td><td>1</td></tr><tr data-group="topk"><td>Top-1｜全池十位置加权 − 全池十位置平均</td><td>原目标集 Top-k</td><td>23</td><td>-0.0435</td><td>—</td><td>1</td><td>1</td><td>1</td></tr><tr data-group="topk"><td>Top-5｜全池十位置加权 − 全池十位置平均</td><td>原目标集 Top-k</td><td>23</td><td>+0.0435</td><td>—</td><td>1</td><td>1</td><td>1</td></tr><tr data-group="topk"><td>Top-1｜全池十位置加权 − 全池五位置加权</td><td>原目标集 Top-k</td><td>23</td><td>-0.0870</td><td>—</td><td>0.5</td><td>1</td><td>1</td></tr><tr data-group="topk"><td>Top-5｜全池十位置加权 − 全池五位置加权</td><td>原目标集 Top-k</td><td>23</td><td>+0.1304</td><td>—</td><td>0.25</td><td>1</td><td>1</td></tr><tr data-group="topk"><td>Top-1｜全池十位置平均 − 全池五位置平均</td><td>原目标集 Top-k</td><td>23</td><td>+0.0000</td><td>—</td><td>1</td><td>1</td><td>1</td></tr><tr data-group="topk"><td>Top-5｜全池十位置平均 − 全池五位置平均</td><td>原目标集 Top-k</td><td>23</td><td>+0.0000</td><td>—</td><td>1</td><td>1</td><td>1</td></tr><tr data-group="topk"><td>Top-1｜全池五位置加权 − 全池二位置加权</td><td>原目标集 Top-k</td><td>23</td><td>+0.0000</td><td>—</td><td>1</td><td>1</td><td>1</td></tr><tr data-group="topk"><td>Top-5｜全池五位置加权 − 全池二位置加权</td><td>原目标集 Top-k</td><td>23</td><td>-0.1304</td><td>—</td><td>0.453125</td><td>1</td><td>1</td></tr><tr data-group="topk"><td>Top-1｜全池五位置平均 − 全池二位置平均</td><td>原目标集 Top-k</td><td>23</td><td>-0.0435</td><td>—</td><td>1</td><td>1</td><td>1</td></tr><tr data-group="topk"><td>Top-5｜全池五位置平均 − 全池二位置平均</td><td>原目标集 Top-k</td><td>23</td><td>-0.0870</td><td>—</td><td>0.726562</td><td>1</td><td>1</td></tr><tr data-group="topk"><td>Top-1｜全池十位置加权 − 全池十位置加权（去除 1.5B）</td><td>原目标集 Top-k</td><td>23</td><td>+0.0000</td><td>—</td><td>1</td><td>1</td><td>1</td></tr><tr data-group="topk"><td>Top-5｜全池十位置加权 − 全池十位置加权（去除 1.5B）</td><td>原目标集 Top-k</td><td>23</td><td>+0.1304</td><td>—</td><td>0.375</td><td>1</td><td>1</td></tr><tr data-group="topk"><td>Top-1｜全池十位置加权 − 全池十位置加权（去除排序损失）</td><td>原目标集 Top-k</td><td>23</td><td>+0.0435</td><td>—</td><td>1</td><td>1</td><td>1</td></tr><tr data-group="topk"><td>Top-5｜全池十位置加权 − 全池十位置加权（去除排序损失）</td><td>原目标集 Top-k</td><td>23</td><td>+0.0435</td><td>—</td><td>1</td><td>1</td><td>1</td></tr><tr data-group="lopo"><td>全池十位置加权 − 全池单末位</td><td>留一项目 MRR</td><td>6</td><td>-0.2392</td><td>—</td><td>0.03125</td><td>0.09375</td><td>1</td></tr><tr data-group="lopo"><td>全池十位置平均 − 全池单末位</td><td>留一项目 MRR</td><td>6</td><td>-0.1630</td><td>—</td><td>0.03125</td><td>0.09375</td><td>1</td></tr><tr data-group="lopo"><td>全池十位置加权 − 全池十位置平均</td><td>留一项目 MRR</td><td>6</td><td>-0.0762</td><td>—</td><td>0.1875</td><td>0.1875</td><td>1</td></tr><tr data-group="seconds"><td>全池十位置加权 − 生成分数</td><td>冷启动秒数</td><td>197</td><td>+19.7360</td><td>[6.8851，31.9716]</td><td>0.000675</td><td>0.0027</td><td>0.031725</td></tr><tr data-group="seconds"><td>通过集十位置加权 − 生成分数</td><td>冷启动秒数</td><td>197</td><td>-3.4842</td><td>[-16.6406，8.7943]</td><td>0.618085</td><td>0.80985</td><td>1</td></tr><tr data-group="seconds"><td>全池单末位 − 生成分数</td><td>冷启动秒数</td><td>197</td><td>+11.5365</td><td>[-3.0773，25.2557]</td><td>0.116505</td><td>0.349515</td><td>1</td></tr><tr data-group="seconds"><td>ComPass 适配 − 生成分数</td><td>冷启动秒数</td><td>197</td><td>-3.8826</td><td>[-12.9160，4.5991]</td><td>0.404925</td><td>0.80985</td><td>1</td></tr><tr data-group="coverage"><td>全池十位置加权 − 生成分数</td><td>已知正确缺陷覆盖率</td><td>23</td><td>+0.0435</td><td>—</td><td>1</td><td>1</td><td>1</td></tr><tr data-group="coverage"><td>通过集十位置加权 − 生成分数</td><td>已知正确缺陷覆盖率</td><td>23</td><td>+0.0435</td><td>—</td><td>1</td><td>1</td><td>1</td></tr><tr data-group="coverage"><td>全池单末位 − 生成分数</td><td>已知正确缺陷覆盖率</td><td>23</td><td>-0.0435</td><td>—</td><td>1</td><td>1</td><td>1</td></tr><tr data-group="coverage"><td>ComPass 适配 − 生成分数</td><td>已知正确缺陷覆盖率</td><td>23</td><td>-0.0870</td><td>—</td><td>0.625</td><td>1</td><td>1</td></tr></tbody></table></section><h2>三、统计范围与限制</h2>
+<p><b>判别。</b> n 为包含已知标签的缺陷数。通过测试、可编译、完整已知标签的候选数分别为 73、961、4,370。通过测试的 15 个已知负例来自同一个缺陷，AUC 区间只描述 1,000 次重采样中的 644 次有效结果，p 值不可估。其他两项使用逐缺陷删除的标准误和 t 近似。</p>
+<p><b>排序。</b> 原目标集 197 个缺陷共 4,493 个候选，未知候选保留名次。23 个缺陷含已知正确候选。MRR 采用缺陷内双侧精确交换，Top-k 和覆盖率采用精确 McNemar。留一项目按 6 个项目等权交换，覆盖 395 个缺陷，41 个可评价。六个项目均为单末位 MRR 较高，Time 仅 1 个可评价缺陷。各折训练数据重叠。</p>
+<p><b>成本。</b> 197 个缺陷、5 种方法、2 轮实测共 1,970 项任务，含重试。每个缺陷内先平均再比较，199,999 次配对随机符号翻转。全池十位置加权与生成分数各保留 56/58 个已知正确补丁，双方各有 2 个独有。覆盖 23 与 22 个缺陷，McNemar p = 1。两种方法采用不同的验证上限，冷启动差值衡量整体策略。</p>
+<p><b>校正。</b> 新增比较按判别 3、MRR 11、Top-k 22、留一项目 3、冷启动 4、覆盖率 4 项分别校正，另把 47 项放在一起作 Holm 校正。无法估计项占一个名额。横线表示未计算或无法估计。区间是逐项区间，不能替代校正检验。</p></html>
