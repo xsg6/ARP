@@ -1,0 +1,10 @@
+{
+  "run": "run_20261223_3064e43a",
+  "inputs": {
+    "lock.json": "2c354ca4d78ce58d8434d21f230128608e27d7b9c4eae059a1bed89b747bed6c",
+    "PLAN.md": "e7a4204cc1857cd88766780f96b46ba08f8210b1057e7a2a336419a478471b75",
+    "eligibility.py": "4606c6f336a1804717ab7a5277df77269738372bd3ef025bd5698cb3129743af"
+  },
+  "smoke": "passed",
+  "sealed": "2026-12-23T16:33:15+08:00"
+}

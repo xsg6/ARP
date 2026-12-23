@@ -1,0 +1,89 @@
+{
+  "run": "run_20261223_3064e43a",
+  "sources": 6,
+  "screen": [
+    {
+      "id": "A",
+      "unverified": [
+        "traditional_generator",
+        "order_and_budget",
+        "pre_validation"
+      ],
+      "pairs": []
+    },
+    {
+      "id": "B",
+      "unverified": [
+        "traditional_generator",
+        "matched_defect",
+        "location",
+        "order_and_budget",
+        "pre_validation",
+        "dedup_and_environment"
+      ],
+      "pairs": []
+    },
+    {
+      "id": "C",
+      "unverified": [
+        "matched_defect",
+        "location",
+        "order_and_budget",
+        "pre_validation",
+        "dedup_and_environment"
+      ],
+      "pairs": []
+    },
+    {
+      "id": "D",
+      "unverified": [
+        "traditional_generator",
+        "matched_defect",
+        "location",
+        "order_and_budget",
+        "pre_validation",
+        "dedup_and_environment"
+      ],
+      "pairs": []
+    },
+    {
+      "id": "E",
+      "unverified": [
+        "traditional_generator",
+        "matched_defect",
+        "location",
+        "order_and_budget",
+        "pre_validation",
+        "dedup_and_environment"
+      ],
+      "pairs": []
+    },
+    {
+      "id": "F",
+      "unverified": [
+        "matched_defect",
+        "location",
+        "order_and_budget",
+        "pre_validation",
+        "dedup_and_environment"
+      ],
+      "pairs": []
+    }
+  ],
+  "target_count": 70,
+  "source_pair_entries_pending": 0,
+  "verified_pairs": 0,
+  "pending_match_check": false,
+  "status": "evidence_gap",
+  "missing_or_ineligible": {
+    "traditional_generator": 4,
+    "matched_defect": 5,
+    "location": 5,
+    "order_and_budget": 6,
+    "pre_validation": 6,
+    "dedup_and_environment": 5
+  },
+  "outcome_estimate": null,
+  "source_sha256": "cb08e676c689a7557ca3c5eb946b35719a18bfa40447d5784d7a21457683e41d",
+  "seal_sha256": "cbc2d9037128961388a8af9fa6519b2de6d4a1f5326c9c74a6acc4ad4f42b063"
+}

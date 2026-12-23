@@ -1,0 +1,15 @@
+{
+  "run_id": "run_20261223_3064e43a",
+  "trace_id": "experiment-bridge/2026-12-23_run01",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "inherited",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e29codeaudit",
+  "reviewer_cwd": "work/dev-screen-20261215/e29",
+  "prompt": "ARIS experiment-bridge 要求同系列独立上下文暂定代码复核。只读 work/dev-screen-20261215/e29 的 PLAN.md、lock.json、eligibility.py。E29 是资料资格核查，尚未看候选来源，未到比较阶段。核查脚本能否在证据不足时阻止计算效果和跳过缺口、是否有阻断问题。不要改文件或访问服务器、原始代码和其他数据。中文 200 字内，给出代码可用于资料审查的 /10 与 ready、almost 或 not ready。"
+}

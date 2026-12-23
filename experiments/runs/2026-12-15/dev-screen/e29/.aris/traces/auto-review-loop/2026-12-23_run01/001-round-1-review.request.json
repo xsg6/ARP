@@ -1,0 +1,15 @@
+{
+  "run_id": "run_20261223_3064e43a",
+  "trace_id": "auto-review-loop/2026-12-23_run01",
+  "reviewer_route": {
+    "backend": "codex",
+    "host": "codex",
+    "source": "inherited",
+    "model": "host-default",
+    "effort": "inherited",
+    "transport": "native"
+  },
+  "reviewer_session_id": "/root/e29results",
+  "reviewer_cwd": "work/dev-screen-20261215/e29",
+  "prompt": "ARIS auto-review-loop 同系列独立上下文，暂定核对 work/dev-screen-20261215/e29 的资格审查结果。仅限本地只读该目录的计划、封存、元数据、资格矩阵与结论，勿访问服务器、原始材料、网络、独立数据或修改文件。检查 6 来源、19 编号交集、52 标注、证据缺口及适用边界是否如实，是否有须修正项。请分别给开发归档与论文跨方法结论 /10 及 ready、almost 或 not ready，中文不超 260 字。"
+}

@@ -1,0 +1,200 @@
+[
+  {
+    "id": "A",
+    "name": "E27 的 ASTOR 验证策略适配",
+    "profile": "internal",
+    "ref": "../e27/PLAN.md",
+    "pairs": [],
+    "evidence": {
+      "traditional_generator": [
+        "no",
+        "只改变验证步骤，输入由两种 LLM 生成。"
+      ],
+      "matched_defect": [
+        "yes",
+        "对应同一组 70 个开发缺陷。"
+      ],
+      "location": [
+        "yes",
+        "沿用相同缺陷上下文和修改区域。"
+      ],
+      "order_and_budget": [
+        "no",
+        "没有传统工具的生成尝试。"
+      ],
+      "pre_validation": [
+        "no",
+        "没有传统生成器对应的候选清单。"
+      ],
+      "dedup_and_environment": [
+        "yes",
+        "现有 LLM 名单能按统一环境验证。"
+      ]
+    }
+  },
+  {
+    "id": "B",
+    "name": "本项目公开补丁标注库",
+    "profile": "internal",
+    "ref": "inventory.json",
+    "pairs": [],
+    "evidence": {
+      "traditional_generator": [
+        "no",
+        "目标相交的扩展表记录来自 Defects4J，工具字段为 N/A。"
+      ],
+      "matched_defect": [
+        "unknown",
+        "扩展表按编号重合 52 个，没有传统生成记录可匹配。"
+      ],
+      "location": [
+        "unknown",
+        "未核对原始位置与 E28 的一致性。"
+      ],
+      "order_and_budget": [
+        "no",
+        "正确性记录不能恢复原始尝试次序。"
+      ],
+      "pre_validation": [
+        "no",
+        "标注索引不能恢复完整的验证前候选。"
+      ],
+      "dedup_and_environment": [
+        "unknown",
+        "缺少目标完整清单，无法统一逐项去重及验证。"
+      ]
+    }
+  },
+  {
+    "id": "C",
+    "name": "BenchmarkingAPR 的 TBar 与 SimFix",
+    "profile": "public",
+    "ref": "https://github.com/mutrepair/BenchmarkingAPR",
+    "pairs": [],
+    "evidence": {
+      "traditional_generator": [
+        "yes",
+        "该研究的 TBar、SimFix 实现由项目归档和生成入口识别。"
+      ],
+      "matched_defect": [
+        "unknown",
+        "公开单行缺陷表与目标相交 19 个，逐工具生成记录和对应源码版本未核实。"
+      ],
+      "location": [
+        "unknown",
+        "论文使用完美定位，未逐一证明与 E28 的文件、区域相同。"
+      ],
+      "order_and_budget": [
+        "unknown",
+        "传统工具采用最长 5 小时穷举。补丁编号能否还原含重复与无效尝试的前缀未核实。"
+      ],
+      "pre_validation": [
+        "unknown",
+        "索引提供补丁和编译日志。未核验尝试的连续性及归档前的过滤。"
+      ],
+      "dedup_and_environment": [
+        "unknown",
+        "原验证脚本使用 UniAPR。未做源版本映射、按 E28 重验与去重。"
+      ]
+    }
+  },
+  {
+    "id": "D",
+    "name": "GreyboxAPR 的 SimAPR 补丁空间",
+    "profile": "public",
+    "ref": "https://github.com/UNIST-LOFT/GreyboxAPR/blob/main/README_ASE24_detailed.md",
+    "pairs": [],
+    "evidence": {
+      "traditional_generator": [
+        "yes",
+        "TBar、Avatar、kPar、FixMiner 的改造实现有版本线索。"
+      ],
+      "matched_defect": [
+        "unknown",
+        "支持 Defects4J 2.0 的材料生成过程，目标工具与缺陷的实存清单未核对。"
+      ],
+      "location": [
+        "unknown",
+        "由定位排序组织候选空间，未与 E28 修改区域配对。"
+      ],
+      "order_and_budget": [
+        "unknown",
+        "工具顺序和搜索顺序不能单独证明包含重复、生成失败的尝试序号。"
+      ],
+      "pre_validation": [
+        "unknown",
+        "文档提供生成步骤及空间格式，无法由格式说明确认完整性。"
+      ],
+      "dedup_and_environment": [
+        "unknown",
+        "缺少已核验的同版本配对及逐项修改映射。"
+      ]
+    }
+  },
+  {
+    "id": "E",
+    "name": "APRStudy 的补丁及统计计数",
+    "profile": "public",
+    "ref": "https://github.com/Kui-Liu/APRStudy",
+    "pairs": [],
+    "evidence": {
+      "traditional_generator": [
+        "yes",
+        "16 种工具的实验目录可识别传统修复方法及其设置。"
+      ],
+      "matched_defect": [
+        "unknown",
+        "未确认同一修订上的目标缺陷生成清单。"
+      ],
+      "location": [
+        "unknown",
+        "给出两种定位设置，未匹配真实修改区间。"
+      ],
+      "order_and_budget": [
+        "no",
+        "文件名提供计数，未给出这些计数对应的完整尝试序列。"
+      ],
+      "pre_validation": [
+        "no",
+        "所查 C/P 补丁目录无法覆盖此前每个失败候选。"
+      ],
+      "dedup_and_environment": [
+        "unknown",
+        "无法对未收录候选执行统一验证。"
+      ]
+    }
+  },
+  {
+    "id": "F",
+    "name": "PraPR 字节码变异",
+    "profile": "public",
+    "ref": "https://github.com/prapr/prapr",
+    "pairs": [],
+    "evidence": {
+      "traditional_generator": [
+        "yes",
+        "可识别 PraPR 字节码变异工具及插件版本。"
+      ],
+      "matched_defect": [
+        "unknown",
+        "没有核验各目标缺陷的预验证材料。"
+      ],
+      "location": [
+        "unknown",
+        "字节码变异位置与源码区域的对应关系未核实。"
+      ],
+      "order_and_budget": [
+        "unknown",
+        "没有同档尝试与失败清单的证据。"
+      ],
+      "pre_validation": [
+        "unknown",
+        "工具说明不能证明既有全量生成日志可用。"
+      ],
+      "dedup_and_environment": [
+        "no",
+        "编译后变异没有与 Java 源文件候选等价的编译失败阶段。"
+      ]
+    }
+  }
+]

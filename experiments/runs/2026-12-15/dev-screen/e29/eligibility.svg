@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="526" viewBox="0 0 1040 526"><title>传统 APR 候选来源的可比性</title><rect width="100%" height="100%" fill="white"/><g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#182b3c">
+<text x="22" y="39" font-size="25" text-anchor="start" fill="#182b3c" font-weight="bold">传统 APR 候选来源的可比性</text>
+<text x="1011" y="38" font-size="18" text-anchor="end" fill="#526474" font-weight="normal">四个项目 · 70 个开发缺陷</text>
+<text x="318" y="88" font-size="18" text-anchor="middle" fill="#182b3c" font-weight="bold">传统生成</text>
+<text x="445" y="88" font-size="18" text-anchor="middle" fill="#182b3c" font-weight="bold">缺陷匹配</text>
+<text x="572" y="88" font-size="18" text-anchor="middle" fill="#182b3c" font-weight="bold">定位匹配</text>
+<text x="699" y="88" font-size="18" text-anchor="middle" fill="#182b3c" font-weight="bold">尝试顺序</text>
+<text x="826" y="88" font-size="18" text-anchor="middle" fill="#182b3c" font-weight="bold">完整前缀</text>
+<text x="953" y="88" font-size="18" text-anchor="middle" fill="#182b3c" font-weight="bold">统一验证</text>
+<text x="22" y="88" font-size="18" text-anchor="start" fill="#182b3c" font-weight="bold">资料来源</text>
+<path d="M22 102H1018" stroke="#182b3c"/>
+<text x="22" y="140" font-size="19" text-anchor="start" fill="#182b3c" font-weight="normal">E27 策略适配</text>
+<rect x="258" y="111" width="120" height="45" fill="#FBECE4"/>
+<text x="318" y="140" font-size="17" text-anchor="middle" fill="#99401E" font-weight="normal">不符合</text>
+<rect x="385" y="111" width="120" height="45" fill="#E2F2EF"/>
+<text x="445" y="140" font-size="17" text-anchor="middle" fill="#006D62" font-weight="normal">符合</text>
+<rect x="512" y="111" width="120" height="45" fill="#E2F2EF"/>
+<text x="572" y="140" font-size="17" text-anchor="middle" fill="#006D62" font-weight="normal">符合</text>
+<rect x="639" y="111" width="120" height="45" fill="#FBECE4"/>
+<text x="699" y="140" font-size="17" text-anchor="middle" fill="#99401E" font-weight="normal">不符合</text>
+<rect x="766" y="111" width="120" height="45" fill="#FBECE4"/>
+<text x="826" y="140" font-size="17" text-anchor="middle" fill="#99401E" font-weight="normal">不符合</text>
+<rect x="893" y="111" width="120" height="45" fill="#E2F2EF"/>
+<text x="953" y="140" font-size="17" text-anchor="middle" fill="#006D62" font-weight="normal">符合</text>
+<text x="22" y="192" font-size="19" text-anchor="start" fill="#182b3c" font-weight="normal">公开补丁标注索引</text>
+<rect x="258" y="163" width="120" height="45" fill="#FBECE4"/>
+<text x="318" y="192" font-size="17" text-anchor="middle" fill="#99401E" font-weight="normal">不符合</text>
+<rect x="385" y="163" width="120" height="45" fill="#F0F3F6"/>
+<text x="445" y="192" font-size="17" text-anchor="middle" fill="#536775" font-weight="normal">未核实</text>
+<rect x="512" y="163" width="120" height="45" fill="#F0F3F6"/>
+<text x="572" y="192" font-size="17" text-anchor="middle" fill="#536775" font-weight="normal">未核实</text>
+<rect x="639" y="163" width="120" height="45" fill="#FBECE4"/>
+<text x="699" y="192" font-size="17" text-anchor="middle" fill="#99401E" font-weight="normal">不符合</text>
+<rect x="766" y="163" width="120" height="45" fill="#FBECE4"/>
+<text x="826" y="192" font-size="17" text-anchor="middle" fill="#99401E" font-weight="normal">不符合</text>
+<rect x="893" y="163" width="120" height="45" fill="#F0F3F6"/>
+<text x="953" y="192" font-size="17" text-anchor="middle" fill="#536775" font-weight="normal">未核实</text>
+<text x="22" y="244" font-size="19" text-anchor="start" fill="#182b3c" font-weight="normal">BenchmarkingAPR</text>
+<rect x="258" y="215" width="120" height="45" fill="#E2F2EF"/>
+<text x="318" y="244" font-size="17" text-anchor="middle" fill="#006D62" font-weight="normal">符合</text>
+<rect x="385" y="215" width="120" height="45" fill="#F0F3F6"/>
+<text x="445" y="244" font-size="17" text-anchor="middle" fill="#536775" font-weight="normal">未核实</text>
+<rect x="512" y="215" width="120" height="45" fill="#F0F3F6"/>
+<text x="572" y="244" font-size="17" text-anchor="middle" fill="#536775" font-weight="normal">未核实</text>
+<rect x="639" y="215" width="120" height="45" fill="#F0F3F6"/>
+<text x="699" y="244" font-size="17" text-anchor="middle" fill="#536775" font-weight="normal">未核实</text>
+<rect x="766" y="215" width="120" height="45" fill="#F0F3F6"/>
+<text x="826" y="244" font-size="17" text-anchor="middle" fill="#536775" font-weight="normal">未核实</text>
+<rect x="893" y="215" width="120" height="45" fill="#F0F3F6"/>
+<text x="953" y="244" font-size="17" text-anchor="middle" fill="#536775" font-weight="normal">未核实</text>
+<text x="22" y="296" font-size="19" text-anchor="start" fill="#182b3c" font-weight="normal">GreyboxAPR</text>
+<rect x="258" y="267" width="120" height="45" fill="#F0F3F6"/>
+<text x="318" y="296" font-size="17" text-anchor="middle" fill="#536775" font-weight="normal">未核实</text>
+<rect x="385" y="267" width="120" height="45" fill="#F0F3F6"/>
+<text x="445" y="296" font-size="17" text-anchor="middle" fill="#536775" font-weight="normal">未核实</text>
+<rect x="512" y="267" width="120" height="45" fill="#F0F3F6"/>
+<text x="572" y="296" font-size="17" text-anchor="middle" fill="#536775" font-weight="normal">未核实</text>
+<rect x="639" y="267" width="120" height="45" fill="#F0F3F6"/>
+<text x="699" y="296" font-size="17" text-anchor="middle" fill="#536775" font-weight="normal">未核实</text>
+<rect x="766" y="267" width="120" height="45" fill="#F0F3F6"/>
+<text x="826" y="296" font-size="17" text-anchor="middle" fill="#536775" font-weight="normal">未核实</text>
+<rect x="893" y="267" width="120" height="45" fill="#F0F3F6"/>
+<text x="953" y="296" font-size="17" text-anchor="middle" fill="#536775" font-weight="normal">未核实</text>
+<text x="22" y="348" font-size="19" text-anchor="start" fill="#182b3c" font-weight="normal">APRStudy</text>
+<rect x="258" y="319" width="120" height="45" fill="#F0F3F6"/>
+<text x="318" y="348" font-size="17" text-anchor="middle" fill="#536775" font-weight="normal">未核实</text>
+<rect x="385" y="319" width="120" height="45" fill="#F0F3F6"/>
+<text x="445" y="348" font-size="17" text-anchor="middle" fill="#536775" font-weight="normal">未核实</text>
+<rect x="512" y="319" width="120" height="45" fill="#F0F3F6"/>
+<text x="572" y="348" font-size="17" text-anchor="middle" fill="#536775" font-weight="normal">未核实</text>
+<rect x="639" y="319" width="120" height="45" fill="#FBECE4"/>
+<text x="699" y="348" font-size="17" text-anchor="middle" fill="#99401E" font-weight="normal">不符合</text>
+<rect x="766" y="319" width="120" height="45" fill="#FBECE4"/>
+<text x="826" y="348" font-size="17" text-anchor="middle" fill="#99401E" font-weight="normal">不符合</text>
+<rect x="893" y="319" width="120" height="45" fill="#F0F3F6"/>
+<text x="953" y="348" font-size="17" text-anchor="middle" fill="#536775" font-weight="normal">未核实</text>
+<text x="22" y="400" font-size="19" text-anchor="start" fill="#182b3c" font-weight="normal">PraPR</text>
+<rect x="258" y="371" width="120" height="45" fill="#E2F2EF"/>
+<text x="318" y="400" font-size="17" text-anchor="middle" fill="#006D62" font-weight="normal">符合</text>
+<rect x="385" y="371" width="120" height="45" fill="#F0F3F6"/>
+<text x="445" y="400" font-size="17" text-anchor="middle" fill="#536775" font-weight="normal">未核实</text>
+<rect x="512" y="371" width="120" height="45" fill="#F0F3F6"/>
+<text x="572" y="400" font-size="17" text-anchor="middle" fill="#536775" font-weight="normal">未核实</text>
+<rect x="639" y="371" width="120" height="45" fill="#F0F3F6"/>
+<text x="699" y="400" font-size="17" text-anchor="middle" fill="#536775" font-weight="normal">未核实</text>
+<rect x="766" y="371" width="120" height="45" fill="#F0F3F6"/>
+<text x="826" y="400" font-size="17" text-anchor="middle" fill="#536775" font-weight="normal">未核实</text>
+<rect x="893" y="371" width="120" height="45" fill="#FBECE4"/>
+<text x="953" y="400" font-size="17" text-anchor="middle" fill="#99401E" font-weight="normal">不符合</text>
+<text x="22" y="464" font-size="17" text-anchor="start" fill="#536775" font-weight="normal">列为预登记的六项要求。每一行针对所列材料的用途，同一来源可涉及多个修复工具。</text>
+<text x="22" y="498" font-size="18" text-anchor="start" fill="#182b3c" font-weight="bold">没有一组材料可确认满足全部条件。未核实表示证据不足，不能据此推算候选失败率。</text>
+</g></svg>

@@ -1,0 +1,71 @@
+{
+  "targets": 70,
+  "archive_commit": "4eade97fd3a5dc206dc2f781bc92640ab90e8489",
+  "snapshot_files": {
+    "info.csv": {
+      "sha256": "d243f8c6562dbd31f8912f895d3b258582c6a64bc8012e486fc84ba73ae5c89c",
+      "matching_rows": 0
+    },
+    "info-ext.csv": {
+      "sha256": "a281451f65d3d76f42d1d1a9563b126649ae20953a6a044c62914239d44f770b",
+      "matching_rows": 52,
+      "matching_ids": 52,
+      "projects": {
+        "Codec": 15,
+        "Csv": 15,
+        "JacksonCore": 22,
+        "Gson": 0
+      },
+      "correct": 52,
+      "source_defects4j_2_0_0": 52,
+      "tool_NA": 52
+    }
+  },
+  "public_blobs": {
+    "mutrepair/BenchmarkingAPR/README.md": "7b9e5c40eb3ef90d66554177af17e84ca2f83b5c",
+    "mutrepair/BenchmarkingAPR/tools/TBar/runTbarOnMutBenchD4j.py": "adf9449c4354b9f05ce3ddd76a8e784bc25f160b",
+    "mutrepair/BenchmarkingAPR/validation/README.md": "86e17947bf8d10decf72e4b11b792152c1c9846c",
+    "mutrepair/BenchmarkingAPR/tools/SimFix/README.md": "1438074c34343684cb5674a66531090a518bac24",
+    "mutrepair/BenchmarkingAPR/d4j_scripts/resources/single_line_bug_list.txt": "7c452d7b51e8f126661fb0390e66502dea064420",
+    "UNIST-LOFT/GreyboxAPR/README_ASE24_detailed.md": "06f180cc9e92429c3bbeade86d059b4f0f2fb7e8",
+    "Kui-Liu/APRStudy/README.md": "9e40fdc320c280661fb8a94209004c1b555d5f26",
+    "prapr/prapr/README.md": "854c632aa36bc854cb80d84cd5cb4e755feed909",
+    "mutrepair/BenchmarkingAPR/tools/TBar/README.md": "fde25b4a9972b725b4a45922012b553ddc7c9c15"
+  },
+  "benchmark_d4j_single_line_total": 140,
+  "benchmark_matching_ids": [
+    "Codec-10",
+    "Codec-16",
+    "Codec-17",
+    "Codec-18",
+    "Codec-2",
+    "Codec-3",
+    "Codec-4",
+    "Codec-7",
+    "Codec-9",
+    "Csv-1",
+    "Csv-11",
+    "Csv-12",
+    "Csv-14",
+    "Csv-4",
+    "Gson-13",
+    "Gson-15",
+    "JacksonCore-25",
+    "JacksonCore-5",
+    "JacksonCore-8"
+  ],
+  "zenodo": {
+    "record": 7814630,
+    "metadata_only": true,
+    "bytes": {
+      "src_d4j_ori_patches.tar.gz": 645299150,
+      "log_d4j_ori.tar.gz": 101115120
+    }
+  },
+  "repository_commits": {
+    "mutrepair/BenchmarkingAPR": "b6cbf39373ff6133e160007014f6e42c285d2368",
+    "UNIST-LOFT/GreyboxAPR": "e558f73d4cc17c7cefdbc7f33ad779c3e81c5241",
+    "Kui-Liu/APRStudy": "03dbd020a7bdafb708827464563324cae2c68491",
+    "prapr/prapr": "43c87c45c3a66005abc7f1a706e29931155974aa"
+  }
+}
