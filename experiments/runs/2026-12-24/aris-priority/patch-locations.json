@@ -1,0 +1,69 @@
+{
+  "all_keys": {
+    "inconsistent_p": 0,
+    "inconsistent_s": 0,
+    "matched": 114,
+    "p": 349,
+    "s": 1774
+  },
+  "clean_paths": 344,
+  "conflict_also_quarantined": 0,
+  "conflicts_on_clean": 1,
+  "consistent": {
+    "defects": 76,
+    "groups": 343,
+    "labels": {
+      "Correct": 79,
+      "Incorrect": 264
+    },
+    "mixed": 20
+  },
+  "incomplete_prior": 9,
+  "intersect_quarantine": 0,
+  "matched": {
+    "defects": 49,
+    "groups": 112,
+    "labels": {
+      "Correct": 9,
+      "Incorrect": 103
+    },
+    "mixed": 5
+  },
+  "multi_location_prior": 14,
+  "neither_screen_matches": {
+    "defects": 68,
+    "groups": 176,
+    "labels": {
+      "Correct": 49,
+      "Incorrect": 127
+    },
+    "mixed": 11
+  },
+  "new_independent_defects": 0,
+  "new_labels": 0,
+  "not_matched": {
+    "defects": 70,
+    "groups": 231,
+    "labels": {
+      "Correct": 70,
+      "Incorrect": 161
+    },
+    "mixed": 14
+  },
+  "prior_clean": 337,
+  "prior_token_matches_sharing_location": 112,
+  "prior_token_matches_with_paths": 131,
+  "program": "6b116a06d8d7fe64a42ea0844467822c80e117a86f59fe5240e2be20b8f3e913",
+  "rows": {
+    "p": 458,
+    "s": 1871
+  },
+  "source": "01d15b35e30844553a81fb2275ec9a19fff6a0248791b20ba1950ed3fda5b973",
+  "unparsed": {
+    "p_short_body": 10,
+    "p_unexpected_line": 1,
+    "s_path": 1,
+    "s_short_body": 74,
+    "s_unexpected_line": 4
+  }
+}

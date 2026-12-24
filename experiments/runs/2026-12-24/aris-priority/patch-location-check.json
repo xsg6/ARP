@@ -1,0 +1,38 @@
+{
+  "checker": "fa8b9ca3f50a8c14c1eef7d31a4d69c3cb84ef15b6a45de02e196bac8007c68e",
+  "conflict_index": [
+    {
+      "defect": "Math-4",
+      "sources": [
+        {
+          "dataset": "p",
+          "label": "Correct",
+          "ref": "243_PFL_ACS_Patch_2_2"
+        },
+        {
+          "dataset": "p",
+          "label": "Correct",
+          "ref": "330_NFL_ACS_Patch_2_2"
+        },
+        {
+          "dataset": "s",
+          "label": "Incorrect",
+          "ref": "info.csv-610"
+        }
+      ]
+    }
+  ],
+  "excluded": 90,
+  "notes": "p = Poracle config ID. s = Shibboleth file and zero-based record number. Both source statements retained. No adjudication.",
+  "parsed_twice": {
+    "p": 447,
+    "s": 1792
+  },
+  "reconciled_buckets": [
+    "consistent",
+    "matched",
+    "neither_screen_matches",
+    "not_matched"
+  ],
+  "result": "c3200bbcf120eec2f04ab17e8de6be8dd285420d825763adf8dcd90fd11fdd1b"
+}
