@@ -1,0 +1,32 @@
+{
+  "commit": "fe986fb7919be62c2a6f611ee16659e849646798",
+  "defects": 199,
+  "pending": [
+    "alias and code overlap",
+    "toolchain and failure reproduction",
+    "frozen evaluation protocol",
+    "model contamination unknown"
+  ],
+  "projects": 55,
+  "ranked": 0,
+  "reproduced": 0,
+  "roster_sha256": "7a4f61c9b336e208818590fb4ca0b8c8c92e378a4036698583878a45b333e794",
+  "sha256": "7ef6249fccf7b87b424ad437918eb1fdfe5d6f1f9d7752f7dad041cea23cd714",
+  "shared": [
+    "jhy/jsoup"
+  ],
+  "source": "https://codeload.github.com/gitbugactions/gitbug-java/zip/fe986fb7919be62c2a6f611ee16659e849646798",
+  "strata": {
+    "pending_screen": {
+      "defects": 170,
+      "projects": 54
+    },
+    "shared_project": {
+      "defects": 29,
+      "projects": 1
+    }
+  },
+  "year_counts": {
+    "2023": 199
+  }
+}
