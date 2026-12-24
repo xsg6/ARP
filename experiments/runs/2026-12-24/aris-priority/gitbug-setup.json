@@ -1,0 +1,44 @@
+{
+  "artifact_bodies_fetched": 0,
+  "registry": {
+    "api": "https://hub.docker.com/v2/repositories/nunosaavedra/gitbug-actions/tags/setup",
+    "observed_utc": "2026-12-24T15:52:10+00:00",
+    "platform": {
+      "architecture": "amd64",
+      "digest": "sha256:8bc448a62ea81d73ab1bf65b606d042fb1127957b7fb0c6fd89ce599b2efb420",
+      "os": "linux",
+      "size": 18051218171
+    },
+    "repo": "nunosaavedra/gitbug-actions",
+    "tag": "setup",
+    "tag_digest": "sha256:8bc448a62ea81d73ab1bf65b606d042fb1127957b7fb0c6fd89ce599b2efb420",
+    "tag_full_size": 18051218171,
+    "tag_last_updated": "2023-12-11T10:24:47.958255Z"
+  },
+  "zenodo": [
+    {
+      "api": "https://zenodo.org/api/records/10578602/files",
+      "bytes": 36810360121,
+      "catalog_checksum": "md5:6d6eae507a68800a4aa1f0648860720c",
+      "name": "gitbug-java_offline_environments_1.tar.gz",
+      "observed_utc": "2026-12-24T15:51:58+00:00",
+      "record": "10578602"
+    },
+    {
+      "api": "https://zenodo.org/api/records/10578617/files",
+      "bytes": 49103792892,
+      "catalog_checksum": "md5:3f9087fba22197e2c1fa5a4e0f0e774a",
+      "name": "gitbug-java_offline_environments_2.tar.gz",
+      "observed_utc": "2026-12-24T15:52:00+00:00",
+      "record": "10578617"
+    },
+    {
+      "api": "https://zenodo.org/api/records/10592626/files",
+      "bytes": 665449232,
+      "catalog_checksum": "md5:f296b0b2f3e9d606587b0c1c74069cc3",
+      "name": "act-cache.zip",
+      "observed_utc": "2026-12-24T15:52:09+00:00",
+      "record": "10592626"
+    }
+  ]
+}

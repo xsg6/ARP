@@ -1,0 +1,45 @@
+{
+  "acquired_artifacts": 0,
+  "cache_calls": [
+    "extractall",
+    "remove"
+  ],
+  "catalog_crosscheck": "match",
+  "catalog_files": 3,
+  "catalog_sha256": "303968fb38c52302f63ae7104c4e0ceea6d4c59f25bbe96a9356b6147250079f",
+  "disk_ceiling_GiB": 320,
+  "download_cap_GiB": 160,
+  "entry_rules_checked": [
+    "workflow",
+    "diff",
+    "offline_argument"
+  ],
+  "export_calls": [
+    "extractall",
+    "copytree",
+    "rmtree",
+    "remove"
+  ],
+  "input_sha256": {
+    "bin/act": "380ca2d0f7f7fa3ec0d40f47cd4c4c280538bf22101a2ffe10a711e324088b38",
+    "gitbug-java": "8f6c58ac29db66ed3b6abbd7dda1ae81ffa33f307ccdafe63dc887272ccc3f4f",
+    "gitbug/bug.py": "29d36a4456445f453a7bce618a6f7427d4553d84affc74dd71ccc2d3101dd062"
+  },
+  "installed_peak_GiB": null,
+  "linux_amd64_bytes": 18051218171,
+  "listed_GiB": 97.445045,
+  "listed_bytes": 104630820416,
+  "new_independent_admissions": 0,
+  "nominal_balance_GiB": 62.554955,
+  "nominal_balance_bytes": 67167871424,
+  "reproduced_defects": 0,
+  "reserve_per_volume_GiB": 100,
+  "setup_order": [
+    "__setup_base_image",
+    "__setup_exports",
+    "__setup_exports",
+    "__setup_act_cache"
+  ],
+  "zenodo_bytes": 86579602245,
+  "zip_sha256": "7ef6249fccf7b87b424ad437918eb1fdfe5d6f1f9d7752f7dad041cea23cd714"
+}
