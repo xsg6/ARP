@@ -1,0 +1,11 @@
+{
+  "bounds_verified": 170,
+  "full_sum_squares": 6772,
+  "ordered_pairs": 6602,
+  "planning_only": true,
+  "program": "039da81471008b59b8414d38cf4b9c0db6833337d59ac028e8fb319f9bae58f8",
+  "scenario_bounds_checked": 4080,
+  "scenario_count": 12,
+  "source": "9647f85a826c85d33229c5dd82da470f1efe88d4b4adc503ffe3c5207780ffbc",
+  "toy_profiles": 256
+}
