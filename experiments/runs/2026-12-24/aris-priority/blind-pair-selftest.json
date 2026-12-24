@@ -1,0 +1,15 @@
+{
+  "checksums": {
+    "blind_pair_checks.py": "4e7ec035ca228c22b2626d7b43fb784affd8d4309abcd792bd9bed9dd65fa71f",
+    "blind_pair_selftest.py": "486fae3b601bc3c222cee694b61e58145ffd5f128047ac8a764f0e65654ccb3e"
+  },
+  "constant_category_checked": true,
+  "human_forms_read": 0,
+  "incomplete_tests": 13,
+  "labels_created": 0,
+  "links_per_fixture": 3344,
+  "mode": "synthetic_only",
+  "randomized_order_tests": 12,
+  "rejected_invalid_inputs": 33,
+  "table_cases": 19682
+}
