@@ -1,0 +1,38 @@
+{
+  "commits": 26,
+  "confirmed_duplicate_bugs": 0,
+  "counts": {
+    "any_intersecting_changed_line_number": 7,
+    "any_new_to_old_blob_prefix_equal": 3,
+    "any_old_blob_prefix_equal": 1,
+    "common_edit_hunk": 6,
+    "common_edit_same_path": 3,
+    "equal_all_path_edit_sets": 0,
+    "equal_window_set": 16,
+    "shared_path": 12,
+    "similar_window_same_path": 12
+  },
+  "dropped": 0,
+  "groups": {
+    "ahead/same_path_similar": 8,
+    "ahead/separate_files": 37,
+    "diverged/same_path_similar": 4
+  },
+  "inputs": {
+    "gitbug.csv": "7a4f61c9b336e208818590fb4ca0b8c8c92e378a4036698583878a45b333e794",
+    "near-recheck.json": "1c741339fc5292e1ad515d8d4682f781c25061556ef3738dce74923035fd8256",
+    "pair-revisions.csv": "30249e4b039d74cfd6d7da848265a9d12cc2e030b8b4dfd066ba63ab4f71fb66",
+    "pair_locations.py": "d2670f99d74cda22e71c298f909df19fce150e20d28c6158377137ee3655ce0f"
+  },
+  "ledger": "9fef7521a69e2eae03e79a49fe9703fd81016ad3f429f684be0c4f80706c0c18",
+  "pairs": 49,
+  "strata": {
+    "pending_screen": {
+      "same_path_similar": 11,
+      "separate_files": 37
+    },
+    "shared_project": {
+      "same_path_similar": 1
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "builds": 0,
+  "dropped": 0,
+  "matched_routes": 199,
+  "mirror_rewrite_sha": "29d36a4456445f453a7bce618a6f7427d4553d84affc74dd71ccc2d3101dd062",
+  "pair_check": {
+    "distinct_paths": 37,
+    "same_path_other": 8,
+    "second_parent_cases": 4
+  },
+  "ranked": 0,
+  "raw_ari_origin_404": true,
+  "repositories": 55,
+  "resolved_mirror_ids": 55,
+  "verified_inputs": {
+    "ari-revisions.json": "d1c484567a13494ca18d4b90e11cdddf49ec65bd26568b9fdf24e170b6016b2e",
+    "mirror-ids.csv": "d63882016bb3f2e83ee0db67dd34d63dba1fc58d3e0113eaf5eb5c24841274c3",
+    "mirror_check.py": "8ddbbefbecdee1dd8018be7dccf9e0718d12f4751c25e16a7f63e96154b14ad2",
+    "pair-lineage.json": "8ba308cd5cefb48d38f9ac94579c4e1b9d3289d18cdb2ada8c39e00d9bb56117",
+    "pair-paths.csv": "9fef7521a69e2eae03e79a49fe9703fd81016ad3f429f684be0c4f80706c0c18"
+  },
+  "verified_special_fix_parent": 1
+}

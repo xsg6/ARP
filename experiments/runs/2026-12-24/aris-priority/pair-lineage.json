@@ -1,0 +1,60 @@
+{
+  "branch_evidence": [
+    {
+      "earlier": 118,
+      "earlier_signed_lines": 41,
+      "merge": 168,
+      "overlap_hunk": true,
+      "same_paths": 2,
+      "shared_signed_lines": 38,
+      "whole_change_equal": false
+    },
+    {
+      "earlier": 125,
+      "earlier_signed_lines": 60,
+      "merge": 168,
+      "overlap_hunk": false,
+      "same_paths": 1,
+      "shared_signed_lines": 53,
+      "whole_change_equal": false
+    },
+    {
+      "earlier": 132,
+      "earlier_signed_lines": 23,
+      "merge": 168,
+      "overlap_hunk": true,
+      "same_paths": 1,
+      "shared_signed_lines": 21,
+      "whole_change_equal": false
+    },
+    {
+      "earlier": 169,
+      "earlier_signed_lines": 7,
+      "merge": 168,
+      "overlap_hunk": true,
+      "same_paths": 1,
+      "shared_signed_lines": 7,
+      "whole_change_equal": false
+    }
+  ],
+  "cases": 26,
+  "counts": {
+    "disjoint_paths": 37,
+    "overlap_with_second_parent_history": 4,
+    "same_path_first_parent_lineage": 8,
+    "same_path_signed_lines_equal": 0
+  },
+  "dropped": 0,
+  "independent_samples_added": 0,
+  "inputs": {
+    "pair-branch.json": "54c8740434019d0db1630e9edb2db7cbc874cb1ee8d734a6f524b223151f0caa",
+    "pair-parents.json": "9d6dcbdfc2a2f4f693ad87c029af4847bdabbfe10254f2f4d78f2eb2ae1f3946",
+    "pair-summary.json": "702b97ab43a8d944a38272e45d116440d06489dfe19cef104f6c08656448b93f",
+    "pair_lineage.py": "5543d1e62b6a1376de9c7397fa72947e91e14af7267aab3b6cb4110268c8d199"
+  },
+  "merges": [
+    165,
+    168
+  ],
+  "policy": "Review required. No automatic deletion, merging, correctness decision or new independent unit."
+}

@@ -1,0 +1,50 @@
+[
+ {
+  "earlier": 118,
+  "later": 168,
+  "status": "ahead",
+  "ahead": 5,
+  "behind": 0,
+  "merge_is_earlier": true,
+  "other_parent_status": "ahead",
+  "other_parent_ahead": 3,
+  "other_parent_behind": 0,
+  "other_parent_merge_is_earlier": true
+ },
+ {
+  "earlier": 125,
+  "later": 168,
+  "status": "ahead",
+  "ahead": 9,
+  "behind": 0,
+  "merge_is_earlier": true,
+  "other_parent_status": "ahead",
+  "other_parent_ahead": 7,
+  "other_parent_behind": 0,
+  "other_parent_merge_is_earlier": true
+ },
+ {
+  "earlier": 132,
+  "later": 168,
+  "status": "ahead",
+  "ahead": 10,
+  "behind": 0,
+  "merge_is_earlier": true,
+  "other_parent_status": "ahead",
+  "other_parent_ahead": 8,
+  "other_parent_behind": 0,
+  "other_parent_merge_is_earlier": true
+ },
+ {
+  "earlier": 169,
+  "later": 168,
+  "status": "ahead",
+  "ahead": 11,
+  "behind": 0,
+  "merge_is_earlier": true,
+  "other_parent_status": "ahead",
+  "other_parent_ahead": 9,
+  "other_parent_behind": 0,
+  "other_parent_merge_is_earlier": true
+ }
+]
