@@ -1,0 +1,10 @@
+{
+  "changed_classifications": 0,
+  "defects": 1,
+  "lines": {
+    "distinct_after_whitespace_split": 8
+  },
+  "post_hoc": true,
+  "program": "f9f05f7dfd5c657ada83d100e6e8cfda30915b541279fbbfd261cc67919117a4",
+  "rows": 2
+}

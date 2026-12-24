@@ -1,0 +1,47 @@
+{
+  "checked_source_hunks": 491,
+  "differing_defects_overlap": 1,
+  "distinct_defects_by_class": {
+    "deletions_different": 1,
+    "deletions_empty_block": 111,
+    "deletions_full": 49,
+    "deletions_invisible": 37,
+    "deletions_no_coordinates": 153,
+    "deletions_partial": 5,
+    "deletions_unlocated": 15,
+    "old_hunk_different": 1,
+    "old_hunk_full": 144,
+    "old_hunk_invisible": 47,
+    "old_hunk_no_coordinates": 153,
+    "old_hunk_partial": 11,
+    "old_hunk_unlocated": 15
+  },
+  "inputs": {
+    "fit-context.json": "b337a5a2018cd78e5108dcc3d8d3d803325e4c803b0f0adf9da59e48b60cfe1f",
+    "fit_context_check.py": "e47c9eabae215991658ba6ce704a0a27e263bbc26abe884e523c1ae234cf74c3",
+    "patch_location_check.py": "fa8b9ca3f50a8c14c1eef7d31a4d69c3cb84ef15b6a45de02e196bac8007c68e"
+  },
+  "mismatches_between_implementations": 0,
+  "parsed_rows": {
+    "Poracle": 27,
+    "Shibboleth": 324
+  },
+  "records_by_class": {
+    "deletions_different": 1,
+    "deletions_empty_block": 139,
+    "deletions_full": 104,
+    "deletions_invisible": 102,
+    "deletions_no_coordinates": 414,
+    "deletions_partial": 5,
+    "deletions_unlocated": 18,
+    "old_hunk_different": 2,
+    "old_hunk_full": 198,
+    "old_hunk_invisible": 134,
+    "old_hunk_no_coordinates": 414,
+    "old_hunk_partial": 17,
+    "old_hunk_unlocated": 18
+  },
+  "reference_files_verified": 145,
+  "represented_after_location": 144,
+  "verified_records": 783
+}

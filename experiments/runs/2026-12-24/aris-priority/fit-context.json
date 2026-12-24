@@ -1,0 +1,182 @@
+{
+  "assigned_fit_defects": 158,
+  "defects4j": "a83e47921152721569cb95d6d7b91c4be277d940",
+  "groups": {
+    "ComPass": {
+      "defects": 153,
+      "deletions": {
+        "counts": {
+          "different": 0,
+          "empty_block": 0,
+          "full": 0,
+          "invisible": 0,
+          "no_coordinates": 414,
+          "partial": 0,
+          "reference_uncertain": 0,
+          "unlocated": 0
+        },
+        "defects_by_class": {
+          "different": 0,
+          "empty_block": 0,
+          "full": 0,
+          "invisible": 0,
+          "no_coordinates": 153,
+          "partial": 0,
+          "reference_uncertain": 0,
+          "unlocated": 0
+        },
+        "different_lines": 0,
+        "queried_lines": 0,
+        "visible_lines": 0
+      },
+      "old_hunk": {
+        "counts": {
+          "different": 0,
+          "empty_block": 0,
+          "full": 0,
+          "invisible": 0,
+          "no_coordinates": 414,
+          "partial": 0,
+          "reference_uncertain": 0,
+          "unlocated": 0
+        },
+        "defects_by_class": {
+          "different": 0,
+          "empty_block": 0,
+          "full": 0,
+          "invisible": 0,
+          "no_coordinates": 153,
+          "partial": 0,
+          "reference_uncertain": 0,
+          "unlocated": 0
+        },
+        "different_lines": 0,
+        "queried_lines": 0,
+        "visible_lines": 0
+      },
+      "rows": 414
+    },
+    "Poracle": {
+      "defects": 8,
+      "deletions": {
+        "counts": {
+          "different": 0,
+          "empty_block": 7,
+          "full": 12,
+          "invisible": 7,
+          "no_coordinates": 0,
+          "partial": 1,
+          "reference_uncertain": 0,
+          "unlocated": 0
+        },
+        "defects_by_class": {
+          "different": 0,
+          "empty_block": 6,
+          "full": 4,
+          "invisible": 3,
+          "no_coordinates": 0,
+          "partial": 1,
+          "reference_uncertain": 0,
+          "unlocated": 0
+        },
+        "different_lines": 0,
+        "queried_lines": 59,
+        "visible_lines": 21
+      },
+      "old_hunk": {
+        "counts": {
+          "different": 0,
+          "empty_block": 0,
+          "full": 10,
+          "invisible": 11,
+          "no_coordinates": 0,
+          "partial": 6,
+          "reference_uncertain": 0,
+          "unlocated": 0
+        },
+        "defects_by_class": {
+          "different": 0,
+          "empty_block": 0,
+          "full": 4,
+          "invisible": 5,
+          "no_coordinates": 0,
+          "partial": 5,
+          "reference_uncertain": 0,
+          "unlocated": 0
+        },
+        "different_lines": 0,
+        "queried_lines": 225,
+        "visible_lines": 100
+      },
+      "rows": 27
+    },
+    "Shibboleth": {
+      "defects": 145,
+      "deletions": {
+        "counts": {
+          "different": 1,
+          "empty_block": 132,
+          "full": 92,
+          "invisible": 95,
+          "no_coordinates": 0,
+          "partial": 4,
+          "reference_uncertain": 0,
+          "unlocated": 18
+        },
+        "defects_by_class": {
+          "different": 1,
+          "empty_block": 109,
+          "full": 48,
+          "invisible": 37,
+          "no_coordinates": 0,
+          "partial": 4,
+          "reference_uncertain": 0,
+          "unlocated": 15
+        },
+        "different_lines": 1,
+        "queried_lines": 593,
+        "visible_lines": 331
+      },
+      "old_hunk": {
+        "counts": {
+          "different": 2,
+          "empty_block": 0,
+          "full": 188,
+          "invisible": 123,
+          "no_coordinates": 0,
+          "partial": 11,
+          "reference_uncertain": 0,
+          "unlocated": 18
+        },
+        "defects_by_class": {
+          "different": 1,
+          "empty_block": 0,
+          "full": 144,
+          "invisible": 46,
+          "no_coordinates": 0,
+          "partial": 8,
+          "reference_uncertain": 0,
+          "unlocated": 15
+        },
+        "different_lines": 8,
+        "queried_lines": 3743,
+        "visible_lines": 2556
+      },
+      "rows": 342
+    }
+  },
+  "independent_additions": 0,
+  "inputs": {
+    "FIT_CONTEXT_PLAN.md": "1a7abe4ce6bbdd7bc90cb090d3b083d22db85b0dc2895216b560e7781b92341b",
+    "external.py": "bc98fd617b817137893fcd65a7c337afccd2994d072a1080084d0a4af9b71add",
+    "fit-edits-pin.json": "4dc6399edb3de89617e27bbff0fd0ea6600fa125001f216e6b6880b397058a66",
+    "fit_context.py": "615529a7716b188f24ff0e105c8046bcbf8a397a745e2b0d2b5ddf01a3f92729",
+    "fit_scope.py": "5bf37cc1b8d7da6f3b4f69d8450f7bcce2b4931e9859f9e9bdb1df3710b8caf8",
+    "patch_locations.py": "6b116a06d8d7fe64a42ea0844467822c80e117a86f59fe5240e2be20b8f3e913"
+  },
+  "new_labels": 0,
+  "public_rows": 783,
+  "reference_defects": 145,
+  "reference_manifest_sha256": "a3891c97a7d4bbefe48d58b52130665deb3ed79c13c151c1cdfbdefa885596f8",
+  "represented_defects": 155
+}
