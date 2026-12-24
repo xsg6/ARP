@@ -1,0 +1,122 @@
+{
+  "archive_md5": "8c4129ac02624816f931ad57dd4f8be4",
+  "archive_sha256": "dd556c1d3bdc55fd12405291e1d3370c47fbf88be0f6cf785617b8675d92d39b",
+  "dependency_pins": {
+    "accelerate": "1.0.1",
+    "peft": "0.10.0",
+    "torch": "2.5.1+cu124",
+    "transformers": "4.46.0"
+  },
+  "dev_sha256": "0442a8fc82006e83b0e5b1e9cc72f3567d7544784e9d5c128d12dca9295713eb",
+  "executed_author_scripts": 0,
+  "ids": {
+    "benchmark_ids": 525,
+    "dev": 70,
+    "dev_by_project": {
+      "Codec": 18,
+      "Csv": 15,
+      "Gson": 15,
+      "JacksonCore": 22
+    },
+    "dev_in_benchmark": 43,
+    "dev_in_benchmark_by_project": {
+      "Codec": 11,
+      "Csv": 11,
+      "Gson": 9,
+      "JacksonCore": 12
+    },
+    "dev_in_filter": 21,
+    "dev_in_filter_by_project": {
+      "Codec": 8,
+      "Csv": 5,
+      "Gson": 3,
+      "JacksonCore": 5
+    },
+    "filtered_ids": 215,
+    "filtered_projects": 17,
+    "paper_reported": 217,
+    "subset_ids": 215,
+    "subset_not_in_benchmark": 0
+  },
+  "launchers": {
+    "inference_scripts/model_inferencing_adjustable_FULL_d4j_big.sh": {
+      "missing_in_zip": [
+        "inferencing_adjustable_big.slurm",
+        "validate_defects4j.slurm"
+      ],
+      "requested_per_call": [
+        10,
+        5,
+        3,
+        2,
+        2
+      ],
+      "rounds": 5,
+      "slurm_files": [
+        "inferencing_adjustable_big.slurm",
+        "validate_defects4j.slurm"
+      ]
+    },
+    "inference_scripts/model_inferencing_adjustable_FULL_d4j_lora_big.sh": {
+      "missing_in_zip": [
+        "inferencing_adjustable_lora_big.slurm",
+        "validate_defects4j.slurm"
+      ],
+      "requested_per_call": [
+        10,
+        5,
+        3,
+        2,
+        2
+      ],
+      "rounds": 5,
+      "slurm_files": [
+        "inferencing_adjustable_lora_big.slurm",
+        "validate_defects4j.slurm"
+      ]
+    }
+  },
+  "local": {
+    "allocated": 70,
+    "eligible": 30,
+    "generated": 0,
+    "limit": 16384,
+    "model": "deepseek-coder-6.7b-instruct",
+    "reserve": 2048,
+    "transformers": "4.57.3"
+  },
+  "member_pins": {
+    "LICENSE": "456f4d18553b96717c9eee7120abc14d893af21934246cdcc0234ffc32db2b44",
+    "benchmarks/defects4j.json": "a816cb2ee934aa7d959b067634fc5a6524e83ce74234fece57de10dfd3ab7325",
+    "benchmarks/defects4j_subset.txt": "c63a2650d91d52e3cd14977a9bab42646e7496da1049d8a1c5a4e2d17e6a38dc",
+    "inference_and_validation_src/fmft_generate_patch.py": "01cb0b6a41ed8ef1a8d61ac36f92a80f07aecc41ef4a9b195ba87436c89ac25c",
+    "inference_and_validation_src/prompter.py": "ed871a381e95c0fad502abe895e05f03d4526ee56a1519d30380de3eb05555fe",
+    "inference_scripts/model_inferencing_adjustable_FULL_d4j_big.sh": "ea502b91cf5bf3e5cf8a19466bdda63b0dc75af7f7724278a76e8ed3b20953fb",
+    "inference_scripts/model_inferencing_adjustable_FULL_d4j_lora_big.sh": "ecb028ec5d32db0a9e8e50017416ea04f17c47692d0d74546e32e79f2434f3c1",
+    "requirements.txt": "d348922341c60d3a6968e52a4159e5fef167a0aa39219b14f9cd5efbc710fbcf"
+  },
+  "new_generations": 0,
+  "new_independent_defects": 0,
+  "new_labels": 0,
+  "program_sha256": "e4bdac14514ef155f5521c710cc4bfbaf4675cc2a8112336e5bb61930a8c3ad8",
+  "prompt_seal_sha256": "10fb2be5ddee006ca8b79315dcba7a0368d023679b4d2f91ef7b7e7ddea54406",
+  "record": "https://zenodo.org/records/15294696",
+  "static_params": {
+    "beams": 10,
+    "complete_method": true,
+    "defaults": {
+      "is_lora": false,
+      "max_new_tokens": 512,
+      "num_outputs": 2,
+      "seed": -1
+    },
+    "do_sample_explicit": false,
+    "generation_limit": "buggy_tokens + max_new_tokens",
+    "input_limit": "max_seq_len - buggy_tokens - max_new_tokens",
+    "marker_pair": true,
+    "model_revision_explicit": false,
+    "returns": "num_outputs",
+    "sequence_limit": 16383,
+    "truncation": true
+  }
+}
