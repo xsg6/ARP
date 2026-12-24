@@ -1,0 +1,81 @@
+{
+  "group_digest": "0c360196cb822cb856512e325dcab3033dfed8d6f31f82420f512c9b61932669",
+  "groups": {
+    "all": {
+      "components": 109,
+      "cross_project_groups": 0,
+      "distinct_bugs": 118,
+      "distinct_fixes": 118,
+      "distinct_pairs": 118,
+      "histogram": {
+        "1": 100,
+        "2": 9
+      },
+      "linked": 18,
+      "linked_groups": 9,
+      "max_size": 2,
+      "n": 118,
+      "same": 0,
+      "shared_endpoints": 9
+    },
+    "defects4j": {
+      "components": 19,
+      "cross_project_groups": 0,
+      "distinct_bugs": 24,
+      "distinct_fixes": 24,
+      "distinct_pairs": 24,
+      "histogram": {
+        "1": 14,
+        "2": 5
+      },
+      "linked": 10,
+      "linked_groups": 5,
+      "max_size": 2,
+      "n": 24,
+      "same": 0,
+      "shared_endpoints": 5
+    },
+    "gitbug": {
+      "components": 41,
+      "cross_project_groups": 0,
+      "distinct_bugs": 42,
+      "distinct_fixes": 42,
+      "distinct_pairs": 42,
+      "histogram": {
+        "1": 40,
+        "2": 1
+      },
+      "linked": 2,
+      "linked_groups": 1,
+      "max_size": 2,
+      "n": 42,
+      "same": 0,
+      "shared_endpoints": 1
+    },
+    "other": {
+      "components": 49,
+      "cross_project_groups": 0,
+      "distinct_bugs": 52,
+      "distinct_fixes": 52,
+      "distinct_pairs": 52,
+      "histogram": {
+        "1": 46,
+        "2": 3
+      },
+      "linked": 6,
+      "linked_groups": 3,
+      "max_size": 2,
+      "n": 52,
+      "same": 0,
+      "shared_endpoints": 3
+    }
+  },
+  "labels_added": 0,
+  "metadata_crosschecked": 251,
+  "new_independent": 0,
+  "plan": "aa94e4d8e2f64d5abf779b18cfe9a014821df8f8f96b8a956c85507dc1b0e22d",
+  "program": "acb002c722d55a74bb165a809218dae3fbe5fea4eab9178aba5ef3d1c13d81c2",
+  "registered": 118,
+  "scope": "original_build_commit_ids_only",
+  "source": "09b50e9205afc161a6b645bf552830cebecbaef2"
+}

@@ -1,0 +1,15 @@
+{
+  "branches": 118,
+  "compared_pairs": 6903,
+  "distinct_commit_nodes": 460,
+  "extra_labels": 0,
+  "graph_partition_confirmed": true,
+  "match_per_ref_against_git_log": true,
+  "new_confirmed_defects": 0,
+  "program": "ad55b9a6275dcbf8c7f9ccc128d6a08fe9e0fab0f30dd25f786855724bc734ba",
+  "results": "5f34f47bcc8bc00ba59fd5f8d6ff481f931d2e11f4e4eb0765d94b0dd4412af2",
+  "roles_program": "38289dc55b0231c035778518270d224b153c91d93323fd2b47296780cc5408a5",
+  "scope": "revision_metadata",
+  "source_roles": "59c8ae1fa2c8cd70daa88f7be2f0e19df4d2324f3e50ba30bed96f4092d3eea8",
+  "unselected_among_linked": 0
+}

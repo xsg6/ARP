@@ -1,0 +1,61 @@
+{
+  "branches": {
+    "all": {
+      "branches": 118,
+      "four": 106,
+      "no_selector": 12,
+      "one_selector": 106,
+      "parent_is_root": 12,
+      "same_build_and_branch_pair": 0,
+      "selector_matches_parent": 106,
+      "three": 12,
+      "workaround": 2
+    },
+    "defects4j": {
+      "branches": 24,
+      "four": 24,
+      "no_selector": 0,
+      "one_selector": 24,
+      "parent_is_root": 0,
+      "same_build_and_branch_pair": 0,
+      "selector_matches_parent": 24,
+      "three": 0,
+      "workaround": 2
+    },
+    "gitbug": {
+      "branches": 42,
+      "four": 39,
+      "no_selector": 3,
+      "one_selector": 39,
+      "parent_is_root": 3,
+      "same_build_and_branch_pair": 0,
+      "selector_matches_parent": 39,
+      "three": 3,
+      "workaround": 0
+    },
+    "other": {
+      "branches": 52,
+      "four": 43,
+      "no_selector": 9,
+      "one_selector": 43,
+      "parent_is_root": 9,
+      "same_build_and_branch_pair": 0,
+      "selector_matches_parent": 43,
+      "three": 9,
+      "workaround": 0
+    }
+  },
+  "checkouts": 0,
+  "collector": "20a7c9f1cc7af1baadaddccf08aea032eb3af321aee072eeb9cd11b27e90429b",
+  "distinct_objects": {
+    "commit": 460
+  },
+  "mapped": "9766abad4fd2b44d35308d525c13776643e9caa6b2db73a86ff3ea6c6478b791",
+  "new_independent": 0,
+  "program": "44b861514e33c058bf5395745b495c6777ae332e87b8308d9c8ff1a4f6ac0f13",
+  "project_mapping": "4a6b8660b6925773886aa13c561ba3f4cbb3c27e14fd12a364149959cfffd376",
+  "protocol": "aa94e4d8e2f64d5abf779b18cfe9a014821df8f8f96b8a956c85507dc1b0e22d",
+  "scope": "commit_metadata_only",
+  "tests_run": 0,
+  "upstream": "2ae803fd6928bfde699cef13e5c89b26516b89d089ae5b5d9374ae47225294f0"
+}
