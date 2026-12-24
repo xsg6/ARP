@@ -1,0 +1,38 @@
+{
+  "12": {
+    "repo_full_name": "gitbugactions/Simple-DSL",
+    "base": "1e06e149f67828abaabf1b393f530b0ab0f37c5f",
+    "head": "337bde8808b74d489583996c3d86578b7cf24b7f",
+    "status": "ahead",
+    "ahead": 3,
+    "behind": 0,
+    "common": "1e06e149f67828abaabf1b393f530b0ab0f37c5f"
+  },
+  "47": {
+    "repo_full_name": "gitbugactions/common-custom-user-data-gradle-plugin",
+    "base": "ffb66dd7b41dd42ffef3b5f1c2a9b388b737f6e6",
+    "head": "40135b48487bab2572372627269576c150b07d73",
+    "status": "diverged",
+    "ahead": 2,
+    "behind": 1,
+    "common": "70a26a84945ba1f4fa5f49beaae54ed064591c82"
+  },
+  "165": {
+    "repo_full_name": "gitbugactions/traccar",
+    "base": "074dc016d21f9848140d125c2812d8abf25e8d53",
+    "head": "fbd3ee0d77673d94766a87aa67c05885e44aa7e5",
+    "status": "diverged",
+    "ahead": 10,
+    "behind": 8,
+    "common": "553527d9fbe689be243acbf219bed432f15c25e3"
+  },
+  "168": {
+    "repo_full_name": "gitbugactions/traccar",
+    "base": "080c289a8a29244bd46cf029eefabbe426ddd00b",
+    "head": "5d572a11870b16668d2803481a2a687d3625abe0",
+    "status": "diverged",
+    "ahead": 13,
+    "behind": 1,
+    "common": "d2237d91de4dd655a38e9078708eec38906470e0"
+  }
+}

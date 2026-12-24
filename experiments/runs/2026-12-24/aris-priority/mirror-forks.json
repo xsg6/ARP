@@ -1,0 +1,20 @@
+{
+  "28": {
+    "repo_full_name": "gitbugactions/beanshell",
+    "base": "7a60a06bb56774d1f6b1188ee66e712073b90a81",
+    "head": "b35aac408f9c86ec20f1201a5ae9582ed99e2ae2",
+    "status": "diverged",
+    "ahead": 1024,
+    "behind": 979,
+    "common": "e633710f379c4e1c3c4883424d8ced19cf7b201e"
+  },
+  "29": {
+    "repo_full_name": "gitbugactions/beanshell",
+    "base": "f345606a29bd6a9485dfcf395f40191af5c5c9ef",
+    "head": "b35aac408f9c86ec20f1201a5ae9582ed99e2ae2",
+    "status": "diverged",
+    "ahead": 1024,
+    "behind": 1002,
+    "common": "e633710f379c4e1c3c4883424d8ced19cf7b201e"
+  }
+}

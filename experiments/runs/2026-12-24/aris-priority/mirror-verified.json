@@ -1,0 +1,83 @@
+{
+  "benchmarks": 199,
+  "builds": 0,
+  "checked_previous": 26,
+  "dedicated": [
+    28,
+    29
+  ],
+  "independent_confirmed": 0,
+  "inputs": {
+    "ari-revisions.json": "d1c484567a13494ca18d4b90e11cdddf49ec65bd26568b9fdf24e170b6016b2e",
+    "gitbug.csv": "7a4f61c9b336e208818590fb4ca0b8c8c92e378a4036698583878a45b333e794",
+    "gitbug.json": "751001a1f027eb5cf7238247efcf3feb346f25057b51316a2c94954efed235d3",
+    "mirror-forks.json": "90942b5183a1ab78def1c57f2cc8f1a1a834ed33e526b0b5b785bd19163557ef",
+    "mirror-heads.csv": "3761a5290f289504110ad37abbe546d0d7aa096ac0c31a08bd87125f7c72ea17",
+    "mirror-ids.csv": "d63882016bb3f2e83ee0db67dd34d63dba1fc58d3e0113eaf5eb5c24841274c3",
+    "mirror-lineage.csv": "210f7db2fe2fa785560619d5f16929e5302fb61f8312baa5a1baed30613ea2f4",
+    "mirror-merge-bases.json": "a89eccf148ba25563c4ed9a23879519e765ad5935a236cfe0c6487020db8e0dc",
+    "mirror-merge-graph.json": "4214f6b4eb4c2d920e8c9953a8d299531acf72e869462a54ae3bf88dd0cc4da3",
+    "mirror-refs.json": "bde22a65373485d152c63e9e49d0a423a271414558a0d5e0c292538a1a6bea58",
+    "mirror_branches.py": "12be83c731984a747465ca256b924a419a5a80c97a5a55ccca91f2d158ffb8ca",
+    "mirror_commits.py": "1b9f07466b4fff19c5bfbec5d013092dceec1672c8281aecea4b802b4bbf1dec",
+    "mirror_merge.py": "e8ca40adafa2de744cc9dce0308e93a6306420e581f9a9c67ee3d2e11a0ba406",
+    "mirror_proof.py": "70ddfd1d701a68608df7f52893ccc3af3d0ae08664bfc9d77f2d493af9b1fbe4",
+    "pair-parents.json": "9d6dcbdfc2a2f4f693ad87c029af4847bdabbfe10254f2f4d78f2eb2ae1f3946"
+  },
+  "merges": {
+    "12": {
+      "first_only": 0,
+      "first_rows": [],
+      "second_only": 3,
+      "second_rows": []
+    },
+    "165": {
+      "first_only": 8,
+      "first_rows": [],
+      "second_only": 10,
+      "second_rows": []
+    },
+    "168": {
+      "first_only": 1,
+      "first_rows": [],
+      "second_only": 13,
+      "second_rows": [
+        118,
+        125,
+        132,
+        169
+      ]
+    },
+    "47": {
+      "first_only": 1,
+      "first_rows": [],
+      "second_only": 2,
+      "second_rows": []
+    }
+  },
+  "repositories": 55,
+  "strata": {
+    "pending_screen": {
+      "all": 170,
+      "both": 14,
+      "dedicated": 2,
+      "default": 168,
+      "no_other": 156,
+      "no_test": 7,
+      "other": 14,
+      "parents_1": 166,
+      "parents_2": 4,
+      "test": 163
+    },
+    "shared_project": {
+      "all": 29,
+      "both": 24,
+      "default": 29,
+      "no_other": 5,
+      "other": 24,
+      "parents_1": 29,
+      "test": 29
+    }
+  },
+  "unresolved": 0
+}
