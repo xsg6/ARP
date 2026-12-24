@@ -1,0 +1,1 @@
+{"checkpoints":57,"distinct":{"no_usable_check":114,"tested":95},"evidence_digest":"73e6f2b62457f23b5d831310f8b893ee5592f4a1c02b96defb199a43cd8f5af8","mapped":{"no_usable_check":119,"tested":100},"n_with_difference_leads":13,"new_labels":0,"review_required":true,"tests":{"attempted_variants":37,"reproduced_trigger":38,"usable_probes":10,"usable_variants":15}}
