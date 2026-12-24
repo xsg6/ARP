@@ -1,0 +1,30 @@
+{
+  "comparison": "primary fitting partition membership, before tool or candidate deduplication",
+  "new_independent_units": 0,
+  "new_labels": 0,
+  "program": "f3934bb71091489ad81bc801e2a76ebd77c350e2a8ca29e69fc1e6cd4ddbecd5",
+  "source_totals": [
+    {
+      "defects": 778,
+      "fit_defects": 145,
+      "fit_records": 342,
+      "records": 1871,
+      "source": "Shibboleth"
+    },
+    {
+      "defects": 759,
+      "fit_defects": 153,
+      "fit_records": 414,
+      "records": 2274,
+      "source": "ComPass"
+    },
+    {
+      "defects": 77,
+      "fit_defects": 8,
+      "fit_records": 27,
+      "records": 458,
+      "source": "Poracle tools"
+    }
+  ],
+  "summary": "24fb4f5db8c1c80f7c8ace6e70ed00f3256b082027cc1c49b0067ba1cd8ec24b"
+}
