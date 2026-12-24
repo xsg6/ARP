@@ -1,0 +1,202 @@
+{
+  "historical_only": true,
+  "holdout": {
+    "DeepSeek": {
+      "by_project": {
+        "JacksonDatabind": {
+          "delta": 0.0,
+          "n": 4
+        },
+        "Jsoup": {
+          "delta": 0.15,
+          "n": 2
+        },
+        "JxPath": {
+          "delta": -0.011111111111111112,
+          "n": 1
+        }
+      },
+      "ci95": [
+        -0.0015873015873015873,
+        0.08412698412698413
+      ],
+      "cluster": {
+        "holm": 1,
+        "mode": "exact",
+        "n": 4,
+        "p": 1.0
+      },
+      "delta": 0.04126984126984127,
+      "eligible": 7,
+      "leave_one_out": {
+        "JacksonDatabind": 0.0962962962962963,
+        "Jsoup": -0.0022222222222222222,
+        "JxPath": 0.05
+      },
+      "loss": 1,
+      "nonzero": 2,
+      "paired": {
+        "holm": 1,
+        "mode": "exact",
+        "n": 4,
+        "p": 1.0
+      },
+      "tie": 5,
+      "win": 1
+    },
+    "Qwen": {
+      "by_project": {
+        "Cli": {
+          "delta": -0.25,
+          "n": 2
+        },
+        "Compress": {
+          "delta": -0.004662004662004662,
+          "n": 3
+        },
+        "JacksonDatabind": {
+          "delta": 0.1111111111111111,
+          "n": 6
+        },
+        "Jsoup": {
+          "delta": 0.06666666666666667,
+          "n": 4
+        }
+      },
+      "ci95": [
+        -0.06186480186480186,
+        0.1336907536907537
+      ],
+      "cluster": {
+        "holm": 1,
+        "mode": "exact",
+        "n": 16,
+        "p": 0.75
+      },
+      "delta": 0.027956487956487957,
+      "eligible": 15,
+      "leave_one_out": {
+        "Cli": 0.07071902456517841,
+        "Compress": 0.03611111111111111,
+        "JacksonDatabind": -0.02747992747992748,
+        "Jsoup": 0.013880059334604788
+      },
+      "loss": 2,
+      "nonzero": 5,
+      "paired": {
+        "holm": 1,
+        "mode": "exact",
+        "n": 32,
+        "p": 0.625
+      },
+      "tie": 10,
+      "win": 3
+    }
+  },
+  "input_sha256": "96751efd249e127865eb140f24adf8e2901cc6abeb5df73971ec22f6305abeb4",
+  "planning": {
+    "alpha_first_holm": 0.025,
+    "best_case_exact_two_sided": {
+      "1": 1,
+      "2": 0.5,
+      "3": 0.25,
+      "4": 0.125,
+      "5": 0.0625,
+      "6": 0.03125,
+      "7": 0.015625,
+      "8": 0.0078125,
+      "9": 0.00390625,
+      "10": 0.001953125
+    },
+    "method": "normal approximation with hypothetical SD, design effect 1+(5-1)*0.1 for sensitivity",
+    "scenarios": [
+      {
+        "assumed_sd": 0.15,
+        "average5_icc10": 333,
+        "delta": 0.03,
+        "independent": 238,
+        "power": 0.8
+      },
+      {
+        "assumed_sd": 0.15,
+        "average5_icc10": 120,
+        "delta": 0.05,
+        "independent": 86,
+        "power": 0.8
+      },
+      {
+        "assumed_sd": 0.15,
+        "average5_icc10": 30,
+        "delta": 0.1,
+        "independent": 22,
+        "power": 0.8
+      },
+      {
+        "assumed_sd": 0.25,
+        "average5_icc10": 925,
+        "delta": 0.03,
+        "independent": 661,
+        "power": 0.8
+      },
+      {
+        "assumed_sd": 0.25,
+        "average5_icc10": 333,
+        "delta": 0.05,
+        "independent": 238,
+        "power": 0.8
+      },
+      {
+        "assumed_sd": 0.25,
+        "average5_icc10": 84,
+        "delta": 0.1,
+        "independent": 60,
+        "power": 0.8
+      },
+      {
+        "assumed_sd": 0.15,
+        "average5_icc10": 435,
+        "delta": 0.03,
+        "independent": 311,
+        "power": 0.9
+      },
+      {
+        "assumed_sd": 0.15,
+        "average5_icc10": 157,
+        "delta": 0.05,
+        "independent": 112,
+        "power": 0.9
+      },
+      {
+        "assumed_sd": 0.15,
+        "average5_icc10": 40,
+        "delta": 0.1,
+        "independent": 28,
+        "power": 0.9
+      },
+      {
+        "assumed_sd": 0.25,
+        "average5_icc10": 1207,
+        "delta": 0.03,
+        "independent": 862,
+        "power": 0.9
+      },
+      {
+        "assumed_sd": 0.25,
+        "average5_icc10": 435,
+        "delta": 0.05,
+        "independent": 311,
+        "power": 0.9
+      },
+      {
+        "assumed_sd": 0.25,
+        "average5_icc10": 109,
+        "delta": 0.1,
+        "independent": 78,
+        "power": 0.9
+      }
+    ],
+    "two_sided": true,
+    "unit": "eligible defects per generator"
+  },
+  "seed": 20261224
+}

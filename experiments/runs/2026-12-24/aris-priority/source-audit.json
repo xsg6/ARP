@@ -1,0 +1,78 @@
+{
+  "apr_defects": 77,
+  "apr_labels": {
+    "Correct": 132,
+    "Incorrect": 326
+  },
+  "apr_records": 458,
+  "apr_unique_raw_per_defect": 387,
+  "caveat": "No new independent units inferred. Screen only. Token equality and absence are not conclusive. No verdict used as ground truth.",
+  "configs": 536,
+  "conflicting_groups": 1,
+  "defects_in_compass": 77,
+  "defects_in_old_split": {
+    "fit_defects": 8,
+    "target_defects": 68,
+    "validation_defects": 1
+  },
+  "defects_in_shibboleth": 77,
+  "defects_outside_old_split": 0,
+  "dev_refs": 78,
+  "groups_after_quarantine": {
+    "defects": 76,
+    "groups": 337,
+    "labels": {
+      "Correct": 74,
+      "Incorrect": 263
+    },
+    "mixed": 20
+  },
+  "groups_not_matched_to_either": {
+    "defects": 68,
+    "groups": 177,
+    "labels": {
+      "Correct": 48,
+      "Incorrect": 129
+    },
+    "mixed": 11
+  },
+  "independent_labels_added": 0,
+  "raw_labels": {
+    "Correct": 210,
+    "Incorrect": 326
+  },
+  "same_defect_edits_compass": 123,
+  "same_defect_edits_shibboleth": 140,
+  "sources": {
+    "ComPass": [
+      "iSEngLab/ComPass",
+      "e140adab3870dcd5889d4ff8680f3458dec3b58a",
+      "8f61e430b660abb097d4d66b60f80735f07c62fe22715afeb45feedd2c1d5f03",
+      "no root LICENSE in inspected tree"
+    ],
+    "Poracle": [
+      "UNIST-LOFT/poracle",
+      "19da701f007690c4880cc8f85977c35ebffc535c",
+      "c81c3d857868347468310c03623895a2854685d46ff72ce1a8e261ca4fc13b70",
+      "GPL-3.0 text at root"
+    ],
+    "Shibboleth": [
+      "ali-ghanbari/shibboleth",
+      "4eade97fd3a5dc206dc2f781bc92640ab90e8489",
+      "614864e40848133e0f2f7fc6e247a1bc26da8ad3ee29c89a27d83b37e40ebeca",
+      "Apache-2.0 text at root"
+    ]
+  },
+  "token_groups": 342,
+  "unusable": {
+    "compass_no_signature": 3,
+    "shib_no_signature": 6
+  },
+  "witness_groups": 4,
+  "witness_ids": [
+    "Patch192",
+    "Patch26",
+    "Patch54",
+    "Patch7"
+  ]
+}
