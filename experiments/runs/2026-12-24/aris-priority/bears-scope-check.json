@@ -1,0 +1,16 @@
+{
+  "catalogue_blob_verified": true,
+  "checker": "eb6ba822e05c5105b055384bf725521c6e5ae63a7b7bd691dcc99d871a14ce92",
+  "confirmed_independent": 0,
+  "differences_only_explicit_workaround_suffix": true,
+  "distinct_ids_current": 118,
+  "distinct_ids_old": 251,
+  "plain_branch_changes": 2,
+  "repo_sets_checked": [
+    17,
+    55
+  ],
+  "scope": "roster_metadata_only",
+  "summary": "551628fff1d5eaff07fba37b249bca9594b369a95ef571ee4174f524ab1f2422",
+  "version_counts_verified": true
+}

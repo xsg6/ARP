@@ -1,0 +1,141 @@
+{
+  "commit": "f69ba79793e8dc05888e588660d8e3bb74538d79",
+  "confirmed_independent": 0,
+  "current": {
+    "both": {
+      "largest": 0,
+      "n": 0,
+      "projects": 0,
+      "sizes": {}
+    },
+    "invalid": 0,
+    "matched": {
+      "d4j": {
+        "largest": 24,
+        "n": 24,
+        "projects": 1,
+        "sizes": {
+          "24": 1
+        }
+      },
+      "gitbug": {
+        "largest": 42,
+        "n": 42,
+        "projects": 1,
+        "sizes": {
+          "42": 1
+        }
+      }
+    },
+    "parsed": {
+      "largest": 42,
+      "n": 118,
+      "projects": 39,
+      "sizes": {
+        "1": 27,
+        "2": 6,
+        "3": 3,
+        "4": 1,
+        "24": 1,
+        "42": 1
+      }
+    },
+    "plain_unparsed": 2,
+    "rows": 118,
+    "unique_branches": 118,
+    "unique_ids": 118,
+    "unmatched": {
+      "largest": 4,
+      "n": 52,
+      "projects": 37,
+      "sizes": {
+        "1": 27,
+        "2": 6,
+        "3": 3,
+        "4": 1
+      }
+    },
+    "workaround_suffix": 2
+  },
+  "inputs": {
+    "BEARS_SCOPE_PLAN.md": "bccc495432ad77e5fb37ba96dc20c762ccdd2073d907f7c0b772e0bdbadc9cd1",
+    "bears.local": "444c6c3f1f8bd60079576dc2625c77269fd9df36968961d8e7b45e2ad75b54dd",
+    "bears_2019.local": "41a346552e22620d8d2d0c80dbb86efb10f70d38373f126db6c17743356458ca",
+    "repository-map.json": "3686a72955993371c8ff16405daf107ff48d78dcc10c1c6c6f0545ba56883be7"
+  },
+  "metadata_only": true,
+  "original": {
+    "both": {
+      "largest": 0,
+      "n": 0,
+      "projects": 0,
+      "sizes": {}
+    },
+    "invalid": 0,
+    "matched": {
+      "d4j": {
+        "largest": 26,
+        "n": 26,
+        "projects": 1,
+        "sizes": {
+          "26": 1
+        }
+      },
+      "gitbug": {
+        "largest": 42,
+        "n": 42,
+        "projects": 1,
+        "sizes": {
+          "42": 1
+        }
+      }
+    },
+    "parsed": {
+      "largest": 62,
+      "n": 251,
+      "projects": 72,
+      "sizes": {
+        "1": 53,
+        "2": 6,
+        "3": 3,
+        "4": 1,
+        "5": 3,
+        "6": 1,
+        "7": 1,
+        "15": 1,
+        "26": 1,
+        "42": 1,
+        "62": 1
+      }
+    },
+    "plain_unparsed": 0,
+    "rows": 251,
+    "unique_branches": 251,
+    "unique_ids": 251,
+    "unmatched": {
+      "largest": 62,
+      "n": 183,
+      "projects": 70,
+      "sizes": {
+        "1": 53,
+        "2": 6,
+        "3": 3,
+        "4": 1,
+        "5": 3,
+        "6": 1,
+        "7": 1,
+        "15": 1,
+        "62": 1
+      }
+    },
+    "workaround_suffix": 0
+  },
+  "script": "2a66127173eb7aac95754a8c48eecd8c9583b63069c4a4237b0619c4fa285c93",
+  "version": {
+    "changed_branch": 2,
+    "common": 118,
+    "current_only": 0,
+    "old_only": 133,
+    "shared_branch_count": 116
+  }
+}
