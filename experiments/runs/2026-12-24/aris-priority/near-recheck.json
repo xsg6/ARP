@@ -1,0 +1,41 @@
+{
+  "benchmark_metadata": {
+    "act_elf_machine": 62,
+    "act_sha256": "380ca2d0f7f7fa3ec0d40f47cd4c4c280538bf22101a2ffe10a711e324088b38",
+    "executed": false,
+    "glibc_strings": [
+      "GLIBC_2.2.5",
+      "GLIBC_2.3.2",
+      "GLIBC_2.3.4",
+      "GLIBC_2.32",
+      "GLIBC_2.34"
+    ],
+    "manifest_python": "^3.12",
+    "readme_recommends": "3.11"
+  },
+  "component_sizes": {
+    "pending_screen": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      14
+    ],
+    "shared_project": [
+      2
+    ]
+  },
+  "excluded": 0,
+  "flagged_projects": 3,
+  "input": "b53e3a77512d27cd7987049786cd060fe9d78988da50b2fc0a0e7e14af6b2bb5",
+  "script": "df2af1e63b2b21aac8ac1d2f3ed1110e023b8c1c8765c57f9e5590ec7faa192e",
+  "within": {
+    "adjacent_revision_pairs": 0,
+    "common_exact_edit_hunk_pairs": 6,
+    "identical_window_sets": 16,
+    "pairs": 49,
+    "same_base_revision_pairs": 0,
+    "shared_basename_pairs": 12
+  }
+}

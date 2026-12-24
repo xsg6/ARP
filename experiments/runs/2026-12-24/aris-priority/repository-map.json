@@ -1,0 +1,635 @@
+{
+ "d4j": {
+  "apache/commons-cli": {
+   "archived": false,
+   "current": "apache/commons-cli",
+   "id": "212343"
+  },
+  "apache/commons-codec": {
+   "archived": false,
+   "current": "apache/commons-codec",
+   "id": "206371"
+  },
+  "apache/commons-collections": {
+   "archived": false,
+   "current": "apache/commons-collections",
+   "id": "206362"
+  },
+  "apache/commons-compress": {
+   "archived": false,
+   "current": "apache/commons-compress",
+   "id": "2580769"
+  },
+  "apache/commons-csv": {
+   "archived": false,
+   "current": "apache/commons-csv",
+   "id": "10637893"
+  },
+  "apache/commons-jxpath": {
+   "archived": false,
+   "current": "apache/commons-jxpath",
+   "id": "11304840"
+  },
+  "apache/commons-lang": {
+   "archived": false,
+   "current": "apache/commons-lang",
+   "id": "206378"
+  },
+  "apache/commons-math": {
+   "archived": false,
+   "current": "apache/commons-math",
+   "id": "24928494"
+  },
+  "fasterxml/jackson-core": {
+   "archived": false,
+   "current": "FasterXML/jackson-core",
+   "id": "3037907"
+  },
+  "fasterxml/jackson-databind": {
+   "archived": false,
+   "current": "FasterXML/jackson-databind",
+   "id": "3038937"
+  },
+  "fasterxml/jackson-dataformat-xml": {
+   "archived": false,
+   "current": "FasterXML/jackson-dataformat-xml",
+   "id": "1210290"
+  },
+  "google/closure-compiler": {
+   "archived": false,
+   "current": "google/closure-compiler",
+   "id": "18845024"
+  },
+  "google/gson": {
+   "archived": false,
+   "current": "google/gson",
+   "id": "32538871"
+  },
+  "jfree/jfreechart": {
+   "archived": false,
+   "current": "jfree/jfreechart",
+   "id": "50873393"
+  },
+  "jhy/jsoup": {
+   "archived": false,
+   "current": "jhy/jsoup",
+   "id": "442430"
+  },
+  "jodaorg/joda-time": {
+   "archived": false,
+   "current": "JodaOrg/joda-time",
+   "id": "1756350"
+  },
+  "mockito/mockito": {
+   "archived": false,
+   "current": "mockito/mockito",
+   "id": "6207167"
+  }
+ },
+ "gitbug": {
+  "AuthMe/ConfigMe": {
+   "archived": false,
+   "current": "AuthMe/ConfigMe",
+   "fork": false,
+   "id": "62890802",
+   "parent": null,
+   "requested": "AuthMe/ConfigMe",
+   "source": null,
+   "status": "ok"
+  },
+  "Bindambc/whatsapp-business-java-api": {
+   "archived": false,
+   "current": "Bindambc/whatsapp-business-java-api",
+   "fork": false,
+   "id": "551045624",
+   "parent": null,
+   "requested": "Bindambc/whatsapp-business-java-api",
+   "source": null,
+   "status": "ok"
+  },
+  "BrightSpots/rcv": {
+   "archived": false,
+   "current": "BrightSpots/rcv",
+   "fork": false,
+   "id": "91972800",
+   "parent": null,
+   "requested": "BrightSpots/rcv",
+   "source": null,
+   "status": "ok"
+  },
+  "Enigmatis/graphql-java-annotations": {
+   "archived": false,
+   "current": "Enigmatis/graphql-java-annotations",
+   "fork": false,
+   "id": "54271337",
+   "parent": null,
+   "requested": "Enigmatis/graphql-java-annotations",
+   "source": null,
+   "status": "ok"
+  },
+  "GoSimpleLLC/nbvcxz": {
+   "archived": false,
+   "current": "GoSimpleLLC/nbvcxz",
+   "fork": false,
+   "id": "75050185",
+   "parent": null,
+   "requested": "GoSimpleLLC/nbvcxz",
+   "source": null,
+   "status": "ok"
+  },
+  "IBM/JSONata4Java": {
+   "archived": false,
+   "current": "IBM/JSONata4Java",
+   "fork": false,
+   "id": "169904880",
+   "parent": null,
+   "requested": "IBM/JSONata4Java",
+   "source": null,
+   "status": "ok"
+  },
+  "LMAX-Exchange/Simple-DSL": {
+   "archived": false,
+   "current": "LMAX-Exchange/Simple-DSL",
+   "fork": false,
+   "id": "9468248",
+   "parent": null,
+   "requested": "LMAX-Exchange/Simple-DSL",
+   "source": null,
+   "status": "ok"
+  },
+  "Moderocky/ByteSkript": {
+   "archived": false,
+   "current": "Moderocky/ByteSkript",
+   "fork": false,
+   "id": "392628098",
+   "parent": null,
+   "requested": "Moderocky/ByteSkript",
+   "source": null,
+   "status": "ok"
+  },
+  "Netflix/frigga": {
+   "archived": false,
+   "current": "Netflix/frigga",
+   "fork": false,
+   "id": "6197662",
+   "parent": null,
+   "requested": "Netflix/frigga",
+   "source": null,
+   "status": "ok"
+  },
+  "TheAlgorithms/Java": {
+   "archived": false,
+   "current": "TheAlgorithms/Java",
+   "fork": false,
+   "id": "63477660",
+   "parent": null,
+   "requested": "TheAlgorithms/Java",
+   "source": null,
+   "status": "ok"
+  },
+  "YehiaFarghaly/database-engine": {
+   "archived": false,
+   "current": "YehiaFarghaly/database-engine",
+   "fork": false,
+   "id": "615984289",
+   "parent": null,
+   "requested": "YehiaFarghaly/database-engine",
+   "source": null,
+   "status": "ok"
+  },
+  "adoble/adr-j": {
+   "archived": false,
+   "current": "adoble/adr-j",
+   "fork": false,
+   "id": "97854497",
+   "parent": null,
+   "requested": "adoble/adr-j",
+   "source": null,
+   "status": "ok"
+  },
+  "assertj/assertj-vavr": {
+   "archived": false,
+   "current": "assertj/assertj-vavr",
+   "fork": false,
+   "id": "92818069",
+   "parent": null,
+   "requested": "assertj/assertj-vavr",
+   "source": null,
+   "status": "ok"
+  },
+  "aws/aws-secretsmanager-jdbc": {
+   "archived": false,
+   "current": "aws/aws-secretsmanager-jdbc",
+   "fork": false,
+   "id": "154230371",
+   "parent": null,
+   "requested": "aws/aws-secretsmanager-jdbc",
+   "source": null,
+   "status": "ok"
+  },
+  "aws/event-ruler": {
+   "archived": false,
+   "current": "aws/event-ruler",
+   "fork": false,
+   "id": "504597635",
+   "parent": null,
+   "requested": "aws/event-ruler",
+   "source": null,
+   "status": "ok"
+  },
+  "awslabs/aws-java-nio-spi-for-s3": {
+   "archived": false,
+   "current": "awslabs/aws-java-nio-spi-for-s3",
+   "fork": false,
+   "id": "476807503",
+   "parent": null,
+   "requested": "awslabs/aws-java-nio-spi-for-s3",
+   "source": null,
+   "status": "ok"
+  },
+  "ballerina-platform/lsp4intellij": {
+   "archived": false,
+   "current": "ballerina-platform/lsp4intellij",
+   "fork": false,
+   "id": "165000016",
+   "parent": null,
+   "requested": "ballerina-platform/lsp4intellij",
+   "source": null,
+   "status": "ok"
+  },
+  "beanshell/beanshell": {
+   "archived": false,
+   "current": "beanshell/beanshell",
+   "fork": false,
+   "id": "43010103",
+   "parent": null,
+   "requested": "beanshell/beanshell",
+   "source": null,
+   "status": "ok"
+  },
+  "bhlangonijr/chesslib": {
+   "archived": false,
+   "current": "bhlangonijr/chesslib",
+   "fork": false,
+   "id": "61509385",
+   "parent": null,
+   "requested": "bhlangonijr/chesslib",
+   "source": null,
+   "status": "ok"
+  },
+  "c-rack/cbor-java": {
+   "archived": false,
+   "current": "c-rack/cbor-java",
+   "fork": false,
+   "id": "15460714",
+   "parent": null,
+   "requested": "c-rack/cbor-java",
+   "source": null,
+   "status": "ok"
+  },
+  "cdimascio/dotenv-java": {
+   "archived": false,
+   "current": "cdimascio/dotenv-java",
+   "fork": false,
+   "id": "296778170",
+   "parent": null,
+   "requested": "cdimascio/dotenv-java",
+   "source": null,
+   "status": "ok"
+  },
+  "cloudsimplus/cloudsimplus": {
+   "archived": false,
+   "current": "cloudsimplus/cloudsimplus",
+   "fork": false,
+   "id": "32472801",
+   "parent": null,
+   "requested": "cloudsimplus/cloudsimplus",
+   "source": null,
+   "status": "ok"
+  },
+  "crawler-commons/crawler-commons": {
+   "archived": false,
+   "current": "crawler-commons/crawler-commons",
+   "fork": false,
+   "id": "33669215",
+   "parent": null,
+   "requested": "crawler-commons/crawler-commons",
+   "source": null,
+   "status": "ok"
+  },
+  "crowdin/crowdin-api-client-java": {
+   "archived": false,
+   "current": "crowdin/crowdin-api-client-java",
+   "fork": false,
+   "id": "173081299",
+   "parent": null,
+   "requested": "crowdin/crowdin-api-client-java",
+   "source": null,
+   "status": "ok"
+  },
+  "damianszczepanik/cucumber-reporting": {
+   "archived": false,
+   "current": "damianszczepanik/cucumber-reporting",
+   "fork": false,
+   "id": "4916824",
+   "parent": null,
+   "requested": "damianszczepanik/cucumber-reporting",
+   "source": null,
+   "status": "ok"
+  },
+  "davidmoten/openapi-to-plantuml": {
+   "archived": false,
+   "current": "davidmoten/openapi-to-plantuml",
+   "fork": false,
+   "id": "339604008",
+   "parent": null,
+   "requested": "davidmoten/openapi-to-plantuml",
+   "source": null,
+   "status": "ok"
+  },
+  "davidmoten/word-wrap": {
+   "archived": false,
+   "current": "davidmoten/word-wrap",
+   "fork": false,
+   "id": "139207016",
+   "parent": null,
+   "requested": "davidmoten/word-wrap",
+   "source": null,
+   "status": "ok"
+  },
+  "dmak/jaxb-xew-plugin": {
+   "archived": false,
+   "current": "dmak/jaxb-xew-plugin",
+   "fork": false,
+   "id": "3528766",
+   "parent": null,
+   "requested": "dmak/jaxb-xew-plugin",
+   "source": null,
+   "status": "ok"
+  },
+  "ezylang/EvalEx": {
+   "archived": false,
+   "current": "ezylang/EvalEx",
+   "fork": false,
+   "id": "7181768",
+   "parent": null,
+   "requested": "ezylang/EvalEx",
+   "source": null,
+   "status": "ok"
+  },
+  "fishercoder1534/Leetcode": {
+   "archived": false,
+   "current": "fishercoder1534/Leetcode",
+   "fork": false,
+   "id": "64578459",
+   "parent": null,
+   "requested": "fishercoder1534/Leetcode",
+   "source": null,
+   "status": "ok"
+  },
+  "fusesource/jansi": {
+   "archived": false,
+   "current": "fusesource/jansi",
+   "fork": false,
+   "id": "298328",
+   "parent": null,
+   "requested": "fusesource/jansi",
+   "source": null,
+   "status": "ok"
+  },
+  "giraud/reasonml-idea-plugin": {
+   "archived": false,
+   "current": "giraud/reasonml-idea-plugin",
+   "fork": false,
+   "id": "79930515",
+   "parent": null,
+   "requested": "giraud/reasonml-idea-plugin",
+   "source": null,
+   "status": "ok"
+  },
+  "gitbucket/markedj": {
+   "archived": false,
+   "current": "gitbucket/markedj",
+   "fork": false,
+   "id": "42617444",
+   "parent": null,
+   "requested": "gitbucket/markedj",
+   "source": null,
+   "status": "ok"
+  },
+  "gradle/common-custom-user-data-gradle-plugin": {
+   "archived": false,
+   "current": "gradle/common-custom-user-data-gradle-plugin",
+   "fork": false,
+   "id": "444309406",
+   "parent": null,
+   "requested": "gradle/common-custom-user-data-gradle-plugin",
+   "source": null,
+   "status": "ok"
+  },
+  "iipc/jwarc": {
+   "archived": false,
+   "current": "iipc/jwarc",
+   "fork": false,
+   "id": "42840943",
+   "parent": null,
+   "requested": "iipc/jwarc",
+   "source": null,
+   "status": "ok"
+  },
+  "jhy/jsoup": {
+   "archived": false,
+   "current": "jhy/jsoup",
+   "fork": false,
+   "id": "442430",
+   "parent": null,
+   "requested": "jhy/jsoup",
+   "source": null,
+   "status": "ok"
+  },
+  "jitterted/ensembler": {
+   "archived": false,
+   "current": "jitterted/ensembler",
+   "fork": false,
+   "id": "358985215",
+   "parent": null,
+   "requested": "jitterted/ensembler",
+   "source": null,
+   "status": "ok"
+  },
+  "klausbrunner/solarpositioning": {
+   "archived": false,
+   "current": "klausbrunner/solarpositioning",
+   "fork": false,
+   "id": "9039291",
+   "parent": null,
+   "requested": "klausbrunner/solarpositioning",
+   "source": null,
+   "status": "ok"
+  },
+  "mthmulders/mcs": {
+   "archived": false,
+   "current": "mthmulders/mcs",
+   "fork": false,
+   "id": "411018359",
+   "parent": null,
+   "requested": "mthmulders/mcs",
+   "source": null,
+   "status": "ok"
+  },
+  "nikoo28/java-solutions": {
+   "archived": false,
+   "current": "nikoo28/java-solutions",
+   "fork": false,
+   "id": "201616172",
+   "parent": null,
+   "requested": "nikoo28/java-solutions",
+   "source": null,
+   "status": "ok"
+  },
+  "retel-io/ari-proxy": {
+   "requested": "retel-io/ari-proxy",
+   "status": "404"
+  },
+  "revelc/formatter-maven-plugin": {
+   "archived": false,
+   "current": "revelc/formatter-maven-plugin",
+   "fork": false,
+   "id": "32192876",
+   "parent": null,
+   "requested": "revelc/formatter-maven-plugin",
+   "source": null,
+   "status": "ok"
+  },
+  "salesforce/grammaticus": {
+   "archived": false,
+   "current": "salesforce/grammaticus",
+   "fork": false,
+   "id": "97274902",
+   "parent": null,
+   "requested": "salesforce/grammaticus",
+   "source": null,
+   "status": "ok"
+  },
+  "semver4j/semver4j": {
+   "archived": false,
+   "current": "semver4j/semver4j",
+   "fork": false,
+   "id": "513195031",
+   "parent": null,
+   "requested": "semver4j/semver4j",
+   "source": null,
+   "status": "ok"
+  },
+  "slub/urnlib": {
+   "archived": false,
+   "current": "slub/urnlib",
+   "fork": false,
+   "id": "51706116",
+   "parent": null,
+   "requested": "slub/urnlib",
+   "source": null,
+   "status": "ok"
+  },
+  "snowflakedb/snowflake-jdbc": {
+   "archived": false,
+   "current": "snowflakedb/snowflake-jdbc",
+   "fork": false,
+   "id": "62267978",
+   "parent": null,
+   "requested": "snowflakedb/snowflake-jdbc",
+   "source": null,
+   "status": "ok"
+  },
+  "spring-projects/spring-guice": {
+   "archived": false,
+   "current": "spring-projects/spring-guice",
+   "fork": false,
+   "id": "18856776",
+   "parent": null,
+   "requested": "spring-projects/spring-guice",
+   "source": null,
+   "status": "ok"
+  },
+  "spring-projects/spring-retry": {
+   "archived": true,
+   "current": "spring-attic/spring-retry",
+   "fork": false,
+   "id": "1187608",
+   "parent": null,
+   "requested": "spring-projects/spring-retry",
+   "source": null,
+   "status": "ok"
+  },
+  "st-tu-dresden/salespoint": {
+   "archived": false,
+   "current": "st-tu-dresden/salespoint",
+   "fork": false,
+   "id": "15282907",
+   "parent": null,
+   "requested": "st-tu-dresden/salespoint",
+   "source": null,
+   "status": "ok"
+  },
+  "stellar/java-stellar-sdk": {
+   "archived": false,
+   "current": "lightsail-network/java-stellar-sdk",
+   "fork": false,
+   "id": "46310811",
+   "parent": null,
+   "requested": "stellar/java-stellar-sdk",
+   "source": null,
+   "status": "ok"
+  },
+  "traccar/traccar": {
+   "archived": false,
+   "current": "traccar/traccar",
+   "fork": false,
+   "id": "4038949",
+   "parent": null,
+   "requested": "traccar/traccar",
+   "source": null,
+   "status": "ok"
+  },
+  "vmzakharov/dataframe-ec": {
+   "archived": false,
+   "current": "vmzakharov/dataframe-ec",
+   "fork": false,
+   "id": "271114804",
+   "parent": null,
+   "requested": "vmzakharov/dataframe-ec",
+   "source": null,
+   "status": "ok"
+  },
+  "w3c/epubcheck": {
+   "archived": false,
+   "current": "w3c/epubcheck",
+   "fork": false,
+   "id": "13576006",
+   "parent": null,
+   "requested": "w3c/epubcheck",
+   "source": null,
+   "status": "ok"
+  },
+  "wmixvideo/nfe": {
+   "archived": false,
+   "current": "wmixvideo/nfe",
+   "fork": false,
+   "id": "11797332",
+   "parent": null,
+   "requested": "wmixvideo/nfe",
+   "source": null,
+   "status": "ok"
+  },
+  "xtremexp/UT4X-Converter": {
+   "archived": false,
+   "current": "xtremexp/UT4X-Converter",
+   "fork": false,
+   "id": "33862811",
+   "parent": null,
+   "requested": "xtremexp/UT4X-Converter",
+   "source": null,
+   "status": "ok"
+  }
+ }
+}
