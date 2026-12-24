@@ -1,0 +1,18 @@
+{
+  "active_edges": 66,
+  "admitted": 0,
+  "artifacts_downloaded": 0,
+  "checker": "4923cfd9679d91f0d1ffb7d2c507212d3ab8bb0b9b727029dbd4414f6aa90863",
+  "dependency_depth": 4,
+  "direct": 9,
+  "installations": 0,
+  "packages": 45,
+  "source_pin": "sha256:961550f07936eaf65ad1dc8360f2b2bf8408fad46abbfa4d2a3794f8d2a95cdf",
+  "summary": "7fb13e24761e91b6376281c52a9fe9cb5c8a7996ca8a5115e626a0332c19bdec",
+  "types": {
+    "native_only": 10,
+    "source_only": 1,
+    "universal_available": 34
+  },
+  "wheel_names": 50
+}

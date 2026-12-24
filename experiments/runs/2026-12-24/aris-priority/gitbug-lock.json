@@ -1,0 +1,733 @@
+{
+  "admitted_defects": 0,
+  "checker": "26.4",
+  "direct": [
+    "docker",
+    "fire",
+    "gitbugactions",
+    "junitparser",
+    "pygit2",
+    "pygithub",
+    "pyyaml",
+    "tqdm",
+    "unidiff"
+  ],
+  "edges": [
+    [
+      "cffi",
+      "pycparser"
+    ],
+    [
+      "cryptography",
+      "cffi"
+    ],
+    [
+      "deprecated",
+      "wrapt"
+    ],
+    [
+      "docker",
+      "requests"
+    ],
+    [
+      "docker",
+      "urllib3"
+    ],
+    [
+      "fire",
+      "termcolor"
+    ],
+    [
+      "gitbugactions",
+      "attrs"
+    ],
+    [
+      "gitbugactions",
+      "docker"
+    ],
+    [
+      "gitbugactions",
+      "fire"
+    ],
+    [
+      "gitbugactions",
+      "jsonschema"
+    ],
+    [
+      "gitbugactions",
+      "junitparser"
+    ],
+    [
+      "gitbugactions",
+      "nltk"
+    ],
+    [
+      "gitbugactions",
+      "numpy"
+    ],
+    [
+      "gitbugactions",
+      "pandas"
+    ],
+    [
+      "gitbugactions",
+      "psutil"
+    ],
+    [
+      "gitbugactions",
+      "pygit2"
+    ],
+    [
+      "gitbugactions",
+      "pygithub"
+    ],
+    [
+      "gitbugactions",
+      "pytest-ordering"
+    ],
+    [
+      "gitbugactions",
+      "pyyaml"
+    ],
+    [
+      "gitbugactions",
+      "referencing"
+    ],
+    [
+      "gitbugactions",
+      "schedule"
+    ],
+    [
+      "gitbugactions",
+      "tqdm"
+    ],
+    [
+      "gitbugactions",
+      "unidiff"
+    ],
+    [
+      "gitbugactions",
+      "urllib3"
+    ],
+    [
+      "jsonschema",
+      "attrs"
+    ],
+    [
+      "jsonschema",
+      "jsonschema-specifications"
+    ],
+    [
+      "jsonschema",
+      "referencing"
+    ],
+    [
+      "jsonschema",
+      "rpds-py"
+    ],
+    [
+      "jsonschema-specifications",
+      "referencing"
+    ],
+    [
+      "nltk",
+      "click"
+    ],
+    [
+      "nltk",
+      "joblib"
+    ],
+    [
+      "nltk",
+      "regex"
+    ],
+    [
+      "nltk",
+      "tqdm"
+    ],
+    [
+      "pandas",
+      "numpy"
+    ],
+    [
+      "pandas",
+      "python-dateutil"
+    ],
+    [
+      "pandas",
+      "pytz"
+    ],
+    [
+      "pandas",
+      "tzdata"
+    ],
+    [
+      "pygit2",
+      "cffi"
+    ],
+    [
+      "pygithub",
+      "deprecated"
+    ],
+    [
+      "pygithub",
+      "pyjwt"
+    ],
+    [
+      "pygithub",
+      "pynacl"
+    ],
+    [
+      "pygithub",
+      "requests"
+    ],
+    [
+      "pygithub",
+      "typing-extensions"
+    ],
+    [
+      "pygithub",
+      "urllib3"
+    ],
+    [
+      "pyjwt",
+      "cryptography"
+    ],
+    [
+      "pynacl",
+      "cffi"
+    ],
+    [
+      "pytest",
+      "iniconfig"
+    ],
+    [
+      "pytest",
+      "packaging"
+    ],
+    [
+      "pytest",
+      "pluggy"
+    ],
+    [
+      "pytest-ordering",
+      "pytest"
+    ],
+    [
+      "python-dateutil",
+      "six"
+    ],
+    [
+      "referencing",
+      "attrs"
+    ],
+    [
+      "referencing",
+      "rpds-py"
+    ],
+    [
+      "requests",
+      "certifi"
+    ],
+    [
+      "requests",
+      "charset-normalizer"
+    ],
+    [
+      "requests",
+      "idna"
+    ],
+    [
+      "requests",
+      "urllib3"
+    ],
+    [
+      "root",
+      "docker"
+    ],
+    [
+      "root",
+      "fire"
+    ],
+    [
+      "root",
+      "gitbugactions"
+    ],
+    [
+      "root",
+      "junitparser"
+    ],
+    [
+      "root",
+      "pygit2"
+    ],
+    [
+      "root",
+      "pygithub"
+    ],
+    [
+      "root",
+      "pyyaml"
+    ],
+    [
+      "root",
+      "tqdm"
+    ],
+    [
+      "root",
+      "unidiff"
+    ]
+  ],
+  "excluded": [
+    "black",
+    "colorama",
+    "mypy-extensions",
+    "pathspec",
+    "platformdirs",
+    "pywin32"
+  ],
+  "executed": false,
+  "files": {
+    "attrs": {
+      "sdist_names": [
+        "attrs-24.3.0.tar.gz"
+      ],
+      "version": "24.3.0",
+      "wheel_names": [
+        "attrs-24.3.0-py3-none-any.whl"
+      ]
+    },
+    "certifi": {
+      "sdist_names": [
+        "certifi-2024.6.2.tar.gz"
+      ],
+      "version": "2024.6.2",
+      "wheel_names": [
+        "certifi-2024.6.2-py3-none-any.whl"
+      ]
+    },
+    "cffi": {
+      "sdist_names": [
+        "cffi-1.17.1.tar.gz"
+      ],
+      "version": "1.17.1",
+      "wheel_names": [
+        "cffi-1.17.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+      ]
+    },
+    "charset-normalizer": {
+      "sdist_names": [
+        "charset-normalizer-3.3.2.tar.gz"
+      ],
+      "version": "3.3.2",
+      "wheel_names": [
+        "charset_normalizer-3.3.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "charset_normalizer-3.3.2-py3-none-any.whl"
+      ]
+    },
+    "click": {
+      "sdist_names": [
+        "click-8.1.7.tar.gz"
+      ],
+      "version": "8.1.7",
+      "wheel_names": [
+        "click-8.1.7-py3-none-any.whl"
+      ]
+    },
+    "cryptography": {
+      "sdist_names": [
+        "cryptography-42.0.8.tar.gz"
+      ],
+      "version": "42.0.8",
+      "wheel_names": [
+        "cryptography-42.0.8-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "cryptography-42.0.8-cp37-abi3-manylinux_2_28_x86_64.whl",
+        "cryptography-42.0.8-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "cryptography-42.0.8-cp39-abi3-manylinux_2_28_x86_64.whl"
+      ]
+    },
+    "deprecated": {
+      "sdist_names": [
+        "Deprecated-1.2.14.tar.gz"
+      ],
+      "version": "1.2.14",
+      "wheel_names": [
+        "Deprecated-1.2.14-py2.py3-none-any.whl"
+      ]
+    },
+    "docker": {
+      "sdist_names": [
+        "docker-7.1.0.tar.gz"
+      ],
+      "version": "7.1.0",
+      "wheel_names": [
+        "docker-7.1.0-py3-none-any.whl"
+      ]
+    },
+    "fire": {
+      "sdist_names": [
+        "fire-0.7.0.tar.gz"
+      ],
+      "version": "0.7.0",
+      "wheel_names": []
+    },
+    "gitbugactions": {
+      "sdist_names": [
+        "gitbugactions-3.1.0.tar.gz"
+      ],
+      "version": "3.1.0",
+      "wheel_names": [
+        "gitbugactions-3.1.0-py3-none-any.whl"
+      ]
+    },
+    "idna": {
+      "sdist_names": [
+        "idna-3.7.tar.gz"
+      ],
+      "version": "3.7",
+      "wheel_names": [
+        "idna-3.7-py3-none-any.whl"
+      ]
+    },
+    "iniconfig": {
+      "sdist_names": [
+        "iniconfig-2.0.0.tar.gz"
+      ],
+      "version": "2.0.0",
+      "wheel_names": [
+        "iniconfig-2.0.0-py3-none-any.whl"
+      ]
+    },
+    "joblib": {
+      "sdist_names": [
+        "joblib-1.4.2.tar.gz"
+      ],
+      "version": "1.4.2",
+      "wheel_names": [
+        "joblib-1.4.2-py3-none-any.whl"
+      ]
+    },
+    "jsonschema": {
+      "sdist_names": [
+        "jsonschema-4.23.0.tar.gz"
+      ],
+      "version": "4.23.0",
+      "wheel_names": [
+        "jsonschema-4.23.0-py3-none-any.whl"
+      ]
+    },
+    "jsonschema-specifications": {
+      "sdist_names": [
+        "jsonschema_specifications-2024.10.1.tar.gz"
+      ],
+      "version": "2024.10.1",
+      "wheel_names": [
+        "jsonschema_specifications-2024.10.1-py3-none-any.whl"
+      ]
+    },
+    "junitparser": {
+      "sdist_names": [
+        "junitparser-3.2.0.tar.gz"
+      ],
+      "version": "3.2.0",
+      "wheel_names": [
+        "junitparser-3.2.0-py2.py3-none-any.whl"
+      ]
+    },
+    "nltk": {
+      "sdist_names": [
+        "nltk-3.9.1.tar.gz"
+      ],
+      "version": "3.9.1",
+      "wheel_names": [
+        "nltk-3.9.1-py3-none-any.whl"
+      ]
+    },
+    "numpy": {
+      "sdist_names": [
+        "numpy-2.2.1.tar.gz"
+      ],
+      "version": "2.2.1",
+      "wheel_names": [
+        "numpy-2.2.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+      ]
+    },
+    "packaging": {
+      "sdist_names": [
+        "packaging-24.1.tar.gz"
+      ],
+      "version": "24.1",
+      "wheel_names": [
+        "packaging-24.1-py3-none-any.whl"
+      ]
+    },
+    "pandas": {
+      "sdist_names": [
+        "pandas-2.2.3.tar.gz"
+      ],
+      "version": "2.2.3",
+      "wheel_names": [
+        "pandas-2.2.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+      ]
+    },
+    "pluggy": {
+      "sdist_names": [
+        "pluggy-1.5.0.tar.gz"
+      ],
+      "version": "1.5.0",
+      "wheel_names": [
+        "pluggy-1.5.0-py3-none-any.whl"
+      ]
+    },
+    "psutil": {
+      "sdist_names": [
+        "psutil-6.1.1.tar.gz"
+      ],
+      "version": "6.1.1",
+      "wheel_names": [
+        "psutil-6.1.1-cp36-abi3-manylinux_2_12_x86_64.manylinux2010_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+      ]
+    },
+    "pycparser": {
+      "sdist_names": [
+        "pycparser-2.22.tar.gz"
+      ],
+      "version": "2.22",
+      "wheel_names": [
+        "pycparser-2.22-py3-none-any.whl"
+      ]
+    },
+    "pygit2": {
+      "sdist_names": [
+        "pygit2-1.16.0.tar.gz"
+      ],
+      "version": "1.16.0",
+      "wheel_names": [
+        "pygit2-1.16.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+      ]
+    },
+    "pygithub": {
+      "sdist_names": [
+        "pygithub-2.5.0.tar.gz"
+      ],
+      "version": "2.5.0",
+      "wheel_names": [
+        "PyGithub-2.5.0-py3-none-any.whl"
+      ]
+    },
+    "pyjwt": {
+      "sdist_names": [
+        "PyJWT-2.8.0.tar.gz"
+      ],
+      "version": "2.8.0",
+      "wheel_names": [
+        "PyJWT-2.8.0-py3-none-any.whl"
+      ]
+    },
+    "pynacl": {
+      "sdist_names": [
+        "PyNaCl-1.5.0.tar.gz"
+      ],
+      "version": "1.5.0",
+      "wheel_names": [
+        "PyNaCl-1.5.0-cp36-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.manylinux_2_24_x86_64.whl",
+        "PyNaCl-1.5.0-cp36-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+      ]
+    },
+    "pytest": {
+      "sdist_names": [
+        "pytest-7.4.4.tar.gz"
+      ],
+      "version": "7.4.4",
+      "wheel_names": [
+        "pytest-7.4.4-py3-none-any.whl"
+      ]
+    },
+    "pytest-ordering": {
+      "sdist_names": [
+        "pytest-ordering-0.6.tar.gz"
+      ],
+      "version": "0.6",
+      "wheel_names": [
+        "pytest_ordering-0.6-py3-none-any.whl"
+      ]
+    },
+    "python-dateutil": {
+      "sdist_names": [
+        "python-dateutil-2.9.0.post0.tar.gz"
+      ],
+      "version": "2.9.0.post0",
+      "wheel_names": [
+        "python_dateutil-2.9.0.post0-py2.py3-none-any.whl"
+      ]
+    },
+    "pytz": {
+      "sdist_names": [
+        "pytz-2024.1.tar.gz"
+      ],
+      "version": "2024.1",
+      "wheel_names": [
+        "pytz-2024.1-py2.py3-none-any.whl"
+      ]
+    },
+    "pyyaml": {
+      "sdist_names": [
+        "pyyaml-6.0.2.tar.gz"
+      ],
+      "version": "6.0.2",
+      "wheel_names": [
+        "PyYAML-6.0.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+      ]
+    },
+    "referencing": {
+      "sdist_names": [
+        "referencing-0.35.1.tar.gz"
+      ],
+      "version": "0.35.1",
+      "wheel_names": [
+        "referencing-0.35.1-py3-none-any.whl"
+      ]
+    },
+    "regex": {
+      "sdist_names": [
+        "regex-2024.5.15.tar.gz"
+      ],
+      "version": "2024.5.15",
+      "wheel_names": [
+        "regex-2024.5.15-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+      ]
+    },
+    "requests": {
+      "sdist_names": [
+        "requests-2.32.3.tar.gz"
+      ],
+      "version": "2.32.3",
+      "wheel_names": [
+        "requests-2.32.3-py3-none-any.whl"
+      ]
+    },
+    "rpds-py": {
+      "sdist_names": [
+        "rpds_py-0.22.3.tar.gz"
+      ],
+      "version": "0.22.3",
+      "wheel_names": [
+        "rpds_py-0.22.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+      ]
+    },
+    "schedule": {
+      "sdist_names": [
+        "schedule-1.2.2.tar.gz"
+      ],
+      "version": "1.2.2",
+      "wheel_names": [
+        "schedule-1.2.2-py3-none-any.whl"
+      ]
+    },
+    "six": {
+      "sdist_names": [
+        "six-1.16.0.tar.gz"
+      ],
+      "version": "1.16.0",
+      "wheel_names": [
+        "six-1.16.0-py2.py3-none-any.whl"
+      ]
+    },
+    "termcolor": {
+      "sdist_names": [
+        "termcolor-2.4.0.tar.gz"
+      ],
+      "version": "2.4.0",
+      "wheel_names": [
+        "termcolor-2.4.0-py3-none-any.whl"
+      ]
+    },
+    "tqdm": {
+      "sdist_names": [
+        "tqdm-4.67.1.tar.gz"
+      ],
+      "version": "4.67.1",
+      "wheel_names": [
+        "tqdm-4.67.1-py3-none-any.whl"
+      ]
+    },
+    "typing-extensions": {
+      "sdist_names": [
+        "typing_extensions-4.12.2.tar.gz"
+      ],
+      "version": "4.12.2",
+      "wheel_names": [
+        "typing_extensions-4.12.2-py3-none-any.whl"
+      ]
+    },
+    "tzdata": {
+      "sdist_names": [
+        "tzdata-2024.1.tar.gz"
+      ],
+      "version": "2024.1",
+      "wheel_names": [
+        "tzdata-2024.1-py2.py3-none-any.whl"
+      ]
+    },
+    "unidiff": {
+      "sdist_names": [
+        "unidiff-0.7.5.tar.gz"
+      ],
+      "version": "0.7.5",
+      "wheel_names": [
+        "unidiff-0.7.5-py2.py3-none-any.whl"
+      ]
+    },
+    "urllib3": {
+      "sdist_names": [
+        "urllib3-2.3.0.tar.gz"
+      ],
+      "version": "2.3.0",
+      "wheel_names": [
+        "urllib3-2.3.0-py3-none-any.whl"
+      ]
+    },
+    "wrapt": {
+      "sdist_names": [
+        "wrapt-1.16.0.tar.gz"
+      ],
+      "version": "1.16.0",
+      "wheel_names": [
+        "wrapt-1.16.0-cp312-cp312-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "wrapt-1.16.0-py3-none-any.whl"
+      ]
+    }
+  },
+  "filtered_edges": [
+    [
+      "click",
+      "colorama"
+    ],
+    [
+      "docker",
+      "pywin32"
+    ],
+    [
+      "pytest",
+      "colorama"
+    ],
+    [
+      "tqdm",
+      "colorama"
+    ]
+  ],
+  "in_lock": 51,
+  "included": 45,
+  "installed": false,
+  "no_wheel": [
+    "fire"
+  ],
+  "pins": {
+    "bin/act": "380ca2d0f7f7fa3ec0d40f47cd4c4c280538bf22101a2ffe10a711e324088b38",
+    "gitbug-java": "8f6c58ac29db66ed3b6abbd7dda1ae81ffa33f307ccdafe63dc887272ccc3f4f",
+    "poetry.lock": "dfc6db031cf4bdbfade9e72c573d97983070cd09b72d1067dc11ac1734a7fc18",
+    "pyproject.toml": "7eee25fad72ba129f52f00e874c8ac8f05c60961fe47e3f7a9916d17ee2d1f66"
+  },
+  "script": "5a269dfb04cfc51ec23e9a2e6ca59d086d1ea8ced4b794250b1bec791582277c",
+  "target": "CPython 3.12.3, Linux x86_64, glibc 2.39"
+}
