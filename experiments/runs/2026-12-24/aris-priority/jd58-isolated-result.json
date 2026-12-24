@@ -1,0 +1,1 @@
+{"cases":18,"combinations":294,"counts":{"delta_pairs":8,"leads":4,"original":1,"reference":17},"mechanism":[1,2,3,4,5,6,7,8],"new_labels":0,"public":[1,2,3,4,5,6,7,8,11,12,13,14],"seal":"e8bbd9d4126a4f7ee3181dab910b7228a37b17f7451039b56fa50cd1fffbe239","split":[],"stable_candidates":18,"stable_controls":true,"statuses":{"observed":1176}}
