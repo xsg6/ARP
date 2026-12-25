@@ -1,0 +1,19 @@
+{
+  "contrasts_with_direct_deletion": 240,
+  "issue_scenarios": 11,
+  "loss_gain_budgets": [
+    180,
+    600
+  ],
+  "malformed_inputs_rejected": 18,
+  "programs": {
+    "e34_retention.py": "45aece58bf8c9fe29f441ff543dae0e43b4f2ab13a227951c9404a1cfe1b2493",
+    "e34_retention_selftest.py": "5c6a928509be7ee2118345d277f2773103b8745ff150cef2f74b2e59421c7ae6"
+  },
+  "real_job_files_read": 0,
+  "session_scenarios": 3,
+  "synthetic_only": true,
+  "two_source_conjunction": true,
+  "unresolved_not_misclassified": true,
+  "zero_project_margin_checked": true
+}
