@@ -1,0 +1,7 @@
+group,deployment,defects,empty_defects,records,measured,shared,attempts,ok,empty_pool,incomplete_validation,apply_failed,checkout_timeout,compile_failed,compile_timeout,tests_failed,test_timeout,passed,known,unknown,passed_label_zero,late,candidate_overrun,cleanup_after_deadline,clock_boundary_review,test_count_present,test_count_missing,no_test,charged_job_s,prior_debits_s,resident_start_s
+Qwen,cold,78,2,702,702,0,7794,684,18,0,0,0,5706,0,1674,0,414,81,333,0,0,0,0,0,2088,0,5706,31580.12492956128,0,0
+Qwen,resident,78,2,702,468,234,5196,456,12,0,0,0,3804,0,1116,0,276,54,222,0,0,0,0,0,1392,0,3804,20173.69547950104,0,4.168314093723893
+DeepSeek,cold,78,36,702,702,0,1494,378,324,0,0,0,1323,0,162,0,9,0,9,0,0,0,0,0,171,0,1323,5845.126177959144,0,0
+DeepSeek,resident,78,36,702,468,234,996,252,216,0,0,0,882,0,108,0,6,0,6,0,0,0,0,0,114,0,882,3157.680306304246,0,3.633576598018408
+Historical,cold,197,0,1773,1773,0,37328,1764,0,9,9,32,28622,29,7072,312,1252,363,754,135,246,128,0,0,8324,312,28692,480668.61296899524,0,0
+Historical,resident,197,0,1773,1182,591,24225,1176,0,6,6,108,18551,29,4482,213,836,242,504,90,254,98,2,0,5318,213,18694,348172.03239572234,0,14.434788045473397
