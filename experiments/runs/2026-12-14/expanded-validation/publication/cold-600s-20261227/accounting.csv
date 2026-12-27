@@ -1,0 +1,9 @@
+model,arm,assigned,jointly_ok_vs_generation,empty,known_defects,unknown_pass_defects,queries,executions,elapsed_seconds,scoring_seconds,load_in_scoring_seconds,earlier_seconds,mean_elapsed_seconds,jobs_over_600,attempts_checkout_timeout,attempts_compile_failed,attempts_compile_timeout,attempts_tests_failed,attempts_test_timeout,attempts_passed,flags_candidate_overrun,flags_late,flags_passed,flags_known,flags_unknown,test_logs_count_present,test_logs_no_count,test_logs_no_test
+Qwen2.5-Coder-7B-Instruct,generation,40,38,2,0,6,0,826,7389.945715443,0.011547289,0.000000000,0.000000000,184.748642886,4,0,655,2,148,5,16,3,4,16,0,16,164,5,657
+Qwen2.5-Coder-7B-Instruct,light_cost,40,38,2,0,6,0,812,7351.700666250,1.092057492,0.000000000,0.000000000,183.792516656,4,0,642,0,146,8,16,4,4,16,0,16,162,8,642
+Qwen2.5-Coder-7B-Instruct,gate_multi,40,38,2,0,6,142,812,8652.537554034,1349.196886549,93.718569441,0.000000000,216.313438851,4,0,641,1,149,5,16,2,4,16,0,16,165,5,642
+Qwen2.5-Coder-7B-Instruct,gate_cost,40,38,2,0,6,142,811,8582.109610562,1352.619885754,38.865836599,0.000000000,214.552740264,4,1,642,0,146,6,16,3,4,16,0,16,162,6,643
+deepseek-coder-6.7b-instruct,generation,40,37,3,1,4,0,640,6738.021524355,0.016284685,0.000000000,0.000000000,168.450538109,3,0,523,0,101,6,10,3,3,10,1,9,111,6,523
+deepseek-coder-6.7b-instruct,light_cost,40,37,3,1,4,0,632,6720.960019228,1.350228076,0.000000000,0.000000000,168.024000481,3,0,515,1,99,7,10,5,3,10,1,9,109,7,516
+deepseek-coder-6.7b-instruct,gate_multi,40,37,3,1,4,110,631,6852.528605534,201.235792636,104.602811086,0.000000000,171.313215138,3,0,513,1,100,7,10,5,3,10,1,9,110,7,514
+deepseek-coder-6.7b-instruct,gate_cost,40,37,3,1,4,110,632,6846.702852125,190.718873877,92.500056635,0.000000000,171.167571303,3,0,514,1,102,5,10,3,3,10,1,9,112,5,515

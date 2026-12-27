@@ -1,0 +1,7 @@
+model,compared_to,paired,known_gain,known_loss,known_tie,seconds_delta,lower95,upper95,slower,faster,same_time,incomplete
+Qwen2.5-Coder-7B-Instruct,generation,40,0,0,40,29.804097378,16.860173987,43.781091681,30,10,0,0
+Qwen2.5-Coder-7B-Instruct,light_cost,40,0,0,40,30.760223608,15.284549175,46.363545428,30,10,0,0
+Qwen2.5-Coder-7B-Instruct,gate_multi,40,0,0,40,-1.760698587,-8.789919725,4.704401367,22,18,0,0
+deepseek-coder-6.7b-instruct,generation,40,0,0,40,2.717033194,-0.726435018,5.940885925,23,17,0,0
+deepseek-coder-6.7b-instruct,light_cost,40,0,0,40,3.143570822,0.805061447,5.445366173,26,14,0,0
+deepseek-coder-6.7b-instruct,gate_multi,40,0,0,40,-0.145643835,-2.572941904,2.140419308,21,19,0,0

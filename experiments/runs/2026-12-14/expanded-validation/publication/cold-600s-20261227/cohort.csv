@@ -1,0 +1,3 @@
+model,assigned,nonempty,empty,candidates,passing_defects,known_defects,primary_retries,compile_failed,passed,tests_failed
+Qwen2.5-Coder-7B-Instruct,40,38,2,877,7,0,0,682,18,177
+deepseek-coder-6.7b-instruct,40,37,3,644,4,1,0,526,10,108

@@ -1,0 +1,5 @@
+model,arm,selected_pools,selected_candidates,score_changes,max_abs_score_change,different_full_order,different_top1,different_executed_prefix
+Qwen2.5-Coder-7B-Instruct,gate_multi,29,142,92,0.0008327966269322806,1,0,1
+Qwen2.5-Coder-7B-Instruct,gate_cost,29,142,97,1.6750590523774683e-05,1,0,0
+deepseek-coder-6.7b-instruct,gate_multi,22,110,0,0,0,0,0
+deepseek-coder-6.7b-instruct,gate_cost,22,110,0,0,0,0,0
