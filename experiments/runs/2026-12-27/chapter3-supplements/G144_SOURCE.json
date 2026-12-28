@@ -1,0 +1,361 @@
+{
+  "bytes": 676303,
+  "distinct_blobs": 763,
+  "grammar": {
+    "literal": 5,
+    "mode": 2,
+    "one": 102
+  },
+  "literal_formats": {
+    "malformed": 128,
+    "multiple_files": 23,
+    "multiple_hunks": 44,
+    "remove": 37,
+    "replace": 587
+  },
+  "ordered_sha256": "26c236d8dbf65d9cd3f809d14309e3be9b73c7d3ce22720597310f6632205dc8",
+  "panels": {
+    "all": {
+      "cp_all": {
+        "blob_groups": 763,
+        "blob_label_conflicts": 0,
+        "bugs": 92,
+        "cp": 965,
+        "formats": {
+          "malformed": 23,
+          "multiple_files": 23,
+          "multiple_hunks": 65,
+          "remove": 59,
+          "replace": 649
+        },
+        "incomplete_bugs": 14,
+        "incomplete_mixed": 4,
+        "levels": {
+          "context": {
+            "conflict_relations": 2,
+            "conflict_rows": 2,
+            "cp_hits": 84,
+            "defects": 48,
+            "hits": 113,
+            "one": 109,
+            "relations": 117,
+            "same_tool_relations": 28,
+            "same_tool_rows": 28,
+            "several": 4
+          },
+          "text": {
+            "conflict_relations": 0,
+            "conflict_rows": 0,
+            "cp_hits": 0,
+            "defects": 0,
+            "hits": 0,
+            "one": 0,
+            "relations": 0,
+            "same_tool_relations": 0,
+            "same_tool_rows": 0,
+            "several": 0
+          },
+          "token": {
+            "conflict_relations": 3,
+            "conflict_rows": 3,
+            "cp_hits": 137,
+            "defects": 64,
+            "hits": 201,
+            "one": 178,
+            "relations": 224,
+            "same_tool_relations": 51,
+            "same_tool_rows": 50,
+            "several": 23
+          }
+        },
+        "records": 819,
+        "shared_bugs": 92
+      },
+      "cp_tool": {
+        "blob_groups": 763,
+        "blob_label_conflicts": 0,
+        "bugs": 92,
+        "cp": 856,
+        "formats": {
+          "malformed": 23,
+          "multiple_files": 23,
+          "multiple_hunks": 65,
+          "remove": 59,
+          "replace": 649
+        },
+        "incomplete_bugs": 14,
+        "incomplete_mixed": 4,
+        "levels": {
+          "context": {
+            "conflict_relations": 2,
+            "conflict_rows": 2,
+            "cp_hits": 71,
+            "defects": 42,
+            "hits": 89,
+            "one": 85,
+            "relations": 93,
+            "same_tool_relations": 28,
+            "same_tool_rows": 28,
+            "several": 4
+          },
+          "text": {
+            "conflict_relations": 0,
+            "conflict_rows": 0,
+            "cp_hits": 0,
+            "defects": 0,
+            "hits": 0,
+            "one": 0,
+            "relations": 0,
+            "same_tool_relations": 0,
+            "same_tool_rows": 0,
+            "several": 0
+          },
+          "token": {
+            "conflict_relations": 3,
+            "conflict_rows": 3,
+            "cp_hits": 119,
+            "defects": 55,
+            "hits": 171,
+            "one": 150,
+            "relations": 192,
+            "same_tool_relations": 51,
+            "same_tool_rows": 50,
+            "several": 21
+          }
+        },
+        "records": 819,
+        "shared_bugs": 86
+      }
+    },
+    "five": {
+      "cp_all": {
+        "blob_groups": 745,
+        "blob_label_conflicts": 0,
+        "bugs": 92,
+        "cp": 965,
+        "formats": {
+          "malformed": 23,
+          "multiple_files": 23,
+          "multiple_hunks": 57,
+          "remove": 55,
+          "replace": 640
+        },
+        "incomplete_bugs": 14,
+        "incomplete_mixed": 4,
+        "levels": {
+          "context": {
+            "conflict_relations": 2,
+            "conflict_rows": 2,
+            "cp_hits": 84,
+            "defects": 48,
+            "hits": 113,
+            "one": 109,
+            "relations": 117,
+            "same_tool_relations": 28,
+            "same_tool_rows": 28,
+            "several": 4
+          },
+          "text": {
+            "conflict_relations": 0,
+            "conflict_rows": 0,
+            "cp_hits": 0,
+            "defects": 0,
+            "hits": 0,
+            "one": 0,
+            "relations": 0,
+            "same_tool_relations": 0,
+            "same_tool_rows": 0,
+            "several": 0
+          },
+          "token": {
+            "conflict_relations": 3,
+            "conflict_rows": 3,
+            "cp_hits": 136,
+            "defects": 64,
+            "hits": 199,
+            "one": 176,
+            "relations": 222,
+            "same_tool_relations": 51,
+            "same_tool_rows": 50,
+            "several": 23
+          }
+        },
+        "records": 798,
+        "shared_bugs": 92
+      },
+      "cp_tool": {
+        "blob_groups": 745,
+        "blob_label_conflicts": 0,
+        "bugs": 92,
+        "cp": 856,
+        "formats": {
+          "malformed": 23,
+          "multiple_files": 23,
+          "multiple_hunks": 57,
+          "remove": 55,
+          "replace": 640
+        },
+        "incomplete_bugs": 14,
+        "incomplete_mixed": 4,
+        "levels": {
+          "context": {
+            "conflict_relations": 2,
+            "conflict_rows": 2,
+            "cp_hits": 71,
+            "defects": 42,
+            "hits": 89,
+            "one": 85,
+            "relations": 93,
+            "same_tool_relations": 28,
+            "same_tool_rows": 28,
+            "several": 4
+          },
+          "text": {
+            "conflict_relations": 0,
+            "conflict_rows": 0,
+            "cp_hits": 0,
+            "defects": 0,
+            "hits": 0,
+            "one": 0,
+            "relations": 0,
+            "same_tool_relations": 0,
+            "same_tool_rows": 0,
+            "several": 0
+          },
+          "token": {
+            "conflict_relations": 3,
+            "conflict_rows": 3,
+            "cp_hits": 118,
+            "defects": 55,
+            "hits": 169,
+            "one": 148,
+            "relations": 190,
+            "same_tool_relations": 51,
+            "same_tool_rows": 50,
+            "several": 21
+          }
+        },
+        "records": 798,
+        "shared_bugs": 86
+      }
+    },
+    "six": {
+      "cp_all": {
+        "blob_groups": 349,
+        "blob_label_conflicts": 0,
+        "bugs": 49,
+        "cp": 549,
+        "formats": {
+          "malformed": 5,
+          "multiple_files": 8,
+          "multiple_hunks": 14,
+          "remove": 21,
+          "replace": 325
+        },
+        "incomplete_bugs": 4,
+        "incomplete_mixed": 1,
+        "levels": {
+          "context": {
+            "conflict_relations": 1,
+            "conflict_rows": 1,
+            "cp_hits": 32,
+            "defects": 19,
+            "hits": 46,
+            "one": 44,
+            "relations": 48,
+            "same_tool_relations": 5,
+            "same_tool_rows": 5,
+            "several": 2
+          },
+          "text": {
+            "conflict_relations": 0,
+            "conflict_rows": 0,
+            "cp_hits": 0,
+            "defects": 0,
+            "hits": 0,
+            "one": 0,
+            "relations": 0,
+            "same_tool_relations": 0,
+            "same_tool_rows": 0,
+            "several": 0
+          },
+          "token": {
+            "conflict_relations": 1,
+            "conflict_rows": 1,
+            "cp_hits": 60,
+            "defects": 31,
+            "hits": 92,
+            "one": 79,
+            "relations": 105,
+            "same_tool_relations": 18,
+            "same_tool_rows": 18,
+            "several": 13
+          }
+        },
+        "records": 373,
+        "shared_bugs": 49
+      },
+      "cp_tool": {
+        "blob_groups": 349,
+        "blob_label_conflicts": 0,
+        "bugs": 49,
+        "cp": 488,
+        "formats": {
+          "malformed": 5,
+          "multiple_files": 8,
+          "multiple_hunks": 14,
+          "remove": 21,
+          "replace": 325
+        },
+        "incomplete_bugs": 4,
+        "incomplete_mixed": 1,
+        "levels": {
+          "context": {
+            "conflict_relations": 1,
+            "conflict_rows": 1,
+            "cp_hits": 26,
+            "defects": 17,
+            "hits": 31,
+            "one": 29,
+            "relations": 33,
+            "same_tool_relations": 5,
+            "same_tool_rows": 5,
+            "several": 2
+          },
+          "text": {
+            "conflict_relations": 0,
+            "conflict_rows": 0,
+            "cp_hits": 0,
+            "defects": 0,
+            "hits": 0,
+            "one": 0,
+            "relations": 0,
+            "same_tool_relations": 0,
+            "same_tool_rows": 0,
+            "several": 0
+          },
+          "token": {
+            "conflict_relations": 1,
+            "conflict_rows": 1,
+            "cp_hits": 51,
+            "defects": 27,
+            "hits": 72,
+            "one": 59,
+            "relations": 85,
+            "same_tool_relations": 18,
+            "same_tool_rows": 18,
+            "several": 13
+          }
+        },
+        "records": 373,
+        "shared_bugs": 47
+      }
+    }
+  },
+  "pinned": "bd907e1586c31c972e3f41debc6cc565aaea58d7",
+  "independent": {
+    "tables": 18,
+    "records": 819,
+    "relations": 224
+  }
+}
