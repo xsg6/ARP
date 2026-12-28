@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 674" width="1320" height="674" role="img" aria-labelledby="title desc">
+<title id="title">G127　静态检查对排名和前五验证的影响</title>
+<desc id="desc">三种次序下的平均倒数排名、前五失败数，以及首个已知正确补丁前的候选分布。</desc>
+<rect width="1320" height="674" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">G127　静态检查对排名和前五验证的影响</text>
+<text x="1290" y="42" text-anchor="end" class="s">RepairLLaMA　｜　同源完整候选池</text>
+<line x1="30" y1="61" x2="1290" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="32" y="101" text-anchor="start" class="h">A　首个已知正确补丁的 MRR</text>
+<text x="626" y="101" text-anchor="end" class="s">144 个缺陷</text>
+<text x="683" y="101" text-anchor="start" class="h">B　前五位置的编译失败数</text>
+<text x="1286" y="101" text-anchor="end" class="s">全部 480 个结果池</text>
+<line x1="200" y1="153" x2="200" y2="330" stroke="#d9e2e8" stroke-width="1" />
+<text x="200" y="140" text-anchor="middle" class="n">0.58</text>
+<line x1="287.00000000000006" y1="153" x2="287.00000000000006" y2="330" stroke="#d9e2e8" stroke-width="1" />
+<text x="287.00000000000006" y="140" text-anchor="middle" class="n">0.60</text>
+<line x1="374.0000000000001" y1="153" x2="374.0000000000001" y2="330" stroke="#d9e2e8" stroke-width="1" />
+<text x="374.0000000000001" y="140" text-anchor="middle" class="n">0.62</text>
+<line x1="461.0000000000002" y1="153" x2="461.0000000000002" y2="330" stroke="#d9e2e8" stroke-width="1" />
+<text x="461.0000000000002" y="140" text-anchor="middle" class="n">0.64</text>
+<line x1="548.0000000000002" y1="153" x2="548.0000000000002" y2="330" stroke="#d9e2e8" stroke-width="1" />
+<text x="548.0000000000002" y="140" text-anchor="middle" class="n">0.66</text>
+<line x1="815" y1="153" x2="815" y2="330" stroke="#d9e2e8" stroke-width="1" />
+<text x="815" y="140" text-anchor="middle" class="n">500</text>
+<line x1="916.5" y1="153" x2="916.5" y2="330" stroke="#d9e2e8" stroke-width="1" />
+<text x="916.5" y="140" text-anchor="middle" class="n">550</text>
+<line x1="1018" y1="153" x2="1018" y2="330" stroke="#d9e2e8" stroke-width="1" />
+<text x="1018" y="140" text-anchor="middle" class="n">600</text>
+<line x1="1119.5" y1="153" x2="1119.5" y2="330" stroke="#d9e2e8" stroke-width="1" />
+<text x="1119.5" y="140" text-anchor="middle" class="n">650</text>
+<line x1="1221" y1="153" x2="1221" y2="330" stroke="#d9e2e8" stroke-width="1" />
+<text x="1221" y="140" text-anchor="middle" class="n">700</text>
+<text x="32" y="186" text-anchor="start" class="">生成原序</text>
+<text x="687" y="186" text-anchor="start" class="n">G</text>
+<line x1="200" y1="180" x2="334.0027283150001" y2="180" stroke="#6e8292" stroke-width="2" />
+<circle cx="334.0027283150001" cy="180" r="5.8" fill="#fff" stroke="#6e8292" stroke-width="2"/>
+<text x="350.0027283150001" y="186" text-anchor="start" class="n">0.6108</text>
+<line x1="815" y1="180" x2="1009.88" y2="180" stroke="#6e8292" stroke-width="2" />
+<circle cx="1009.88" cy="180" r="5.8" fill="#fff" stroke="#6e8292" stroke-width="2"/>
+<text x="1025.88" y="186" text-anchor="start" class="n">596</text>
+<text x="32" y="247" text-anchor="start" class="">未变项后置</text>
+<text x="687" y="247" text-anchor="start" class="n">G0</text>
+<line x1="200" y1="241" x2="471.79828035500003" y2="241" stroke="#6e8292" stroke-width="2" />
+<circle cx="471.79828035500003" cy="241" r="5.8" fill="#fff" stroke="#6e8292" stroke-width="2"/>
+<text x="487.79828035500003" y="247" text-anchor="start" class="n">0.6425</text>
+<line x1="815" y1="241" x2="1103.26" y2="241" stroke="#6e8292" stroke-width="2" />
+<circle cx="1103.26" cy="241" r="5.8" fill="#fff" stroke="#6e8292" stroke-width="2"/>
+<text x="1119.26" y="247" text-anchor="start" class="n">642</text>
+<text x="32" y="308" text-anchor="start" class="main">再加双解析器</text>
+<text x="687" y="308" text-anchor="start" class="main">G0B</text>
+<line x1="200" y1="302" x2="515.6003639300002" y2="302" stroke="#007677" stroke-width="2" />
+<circle cx="515.6003639300002" cy="302" r="5.8" fill="#007677" stroke="#007677" stroke-width="2"/>
+<text x="531.6003639300002" y="308" text-anchor="start" class="main">0.6526</text>
+<line x1="815" y1="302" x2="963.19" y2="302" stroke="#007677" stroke-width="2" />
+<circle cx="963.19" cy="302" r="5.8" fill="#007677" stroke="#007677" stroke-width="2"/>
+<text x="979.19" y="308" text-anchor="start" class="main">573</text>
+<line x1="32" y1="351" x2="1288" y2="351" stroke="#d9e2e8" stroke-width="1" />
+<text x="32" y="387" text-anchor="start" class="h">C　首个目标前的候选条数</text>
+<text x="1285" y="387" text-anchor="end" class="s">仅统计 144 个含目标缺陷</text>
+<rect x="200" y="409" width="15" height="15" fill="#416c8b"/>
+<text x="222" y="423" text-anchor="start" class="s">编译失败</text>
+<rect x="357" y="409" width="15" height="15" fill="#c46c35"/>
+<text x="379" y="423" text-anchor="start" class="s">测试失败</text>
+<rect x="514" y="409" width="15" height="15" fill="#815478"/>
+<text x="536" y="423" text-anchor="start" class="s">已明确否定</text>
+<rect x="671" y="409" width="15" height="15" fill="#98aba5"/>
+<text x="693" y="423" text-anchor="start" class="s">待定或争议</text>
+<text x="871" y="423" text-anchor="start" class="s">按图例顺序计数</text>
+<text x="1100" y="423" text-anchor="middle" class="s">合计</text>
+<text x="1230" y="423" text-anchor="middle" class="s">前五命中</text>
+<text x="32" y="462" text-anchor="start" class="">生成原序</text>
+<rect x="200" y="443" width="136.3" height="25" fill="#416c8b"/>
+<rect x="336.3" y="443" width="397.15000000000003" height="25" fill="#c46c35"/>
+<rect x="733.45" y="443" width="11.75" height="25" fill="#815478"/>
+<rect x="745.2" y="443" width="61.1" height="25" fill="#98aba5"/>
+<text x="871" y="461" text-anchor="start" class="n">58 / 169 / 5 / 26</text>
+<text x="1100" y="461" text-anchor="middle" class="n">258</text>
+<text x="1230" y="461" text-anchor="middle" class="n">124 / 144</text>
+<text x="32" y="508" text-anchor="start" class="">未变项后置</text>
+<rect x="200" y="489" width="136.3" height="25" fill="#416c8b"/>
+<rect x="336.3" y="489" width="326.65000000000003" height="25" fill="#c46c35"/>
+<rect x="662.95" y="489" width="11.75" height="25" fill="#815478"/>
+<rect x="674.7" y="489" width="61.1" height="25" fill="#98aba5"/>
+<text x="871" y="507" text-anchor="start" class="n">58 / 139 / 5 / 26</text>
+<text x="1100" y="507" text-anchor="middle" class="n">228</text>
+<text x="1230" y="507" text-anchor="middle" class="n">126 / 144</text>
+<text x="32" y="554" text-anchor="start" class="main">再加双解析器</text>
+<rect x="200" y="535" width="108.10000000000001" height="25" fill="#416c8b"/>
+<rect x="308.1" y="535" width="326.65000000000003" height="25" fill="#c46c35"/>
+<rect x="634.75" y="535" width="11.75" height="25" fill="#815478"/>
+<rect x="646.5" y="535" width="61.1" height="25" fill="#98aba5"/>
+<text x="871" y="553" text-anchor="start" class="n">46 / 139 / 5 / 26</text>
+<text x="1100" y="553" text-anchor="middle" class="main">216</text>
+<text x="1230" y="553" text-anchor="middle" class="main">127 / 144</text>
+<line x1="32" y1="583" x2="1288" y2="583" stroke="#d9e2e8" stroke-width="1" />
+<text x="32" y="614" text-anchor="start" class="s">G0B 相对 G0，前五编译失败减少 69 条，同时测试失败增加 62 条。两类失败合计减少 7 条。</text>
+<text x="32" y="645" text-anchor="start" class="s">面板 C 统计首个目标之前的全部候选，其中编译失败减少 12 条，测试失败数量相同。作者的编译和测试记录用于评价。</text>
+</svg>
