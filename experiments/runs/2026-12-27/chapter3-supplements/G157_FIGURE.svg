@@ -1,0 +1,236 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1410 945" width="1410" height="945" role="img" aria-labelledby="title desc">
+<title id="title">十位置表征的汇总方式与改前改后差分</title>
+<desc id="desc">三套完整池中首个已知正确补丁的 MRR 与配对差值。</desc>
+<rect width="1410" height="945" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">十位置表征的汇总方式与改前改后差分</text>
+<text x="1380" y="42" text-anchor="end" class="s">G157    /    固定候选池、校准器与组内排序权限</text>
+<line x1="30" y1="61" x2="1380" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="30" y="99" text-anchor="start" class="h">A    首个已知正确补丁的平均倒数排名与前五命中数</text>
+<text x="1378" y="99" text-anchor="end" class="s">每个点代表一套方法在一个来源上的 MRR</text>
+<text x="484" y="137" text-anchor="middle" class="h">Defects4J  ·  n = 144</text>
+<line x1="305" y1="112" x2="305" y2="511" stroke="#d4dee3" stroke-width="1" />
+<text x="352.5" y="166" text-anchor="middle" class="n">0.58</text>
+<line x1="352.5" y1="175" x2="352.5" y2="505" stroke="#d9e2e8" stroke-width="1" />
+<text x="428.50000000000006" y="166" text-anchor="middle" class="n">0.62</text>
+<line x1="428.50000000000006" y1="175" x2="428.50000000000006" y2="505" stroke="#d9e2e8" stroke-width="1" />
+<text x="504.5000000000001" y="166" text-anchor="middle" class="n">0.66</text>
+<line x1="504.5000000000001" y1="175" x2="504.5000000000001" y2="505" stroke="#d9e2e8" stroke-width="1" />
+<text x="591" y="166" text-anchor="middle" class="s">MRR</text>
+<text x="653" y="166" text-anchor="middle" class="s">前五</text>
+<text x="36" y="202" text-anchor="start" class="n">G0B</text>
+<text x="101" y="202" text-anchor="start" class="">静态风险分组</text>
+<line x1="343" y1="196" x2="490.34843474426816" y2="196" stroke="#456778" stroke-width="2" />
+<circle cx="490.34843474426816" cy="196" r="4.5" fill="white" stroke="#456778" stroke-width="2"/>
+<text x="591" y="202" text-anchor="middle" class="n">0.6526</text>
+<text x="653" y="202" text-anchor="middle" class="n">127</text>
+<text x="36" y="239" text-anchor="start" class="n">RC</text>
+<text x="101" y="239" text-anchor="start" class="">静态校准</text>
+<line x1="343" y1="233" x2="494.8303571428571" y2="233" stroke="#456778" stroke-width="2" />
+<circle cx="494.8303571428571" cy="233" r="4.5" fill="white" stroke="#456778" stroke-width="2"/>
+<text x="591" y="239" text-anchor="middle" class="n">0.6549</text>
+<text x="653" y="239" text-anchor="middle" class="n">131</text>
+<text x="36" y="276" text-anchor="start" class="n">J1</text>
+<text x="101" y="276" text-anchor="start" class="">末位投影</text>
+<line x1="343" y1="270" x2="500.3594576719578" y2="270" stroke="#456778" stroke-width="2" />
+<circle cx="500.3594576719578" cy="270" r="4.5" fill="white" stroke="#456778" stroke-width="2"/>
+<text x="591" y="276" text-anchor="middle" class="n">0.6578</text>
+<text x="653" y="276" text-anchor="middle" class="n">131</text>
+<text x="36" y="313" text-anchor="start" class="n">J5</text>
+<text x="101" y="313" text-anchor="start" class="">五点投影</text>
+<line x1="343" y1="307" x2="501.56894841269843" y2="307" stroke="#456778" stroke-width="2" />
+<circle cx="501.56894841269843" cy="307" r="4.5" fill="white" stroke="#456778" stroke-width="2"/>
+<text x="591" y="313" text-anchor="middle" class="n">0.6585</text>
+<text x="653" y="313" text-anchor="middle" class="n">131</text>
+<text x="36" y="350" text-anchor="start" class="n">J10</text>
+<text x="101" y="350" text-anchor="start" class="main">十点逐位置投影</text>
+<line x1="343" y1="344" x2="513.5434303350971" y2="344" stroke="#006b61" stroke-width="2" />
+<circle cx="513.5434303350971" cy="344" r="6" fill="#006b61" stroke="#006b61" stroke-width="2"/>
+<text x="591" y="350" text-anchor="middle" class="main">0.6648</text>
+<text x="653" y="350" text-anchor="middle" class="n">133</text>
+<text x="36" y="387" text-anchor="start" class="n">V10</text>
+<text x="101" y="387" text-anchor="start" class="">先求向量均值</text>
+<line x1="343" y1="381" x2="487.8456790123457" y2="381" stroke="#624e9a" stroke-width="2" />
+<circle cx="487.8456790123457" cy="381" r="4.5" fill="white" stroke="#624e9a" stroke-width="2"/>
+<text x="591" y="387" text-anchor="middle" class="n">0.6512</text>
+<text x="653" y="387" text-anchor="middle" class="n">132</text>
+<text x="36" y="424" text-anchor="start" class="n">W10</text>
+<text x="101" y="424" text-anchor="start" class="">先求向量加权均值</text>
+<line x1="343" y1="418" x2="496.4953703703704" y2="418" stroke="#456778" stroke-width="2" />
+<circle cx="496.4953703703704" cy="418" r="4.5" fill="white" stroke="#456778" stroke-width="2"/>
+<text x="591" y="424" text-anchor="middle" class="n">0.6558</text>
+<text x="653" y="424" text-anchor="middle" class="n">129</text>
+<text x="36" y="461" text-anchor="start" class="n">D10</text>
+<text x="101" y="461" text-anchor="start" class="">后缀差分</text>
+<line x1="343" y1="455" x2="493.95072751322766" y2="455" stroke="#a4481b" stroke-width="2" />
+<circle cx="493.95072751322766" cy="455" r="4.5" fill="white" stroke="#a4481b" stroke-width="2"/>
+<text x="591" y="461" text-anchor="middle" class="n">0.6544</text>
+<text x="653" y="461" text-anchor="middle" class="n">131</text>
+<text x="36" y="498" text-anchor="start" class="n">LN</text>
+<text x="101" y="498" text-anchor="start" class="">词元概率校准</text>
+<line x1="343" y1="492" x2="492.065806878307" y2="492" stroke="#456778" stroke-width="2" />
+<circle cx="492.065806878307" cy="492" r="4.5" fill="white" stroke="#456778" stroke-width="2"/>
+<text x="591" y="498" text-anchor="middle" class="n">0.6535</text>
+<text x="653" y="498" text-anchor="middle" class="n">130</text>
+<text x="839" y="137" text-anchor="middle" class="h">GitBug-Java  ·  n = 20</text>
+<line x1="660" y1="112" x2="660" y2="511" stroke="#d4dee3" stroke-width="1" />
+<text x="707.5" y="166" text-anchor="middle" class="n">0.58</text>
+<line x1="707.5" y1="175" x2="707.5" y2="505" stroke="#d9e2e8" stroke-width="1" />
+<text x="783.5000000000001" y="166" text-anchor="middle" class="n">0.62</text>
+<line x1="783.5000000000001" y1="175" x2="783.5000000000001" y2="505" stroke="#d9e2e8" stroke-width="1" />
+<text x="859.5000000000001" y="166" text-anchor="middle" class="n">0.66</text>
+<line x1="859.5000000000001" y1="175" x2="859.5000000000001" y2="505" stroke="#d9e2e8" stroke-width="1" />
+<text x="946" y="166" text-anchor="middle" class="s">MRR</text>
+<text x="1008" y="166" text-anchor="middle" class="s">前五</text>
+<line x1="698" y1="196" x2="841.4047619047619" y2="196" stroke="#456778" stroke-width="2" />
+<circle cx="841.4047619047619" cy="196" r="4.5" fill="white" stroke="#456778" stroke-width="2"/>
+<text x="946" y="202" text-anchor="middle" class="n">0.6505</text>
+<text x="1008" y="202" text-anchor="middle" class="n">19</text>
+<line x1="698" y1="233" x2="774.904761904762" y2="233" stroke="#456778" stroke-width="2" />
+<circle cx="774.904761904762" cy="233" r="4.5" fill="white" stroke="#456778" stroke-width="2"/>
+<text x="946" y="239" text-anchor="middle" class="n">0.6155</text>
+<text x="1008" y="239" text-anchor="middle" class="n">18</text>
+<line x1="698" y1="270" x2="744.7083333333335" y2="270" stroke="#456778" stroke-width="2" />
+<circle cx="744.7083333333335" cy="270" r="4.5" fill="white" stroke="#456778" stroke-width="2"/>
+<text x="946" y="276" text-anchor="middle" class="n">0.5996</text>
+<text x="1008" y="276" text-anchor="middle" class="n">19</text>
+<line x1="698" y1="307" x2="756.8095238095239" y2="307" stroke="#456778" stroke-width="2" />
+<circle cx="756.8095238095239" cy="307" r="4.5" fill="white" stroke="#456778" stroke-width="2"/>
+<text x="946" y="313" text-anchor="middle" class="n">0.6060</text>
+<text x="1008" y="313" text-anchor="middle" class="n">18</text>
+<line x1="698" y1="344" x2="756.8095238095239" y2="344" stroke="#006b61" stroke-width="2" />
+<circle cx="756.8095238095239" cy="344" r="6" fill="#006b61" stroke="#006b61" stroke-width="2"/>
+<text x="946" y="350" text-anchor="middle" class="main">0.6060</text>
+<text x="1008" y="350" text-anchor="middle" class="n">18</text>
+<line x1="698" y1="381" x2="825.5714285714287" y2="381" stroke="#624e9a" stroke-width="2" />
+<circle cx="825.5714285714287" cy="381" r="4.5" fill="white" stroke="#624e9a" stroke-width="2"/>
+<text x="946" y="387" text-anchor="middle" class="n">0.6421</text>
+<text x="1008" y="387" text-anchor="middle" class="n">19</text>
+<line x1="698" y1="418" x2="725.8214285714287" y2="418" stroke="#456778" stroke-width="2" />
+<circle cx="725.8214285714287" cy="418" r="4.5" fill="white" stroke="#456778" stroke-width="2"/>
+<text x="946" y="424" text-anchor="middle" class="n">0.5896</text>
+<text x="1008" y="424" text-anchor="middle" class="n">19</text>
+<line x1="698" y1="455" x2="765.404761904762" y2="455" stroke="#a4481b" stroke-width="2" />
+<circle cx="765.404761904762" cy="455" r="4.5" fill="white" stroke="#a4481b" stroke-width="2"/>
+<text x="946" y="461" text-anchor="middle" class="n">0.6105</text>
+<text x="1008" y="461" text-anchor="middle" class="n">19</text>
+<line x1="698" y1="492" x2="768.4583333333334" y2="492" stroke="#456778" stroke-width="2" />
+<circle cx="768.4583333333334" cy="492" r="4.5" fill="white" stroke="#456778" stroke-width="2"/>
+<text x="946" y="498" text-anchor="middle" class="n">0.6121</text>
+<text x="1008" y="498" text-anchor="middle" class="n">19</text>
+<text x="1194" y="137" text-anchor="middle" class="h">HumanEval-Java  ·  n = 109</text>
+<line x1="1015" y1="112" x2="1015" y2="511" stroke="#d4dee3" stroke-width="1" />
+<text x="1062.5" y="166" text-anchor="middle" class="n">0.58</text>
+<line x1="1062.5" y1="175" x2="1062.5" y2="505" stroke="#d9e2e8" stroke-width="1" />
+<text x="1138.5" y="166" text-anchor="middle" class="n">0.62</text>
+<line x1="1138.5" y1="175" x2="1138.5" y2="505" stroke="#d9e2e8" stroke-width="1" />
+<text x="1214.5" y="166" text-anchor="middle" class="n">0.66</text>
+<line x1="1214.5" y1="175" x2="1214.5" y2="505" stroke="#d9e2e8" stroke-width="1" />
+<text x="1301" y="166" text-anchor="middle" class="s">MRR</text>
+<text x="1363" y="166" text-anchor="middle" class="s">前五</text>
+<line x1="1053" y1="196" x2="1179.1409640308723" y2="196" stroke="#456778" stroke-width="2" />
+<circle cx="1179.1409640308723" cy="196" r="4.5" fill="white" stroke="#456778" stroke-width="2"/>
+<text x="1301" y="202" text-anchor="middle" class="n">0.6414</text>
+<text x="1363" y="202" text-anchor="middle" class="n">94</text>
+<line x1="1053" y1="233" x2="1199.152249890782" y2="233" stroke="#456778" stroke-width="2" />
+<circle cx="1199.152249890782" cy="233" r="4.5" fill="white" stroke="#456778" stroke-width="2"/>
+<text x="1301" y="239" text-anchor="middle" class="n">0.6519</text>
+<text x="1363" y="239" text-anchor="middle" class="n">95</text>
+<line x1="1053" y1="270" x2="1171.5251929517985" y2="270" stroke="#456778" stroke-width="2" />
+<circle cx="1171.5251929517985" cy="270" r="4.5" fill="white" stroke="#456778" stroke-width="2"/>
+<text x="1301" y="276" text-anchor="middle" class="n">0.6374</text>
+<text x="1363" y="276" text-anchor="middle" class="n">95</text>
+<line x1="1053" y1="307" x2="1186.5838066113297" y2="307" stroke="#456778" stroke-width="2" />
+<circle cx="1186.5838066113297" cy="307" r="4.5" fill="white" stroke="#456778" stroke-width="2"/>
+<text x="1301" y="313" text-anchor="middle" class="n">0.6453</text>
+<text x="1363" y="313" text-anchor="middle" class="n">94</text>
+<line x1="1053" y1="344" x2="1184.0659676714722" y2="344" stroke="#006b61" stroke-width="2" />
+<circle cx="1184.0659676714722" cy="344" r="6" fill="#006b61" stroke="#006b61" stroke-width="2"/>
+<text x="1301" y="350" text-anchor="middle" class="main">0.6440</text>
+<text x="1363" y="350" text-anchor="middle" class="n">94</text>
+<line x1="1053" y1="381" x2="1197.4091306247271" y2="381" stroke="#624e9a" stroke-width="2" />
+<circle cx="1197.4091306247271" cy="381" r="4.5" fill="white" stroke="#624e9a" stroke-width="2"/>
+<text x="1301" y="387" text-anchor="middle" class="n">0.6510</text>
+<text x="1363" y="387" text-anchor="middle" class="n">96</text>
+<line x1="1053" y1="418" x2="1198.9032328527742" y2="418" stroke="#456778" stroke-width="2" />
+<circle cx="1198.9032328527742" cy="418" r="4.5" fill="white" stroke="#456778" stroke-width="2"/>
+<text x="1301" y="424" text-anchor="middle" class="n">0.6518</text>
+<text x="1363" y="424" text-anchor="middle" class="n">95</text>
+<line x1="1053" y1="455" x2="1192.6570554827438" y2="455" stroke="#a4481b" stroke-width="2" />
+<circle cx="1192.6570554827438" cy="455" r="4.5" fill="white" stroke="#a4481b" stroke-width="2"/>
+<text x="1301" y="461" text-anchor="middle" class="n">0.6485</text>
+<text x="1363" y="461" text-anchor="middle" class="n">96</text>
+<line x1="1053" y1="492" x2="1189.75877384593" y2="492" stroke="#456778" stroke-width="2" />
+<circle cx="1189.75877384593" cy="492" r="4.5" fill="white" stroke="#456778" stroke-width="2"/>
+<text x="1301" y="498" text-anchor="middle" class="n">0.6470</text>
+<text x="1363" y="498" text-anchor="middle" class="n">97</text>
+<line x1="30" y1="522" x2="1380" y2="522" stroke="#97aab6" stroke-width="1" />
+<text x="30" y="560" text-anchor="start" class="h">B    相对于逐位置投影 J10 的配对 MRR 差</text>
+<text x="1380" y="560" text-anchor="end" class="s">负值有利于 J10，正值有利于对应的替代方法</text>
+<text x="360" y="600" text-anchor="middle" class="n">-0.04</text>
+<line x1="360" y1="610" x2="360" y2="855" stroke="#d7e1e7" stroke-width="1" />
+<text x="440" y="600" text-anchor="middle" class="n">-0.02</text>
+<line x1="440" y1="610" x2="440" y2="855" stroke="#d7e1e7" stroke-width="1" />
+<text x="520" y="600" text-anchor="middle" class="n">0.00</text>
+<line x1="520" y1="610" x2="520" y2="855" stroke="#52697b" stroke-width="1.9" />
+<text x="600" y="600" text-anchor="middle" class="n">+0.02</text>
+<line x1="600" y1="610" x2="600" y2="855" stroke="#d7e1e7" stroke-width="1" />
+<text x="680" y="600" text-anchor="middle" class="n">+0.04</text>
+<line x1="680" y1="610" x2="680" y2="855" stroke="#d7e1e7" stroke-width="1" />
+<text x="760" y="600" text-anchor="middle" class="n">+0.06</text>
+<line x1="760" y1="610" x2="760" y2="855" stroke="#d7e1e7" stroke-width="1" />
+<text x="840" y="600" text-anchor="middle" class="n">+0.08</text>
+<line x1="840" y1="610" x2="840" y2="855" stroke="#d7e1e7" stroke-width="1" />
+<text x="920" y="600" text-anchor="middle" class="n">+0.10</text>
+<line x1="920" y1="610" x2="920" y2="855" stroke="#d7e1e7" stroke-width="1" />
+<text x="1090" y="600" text-anchor="middle" class="s">差值和 95% 区间</text>
+<text x="1305" y="600" text-anchor="middle" class="s">胜 / 平 / 负</text>
+<text x="35" y="652" text-anchor="start" class="">Defects4J</text>
+<text x="243" y="636" text-anchor="middle" class="n">V10 − J10</text>
+<line x1="404.25925925925924" y1="630" x2="521.7195767195767" y2="630" stroke="#624e9a" stroke-width="2.4" />
+<circle cx="465.8994708994709" cy="630" r="5" fill="#624e9a" stroke="#624e9a" stroke-width="2"/>
+<line x1="404.25925925925924" y1="624" x2="404.25925925925924" y2="636" stroke="#624e9a" stroke-width="1.5" />
+<line x1="521.7195767195767" y1="624" x2="521.7195767195767" y2="636" stroke="#624e9a" stroke-width="1.5" />
+<text x="1080" y="636" text-anchor="middle" class="n">-0.0135  [-0.0289, +0.0004]</text>
+<text x="1305" y="636" text-anchor="middle" class="n">6 / 124 / 14</text>
+<text x="243" y="672" text-anchor="middle" class="n">D10 − J10</text>
+<line x1="418.7654320987654" y1="666" x2="533.6463844797178" y2="666" stroke="#a4481b" stroke-width="2.4" />
+<circle cx="478.7522045855379" cy="666" r="5" fill="#a4481b" stroke="#a4481b" stroke-width="2"/>
+<line x1="418.7654320987654" y1="660" x2="418.7654320987654" y2="672" stroke="#a4481b" stroke-width="1.5" />
+<line x1="533.6463844797178" y1="660" x2="533.6463844797178" y2="672" stroke="#a4481b" stroke-width="1.5" />
+<text x="1080" y="672" text-anchor="middle" class="n">-0.0103  [-0.0253, +0.0034]</text>
+<text x="1305" y="672" text-anchor="middle" class="n">9 / 122 / 13</text>
+<text x="35" y="735" text-anchor="start" class="">GitBug-Java</text>
+<text x="243" y="719" text-anchor="middle" class="n">V10 − J10</text>
+<line x1="520" y1="713" x2="898.095238095238" y2="713" stroke="#624e9a" stroke-width="2.4" />
+<circle cx="664.7619047619048" cy="713" r="5" fill="#624e9a" stroke="#624e9a" stroke-width="2"/>
+<line x1="520" y1="707" x2="520" y2="719" stroke="#624e9a" stroke-width="1.5" />
+<line x1="898.095238095238" y1="707" x2="898.095238095238" y2="719" stroke="#624e9a" stroke-width="1.5" />
+<text x="1080" y="719" text-anchor="middle" class="n">+0.0362  [0.0000, +0.0945]</text>
+<text x="1305" y="719" text-anchor="middle" class="n">3 / 17 / 0</text>
+<text x="243" y="755" text-anchor="middle" class="n">D10 − J10</text>
+<line x1="466.66666666666663" y1="749" x2="621.4285714285713" y2="749" stroke="#a4481b" stroke-width="2.4" />
+<circle cx="538.0952380952381" cy="749" r="5" fill="#a4481b" stroke="#a4481b" stroke-width="2"/>
+<line x1="466.66666666666663" y1="743" x2="466.66666666666663" y2="755" stroke="#a4481b" stroke-width="1.5" />
+<line x1="621.4285714285713" y1="743" x2="621.4285714285713" y2="755" stroke="#a4481b" stroke-width="1.5" />
+<text x="1080" y="755" text-anchor="middle" class="n">+0.0045  [-0.0133, +0.0254]</text>
+<text x="1305" y="755" text-anchor="middle" class="n">2 / 16 / 2</text>
+<text x="35" y="818" text-anchor="start" class="">HumanEval-Java</text>
+<text x="243" y="802" text-anchor="middle" class="n">V10 − J10</text>
+<line x1="503.35517693315853" y1="796" x2="608.0733944954128" y2="796" stroke="#624e9a" stroke-width="2.4" />
+<circle cx="548.0908693752731" cy="796" r="5" fill="#624e9a" stroke="#624e9a" stroke-width="2"/>
+<line x1="503.35517693315853" y1="790" x2="503.35517693315853" y2="802" stroke="#624e9a" stroke-width="1.5" />
+<line x1="608.0733944954128" y1="790" x2="608.0733944954128" y2="802" stroke="#624e9a" stroke-width="1.5" />
+<text x="1080" y="802" text-anchor="middle" class="n">+0.0070  [-0.0042, +0.0220]</text>
+<text x="1305" y="802" text-anchor="middle" class="n">5 / 98 / 6</text>
+<text x="243" y="838" text-anchor="middle" class="n">D10 − J10</text>
+<line x1="473.5168195718654" y1="832" x2="609.55875928353" y2="832" stroke="#a4481b" stroke-width="2.4" />
+<circle cx="538.086500655308" cy="832" r="5" fill="#a4481b" stroke="#a4481b" stroke-width="2"/>
+<line x1="473.5168195718654" y1="826" x2="473.5168195718654" y2="838" stroke="#a4481b" stroke-width="1.5" />
+<line x1="609.55875928353" y1="826" x2="609.55875928353" y2="838" stroke="#a4481b" stroke-width="1.5" />
+<text x="1080" y="838" text-anchor="middle" class="n">+0.0045  [-0.0116, +0.0224]</text>
+<text x="1305" y="838" text-anchor="middle" class="n">9 / 92 / 8</text>
+<line x1="30" y1="868" x2="1380" y2="868" stroke="#97aab6" stroke-width="1" />
+<text x="32" y="899" text-anchor="start" class="s">注    以缺陷为单位配对重抽样 10,000 次。首项相同名次计平局。各组区间均含 0，主协议的 27 项比较经 Holm 校正后均未达 0.05。</text>
+<text x="32" y="927" text-anchor="start" class="s">        GitBug-Java 为自然缺陷，HumanEval-Java 为人工注入缺陷。每个来源单独估计，不合并分母。</text>
+</svg>
