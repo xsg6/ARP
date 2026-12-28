@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1060" width="1440" height="1060" role="img" aria-labelledby="title desc">
+<title id="title">完整候选池内的正确与错误补丁排序</title>
+<desc id="desc">以缺陷为单位的平均正负对顺序一致率、前五覆盖和配对区间。</desc>
+<rect width="1440" height="1060" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">完整候选池内的正确与错误补丁排序</text>
+<text x="1410" y="42" text-anchor="end" class="s">G160    /    同一批候选的分层诊断</text>
+<line x1="30" y1="61" x2="1410" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="32" y="101" text-anchor="start" class="h">A    Defects4J 内的排序一致率与前五覆盖</text>
+<text x="1407" y="101" text-anchor="end" class="s">4,798 个不同候选     ·     143 个有已知正负对的缺陷     ·     144 个含已知正确补丁的缺陷</text>
+<text x="294" y="147" text-anchor="middle" class="n">68%</text>
+<line x1="294" y1="157" x2="294" y2="391" stroke="#d9e2e8" stroke-width="1" />
+<text x="364.99999999999966" y="147" text-anchor="middle" class="n">70%</text>
+<line x1="364.99999999999966" y1="157" x2="364.99999999999966" y2="391" stroke="#d9e2e8" stroke-width="1" />
+<text x="435.9999999999997" y="147" text-anchor="middle" class="n">72%</text>
+<line x1="435.9999999999997" y1="157" x2="435.9999999999997" y2="391" stroke="#d9e2e8" stroke-width="1" />
+<text x="506.9999999999998" y="147" text-anchor="middle" class="n">74%</text>
+<line x1="506.9999999999998" y1="157" x2="506.9999999999998" y2="391" stroke="#d9e2e8" stroke-width="1" />
+<text x="577.9999999999998" y="147" text-anchor="middle" class="n">76%</text>
+<line x1="577.9999999999998" y1="157" x2="577.9999999999998" y2="391" stroke="#d9e2e8" stroke-width="1" />
+<text x="648.9999999999999" y="147" text-anchor="middle" class="n">78%</text>
+<line x1="648.9999999999999" y1="157" x2="648.9999999999999" y2="391" stroke="#d9e2e8" stroke-width="1" />
+<text x="720" y="147" text-anchor="middle" class="n">80%</text>
+<line x1="720" y1="157" x2="720" y2="391" stroke="#d9e2e8" stroke-width="1" />
+<text x="790.9999999999997" y="147" text-anchor="middle" class="n">82%</text>
+<line x1="790.9999999999997" y1="157" x2="790.9999999999997" y2="391" stroke="#d9e2e8" stroke-width="1" />
+<text x="885" y="147" text-anchor="middle" class="s">缺陷等权</text>
+<text x="1054" y="147" text-anchor="middle" class="s">排对数 / 总对数</text>
+<text x="1226" y="147" text-anchor="middle" class="s">前五内正确补丁</text>
+<text x="1370" y="147" text-anchor="middle" class="s">MAP</text>
+<line x1="585.0722194472193" y1="157" x2="585.0722194472193" y2="391" stroke="#73828a" stroke-width="1.6" stroke-dasharray="4 4"/>
+<text x="37" y="186" text-anchor="start" class="n">G</text>
+<text x="122" y="186" text-anchor="start" class="">生成原序</text>
+<line x1="370.02906815406817" y1="180" x2="585.0722194472193" y2="180" stroke="#315e7e" stroke-width="2.7" />
+<circle cx="370.02906815406817" cy="180" r="5.7" fill="white" stroke="#315e7e" stroke-width="2"/>
+<text x="885" y="186" text-anchor="middle" class="n">70.14%</text>
+<text x="1054" y="186" text-anchor="middle" class="n">972 / 1460</text>
+<text x="1226" y="186" text-anchor="middle" class="n">153 / 220</text>
+<text x="1370" y="186" text-anchor="middle" class="n">0.5496</text>
+<text x="37" y="225" text-anchor="start" class="n">G0B</text>
+<text x="122" y="225" text-anchor="start" class="">轻量分组</text>
+<line x1="585.0722194472193" y1="219" x2="585.0722194472193" y2="219" stroke="#73828a" stroke-width="2.7" />
+<circle cx="585.0722194472193" cy="219" r="5.7" fill="#73828a" stroke="#73828a" stroke-width="2"/>
+<text x="885" y="225" text-anchor="middle" class="n">76.20%</text>
+<text x="1054" y="225" text-anchor="middle" class="n">1073 / 1460</text>
+<text x="1226" y="225" text-anchor="middle" class="n">162 / 220</text>
+<text x="1370" y="225" text-anchor="middle" class="n">0.5907</text>
+<text x="37" y="264" text-anchor="start" class="n">RC</text>
+<text x="122" y="264" text-anchor="start" class="">静态校准</text>
+<line x1="585.0722194472193" y1="258" x2="692.8696303696303" y2="258" stroke="#315e7e" stroke-width="2.7" />
+<circle cx="692.8696303696303" cy="258" r="5.7" fill="white" stroke="#315e7e" stroke-width="2"/>
+<text x="885" y="264" text-anchor="middle" class="n">79.24%</text>
+<text x="1054" y="264" text-anchor="middle" class="n">1141 / 1460</text>
+<text x="1226" y="264" text-anchor="middle" class="n">181 / 220</text>
+<text x="1370" y="264" text-anchor="middle" class="n">0.6101</text>
+<text x="37" y="303" text-anchor="start" class="n">J1</text>
+<text x="122" y="303" text-anchor="start" class="">单末位投影</text>
+<line x1="585.0722194472193" y1="297" x2="700.9575147075145" y2="297" stroke="#315e7e" stroke-width="2.7" />
+<circle cx="700.9575147075145" cy="297" r="5.7" fill="white" stroke="#315e7e" stroke-width="2"/>
+<text x="885" y="303" text-anchor="middle" class="n">79.46%</text>
+<text x="1054" y="303" text-anchor="middle" class="n">1142 / 1460</text>
+<text x="1226" y="303" text-anchor="middle" class="n">180 / 220</text>
+<text x="1370" y="303" text-anchor="middle" class="n">0.6130</text>
+<text x="37" y="342" text-anchor="start" class="n">J5</text>
+<text x="122" y="342" text-anchor="start" class="">五位置投影</text>
+<line x1="585.0722194472193" y1="336" x2="716.6062409812406" y2="336" stroke="#315e7e" stroke-width="2.7" />
+<circle cx="716.6062409812406" cy="336" r="5.7" fill="white" stroke="#315e7e" stroke-width="2"/>
+<text x="885" y="342" text-anchor="middle" class="n">79.90%</text>
+<text x="1054" y="342" text-anchor="middle" class="n">1149 / 1460</text>
+<text x="1226" y="342" text-anchor="middle" class="n">182 / 220</text>
+<text x="1370" y="342" text-anchor="middle" class="n">0.6152</text>
+<text x="37" y="381" text-anchor="start" class="n">J10</text>
+<text x="122" y="381" text-anchor="start" class="main">十位置投影</text>
+<line x1="585.0722194472193" y1="375" x2="709.3310855810854" y2="375" stroke="#0a6964" stroke-width="2.7" />
+<circle cx="709.3310855810854" cy="375" r="5.7" fill="#0a6964" stroke="#0a6964" stroke-width="2"/>
+<text x="885" y="381" text-anchor="middle" class="main">79.70%</text>
+<text x="1054" y="381" text-anchor="middle" class="main">1147 / 1460</text>
+<text x="1226" y="381" text-anchor="middle" class="main">183 / 220</text>
+<text x="1370" y="381" text-anchor="middle" class="main">0.6179</text>
+<line x1="30" y1="403" x2="1410" y2="403" stroke="#92a3b4" stroke-width="1" />
+<text x="32" y="440" text-anchor="start" class="h">B    十位置投影相对各方法的配对差值与 95% 区间</text>
+<text x="1407" y="440" text-anchor="end" class="s">横轴以百分点为单位，正值表示十位置投影排序更准</text>
+<text x="408.1764705882353" y="482" text-anchor="middle" class="n">-6</text>
+<line x1="408.1764705882353" y1="493" x2="408.1764705882353" y2="957" stroke="#dce2e8" stroke-width="1" />
+<text x="468.88235294117646" y="482" text-anchor="middle" class="n">-4</text>
+<line x1="468.88235294117646" y1="493" x2="468.88235294117646" y2="957" stroke="#dce2e8" stroke-width="1" />
+<text x="529.5882352941176" y="482" text-anchor="middle" class="n">-2</text>
+<line x1="529.5882352941176" y1="493" x2="529.5882352941176" y2="957" stroke="#dce2e8" stroke-width="1" />
+<text x="590.2941176470588" y="482" text-anchor="middle" class="n">0</text>
+<line x1="590.2941176470588" y1="493" x2="590.2941176470588" y2="957" stroke="#576b75" stroke-width="1.8" />
+<text x="651" y="482" text-anchor="middle" class="n">+2</text>
+<line x1="651" y1="493" x2="651" y2="957" stroke="#dce2e8" stroke-width="1" />
+<text x="711.7058823529412" y="482" text-anchor="middle" class="n">+4</text>
+<line x1="711.7058823529412" y1="493" x2="711.7058823529412" y2="957" stroke="#dce2e8" stroke-width="1" />
+<text x="772.4117647058823" y="482" text-anchor="middle" class="n">+6</text>
+<line x1="772.4117647058823" y1="493" x2="772.4117647058823" y2="957" stroke="#dce2e8" stroke-width="1" />
+<text x="833.1176470588235" y="482" text-anchor="middle" class="n">+8</text>
+<line x1="833.1176470588235" y1="493" x2="833.1176470588235" y2="957" stroke="#dce2e8" stroke-width="1" />
+<text x="893.8235294117646" y="482" text-anchor="middle" class="n">+10</text>
+<line x1="893.8235294117646" y1="493" x2="893.8235294117646" y2="957" stroke="#dce2e8" stroke-width="1" />
+<text x="1034" y="482" text-anchor="middle" class="s">差值和置信区间</text>
+<text x="1230" y="482" text-anchor="middle" class="s">胜 / 平 / 负</text>
+<text x="1370" y="482" text-anchor="middle" class="s">校正 p</text>
+<text x="35" y="527" text-anchor="start" class="h">Defects4J</text>
+<text x="35" y="558" text-anchor="start" class="s">n = 143    ·    1460 对</text>
+<text x="228" y="514" text-anchor="start" class="">轻量分组</text>
+<line x1="643.038628038628" y1="508" x2="750.8102681632093" y2="508" stroke="#0a6964" stroke-width="2.3" />
+<line x1="643.038628038628" y1="503" x2="643.038628038628" y2="513" stroke="#0a6964" stroke-width="1.9" />
+<line x1="750.8102681632093" y1="503" x2="750.8102681632093" y2="513" stroke="#0a6964" stroke-width="1.9" />
+<circle cx="696.5369924193453" cy="508" r="5.7" fill="#0a6964" stroke="#0a6964" stroke-width="2"/>
+<text x="1036" y="514" text-anchor="middle" class="n">+3.50  [+1.74, +5.29]</text>
+<text x="1231" y="514" text-anchor="middle" class="n">45 / 85 / 13</text>
+<text x="1363" y="514" text-anchor="middle" class="main">0.00033</text>
+<text x="228" y="551" text-anchor="start" class="">静态校准</text>
+<line x1="581.8458991988404" y1="545" x2="627.102407396525" y2="545" stroke="#315e7e" stroke-width="2.3" />
+<line x1="581.8458991988404" y1="540" x2="581.8458991988404" y2="550" stroke="#315e7e" stroke-width="1.9" />
+<line x1="627.102407396525" y1="540" x2="627.102407396525" y2="550" stroke="#315e7e" stroke-width="1.9" />
+<circle cx="604.3688664276899" cy="545" r="5.7" fill="white" stroke="#315e7e" stroke-width="2"/>
+<text x="1036" y="551" text-anchor="middle" class="n">+0.46  [-0.28, +1.21]</text>
+<text x="1231" y="551" text-anchor="middle" class="n">15 / 118 / 10</text>
+<text x="1363" y="551" text-anchor="middle" class="n">1.00000</text>
+<text x="228" y="588" text-anchor="start" class="">单末位</text>
+<line x1="572.1005465123112" y1="582" x2="623.8806291747468" y2="582" stroke="#315e7e" stroke-width="2.3" />
+<line x1="572.1005465123112" y1="577" x2="572.1005465123112" y2="587" stroke="#315e7e" stroke-width="1.9" />
+<line x1="623.8806291747468" y1="577" x2="623.8806291747468" y2="587" stroke="#315e7e" stroke-width="1.9" />
+<circle cx="597.4536248065659" cy="582" r="5.7" fill="white" stroke="#315e7e" stroke-width="2"/>
+<text x="1036" y="588" text-anchor="middle" class="n">+0.24  [-0.60, +1.11]</text>
+<text x="1231" y="588" text-anchor="middle" class="n">14 / 115 / 14</text>
+<text x="1363" y="588" text-anchor="middle" class="n">1.00000</text>
+<text x="35" y="643" text-anchor="start" class="h">GitBug-Java</text>
+<text x="35" y="674" text-anchor="start" class="s">n = 20    ·    187 对</text>
+<line x1="32" y1="604" x2="1408" y2="604" stroke="#d9e2e8" stroke-width="1" />
+<text x="228" y="630" text-anchor="start" class="">轻量分组</text>
+<line x1="420.8235294117647" y1="624" x2="727.0028011204481" y2="624" stroke="#ac4d1a" stroke-width="2.3" />
+<line x1="420.8235294117647" y1="619" x2="420.8235294117647" y2="629" stroke="#ac4d1a" stroke-width="1.9" />
+<line x1="727.0028011204481" y1="619" x2="727.0028011204481" y2="629" stroke="#ac4d1a" stroke-width="1.9" />
+<circle cx="581.6218487394958" cy="624" r="5.7" fill="white" stroke="#ac4d1a" stroke-width="2"/>
+<text x="1036" y="630" text-anchor="middle" class="n">-0.29  [-5.58, +4.50]</text>
+<text x="1231" y="630" text-anchor="middle" class="n">4 / 13 / 3</text>
+<text x="1363" y="630" text-anchor="middle" class="n">1.00000</text>
+<text x="228" y="667" text-anchor="start" class="">静态校准</text>
+<line x1="482.37254901960785" y1="661" x2="625.8263305322129" y2="661" stroke="#ac4d1a" stroke-width="2.3" />
+<line x1="482.37254901960785" y1="656" x2="482.37254901960785" y2="666" stroke="#ac4d1a" stroke-width="1.9" />
+<line x1="625.8263305322129" y1="656" x2="625.8263305322129" y2="666" stroke="#ac4d1a" stroke-width="1.9" />
+<circle cx="562.952380952381" cy="661" r="5.7" fill="white" stroke="#ac4d1a" stroke-width="2"/>
+<text x="1036" y="667" text-anchor="middle" class="n">-0.90  [-3.56, +1.17]</text>
+<text x="1231" y="667" text-anchor="middle" class="n">2 / 16 / 2</text>
+<text x="1363" y="667" text-anchor="middle" class="n">1.00000</text>
+<text x="228" y="704" text-anchor="start" class="">单末位</text>
+<line x1="482.79411764705884" y1="698" x2="720.9803921568628" y2="698" stroke="#315e7e" stroke-width="2.3" />
+<line x1="482.79411764705884" y1="693" x2="482.79411764705884" y2="703" stroke="#315e7e" stroke-width="1.9" />
+<line x1="720.9803921568628" y1="693" x2="720.9803921568628" y2="703" stroke="#315e7e" stroke-width="1.9" />
+<circle cx="617.093837535014" cy="698" r="5.7" fill="white" stroke="#315e7e" stroke-width="2"/>
+<text x="1036" y="704" text-anchor="middle" class="n">+0.88  [-3.54, +4.31]</text>
+<text x="1231" y="704" text-anchor="middle" class="n">5 / 14 / 1</text>
+<text x="1363" y="704" text-anchor="middle" class="n">1.00000</text>
+<text x="35" y="759" text-anchor="start" class="h">HumanEval-Java</text>
+<text x="35" y="790" text-anchor="start" class="s">n = 109    ·    1283 对</text>
+<line x1="32" y1="720" x2="1408" y2="720" stroke="#d9e2e8" stroke-width="1" />
+<text x="228" y="746" text-anchor="start" class="">轻量分组</text>
+<line x1="639.9309228278466" y1="740" x2="770.4691234291881" y2="740" stroke="#0a6964" stroke-width="2.3" />
+<line x1="639.9309228278466" y1="735" x2="639.9309228278466" y2="745" stroke="#0a6964" stroke-width="1.9" />
+<line x1="770.4691234291881" y1="735" x2="770.4691234291881" y2="745" stroke="#0a6964" stroke-width="1.9" />
+<circle cx="705.1497443013902" cy="740" r="5.7" fill="#0a6964" stroke="#0a6964" stroke-width="2"/>
+<text x="1036" y="746" text-anchor="middle" class="n">+3.78  [+1.64, +5.94]</text>
+<text x="1231" y="746" text-anchor="middle" class="n">43 / 53 / 13</text>
+<text x="1363" y="746" text-anchor="middle" class="main">0.00073</text>
+<text x="228" y="783" text-anchor="start" class="">静态校准</text>
+<line x1="562.4087066019068" y1="777" x2="624.1290057307326" y2="777" stroke="#315e7e" stroke-width="2.3" />
+<line x1="562.4087066019068" y1="772" x2="562.4087066019068" y2="782" stroke="#315e7e" stroke-width="1.9" />
+<line x1="624.1290057307326" y1="772" x2="624.1290057307326" y2="782" stroke="#315e7e" stroke-width="1.9" />
+<circle cx="593.4114049289441" cy="777" r="5.7" fill="white" stroke="#315e7e" stroke-width="2"/>
+<text x="1036" y="783" text-anchor="middle" class="n">+0.10  [-0.92, +1.11]</text>
+<text x="1231" y="783" text-anchor="middle" class="n">12 / 83 / 14</text>
+<text x="1363" y="783" text-anchor="middle" class="n">1.00000</text>
+<text x="228" y="820" text-anchor="start" class="">单末位</text>
+<line x1="576.2160460514481" y1="814" x2="635.8876211034873" y2="814" stroke="#315e7e" stroke-width="2.3" />
+<line x1="576.2160460514481" y1="809" x2="576.2160460514481" y2="819" stroke="#315e7e" stroke-width="1.9" />
+<line x1="635.8876211034873" y1="809" x2="635.8876211034873" y2="819" stroke="#315e7e" stroke-width="1.9" />
+<circle cx="606.5789324904274" cy="814" r="5.7" fill="white" stroke="#315e7e" stroke-width="2"/>
+<text x="1036" y="820" text-anchor="middle" class="n">+0.54  [-0.46, +1.50]</text>
+<text x="1231" y="820" text-anchor="middle" class="n">13 / 87 / 9</text>
+<text x="1363" y="820" text-anchor="middle" class="n">1.00000</text>
+<text x="35" y="875" text-anchor="start" class="h">Defects4J 子集</text>
+<text x="35" y="906" text-anchor="start" class="s">n = 115    ·    1180 对</text>
+<line x1="32" y1="836" x2="1408" y2="836" stroke="#d9e2e8" stroke-width="1" />
+<text x="228" y="862" text-anchor="start" class="">ComPass 校准</text>
+<line x1="572.321154548776" y1="856" x2="645.7526488856412" y2="856" stroke="#315e7e" stroke-width="2.3" />
+<line x1="572.321154548776" y1="851" x2="572.321154548776" y2="861" stroke="#315e7e" stroke-width="1.9" />
+<line x1="645.7526488856412" y1="851" x2="645.7526488856412" y2="861" stroke="#315e7e" stroke-width="1.9" />
+<circle cx="607.9633418584825" cy="856" r="5.7" fill="white" stroke="#315e7e" stroke-width="2"/>
+<text x="1036" y="862" text-anchor="middle" class="n">+0.58  [-0.59, +1.83]</text>
+<text x="1231" y="862" text-anchor="middle" class="n">20 / 81 / 14</text>
+<text x="1363" y="862" text-anchor="middle" class="n">1.00000</text>
+<text x="228" y="899" text-anchor="start" class="">加权头校准</text>
+<line x1="585.004871513823" y1="893" x2="671.7537449762514" y2="893" stroke="#315e7e" stroke-width="2.3" />
+<line x1="585.004871513823" y1="888" x2="585.004871513823" y2="898" stroke="#315e7e" stroke-width="1.9" />
+<line x1="671.7537449762514" y1="888" x2="671.7537449762514" y2="898" stroke="#315e7e" stroke-width="1.9" />
+<circle cx="627.2612349287541" cy="893" r="5.7" fill="white" stroke="#315e7e" stroke-width="2"/>
+<text x="1036" y="899" text-anchor="middle" class="n">+1.22  [-0.17, +2.68]</text>
+<text x="1231" y="899" text-anchor="middle" class="n">21 / 83 / 11</text>
+<text x="1363" y="899" text-anchor="middle" class="n">0.99166</text>
+<text x="228" y="936" text-anchor="start" class="">ComPass 固定 †</text>
+<line x1="668.28693216417" y1="930" x2="888.0891487029594" y2="930" stroke="#0a6964" stroke-width="2.3" />
+<line x1="668.28693216417" y1="925" x2="668.28693216417" y2="935" stroke="#0a6964" stroke-width="1.9" />
+<line x1="888.0891487029594" y1="925" x2="888.0891487029594" y2="935" stroke="#0a6964" stroke-width="1.9" />
+<circle cx="776.7636097917427" cy="930" r="5.7" fill="#0a6964" stroke="#0a6964" stroke-width="2"/>
+<text x="1036" y="936" text-anchor="middle" class="n">+6.14  [+2.57, +9.81]</text>
+<text x="1231" y="936" text-anchor="middle" class="n">57 / 32 / 26</text>
+<text x="1363" y="936" text-anchor="middle" class="main">0.00878</text>
+<line x1="32" y1="958" x2="1408" y2="958" stroke="#92a3b4" stroke-width="1" />
+<text x="32" y="991" text-anchor="start" class="s">注    每个缺陷先计算已知正例排在明确负例之前的比例，再取平均。MAP 在完整池内按已知正确补丁计。未决补丁保留原位。</text>
+<text x="32" y="1019" text-anchor="start" class="s">        95% 区间由缺陷配对重抽样 10,000 次得到。p 为双侧符号检验经 11 项 Holm 校正的结果。† 固定融合另列 12 项扩展校正。</text>
+<text x="32" y="1047" text-anchor="start" class="s">        实心点在 B 图表示校正后 p 小于 0.05。14 项目子集与 Defects4J 主表有重合。HumanEval-Java 为人工注入缺陷。</text>
+</svg>
