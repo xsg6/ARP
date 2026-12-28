@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 685" width="1320" height="685" role="img" aria-labelledby="title desc">
+<title id="title">G116　编译前排序的项目差异</title>
+<desc id="desc">三项目归档中，Chart 和 Lang 的 MRR 提高，Math 的下降抵消二者。早期 Qwen 总体略有增加。</desc>
+<rect width="1320" height="685" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">G116　编译前排序的项目差异</text>
+<text x="1290" y="42" text-anchor="end" class="s">按项目留出或使用外部项目训练　|　历史开发资料</text>
+<line x1="30" y1="61" x2="1290" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="30" y="101" text-anchor="start" class="h">候选来源与项目</text>
+<text x="326" y="101" text-anchor="end" class="h">可评价缺陷</text>
+<text x="512" y="101" text-anchor="end" class="h">轻量 MRR</text>
+<text x="682" y="101" text-anchor="end" class="h">十位置 MRR</text>
+<text x="947" y="101" text-anchor="middle" class="h">十位置减轻量的 MRR 差</text>
+<text x="1290" y="101" text-anchor="end" class="h">差值</text>
+<rect x="25" y="152" width="1273" height="36" fill="#e8f2f4"/>
+<rect x="25" y="323" width="1273" height="36" fill="#e8f2f4"/>
+<line x1="758" y1="145" x2="758" y2="522" stroke="#d2dfe3" stroke-width="1" />
+<text x="758" y="132" text-anchor="middle" class="n">−0.30</text>
+<line x1="852.5" y1="145" x2="852.5" y2="522" stroke="#d2dfe3" stroke-width="1" />
+<text x="852.5" y="132" text-anchor="middle" class="n">−0.15</text>
+<line x1="947" y1="145" x2="947" y2="522" stroke="#577286" stroke-width="1.7" />
+<text x="947" y="132" text-anchor="middle" class="n">0</text>
+<line x1="1041.5" y1="145" x2="1041.5" y2="522" stroke="#d2dfe3" stroke-width="1" />
+<text x="1041.5" y="132" text-anchor="middle" class="n">+0.15</text>
+<line x1="1136" y1="145" x2="1136" y2="522" stroke="#d2dfe3" stroke-width="1" />
+<text x="1136" y="132" text-anchor="middle" class="n">+0.30</text>
+<text x="31" y="176" text-anchor="start" class="main">历史三项目</text>
+<text x="326" y="176" text-anchor="end" class="main">23</text>
+<text x="512" y="176" text-anchor="end" class="main">0.5379</text>
+<text x="682" y="176" text-anchor="end" class="main">0.4951</text>
+<line x1="947" y1="170" x2="919.981121267" y2="170" stroke="#a94d27" stroke-width="5" />
+<circle cx="919.981121267" cy="170" r="4" fill="#a94d27" stroke="#a94d27" stroke-width="2"/>
+<text x="1290" y="176" text-anchor="end" class="main">−0.0429</text>
+<text x="58" y="216" text-anchor="start" class="n">Chart</text>
+<text x="326" y="216" text-anchor="end" class="n">4</text>
+<text x="512" y="216" text-anchor="end" class="n">0.5000</text>
+<text x="682" y="216" text-anchor="end" class="n">0.6750</text>
+<line x1="947" y1="210" x2="1057.25" y2="210" stroke="#007672" stroke-width="3.5" />
+<circle cx="1057.25" cy="210" r="4" fill="#007672" stroke="#007672" stroke-width="2"/>
+<text x="1290" y="216" text-anchor="end" class="n">+0.1750</text>
+<text x="58" y="256" text-anchor="start" class="n">Lang</text>
+<text x="326" y="256" text-anchor="end" class="n">7</text>
+<text x="512" y="256" text-anchor="end" class="n">0.3313</text>
+<text x="682" y="256" text-anchor="end" class="n">0.3639</text>
+<line x1="947" y1="250" x2="967.535714297" y2="250" stroke="#007672" stroke-width="3.5" />
+<circle cx="967.535714297" cy="250" r="4" fill="#007672" stroke="#007672" stroke-width="2"/>
+<text x="1290" y="256" text-anchor="end" class="n">+0.0326</text>
+<text x="58" y="296" text-anchor="start" class="n">Math</text>
+<text x="326" y="296" text-anchor="end" class="n">12</text>
+<text x="512" y="296" text-anchor="end" class="n">0.6711</text>
+<text x="682" y="296" text-anchor="end" class="n">0.5115</text>
+<line x1="947" y1="290" x2="846.48464912" y2="290" stroke="#a94d27" stroke-width="3.5" />
+<circle cx="846.48464912" cy="290" r="4" fill="#a94d27" stroke="#a94d27" stroke-width="2"/>
+<text x="1290" y="296" text-anchor="end" class="n">−0.1595</text>
+<text x="31" y="347" text-anchor="start" class="main">早期 Qwen</text>
+<text x="326" y="347" text-anchor="end" class="main">8</text>
+<text x="512" y="347" text-anchor="end" class="main">0.6917</text>
+<text x="682" y="347" text-anchor="end" class="main">0.6979</text>
+<line x1="947" y1="341" x2="950.9375" y2="341" stroke="#007672" stroke-width="5" />
+<circle cx="950.9375" cy="341" r="4" fill="#007672" stroke="#007672" stroke-width="2"/>
+<text x="1290" y="347" text-anchor="end" class="main">+0.0062</text>
+<text x="58" y="387" text-anchor="start" class="n">Codec</text>
+<text x="326" y="387" text-anchor="end" class="n">2</text>
+<text x="512" y="387" text-anchor="end" class="n">0.6667</text>
+<text x="682" y="387" text-anchor="end" class="n">1.0000</text>
+<line x1="947" y1="381" x2="1156.999999979" y2="381" stroke="#007672" stroke-width="3.5" />
+<circle cx="1156.999999979" cy="381" r="4" fill="#007672" stroke="#007672" stroke-width="2"/>
+<text x="1290" y="387" text-anchor="end" class="n">+0.3333</text>
+<text x="58" y="427" text-anchor="start" class="n">Csv</text>
+<text x="326" y="427" text-anchor="end" class="n">3</text>
+<text x="512" y="427" text-anchor="end" class="n">0.7333</text>
+<text x="682" y="427" text-anchor="end" class="n">0.6667</text>
+<line x1="947" y1="421" x2="905.000000042" y2="421" stroke="#a94d27" stroke-width="3.5" />
+<circle cx="905.000000042" cy="421" r="4" fill="#a94d27" stroke="#a94d27" stroke-width="2"/>
+<text x="1290" y="427" text-anchor="end" class="n">−0.0667</text>
+<text x="58" y="467" text-anchor="start" class="n">Gson</text>
+<text x="326" y="467" text-anchor="end" class="n">0</text>
+<text x="512" y="467" text-anchor="end" class="n">—</text>
+<text x="682" y="467" text-anchor="end" class="n">—</text>
+<text x="1290" y="467" text-anchor="end" class="n">—</text>
+<text x="58" y="507" text-anchor="start" class="n">JacksonCore</text>
+<text x="326" y="507" text-anchor="end" class="n">3</text>
+<text x="512" y="507" text-anchor="end" class="n">0.6667</text>
+<text x="682" y="507" text-anchor="end" class="n">0.5278</text>
+<line x1="947" y1="501" x2="859.4999999930001" y2="501" stroke="#a94d27" stroke-width="3.5" />
+<circle cx="859.4999999930001" cy="501" r="4" fill="#a94d27" stroke="#a94d27" stroke-width="2"/>
+<text x="1290" y="507" text-anchor="end" class="n">−0.1389</text>
+<line x1="30" y1="531" x2="1290" y2="531" stroke="#8193a0" stroke-width="1" />
+<text x="30" y="567" text-anchor="start" class="s">历史三项目共 197 个缺陷。其中 Math 占可评价缺陷的 12/23，十位置相对轻量的 MRR 差为 −0.1595。</text>
+<text x="30" y="602" text-anchor="start" class="s">早期 Qwen 共 78 个缺陷，8 个含已知正确补丁。Gson 未观察到该目标。另一个生成来源早期 DeepSeek 的 78 个缺陷均无已知正确目标。</text>
+<text x="30" y="636" text-anchor="start" class="s">评价使用完整候选池的顺序，MRR 只对已知正确补丁存在的缺陷计算。每个来源的总体取缺陷等权平均，不等于各项目差值的算术平均。</text>
+<text x="30" y="669" text-anchor="start" class="s">十位置为项目外缺陷内方向的等权分位融合。两批均在实验设计前用于开发，未合并不同生成来源。</text>
+</svg>
