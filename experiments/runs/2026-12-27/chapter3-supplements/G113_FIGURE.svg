@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 727" width="1320" height="727" role="img" aria-labelledby="title desc">
+<title id="title">G113　完整候选池中的已知正确补丁排名</title>
+<desc id="desc">相对轻量预测，缺陷内加权在历史和早期 Qwen 候选中分别降低 0.0159、0.0250，前五命中数增加一个、保持不变。</desc>
+<rect width="1320" height="727" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">G113　完整候选池中的已知正确补丁排名</text>
+<text x="1290" y="42" text-anchor="end" class="s">历史开发资料　|　统一候选与评价口径</text>
+<line x1="30" y1="61" x2="1290" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="30" y="98" text-anchor="start" class="h">评分方法</text>
+<rect x="23" y="470" width="1274" height="39" fill="#e6f4f2"/>
+<text x="432" y="96" text-anchor="middle" class="h">历史三项目　23 个可评价缺陷</text>
+<text x="683" y="96" text-anchor="end" class="h">MRR</text>
+<text x="766" y="96" text-anchor="end" class="h">前五</text>
+<line x1="310" y1="135" x2="310" y2="557" stroke="#d9e2e8" stroke-width="1" />
+<text x="310" y="122" text-anchor="middle" class="n">0</text>
+<line x1="385" y1="135" x2="385" y2="557" stroke="#d9e2e8" stroke-width="1" />
+<text x="385" y="122" text-anchor="middle" class="n">0.25</text>
+<line x1="460" y1="135" x2="460" y2="557" stroke="#d9e2e8" stroke-width="1" />
+<text x="460" y="122" text-anchor="middle" class="n">0.50</text>
+<line x1="535" y1="135" x2="535" y2="557" stroke="#d9e2e8" stroke-width="1" />
+<text x="535" y="122" text-anchor="middle" class="n">0.75</text>
+<line x1="610" y1="135" x2="610" y2="557" stroke="#d9e2e8" stroke-width="1" />
+<text x="610" y="122" text-anchor="middle" class="n">1</text>
+<line x1="471.38198758" y1="135" x2="471.38198758" y2="557" stroke="#516b7e" stroke-width="1.65" stroke-dasharray="4 4"/>
+<text x="30" y="160" text-anchor="start" class="">生成置信分</text>
+<line x1="310" y1="154" x2="430.92570112" y2="154" stroke="#aec3ca" stroke-width="2.7" />
+<circle cx="430.92570112" cy="154" r="5" fill="#23648e" stroke="#23648e" stroke-width="2"/>
+<text x="683" y="160" text-anchor="end" class="n">0.4031</text>
+<text x="766" y="160" text-anchor="end" class="n">15/23</text>
+<text x="30" y="202" text-anchor="start" class="">轻量预测</text>
+<line x1="310" y1="196" x2="471.38198758" y2="196" stroke="#aec3ca" stroke-width="2.7" />
+<circle cx="471.38198758" cy="196" r="5" fill="#fff" stroke="#354b5a" stroke-width="2"/>
+<text x="683" y="202" text-anchor="end" class="n">0.5379</text>
+<text x="766" y="202" text-anchor="end" class="n">18/23</text>
+<text x="30" y="244" text-anchor="start" class="">原十位置加权</text>
+<line x1="310" y1="238" x2="463.37309431" y2="238" stroke="#aec3ca" stroke-width="2.7" />
+<circle cx="463.37309431" cy="238" r="5" fill="#23648e" stroke="#23648e" stroke-width="2"/>
+<text x="683" y="244" text-anchor="end" class="n">0.5112</text>
+<text x="766" y="244" text-anchor="end" class="n">18/23</text>
+<text x="30" y="286" text-anchor="start" class="">ComPass 适配</text>
+<line x1="310" y1="280" x2="485.49430642" y2="280" stroke="#aec3ca" stroke-width="2.7" />
+<circle cx="485.49430642" cy="280" r="5" fill="#23648e" stroke="#23648e" stroke-width="2"/>
+<text x="683" y="286" text-anchor="end" class="n">0.5850</text>
+<text x="766" y="286" text-anchor="end" class="n">18/23</text>
+<text x="30" y="328" text-anchor="start" class="">原十位置 · 分位</text>
+<line x1="310" y1="322" x2="474.54292083999997" y2="322" stroke="#aec3ca" stroke-width="2.7" />
+<circle cx="474.54292083999997" cy="322" r="5" fill="#23648e" stroke="#23648e" stroke-width="2"/>
+<text x="683" y="328" text-anchor="end" class="n">0.5485</text>
+<text x="766" y="328" text-anchor="end" class="n">19/23</text>
+<text x="30" y="370" text-anchor="start" class="">最小修改 · 分位</text>
+<line x1="310" y1="364" x2="472.56460930000003" y2="364" stroke="#aec3ca" stroke-width="2.7" />
+<circle cx="472.56460930000003" cy="364" r="5" fill="#23648e" stroke="#23648e" stroke-width="2"/>
+<text x="683" y="370" text-anchor="end" class="n">0.5419</text>
+<text x="766" y="370" text-anchor="end" class="n">17/23</text>
+<text x="30" y="412" text-anchor="start" class="">缺陷内末位 · 分位</text>
+<line x1="310" y1="406" x2="450.62169085" y2="406" stroke="#aec3ca" stroke-width="2.7" />
+<circle cx="450.62169085" cy="406" r="5" fill="#23648e" stroke="#23648e" stroke-width="2"/>
+<text x="683" y="412" text-anchor="end" class="n">0.4687</text>
+<text x="766" y="412" text-anchor="end" class="n">17/23</text>
+<text x="30" y="454" text-anchor="start" class="">缺陷内等权 · 分位</text>
+<line x1="310" y1="448" x2="466.82476942" y2="448" stroke="#aec3ca" stroke-width="2.7" />
+<circle cx="466.82476942" cy="448" r="5" fill="#23648e" stroke="#23648e" stroke-width="2"/>
+<text x="683" y="454" text-anchor="end" class="n">0.5227</text>
+<text x="766" y="454" text-anchor="end" class="n">19/23</text>
+<text x="30" y="496" text-anchor="start" class="main">缺陷内加权 · 分位</text>
+<line x1="310" y1="490" x2="466.62055336000003" y2="490" stroke="#aec3ca" stroke-width="2.7" />
+<circle cx="466.62055336000003" cy="490" r="5" fill="#23648e" stroke="#23648e" stroke-width="2"/>
+<text x="683" y="496" text-anchor="end" class="main">0.5221</text>
+<text x="766" y="496" text-anchor="end" class="main">19/23</text>
+<text x="30" y="538" text-anchor="start" class="">同修改量再排序 · 分位</text>
+<line x1="310" y1="532" x2="478.04630152" y2="532" stroke="#aec3ca" stroke-width="2.7" />
+<circle cx="478.04630152" cy="532" r="5" fill="#23648e" stroke="#23648e" stroke-width="2"/>
+<text x="683" y="538" text-anchor="end" class="n">0.5602</text>
+<text x="766" y="538" text-anchor="end" class="n">17/23</text>
+<text x="947" y="96" text-anchor="middle" class="h">早期 Qwen　8 个可评价缺陷</text>
+<text x="1198" y="96" text-anchor="end" class="h">MRR</text>
+<text x="1281" y="96" text-anchor="end" class="h">前五</text>
+<line x1="825" y1="135" x2="825" y2="557" stroke="#d9e2e8" stroke-width="1" />
+<text x="825" y="122" text-anchor="middle" class="n">0</text>
+<line x1="900" y1="135" x2="900" y2="557" stroke="#d9e2e8" stroke-width="1" />
+<text x="900" y="122" text-anchor="middle" class="n">0.25</text>
+<line x1="975" y1="135" x2="975" y2="557" stroke="#d9e2e8" stroke-width="1" />
+<text x="975" y="122" text-anchor="middle" class="n">0.50</text>
+<line x1="1050" y1="135" x2="1050" y2="557" stroke="#d9e2e8" stroke-width="1" />
+<text x="1050" y="122" text-anchor="middle" class="n">0.75</text>
+<line x1="1125" y1="135" x2="1125" y2="557" stroke="#d9e2e8" stroke-width="1" />
+<text x="1125" y="122" text-anchor="middle" class="n">1</text>
+<line x1="1032.50000001" y1="135" x2="1032.50000001" y2="557" stroke="#516b7e" stroke-width="1.65" stroke-dasharray="4 4"/>
+<line x1="825" y1="154" x2="1036.875" y2="154" stroke="#aec3ca" stroke-width="2.7" />
+<circle cx="1036.875" cy="154" r="5" fill="#08665e" stroke="#08665e" stroke-width="2"/>
+<text x="1198" y="160" text-anchor="end" class="n">0.7063</text>
+<text x="1281" y="160" text-anchor="end" class="n">7/8</text>
+<line x1="825" y1="196" x2="1032.50000001" y2="196" stroke="#aec3ca" stroke-width="2.7" />
+<circle cx="1032.50000001" cy="196" r="5" fill="#fff" stroke="#354b5a" stroke-width="2"/>
+<text x="1198" y="202" text-anchor="end" class="n">0.6917</text>
+<text x="1281" y="202" text-anchor="end" class="n">8/8</text>
+<line x1="825" y1="238" x2="1026.24999999" y2="238" stroke="#aec3ca" stroke-width="2.7" />
+<circle cx="1026.24999999" cy="238" r="5" fill="#08665e" stroke="#08665e" stroke-width="2"/>
+<text x="1198" y="244" text-anchor="end" class="n">0.6708</text>
+<text x="1281" y="244" text-anchor="end" class="n">8/8</text>
+<line x1="825" y1="280" x2="1028.12499999" y2="280" stroke="#aec3ca" stroke-width="2.7" />
+<circle cx="1028.12499999" cy="280" r="5" fill="#08665e" stroke="#08665e" stroke-width="2"/>
+<text x="1198" y="286" text-anchor="end" class="n">0.6771</text>
+<text x="1281" y="286" text-anchor="end" class="n">8/8</text>
+<line x1="825" y1="322" x2="1018.74999999" y2="322" stroke="#aec3ca" stroke-width="2.7" />
+<circle cx="1018.74999999" cy="322" r="5" fill="#08665e" stroke="#08665e" stroke-width="2"/>
+<text x="1198" y="328" text-anchor="end" class="n">0.6458</text>
+<text x="1281" y="328" text-anchor="end" class="n">8/8</text>
+<line x1="825" y1="364" x2="1078.125" y2="364" stroke="#aec3ca" stroke-width="2.7" />
+<circle cx="1078.125" cy="364" r="5" fill="#08665e" stroke="#08665e" stroke-width="2"/>
+<text x="1198" y="370" text-anchor="end" class="n">0.8438</text>
+<text x="1281" y="370" text-anchor="end" class="n">8/8</text>
+<line x1="825" y1="406" x2="1053.12500001" y2="406" stroke="#aec3ca" stroke-width="2.7" />
+<circle cx="1053.12500001" cy="406" r="5" fill="#08665e" stroke="#08665e" stroke-width="2"/>
+<text x="1198" y="412" text-anchor="end" class="n">0.7604</text>
+<text x="1281" y="412" text-anchor="end" class="n">8/8</text>
+<line x1="825" y1="448" x2="1018.74999999" y2="448" stroke="#aec3ca" stroke-width="2.7" />
+<circle cx="1018.74999999" cy="448" r="5" fill="#08665e" stroke="#08665e" stroke-width="2"/>
+<text x="1198" y="454" text-anchor="end" class="n">0.6458</text>
+<text x="1281" y="454" text-anchor="end" class="n">8/8</text>
+<line x1="825" y1="490" x2="1025.00000001" y2="490" stroke="#aec3ca" stroke-width="2.7" />
+<circle cx="1025.00000001" cy="490" r="5" fill="#08665e" stroke="#08665e" stroke-width="2"/>
+<text x="1198" y="496" text-anchor="end" class="main">0.6667</text>
+<text x="1281" y="496" text-anchor="end" class="main">8/8</text>
+<line x1="825" y1="532" x2="1040.625" y2="532" stroke="#aec3ca" stroke-width="2.7" />
+<circle cx="1040.625" cy="532" r="5" fill="#08665e" stroke="#08665e" stroke-width="2"/>
+<text x="1198" y="538" text-anchor="end" class="n">0.7188</text>
+<text x="1281" y="538" text-anchor="end" class="n">8/8</text>
+<line x1="30" y1="568" x2="1290" y2="568" stroke="#8193a0" stroke-width="1" />
+<text x="30" y="603" text-anchor="start" class="s">虚线为各候选池的轻量 MRR。底纹为预先指定的主方法。前五为前五个候选含已知正确补丁的缺陷数。</text>
+<text x="30" y="638" text-anchor="start" class="s">历史三项目共 197 个缺陷、4,493 个候选。早期 Qwen 共 78 个缺陷、866 个候选。条件 MRR 只对含已知正确补丁的缺陷计算。</text>
+<text x="30" y="673" text-anchor="start" class="s">早期 DeepSeek 的 78 个缺陷共有 166 个候选，仅 1 个候选通过测试，正确性待定。已知正确补丁的 MRR 无定义。</text>
+<text x="30" y="708" text-anchor="start" class="s">分位融合统一结合轻量预测。原十位置与 ComPass 适配另保留原概率融合。各生成批次单列，未跨批合并。</text>
+</svg>
