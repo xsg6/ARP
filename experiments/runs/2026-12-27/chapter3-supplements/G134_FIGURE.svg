@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 871" width="1360" height="871" role="img" aria-labelledby="title desc">
+<title id="title">原论文评分头与 ComPass 适配的同池比较</title>
+<desc id="desc">首个已知正确补丁到达的名次，以及十位置加权融合对四种固定对照的差值。</desc>
+<rect width="1360" height="871" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">原论文评分头与 ComPass 适配的同池比较</text>
+<text x="1330" y="42" text-anchor="end" class="s">第三章   ·   G134    |    14 个留出项目，116 个含目标缺陷</text>
+<line x1="30" y1="61" x2="1330" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="30" y="102" text-anchor="start" class="h">A     首个已知正确补丁的平均倒数排名</text>
+<text x="1325" y="102" text-anchor="end" class="s">同样的 3,449 条去重候选    ·    同一正向依据</text>
+<text x="329" y="143" text-anchor="middle" class="n">0.500</text>
+<line x1="329" y1="153" x2="329" y2="446" stroke="#d9e2e8" stroke-width="1" />
+<text x="471.5000000000001" y="143" text-anchor="middle" class="n">0.550</text>
+<line x1="471.5000000000001" y1="153" x2="471.5000000000001" y2="446" stroke="#d9e2e8" stroke-width="1" />
+<text x="614" y="143" text-anchor="middle" class="n">0.600</text>
+<line x1="614" y1="153" x2="614" y2="446" stroke="#d9e2e8" stroke-width="1" />
+<text x="756.4999999999998" y="143" text-anchor="middle" class="n">0.650</text>
+<line x1="756.4999999999998" y1="153" x2="756.4999999999998" y2="446" stroke="#d9e2e8" stroke-width="1" />
+<text x="899" y="143" text-anchor="middle" class="n">0.700</text>
+<line x1="899" y1="153" x2="899" y2="446" stroke="#d9e2e8" stroke-width="1" />
+<text x="986" y="143" text-anchor="middle" class="s">MRR</text>
+<text x="1122" y="143" text-anchor="middle" class="s">首位命中</text>
+<text x="1260" y="143" text-anchor="middle" class="s">前五命中</text>
+<line x1="776.3111659550001" y1="153" x2="776.3111659550001" y2="446" stroke="#7d92a0" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="32" y="182" text-anchor="start" class="">原生成次序</text>
+<text x="986" y="182" text-anchor="middle" class="n">0.6163</text>
+<text x="1122" y="182" text-anchor="middle" class="n">53</text>
+<text x="1260" y="182" text-anchor="middle" class="n">99</text>
+<line x1="776.3111659550001" y1="176" x2="660.3202995950002" y2="176" stroke="#758394" stroke-width="2.3" />
+<circle cx="660.3202995950002" cy="176" r="5.5" fill="#fff" stroke="#758394" stroke-width="2"/>
+<text x="32" y="222" text-anchor="start" class="">未变项后置</text>
+<text x="986" y="222" text-anchor="middle" class="n">0.6495</text>
+<text x="1122" y="222" text-anchor="middle" class="n">58</text>
+<text x="1260" y="222" text-anchor="middle" class="n">101</text>
+<line x1="776.3111659550001" y1="216" x2="755.018062415" y2="216" stroke="#758394" stroke-width="2.3" />
+<circle cx="755.018062415" cy="216" r="5.5" fill="#fff" stroke="#758394" stroke-width="2"/>
+<text x="32" y="262" text-anchor="start" class="">未变项与语法风险后置</text>
+<text x="986" y="262" text-anchor="middle" class="n">0.6570</text>
+<text x="1122" y="262" text-anchor="middle" class="n">59</text>
+<text x="1260" y="262" text-anchor="middle" class="n">102</text>
+<circle cx="776.3111659550001" cy="256" r="5.5" fill="#657685" stroke="#657685" stroke-width="2"/>
+<text x="32" y="302" text-anchor="start" class="">单末位融合</text>
+<text x="986" y="302" text-anchor="middle" class="n">0.5296</text>
+<text x="1122" y="302" text-anchor="middle" class="n">35</text>
+<text x="1260" y="302" text-anchor="middle" class="n">105</text>
+<line x1="776.3111659550001" y1="296" x2="413.363197985" y2="296" stroke="#185a79" stroke-width="2.3" />
+<circle cx="413.363197985" cy="296" r="5.5" fill="#fff" stroke="#185a79" stroke-width="2"/>
+<text x="32" y="342" text-anchor="start" class="">十位置平均融合</text>
+<text x="986" y="342" text-anchor="middle" class="n">0.5201</text>
+<text x="1122" y="342" text-anchor="middle" class="n">34</text>
+<text x="1260" y="342" text-anchor="middle" class="n">97</text>
+<line x1="776.3111659550001" y1="336" x2="386.15209366999994" y2="336" stroke="#185a79" stroke-width="2.3" />
+<circle cx="386.15209366999994" cy="336" r="5.5" fill="#fff" stroke="#185a79" stroke-width="2"/>
+<text x="32" y="382" text-anchor="start" class="main">十位置加权融合</text>
+<text x="986" y="382" text-anchor="middle" class="n">0.5368</text>
+<text x="1122" y="382" text-anchor="middle" class="n">37</text>
+<text x="1260" y="382" text-anchor="middle" class="n">97</text>
+<line x1="776.3111659550001" y1="376" x2="433.8860836100001" y2="376" stroke="#006965" stroke-width="2.3" />
+<circle cx="433.8860836100001" cy="376" r="7" fill="#006965" stroke="#006965" stroke-width="2"/>
+<text x="32" y="422" text-anchor="start" class="">ComPass 适配融合</text>
+<text x="986" y="422" text-anchor="middle" class="n">0.5589</text>
+<text x="1122" y="422" text-anchor="middle" class="n">41</text>
+<text x="1260" y="422" text-anchor="middle" class="n">98</text>
+<line x1="776.3111659550001" y1="416" x2="496.82943342500005" y2="416" stroke="#185a79" stroke-width="2.3" />
+<circle cx="496.82943342500005" cy="416" r="5.5" fill="#fff" stroke="#185a79" stroke-width="2"/>
+<line x1="30" y1="460" x2="1325" y2="460" stroke="#90a3b1" stroke-width="1" />
+<text x="30" y="496" text-anchor="start" class="h">B     十位置加权融合相对各对照的 MRR 差</text>
+<text x="1325" y="496" text-anchor="end" class="s">有利于对照    ←    0    →    有利于本文方案</text>
+<text x="348" y="540" text-anchor="middle" class="n">-0.20</text>
+<line x1="348" y1="550" x2="348" y2="759" stroke="#d9e2e8" stroke-width="1" />
+<text x="471" y="540" text-anchor="middle" class="n">-0.10</text>
+<line x1="471" y1="550" x2="471" y2="759" stroke="#d9e2e8" stroke-width="1" />
+<text x="594" y="540" text-anchor="middle" class="n">0.00</text>
+<line x1="594" y1="550" x2="594" y2="759" stroke="#546571" stroke-width="1.75" />
+<text x="717" y="540" text-anchor="middle" class="n">+0.10</text>
+<line x1="717" y1="550" x2="717" y2="759" stroke="#d9e2e8" stroke-width="1" />
+<text x="840" y="540" text-anchor="middle" class="n">+0.20</text>
+<line x1="840" y1="550" x2="840" y2="759" stroke="#d9e2e8" stroke-width="1" />
+<text x="1004" y="540" text-anchor="middle" class="s">差值  [95% 区间]</text>
+<text x="1244" y="540" text-anchor="middle" class="s">胜 / 平 / 负</text>
+<text x="32" y="588" text-anchor="start" class="">相对单末位</text>
+<line x1="525.927545184" y1="582" x2="680.86412151" y2="582" stroke="#006965" stroke-width="2.5" />
+<line x1="525.927545184" y1="576" x2="525.927545184" y2="588" stroke="#006965" stroke-width="2" />
+<line x1="680.86412151" y1="576" x2="680.86412151" y2="588" stroke="#006965" stroke-width="2" />
+<circle cx="602.857245498" cy="582" r="5" fill="#006965" stroke="#006965" stroke-width="2"/>
+<text x="1004" y="588" text-anchor="middle" class="n">+0.0072  [-0.0553, +0.0706]</text>
+<text x="1244" y="588" text-anchor="middle" class="n">44 / 35 / 37</text>
+<text x="32" y="632" text-anchor="start" class="">相对十位置平均</text>
+<line x1="558.932881794" y1="626" x2="671.278940856" y2="626" stroke="#006965" stroke-width="2.5" />
+<line x1="558.932881794" y1="620" x2="558.932881794" y2="632" stroke="#006965" stroke-width="2" />
+<line x1="671.278940856" y1="620" x2="671.278940856" y2="632" stroke="#006965" stroke-width="2" />
+<circle cx="614.600985255" cy="626" r="5" fill="#006965" stroke="#006965" stroke-width="2"/>
+<text x="1004" y="632" text-anchor="middle" class="n">+0.0167  [-0.0285, +0.0628]</text>
+<text x="1244" y="632" text-anchor="middle" class="n">36 / 59 / 21</text>
+<text x="32" y="676" text-anchor="start" class="">相对 ComPass 适配</text>
+<line x1="490.86884239200003" y1="670" x2="642.624384231" y2="670" stroke="#9a481e" stroke-width="2.5" />
+<line x1="490.86884239200003" y1="664" x2="490.86884239200003" y2="676" stroke="#9a481e" stroke-width="2" />
+<line x1="642.624384231" y1="664" x2="642.624384231" y2="676" stroke="#9a481e" stroke-width="2" />
+<circle cx="566.834975343" cy="670" r="5" fill="#9a481e" stroke="#9a481e" stroke-width="2"/>
+<text x="1004" y="676" text-anchor="middle" class="n">-0.0221  [-0.0838, +0.0395]</text>
+<text x="1244" y="676" text-anchor="middle" class="n">37 / 40 / 39</text>
+<text x="32" y="720" text-anchor="start" class="">相对轻量规则 G0B</text>
+<line x1="367.18298442900004" y1="714" x2="525.599343177" y2="714" stroke="#9a481e" stroke-width="2.5" />
+<line x1="367.18298442900004" y1="708" x2="367.18298442900004" y2="720" stroke="#9a481e" stroke-width="2" />
+<line x1="525.599343177" y1="708" x2="525.599343177" y2="720" stroke="#9a481e" stroke-width="2" />
+<circle cx="446.216543532" cy="714" r="5" fill="#9a481e" stroke="#9a481e" stroke-width="2"/>
+<text x="1004" y="720" text-anchor="middle" class="n">-0.1201  [-0.1844, -0.0556]</text>
+<text x="1244" y="720" text-anchor="middle" class="n">26 / 41 / 49</text>
+<line x1="30" y1="771" x2="1325" y2="771" stroke="#d9e2e8" stroke-width="1" />
+<text x="30" y="806" text-anchor="start" class="s">竖虚线对应轻量规则 G0B。四种融合方法沿用相同分组，在组内使用原生成次序与相应模型分数。</text>
+<text x="30" y="840" text-anchor="start" class="s">误差线为 10,000 次按缺陷配对重抽样的百分位区间。首位和前五均为含目标缺陷中的命中数。</text>
+</svg>
