@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 668" width="1320" height="668" role="img" aria-labelledby="title desc">
+<title id="title">G121　点数和位置如何影响通过后的排序</title>
+<desc id="desc">十位置的所有非空子集按点数等权比较，左侧展示 MRR 变化范围，右侧展示单个位置独自用和省去时的 MRR。</desc>
+<rect width="1320" height="668" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">G121　点数和位置如何影响通过后的排序</text>
+<text x="1290" y="42" text-anchor="end" class="s">全组合分析　｜　58 个可比缺陷</text>
+<line x1="30" y1="61" x2="1290" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="33" y="101" text-anchor="start" class="h">A　同一点数下所有组合的 MRR</text>
+<text x="719" y="101" text-anchor="start" class="h">B　逐位置比较</text>
+<line x1="40" y1="133" x2="74" y2="133" stroke="#007477" stroke-width="3" />
+<circle cx="57" cy="133" r="4" fill="#007477" stroke="#007477" stroke-width="2"/>
+<text x="84" y="139" text-anchor="start" class="s">组合均值</text>
+<line x1="211" y1="122" x2="211" y2="144" stroke="#778da0" stroke-width="3" />
+<text x="226" y="139" text-anchor="start" class="s">最小至最大</text>
+<circle cx="402" cy="133" r="5" fill="white" stroke="#bd612c" stroke-width="2"/>
+<text x="416" y="139" text-anchor="start" class="s">原固定位置</text>
+<circle cx="735" cy="133" r="5" fill="#546d83" stroke="#546d83" stroke-width="2"/>
+<text x="751" y="139" text-anchor="start" class="s">仅用该点</text>
+<circle cx="876" cy="133" r="5" fill="white" stroke="#007477" stroke-width="2"/>
+<text x="890" y="139" text-anchor="start" class="s">省去该点</text>
+<line x1="1012" y1="133" x2="1044" y2="133" stroke="#bd612c" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="1056" y="139" text-anchor="start" class="s">十点等权</text>
+<line x1="71" y1="493.5" x2="654" y2="493.5" stroke="#d9e2e8" stroke-width="1" />
+<text x="61" y="499.5" text-anchor="end" class="n">0.45</text>
+<line x1="71" y1="431" x2="654" y2="431" stroke="#d9e2e8" stroke-width="1" />
+<text x="61" y="437" text-anchor="end" class="n">0.50</text>
+<line x1="71" y1="368.4999999999999" x2="654" y2="368.4999999999999" stroke="#d9e2e8" stroke-width="1" />
+<text x="61" y="374.4999999999999" text-anchor="end" class="n">0.55</text>
+<line x1="71" y1="306" x2="654" y2="306" stroke="#d9e2e8" stroke-width="1" />
+<text x="61" y="312" text-anchor="end" class="n">0.60</text>
+<line x1="71" y1="243.49999999999994" x2="654" y2="243.49999999999994" stroke="#d9e2e8" stroke-width="1" />
+<text x="61" y="249.49999999999994" text-anchor="end" class="n">0.65</text>
+<line x1="71" y1="181" x2="654" y2="181" stroke="#d9e2e8" stroke-width="1" />
+<text x="61" y="187" text-anchor="end" class="n">0.70</text>
+<line x1="834" y1="173" x2="834" y2="510" stroke="#d9e2e8" stroke-width="1" />
+<text x="834" y="535" text-anchor="middle" class="n">0.45</text>
+<line x1="921.5" y1="173" x2="921.5" y2="510" stroke="#d9e2e8" stroke-width="1" />
+<text x="921.5" y="535" text-anchor="middle" class="n">0.50</text>
+<line x1="1009" y1="173" x2="1009" y2="510" stroke="#d9e2e8" stroke-width="1" />
+<text x="1009" y="535" text-anchor="middle" class="n">0.55</text>
+<line x1="1096.5" y1="173" x2="1096.5" y2="510" stroke="#d9e2e8" stroke-width="1" />
+<text x="1096.5" y="535" text-anchor="middle" class="n">0.60</text>
+<line x1="1184" y1="173" x2="1184" y2="510" stroke="#d9e2e8" stroke-width="1" />
+<text x="1184" y="535" text-anchor="middle" class="n">0.65</text>
+<line x1="1271.5" y1="173" x2="1271.5" y2="510" stroke="#d9e2e8" stroke-width="1" />
+<text x="1271.5" y="535" text-anchor="middle" class="n">0.70</text>
+<line x1="1112.3947334" y1="173" x2="1112.3947334" y2="510" stroke="#bd612c" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="76" y1="448.365682125" x2="76" y2="283.6756109999999" stroke="#899dab" stroke-width="2" />
+<line x1="70" y1="448.365682125" x2="82" y2="448.365682125" stroke="#899dab" stroke-width="2" />
+<line x1="70" y1="283.6756109999999" x2="82" y2="283.6756109999999" stroke="#899dab" stroke-width="2" />
+<circle cx="76" cy="365.27743725000005" r="5" fill="#007477" stroke="#007477" stroke-width="2"/>
+<text x="76" y="534" text-anchor="middle" class="n">1</text>
+<text x="76" y="562" text-anchor="middle" class="s">10</text>
+<circle cx="76" cy="403.339621625" r="5" fill="white" stroke="#bd612c" stroke-width="2"/>
+<text x="790" y="193" text-anchor="end" class="s">位置 1</text>
+<line x1="1022.364155175" y1="187" x2="1111.43454655" y2="187" stroke="#bfcdd6" stroke-width="2" />
+<circle cx="1022.364155175" cy="187" r="4.6" fill="#546d83" stroke="#546d83" stroke-width="2"/>
+<circle cx="1111.43454655" cy="187" r="5" fill="#fff" stroke="#007477" stroke-width="2"/>
+<rect x="963.364155175" y="177" width="49" height="19" fill="#fff"/>
+<rect x="1122.43454655" y="177" width="49" height="19" fill="#fff"/>
+<text x="1010.364155175" y="193" text-anchor="end" class="n">0.558</text>
+<text x="1123.43454655" y="193" text-anchor="start" class="n">0.609</text>
+<line x1="138.88888888888889" y1="471.049509875" x2="138.88888888888889" y2="243.83703724999992" stroke="#899dab" stroke-width="2" />
+<line x1="132.88888888888889" y1="471.049509875" x2="144.88888888888889" y2="471.049509875" stroke="#899dab" stroke-width="2" />
+<line x1="132.88888888888889" y1="243.83703724999992" x2="144.88888888888889" y2="243.83703724999992" stroke="#899dab" stroke-width="2" />
+<line x1="76" y1="365.27743725000005" x2="138.88888888888889" y2="345.26882450000005" stroke="#007477" stroke-width="2.7" />
+<circle cx="138.88888888888889" cy="345.26882450000005" r="5" fill="#007477" stroke="#007477" stroke-width="2"/>
+<text x="138.88888888888889" y="534" text-anchor="middle" class="n">2</text>
+<text x="138.88888888888889" y="562" text-anchor="middle" class="s">45</text>
+<circle cx="138.88888888888889" cy="324.68187925" r="5" fill="white" stroke="#bd612c" stroke-width="2"/>
+<text x="790" y="227" text-anchor="end" class="s">位置 2</text>
+<line x1="897.1880450250001" y1="221" x2="1063.914990375" y2="221" stroke="#bfcdd6" stroke-width="2" />
+<circle cx="897.1880450250001" cy="221" r="4.6" fill="#546d83" stroke="#546d83" stroke-width="2"/>
+<circle cx="1063.914990375" cy="221" r="5" fill="#fff" stroke="#007477" stroke-width="2"/>
+<rect x="838.1880450250001" y="211" width="49" height="19" fill="#fff"/>
+<rect x="1074.914990375" y="211" width="49" height="19" fill="#fff"/>
+<text x="885.1880450250001" y="227" text-anchor="end" class="n">0.486</text>
+<text x="1075.914990375" y="227" text-anchor="start" class="n">0.581</text>
+<line x1="201.77777777777777" y1="450.532610625" x2="201.77777777777777" y2="242.61143137499988" stroke="#899dab" stroke-width="2" />
+<line x1="195.77777777777777" y1="450.532610625" x2="207.77777777777777" y2="450.532610625" stroke="#899dab" stroke-width="2" />
+<line x1="195.77777777777777" y1="242.61143137499988" x2="207.77777777777777" y2="242.61143137499988" stroke="#899dab" stroke-width="2" />
+<line x1="138.88888888888889" y1="345.26882450000005" x2="201.77777777777777" y2="332.28920800000003" stroke="#007477" stroke-width="2.7" />
+<circle cx="201.77777777777777" cy="332.28920800000003" r="5" fill="#007477" stroke="#007477" stroke-width="2"/>
+<text x="201.77777777777777" y="534" text-anchor="middle" class="n">3</text>
+<text x="201.77777777777777" y="562" text-anchor="middle" class="s">120</text>
+<text x="790" y="261" text-anchor="end" class="s">位置 3</text>
+<line x1="1127.7541446" y1="255" x2="1138.919134975" y2="255" stroke="#bfcdd6" stroke-width="2" />
+<circle cx="1127.7541446" cy="255" r="4.6" fill="#546d83" stroke="#546d83" stroke-width="2"/>
+<circle cx="1138.919134975" cy="255" r="5" fill="#fff" stroke="#007477" stroke-width="2"/>
+<rect x="1068.7541446" y="245" width="49" height="19" fill="#fff"/>
+<rect x="1149.919134975" y="245" width="49" height="19" fill="#fff"/>
+<text x="1115.7541446" y="261" text-anchor="end" class="n">0.618</text>
+<text x="1150.919134975" y="261" text-anchor="start" class="n">0.624</text>
+<line x1="264.66666666666663" y1="441.17024662499995" x2="264.66666666666663" y2="226.08757524999993" stroke="#899dab" stroke-width="2" />
+<line x1="258.66666666666663" y1="441.17024662499995" x2="270.66666666666663" y2="441.17024662499995" stroke="#899dab" stroke-width="2" />
+<line x1="258.66666666666663" y1="226.08757524999993" x2="270.66666666666663" y2="226.08757524999993" stroke="#899dab" stroke-width="2" />
+<line x1="201.77777777777777" y1="332.28920800000003" x2="264.66666666666663" y2="323.68359999999996" stroke="#007477" stroke-width="2.7" />
+<circle cx="264.66666666666663" cy="323.68359999999996" r="5" fill="#007477" stroke="#007477" stroke-width="2"/>
+<text x="264.66666666666663" y="534" text-anchor="middle" class="n">4</text>
+<text x="264.66666666666663" y="562" text-anchor="middle" class="s">210</text>
+<text x="790" y="295" text-anchor="end" class="s">位置 4</text>
+<line x1="1057.366749375" y1="289" x2="1124.398598" y2="289" stroke="#bfcdd6" stroke-width="2" />
+<circle cx="1057.366749375" cy="289" r="4.6" fill="#546d83" stroke="#546d83" stroke-width="2"/>
+<circle cx="1124.398598" cy="289" r="5" fill="#fff" stroke="#007477" stroke-width="2"/>
+<rect x="998.3667493749999" y="279" width="49" height="19" fill="#fff"/>
+<rect x="1135.398598" y="279" width="49" height="19" fill="#fff"/>
+<text x="1045.366749375" y="295" text-anchor="end" class="n">0.578</text>
+<text x="1136.398598" y="295" text-anchor="start" class="n">0.616</text>
+<line x1="327.55555555555554" y1="436.0935865" x2="327.55555555555554" y2="222.2190977499999" stroke="#899dab" stroke-width="2" />
+<line x1="321.55555555555554" y1="436.0935865" x2="333.55555555555554" y2="436.0935865" stroke="#899dab" stroke-width="2" />
+<line x1="321.55555555555554" y1="222.2190977499999" x2="333.55555555555554" y2="222.2190977499999" stroke="#899dab" stroke-width="2" />
+<line x1="264.66666666666663" y1="323.68359999999996" x2="327.55555555555554" y2="314.42287512499996" stroke="#007477" stroke-width="2.7" />
+<circle cx="327.55555555555554" cy="314.42287512499996" r="5" fill="#007477" stroke="#007477" stroke-width="2"/>
+<text x="327.55555555555554" y="534" text-anchor="middle" class="n">5</text>
+<text x="327.55555555555554" y="562" text-anchor="middle" class="s">252</text>
+<circle cx="327.55555555555554" cy="384.166983875" r="5" fill="white" stroke="#bd612c" stroke-width="2"/>
+<text x="790" y="329" text-anchor="end" class="s">位置 5</text>
+<line x1="1049.78970805" y1="323" x2="1070.5481321" y2="323" stroke="#bfcdd6" stroke-width="2" />
+<circle cx="1049.78970805" cy="323" r="4.6" fill="#546d83" stroke="#546d83" stroke-width="2"/>
+<circle cx="1070.5481321" cy="323" r="5" fill="#fff" stroke="#007477" stroke-width="2"/>
+<rect x="990.78970805" y="313" width="49" height="19" fill="#fff"/>
+<rect x="1081.5481321" y="313" width="49" height="19" fill="#fff"/>
+<text x="1037.78970805" y="329" text-anchor="end" class="n">0.573</text>
+<text x="1082.5481321" y="329" text-anchor="start" class="n">0.585</text>
+<line x1="390.44444444444446" y1="438.47040912499995" x2="390.44444444444446" y2="228.61656475" stroke="#899dab" stroke-width="2" />
+<line x1="384.44444444444446" y1="438.47040912499995" x2="396.44444444444446" y2="438.47040912499995" stroke="#899dab" stroke-width="2" />
+<line x1="384.44444444444446" y1="228.61656475" x2="396.44444444444446" y2="228.61656475" stroke="#899dab" stroke-width="2" />
+<line x1="327.55555555555554" y1="314.42287512499996" x2="390.44444444444446" y2="308.11314749999997" stroke="#007477" stroke-width="2.7" />
+<circle cx="390.44444444444446" cy="308.11314749999997" r="5" fill="#007477" stroke="#007477" stroke-width="2"/>
+<text x="390.44444444444446" y="534" text-anchor="middle" class="n">6</text>
+<text x="390.44444444444446" y="562" text-anchor="middle" class="s">210</text>
+<text x="790" y="363" text-anchor="end" class="s">位置 6</text>
+<line x1="1012.7486938999999" y1="357" x2="1087.639696625" y2="357" stroke="#bfcdd6" stroke-width="2" />
+<circle cx="1012.7486938999999" cy="357" r="4.6" fill="#546d83" stroke="#546d83" stroke-width="2"/>
+<circle cx="1087.639696625" cy="357" r="5" fill="#fff" stroke="#007477" stroke-width="2"/>
+<rect x="953.7486938999999" y="347" width="49" height="19" fill="#fff"/>
+<rect x="1098.639696625" y="347" width="49" height="19" fill="#fff"/>
+<text x="1000.7486938999999" y="363" text-anchor="end" class="n">0.552</text>
+<text x="1099.639696625" y="363" text-anchor="start" class="n">0.595</text>
+<line x1="453.3333333333333" y1="402.5507393749999" x2="453.3333333333333" y2="234.00583837499994" stroke="#899dab" stroke-width="2" />
+<line x1="447.3333333333333" y1="402.5507393749999" x2="459.3333333333333" y2="402.5507393749999" stroke="#899dab" stroke-width="2" />
+<line x1="447.3333333333333" y1="234.00583837499994" x2="459.3333333333333" y2="234.00583837499994" stroke="#899dab" stroke-width="2" />
+<line x1="390.44444444444446" y1="308.11314749999997" x2="453.3333333333333" y2="302.30673487499996" stroke="#007477" stroke-width="2.7" />
+<circle cx="453.3333333333333" cy="302.30673487499996" r="5" fill="#007477" stroke="#007477" stroke-width="2"/>
+<text x="453.3333333333333" y="534" text-anchor="middle" class="n">7</text>
+<text x="453.3333333333333" y="562" text-anchor="middle" class="s">120</text>
+<text x="790" y="397" text-anchor="end" class="s">位置 7</text>
+<line x1="957.000479" y1="391" x2="1155.521414375" y2="391" stroke="#bfcdd6" stroke-width="2" />
+<circle cx="957.000479" cy="391" r="4.6" fill="#546d83" stroke="#546d83" stroke-width="2"/>
+<circle cx="1155.521414375" cy="391" r="5" fill="#fff" stroke="#007477" stroke-width="2"/>
+<rect x="898.000479" y="381" width="49" height="19" fill="#fff"/>
+<rect x="1166.521414375" y="381" width="49" height="19" fill="#fff"/>
+<text x="945.000479" y="397" text-anchor="end" class="n">0.520</text>
+<text x="1167.521414375" y="397" text-anchor="start" class="n">0.634</text>
+<line x1="516.2222222222222" y1="371.442519625" x2="516.2222222222222" y2="250.8693145" stroke="#899dab" stroke-width="2" />
+<line x1="510.2222222222222" y1="371.442519625" x2="522.2222222222222" y2="371.442519625" stroke="#899dab" stroke-width="2" />
+<line x1="510.2222222222222" y1="250.8693145" x2="522.2222222222222" y2="250.8693145" stroke="#899dab" stroke-width="2" />
+<line x1="453.3333333333333" y1="302.30673487499996" x2="516.2222222222222" y2="297.14655562499996" stroke="#007477" stroke-width="2.7" />
+<circle cx="516.2222222222222" cy="297.14655562499996" r="5" fill="#007477" stroke="#007477" stroke-width="2"/>
+<text x="516.2222222222222" y="534" text-anchor="middle" class="n">8</text>
+<text x="516.2222222222222" y="562" text-anchor="middle" class="s">45</text>
+<text x="790" y="431" text-anchor="end" class="s">位置 8</text>
+<line x1="1009.30041795" y1="425" x2="1165.3017336999999" y2="425" stroke="#bfcdd6" stroke-width="2" />
+<circle cx="1009.30041795" cy="425" r="4.6" fill="#546d83" stroke="#546d83" stroke-width="2"/>
+<circle cx="1165.3017336999999" cy="425" r="5" fill="#fff" stroke="#007477" stroke-width="2"/>
+<rect x="950.30041795" y="415" width="49" height="19" fill="#fff"/>
+<rect x="1176.3017336999999" y="415" width="49" height="19" fill="#fff"/>
+<text x="997.30041795" y="431" text-anchor="end" class="n">0.550</text>
+<text x="1177.3017336999999" y="431" text-anchor="start" class="n">0.639</text>
+<line x1="579.1111111111111" y1="329.275006875" x2="579.1111111111111" y2="256.8559045" stroke="#899dab" stroke-width="2" />
+<line x1="573.1111111111111" y1="329.275006875" x2="585.1111111111111" y2="329.275006875" stroke="#899dab" stroke-width="2" />
+<line x1="573.1111111111111" y1="256.8559045" x2="585.1111111111111" y2="256.8559045" stroke="#899dab" stroke-width="2" />
+<line x1="516.2222222222222" y1="297.14655562499996" x2="579.1111111111111" y2="291.6901874999999" stroke="#007477" stroke-width="2.7" />
+<circle cx="579.1111111111111" cy="291.6901874999999" r="5" fill="#007477" stroke="#007477" stroke-width="2"/>
+<text x="579.1111111111111" y="534" text-anchor="middle" class="n">9</text>
+<text x="579.1111111111111" y="562" text-anchor="middle" class="s">10</text>
+<text x="790" y="465" text-anchor="end" class="s">位置 9</text>
+<line x1="1041.3789550000001" y1="459" x2="1110.50341495" y2="459" stroke="#bfcdd6" stroke-width="2" />
+<circle cx="1041.3789550000001" cy="459" r="4.6" fill="#546d83" stroke="#546d83" stroke-width="2"/>
+<circle cx="1110.50341495" cy="459" r="5" fill="#fff" stroke="#007477" stroke-width="2"/>
+<rect x="982.3789550000001" y="449" width="49" height="19" fill="#fff"/>
+<rect x="1121.50341495" y="449" width="49" height="19" fill="#fff"/>
+<text x="1029.3789550000001" y="465" text-anchor="end" class="n">0.569</text>
+<text x="1122.50341495" y="465" text-anchor="start" class="n">0.608</text>
+<line x1="579.1111111111111" y1="291.6901874999999" x2="642" y2="294.64661899999993" stroke="#007477" stroke-width="2.7" />
+<circle cx="642" cy="294.64661899999993" r="5" fill="#007477" stroke="#007477" stroke-width="2"/>
+<text x="642" y="534" text-anchor="middle" class="n">10</text>
+<text x="642" y="562" text-anchor="middle" class="s">1</text>
+<text x="647" y="274.64661899999993" text-anchor="end" class="main">0.6091</text>
+<text x="790" y="499" text-anchor="end" class="s">位置 10</text>
+<line x1="960.2245297249999" y1="493" x2="1137.155713875" y2="493" stroke="#bfcdd6" stroke-width="2" />
+<circle cx="960.2245297249999" cy="493" r="4.6" fill="#546d83" stroke="#546d83" stroke-width="2"/>
+<circle cx="1137.155713875" cy="493" r="5" fill="#fff" stroke="#007477" stroke-width="2"/>
+<rect x="901.2245297249999" y="483" width="49" height="19" fill="#fff"/>
+<rect x="1148.155713875" y="483" width="49" height="19" fill="#fff"/>
+<text x="948.2245297249999" y="499" text-anchor="end" class="n">0.522</text>
+<text x="1149.155713875" y="499" text-anchor="start" class="n">0.623</text>
+<text x="21" y="534" text-anchor="start" class="s">点数</text>
+<text x="21" y="562" text-anchor="start" class="s">组合</text>
+<text x="1044" y="562" text-anchor="middle" class="s">首个正确补丁的倒数排名均值</text>
+<line x1="32" y1="584" x2="1285" y2="584" stroke="#d9e2e8" stroke-width="1" />
+<text x="32" y="614" text-anchor="start" class="s">固定位置分别为单末位、第 5 和 10 点、五个偶数点。竖线给出所有同点数组合的实测范围。取十点时只有一个组合。</text>
+<text x="32" y="644" text-anchor="start" class="s">全部 1,023 种组合使用同一批项目外得分，未将组合视作独立样本。右图对应单位置和九位置两组的逐项读数。</text>
+</svg>
