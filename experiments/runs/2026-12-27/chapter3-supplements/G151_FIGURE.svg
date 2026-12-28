@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 748" width="1360" height="748" role="img" aria-labelledby="title desc">
+<title id="title">保留第一项后，相同预算下的命中变化</title>
+<desc id="desc">逐个上限比较保留第一项的十位置模型与轻量规则，三批数据分别统计，色块为预先固定的前五上限。</desc>
+<rect width="1360" height="748" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">保留第一项后，相同预算下的命中变化</text>
+<text x="1330" y="42" text-anchor="end" class="s">第一条已知正确补丁    ·    等量验证</text>
+<line x1="30" y1="61" x2="1330" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="69" y="106" text-anchor="start" class="h">A　Defects4J（开发）</text>
+<text x="436" y="106" text-anchor="end" class="n">n = 144</text>
+<rect x="227" y="142" width="28" height="462" fill="#f0f5e7"/>
+<line x1="91" y1="414.79999999999995" x2="426" y2="414.79999999999995" stroke="#d9e2e8" stroke-width="1" />
+<text x="83" y="419.79999999999995" text-anchor="end" class="n">40%</text>
+<line x1="91" y1="330.20000000000005" x2="426" y2="330.20000000000005" stroke="#d9e2e8" stroke-width="1" />
+<text x="83" y="335.20000000000005" text-anchor="end" class="n">60%</text>
+<line x1="91" y1="245.59999999999997" x2="426" y2="245.59999999999997" stroke="#d9e2e8" stroke-width="1" />
+<text x="83" y="250.59999999999997" text-anchor="end" class="n">80%</text>
+<line x1="91" y1="161" x2="426" y2="161" stroke="#d9e2e8" stroke-width="1" />
+<text x="83" y="166" text-anchor="end" class="n">100%</text>
+<polyline points="95,372.5 131.5,319.625 168,266.75 204.5,231.5 241,210.9375 277.5,181.56250000000003 314,172.75 350.5,166.87499999999997 387,161 423.5,161" fill="none" stroke="#465c74" stroke-width="2.7" stroke-dasharray="6 4"/>
+<circle cx="95" cy="372.5" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="131.5" cy="319.625" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="168" cy="266.75" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="204.5" cy="231.5" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="241" cy="210.9375" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="277.5" cy="181.56250000000003" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="314" cy="172.75" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="350.5" cy="166.87499999999997" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="387" cy="161" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="423.5" cy="161" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<polyline points="95,372.5 131.5,302 168,272.625 204.5,219.74999999999997 241,190.375 277.5,184.5 314,175.6875 350.5,166.87499999999997 387,161 423.5,161" fill="none" stroke="#007070" stroke-width="2.7" />
+<circle cx="95" cy="372.5" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="131.5" cy="302" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="168" cy="272.625" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="204.5" cy="219.74999999999997" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="241" cy="190.375" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="277.5" cy="184.5" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="314" cy="175.6875" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="350.5" cy="166.87499999999997" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="387" cy="161" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="423.5" cy="161" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<line x1="89" y1="569" x2="436" y2="569" stroke="#e0e7eb" stroke-width="1" />
+<text x="81" y="574" text-anchor="end" class="n">-5</text>
+<line x1="89" y1="519" x2="436" y2="519" stroke="#516377" stroke-width="1" />
+<text x="81" y="524" text-anchor="end" class="n">0</text>
+<line x1="89" y1="469" x2="436" y2="469" stroke="#e0e7eb" stroke-width="1" />
+<text x="81" y="474" text-anchor="end" class="n">+5</text>
+<text x="95" y="616" text-anchor="middle" class="n">1</text>
+<rect x="124.5" y="459" width="14" height="60" fill="#007070"/>
+<text x="131.5" y="616" text-anchor="middle" class="n">2</text>
+<rect x="161" y="519" width="14" height="20" fill="#a55426"/>
+<text x="168" y="616" text-anchor="middle" class="n">3</text>
+<rect x="197.5" y="479" width="14" height="40" fill="#007070"/>
+<text x="204.5" y="616" text-anchor="middle" class="n">4</text>
+<rect x="234" y="449" width="14" height="70" fill="#007070"/>
+<text x="241" y="616" text-anchor="middle" class="main">5</text>
+<text x="241" y="440" text-anchor="middle" class="h">+7</text>
+<rect x="270.5" y="519" width="14" height="10" fill="#a55426"/>
+<text x="277.5" y="616" text-anchor="middle" class="n">6</text>
+<rect x="307" y="519" width="14" height="10" fill="#a55426"/>
+<text x="314" y="616" text-anchor="middle" class="n">7</text>
+<text x="350.5" y="616" text-anchor="middle" class="n">8</text>
+<text x="387" y="616" text-anchor="middle" class="n">9</text>
+<text x="423.5" y="616" text-anchor="middle" class="n">10</text>
+<text x="261" y="650" text-anchor="middle" class="s">每个缺陷的验证上限</text>
+<text x="511" y="106" text-anchor="start" class="h">B　GitBug-Java</text>
+<text x="878" y="106" text-anchor="end" class="n">n = 20</text>
+<rect x="669" y="142" width="28" height="462" fill="#f0f5e7"/>
+<line x1="533" y1="414.79999999999995" x2="868" y2="414.79999999999995" stroke="#d9e2e8" stroke-width="1" />
+<text x="525" y="419.79999999999995" text-anchor="end" class="n">40%</text>
+<line x1="533" y1="330.20000000000005" x2="868" y2="330.20000000000005" stroke="#d9e2e8" stroke-width="1" />
+<text x="525" y="335.20000000000005" text-anchor="end" class="n">60%</text>
+<line x1="533" y1="245.59999999999997" x2="868" y2="245.59999999999997" stroke="#d9e2e8" stroke-width="1" />
+<text x="525" y="250.59999999999997" text-anchor="end" class="n">80%</text>
+<line x1="533" y1="161" x2="868" y2="161" stroke="#d9e2e8" stroke-width="1" />
+<text x="525" y="166" text-anchor="end" class="n">100%</text>
+<polyline points="537,393.65 573.5,287.90000000000003 610,245.59999999999997 646.5,203.29999999999998 683,182.15000000000003 719.5,182.15000000000003 756,161 792.5,161 829,161 865.5,161" fill="none" stroke="#465c74" stroke-width="2.7" stroke-dasharray="6 4"/>
+<circle cx="537" cy="393.65" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="573.5" cy="287.90000000000003" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="610" cy="245.59999999999997" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="646.5" cy="203.29999999999998" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="683" cy="182.15000000000003" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="719.5" cy="182.15000000000003" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="756" cy="161" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="792.5" cy="161" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="829" cy="161" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="865.5" cy="161" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<polyline points="537,393.65 573.5,287.90000000000003 610,287.90000000000003 646.5,245.59999999999997 683,203.29999999999998 719.5,161 756,161 792.5,161 829,161 865.5,161" fill="none" stroke="#007070" stroke-width="2.7" />
+<circle cx="537" cy="393.65" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="573.5" cy="287.90000000000003" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="610" cy="287.90000000000003" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="646.5" cy="245.59999999999997" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="683" cy="203.29999999999998" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="719.5" cy="161" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="756" cy="161" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="792.5" cy="161" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="829" cy="161" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="865.5" cy="161" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<line x1="531" y1="569" x2="878" y2="569" stroke="#e0e7eb" stroke-width="1" />
+<text x="523" y="574" text-anchor="end" class="n">-5</text>
+<line x1="531" y1="519" x2="878" y2="519" stroke="#516377" stroke-width="1" />
+<text x="523" y="524" text-anchor="end" class="n">0</text>
+<line x1="531" y1="469" x2="878" y2="469" stroke="#e0e7eb" stroke-width="1" />
+<text x="523" y="474" text-anchor="end" class="n">+5</text>
+<text x="537" y="616" text-anchor="middle" class="n">1</text>
+<text x="573.5" y="616" text-anchor="middle" class="n">2</text>
+<rect x="603" y="519" width="14" height="20" fill="#a55426"/>
+<text x="610" y="616" text-anchor="middle" class="n">3</text>
+<rect x="639.5" y="519" width="14" height="20" fill="#a55426"/>
+<text x="646.5" y="616" text-anchor="middle" class="n">4</text>
+<rect x="676" y="519" width="14" height="10" fill="#a55426"/>
+<text x="683" y="616" text-anchor="middle" class="main">5</text>
+<text x="683" y="550" text-anchor="middle" class="h">-1</text>
+<rect x="712.5" y="509" width="14" height="10" fill="#007070"/>
+<text x="719.5" y="616" text-anchor="middle" class="n">6</text>
+<text x="756" y="616" text-anchor="middle" class="n">7</text>
+<text x="792.5" y="616" text-anchor="middle" class="n">8</text>
+<text x="829" y="616" text-anchor="middle" class="n">9</text>
+<text x="865.5" y="616" text-anchor="middle" class="n">10</text>
+<text x="703" y="650" text-anchor="middle" class="s">每个缺陷的验证上限</text>
+<text x="953" y="106" text-anchor="start" class="h">C　HumanEval-Java</text>
+<text x="1320" y="106" text-anchor="end" class="n">n = 109</text>
+<rect x="1111" y="142" width="28" height="462" fill="#f0f5e7"/>
+<line x1="975" y1="414.79999999999995" x2="1310" y2="414.79999999999995" stroke="#d9e2e8" stroke-width="1" />
+<text x="967" y="419.79999999999995" text-anchor="end" class="n">40%</text>
+<line x1="975" y1="330.20000000000005" x2="1310" y2="330.20000000000005" stroke="#d9e2e8" stroke-width="1" />
+<text x="967" y="335.20000000000005" text-anchor="end" class="n">60%</text>
+<line x1="975" y1="245.59999999999997" x2="1310" y2="245.59999999999997" stroke="#d9e2e8" stroke-width="1" />
+<text x="967" y="250.59999999999997" text-anchor="end" class="n">80%</text>
+<line x1="975" y1="161" x2="1310" y2="161" stroke="#d9e2e8" stroke-width="1" />
+<text x="967" y="166" text-anchor="end" class="n">100%</text>
+<polyline points="979,386.0825688073394 1015.5,304.58715596330273 1052,261.89908256880733 1088.5,230.85321100917432 1125,219.2110091743119 1161.5,199.8073394495413 1198,180.40366972477062 1234.5,168.76146788990826 1271,161 1307.5,161" fill="none" stroke="#465c74" stroke-width="2.7" stroke-dasharray="6 4"/>
+<circle cx="979" cy="386.0825688073394" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="1015.5" cy="304.58715596330273" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="1052" cy="261.89908256880733" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="1088.5" cy="230.85321100917432" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="1125" cy="219.2110091743119" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="1161.5" cy="199.8073394495413" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="1198" cy="180.40366972477062" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="1234.5" cy="168.76146788990826" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="1271" cy="161" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<circle cx="1307.5" cy="161" r="4.6" fill="white" stroke="#465c74" stroke-width="2"/>
+<polyline points="979,386.0825688073394 1015.5,300.70642201834863 1052,254.13761467889907 1088.5,238.61467889908258 1125,230.85321100917432 1161.5,199.8073394495413 1198,176.52293577981652 1234.5,168.76146788990826 1271,161 1307.5,161" fill="none" stroke="#007070" stroke-width="2.7" />
+<circle cx="979" cy="386.0825688073394" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="1015.5" cy="300.70642201834863" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="1052" cy="254.13761467889907" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="1088.5" cy="238.61467889908258" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="1125" cy="230.85321100917432" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="1161.5" cy="199.8073394495413" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="1198" cy="176.52293577981652" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="1234.5" cy="168.76146788990826" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="1271" cy="161" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<circle cx="1307.5" cy="161" r="3.2" fill="#007070" stroke="#007070" stroke-width="2"/>
+<line x1="973" y1="569" x2="1320" y2="569" stroke="#e0e7eb" stroke-width="1" />
+<text x="965" y="574" text-anchor="end" class="n">-5</text>
+<line x1="973" y1="519" x2="1320" y2="519" stroke="#516377" stroke-width="1" />
+<text x="965" y="524" text-anchor="end" class="n">0</text>
+<line x1="973" y1="469" x2="1320" y2="469" stroke="#e0e7eb" stroke-width="1" />
+<text x="965" y="474" text-anchor="end" class="n">+5</text>
+<text x="979" y="616" text-anchor="middle" class="n">1</text>
+<rect x="1008.5" y="509" width="14" height="10" fill="#007070"/>
+<text x="1015.5" y="616" text-anchor="middle" class="n">2</text>
+<rect x="1045" y="499" width="14" height="20" fill="#007070"/>
+<text x="1052" y="616" text-anchor="middle" class="n">3</text>
+<rect x="1081.5" y="519" width="14" height="20" fill="#a55426"/>
+<text x="1088.5" y="616" text-anchor="middle" class="n">4</text>
+<rect x="1118" y="519" width="14" height="30" fill="#a55426"/>
+<text x="1125" y="616" text-anchor="middle" class="main">5</text>
+<text x="1125" y="570" text-anchor="middle" class="h">-3</text>
+<text x="1161.5" y="616" text-anchor="middle" class="n">6</text>
+<rect x="1191" y="509" width="14" height="10" fill="#007070"/>
+<text x="1198" y="616" text-anchor="middle" class="n">7</text>
+<text x="1234.5" y="616" text-anchor="middle" class="n">8</text>
+<text x="1271" y="616" text-anchor="middle" class="n">9</text>
+<text x="1307.5" y="616" text-anchor="middle" class="n">10</text>
+<text x="1145" y="650" text-anchor="middle" class="s">每个缺陷的验证上限</text>
+<line x1="33" y1="675" x2="1327" y2="675" stroke="#d9e2e8" stroke-width="1" />
+<line x1="48" y1="710" x2="95" y2="710" stroke="#007070" stroke-width="3" />
+<circle cx="71" cy="710" r="4" fill="#007070" stroke="#007070" stroke-width="2"/>
+<text x="111" y="716" text-anchor="start" class="s">保留首项的十位置模型 KC10x</text>
+<line x1="425" y1="710" x2="480" y2="710" stroke="#465c74" stroke-width="3" stroke-dasharray="6 4"/>
+<circle cx="453" cy="710" r="5" fill="white" stroke="#465c74" stroke-width="2"/>
+<text x="492" y="716" text-anchor="start" class="s">轻量规则 G0B</text>
+<rect x="680" y="701" width="12" height="16" fill="#007070"/>
+<rect x="696" y="701" width="12" height="16" fill="#a55426"/>
+<text x="719" y="716" text-anchor="start" class="s">下栏为 KC10x 的命中缺陷净增量</text>
+<rect x="1074" y="698" width="19" height="21" fill="#f0f5e7"/>
+<text x="1105" y="716" text-anchor="start" class="s">预定上限为 5</text>
+</svg>
