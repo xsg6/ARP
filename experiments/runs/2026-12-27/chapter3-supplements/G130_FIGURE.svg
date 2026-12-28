@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 955" width="1360" height="955" role="img" aria-labelledby="title desc">
+<title id="title">完整候选池训练与首位保护的作用</title>
+<desc id="desc">主要模型 C10x 与三种对照的首位损失，及首位保护后十点相对于轻量和末位方案的增量。</desc>
+<rect width="1360" height="955" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">完整候选池训练与首位保护的作用</text>
+<text x="1330" y="42" text-anchor="end" class="s">第三章   ·   G130    |    144 个含已知正确补丁的缺陷</text>
+<line x1="30" y1="61" x2="1330" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="30" y="102" text-anchor="start" class="h">A     首个已知正确补丁的平均倒数排名</text>
+<text x="1325" y="102" text-anchor="end" class="s">480 个完整池    ·    4,798 条去重候选</text>
+<text x="329" y="143" text-anchor="middle" class="n">0.500</text>
+<line x1="329" y1="153" x2="329" y2="486" stroke="#d9e2e8" stroke-width="1" />
+<text x="471.5000000000001" y="143" text-anchor="middle" class="n">0.550</text>
+<line x1="471.5000000000001" y1="153" x2="471.5000000000001" y2="486" stroke="#d9e2e8" stroke-width="1" />
+<text x="614" y="143" text-anchor="middle" class="n">0.600</text>
+<line x1="614" y1="153" x2="614" y2="486" stroke="#d9e2e8" stroke-width="1" />
+<text x="756.4999999999998" y="143" text-anchor="middle" class="n">0.650</text>
+<line x1="756.4999999999998" y1="153" x2="756.4999999999998" y2="486" stroke="#d9e2e8" stroke-width="1" />
+<text x="899" y="143" text-anchor="middle" class="n">0.700</text>
+<line x1="899" y1="153" x2="899" y2="486" stroke="#d9e2e8" stroke-width="1" />
+<text x="986" y="143" text-anchor="middle" class="s">MRR</text>
+<text x="1122" y="143" text-anchor="middle" class="s">首位命中</text>
+<text x="1260" y="143" text-anchor="middle" class="s">前五命中</text>
+<line x1="763.7726522300001" y1="153" x2="763.7726522300001" y2="486" stroke="#7d92a0" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="32" y="182" text-anchor="start" class="">生成次序</text>
+<text x="986" y="182" text-anchor="middle" class="n">0.6108</text>
+<text x="1122" y="182" text-anchor="middle" class="n">64</text>
+<text x="1260" y="182" text-anchor="middle" class="n">124</text>
+<line x1="763.7726522300001" y1="176" x2="644.794890965" y2="176" stroke="#758394" stroke-width="2.3" />
+<circle cx="644.794890965" cy="176" r="5.5" fill="#fff" stroke="#758394" stroke-width="2"/>
+<text x="32" y="222" text-anchor="start" class="">轻量规则 G0B</text>
+<text x="986" y="222" text-anchor="middle" class="n">0.6526</text>
+<text x="1122" y="222" text-anchor="middle" class="n">72</text>
+<text x="1260" y="222" text-anchor="middle" class="n">127</text>
+<circle cx="763.7726522300001" cy="216" r="5.5" fill="#657685" stroke="#657685" stroke-width="2"/>
+<text x="32" y="262" text-anchor="start" class="">只用通过项训练，十点</text>
+<text x="986" y="262" text-anchor="middle" class="n">0.5102</text>
+<text x="1122" y="262" text-anchor="middle" class="n">41</text>
+<text x="1260" y="262" text-anchor="middle" class="n">124</text>
+<line x1="763.7726522300001" y1="256" x2="358.1848544299999" y2="256" stroke="#185a79" stroke-width="2.3" />
+<circle cx="358.1848544299999" cy="256" r="5.5" fill="#fff" stroke="#185a79" stroke-width="2"/>
+<text x="32" y="302" text-anchor="start" class="">完整池训练，末位</text>
+<text x="986" y="302" text-anchor="middle" class="n">0.5796</text>
+<text x="1122" y="302" text-anchor="middle" class="n">58</text>
+<text x="1260" y="302" text-anchor="middle" class="n">126</text>
+<line x1="763.7726522300001" y1="296" x2="555.8423445350002" y2="296" stroke="#185a79" stroke-width="2.3" />
+<circle cx="555.8423445350002" cy="296" r="5.5" fill="#fff" stroke="#185a79" stroke-width="2"/>
+<text x="32" y="342" text-anchor="start" class="">完整池训练，十点</text>
+<text x="986" y="342" text-anchor="middle" class="n">0.5812</text>
+<text x="1122" y="342" text-anchor="middle" class="n">55</text>
+<text x="1260" y="342" text-anchor="middle" class="n">133</text>
+<line x1="763.7726522300001" y1="336" x2="560.4132771350003" y2="336" stroke="#964319" stroke-width="2.3" />
+<circle cx="560.4132771350003" cy="336" r="5.5" fill="#fff" stroke="#964319" stroke-width="2"/>
+<text x="32" y="382" text-anchor="start" class="">保留首项，静态特征</text>
+<text x="986" y="382" text-anchor="middle" class="n">0.6561</text>
+<text x="1122" y="382" text-anchor="middle" class="n">72</text>
+<text x="1260" y="382" text-anchor="middle" class="n">130</text>
+<line x1="763.7726522300001" y1="376" x2="773.880538895" y2="376" stroke="#185a79" stroke-width="2.3" />
+<circle cx="773.880538895" cy="376" r="5.5" fill="#fff" stroke="#185a79" stroke-width="2"/>
+<text x="32" y="422" text-anchor="start" class="">保留首项，末位</text>
+<text x="986" y="422" text-anchor="middle" class="n">0.6497</text>
+<text x="1122" y="422" text-anchor="middle" class="n">72</text>
+<text x="1260" y="422" text-anchor="middle" class="n">126</text>
+<line x1="763.7726522300001" y1="416" x2="755.7381779000001" y2="416" stroke="#185a79" stroke-width="2.3" />
+<circle cx="755.7381779000001" cy="416" r="5.5" fill="#fff" stroke="#185a79" stroke-width="2"/>
+<text x="32" y="462" text-anchor="start" class="main">保留首项，十点</text>
+<text x="986" y="462" text-anchor="middle" class="n">0.6611</text>
+<text x="1122" y="462" text-anchor="middle" class="n">72</text>
+<text x="1260" y="462" text-anchor="middle" class="n">134</text>
+<line x1="763.7726522300001" y1="456" x2="788.0174437700001" y2="456" stroke="#006965" stroke-width="2.3" />
+<circle cx="788.0174437700001" cy="456" r="7" fill="#006965" stroke="#006965" stroke-width="2"/>
+<line x1="30" y1="500" x2="1325" y2="500" stroke="#90a3b1" stroke-width="1" />
+<text x="30" y="536" text-anchor="start" class="h">B     主方案和保留首项的消融分别与对应对照的 MRR 差</text>
+<text x="1325" y="536" text-anchor="end" class="s">有利于对照    ←    0    →    有利于本文方案</text>
+<text x="348" y="580" text-anchor="middle" class="n">-0.14</text>
+<line x1="348" y1="590" x2="348" y2="843" stroke="#d9e2e8" stroke-width="1" />
+<text x="471" y="580" text-anchor="middle" class="n">-0.07</text>
+<line x1="471" y1="590" x2="471" y2="843" stroke="#d9e2e8" stroke-width="1" />
+<text x="594" y="580" text-anchor="middle" class="n">0.00</text>
+<line x1="594" y1="590" x2="594" y2="843" stroke="#546571" stroke-width="1.75" />
+<text x="717" y="580" text-anchor="middle" class="n">+0.07</text>
+<line x1="717" y1="590" x2="717" y2="843" stroke="#d9e2e8" stroke-width="1" />
+<text x="840" y="580" text-anchor="middle" class="n">+0.14</text>
+<line x1="840" y1="590" x2="840" y2="843" stroke="#d9e2e8" stroke-width="1" />
+<text x="1004" y="580" text-anchor="middle" class="s">差值  [95% 区间]</text>
+<text x="1244" y="580" text-anchor="middle" class="s">胜 / 平 / 负</text>
+<text x="32" y="628" text-anchor="start" class="">主方案与轻量规则</text>
+<line x1="365.17630389857146" y1="622" x2="569.1303854057143" y2="622" stroke="#9a481e" stroke-width="2.5" />
+<line x1="365.17630389857146" y1="616" x2="365.17630389857146" y2="628" stroke="#9a481e" stroke-width="2" />
+<line x1="569.1303854057143" y1="616" x2="569.1303854057143" y2="628" stroke="#9a481e" stroke-width="2" />
+<circle cx="468.6205356557143" cy="622" r="5" fill="#9a481e" stroke="#9a481e" stroke-width="2"/>
+<text x="1004" y="628" text-anchor="middle" class="n">-0.0714  [-0.1302, -0.0142]</text>
+<text x="1244" y="628" text-anchor="middle" class="n">40 / 58 / 46</text>
+<text x="32" y="672" text-anchor="start" class="">主方案与只用通过项训练</text>
+<line x1="601.0308957771429" y1="666" x2="836.5368480214286" y2="666" stroke="#006965" stroke-width="2.5" />
+<line x1="601.0308957771429" y1="660" x2="601.0308957771429" y2="672" stroke="#006965" stroke-width="2" />
+<line x1="836.5368480214286" y1="660" x2="836.5368480214286" y2="672" stroke="#006965" stroke-width="2" />
+<circle cx="718.6821854271428" cy="666" r="5" fill="#006965" stroke="#006965" stroke-width="2"/>
+<text x="1004" y="672" text-anchor="middle" class="n">+0.0710  [+0.0040, +0.1380]</text>
+<text x="1244" y="672" text-anchor="middle" class="n">61 / 46 / 37</text>
+<text x="32" y="716" text-anchor="start" class="">保首项十点与轻量规则</text>
+<line x1="588.1021825071429" y1="710" x2="629.4885913414286" y2="710" stroke="#006965" stroke-width="2.5" />
+<line x1="588.1021825071429" y1="704" x2="588.1021825071429" y2="716" stroke="#006965" stroke-width="2" />
+<line x1="629.4885913414286" y1="704" x2="629.4885913414286" y2="716" stroke="#006965" stroke-width="2" />
+<circle cx="608.9479165885714" cy="710" r="5" fill="#006965" stroke="#006965" stroke-width="2"/>
+<text x="1004" y="716" text-anchor="middle" class="n">+0.0085  [-0.0034, +0.0202]</text>
+<text x="1244" y="716" text-anchor="middle" class="n">26 / 104 / 14</text>
+<text x="32" y="760" text-anchor="start" class="">保首项十点与保首项末位</text>
+<line x1="591.4868905328572" y1="754" x2="637.05697287" y2="754" stroke="#006965" stroke-width="2.5" />
+<line x1="591.4868905328572" y1="748" x2="591.4868905328572" y2="760" stroke="#006965" stroke-width="2" />
+<line x1="637.05697287" y1="748" x2="637.05697287" y2="760" stroke="#006965" stroke-width="2" />
+<circle cx="613.9015022657143" cy="754" r="5" fill="#006965" stroke="#006965" stroke-width="2"/>
+<text x="1004" y="760" text-anchor="middle" class="n">+0.0113  [-0.0014, +0.0245]</text>
+<text x="1244" y="760" text-anchor="middle" class="n">30 / 103 / 11</text>
+<text x="32" y="804" text-anchor="start" class="">保首项十点与保首项静态</text>
+<line x1="582.2479449685715" y1="798" x2="622.9806548399999" y2="798" stroke="#006965" stroke-width="2.5" />
+<line x1="582.2479449685715" y1="792" x2="582.2479449685715" y2="804" stroke="#006965" stroke-width="2" />
+<line x1="622.9806548399999" y1="792" x2="622.9806548399999" y2="804" stroke="#006965" stroke-width="2" />
+<circle cx="602.7159864642857" cy="798" r="5" fill="#006965" stroke="#006965" stroke-width="2"/>
+<text x="1004" y="804" text-anchor="middle" class="n">+0.0050  [-0.0067, +0.0165]</text>
+<text x="1244" y="804" text-anchor="middle" class="n">23 / 102 / 19</text>
+<line x1="30" y1="855" x2="1325" y2="855" stroke="#d9e2e8" stroke-width="1" />
+<text x="30" y="890" text-anchor="start" class="s">保留首项指固定轻量规则 G0B 选中的第一条，其余候选按各自分数重排。首位相同由这一规则保证。</text>
+<text x="30" y="924" text-anchor="start" class="s">误差线为 10,000 次按缺陷配对重抽样的 95% 百分位区间。首位及前五列统计已知正确补丁的命中缺陷数。</text>
+</svg>
