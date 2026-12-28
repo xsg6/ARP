@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 844" width="1240" height="844" role="img" aria-labelledby="title desc">
+<title id="title">DeepSeek 生成候选的六种同池排序</title>
+<desc id="desc">完整方法与区域修改的首命中平均倒数排名。每行同一批缺陷，颜色表示数值。</desc>
+<rect width="1240" height="844" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">DeepSeek 生成候选的六种同池排序</text>
+<text x="1210" y="42" text-anchor="end" class="s">第三章  ·  G95    开发比较</text>
+<line x1="30" y1="61" x2="1210" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="30" y="105" text-anchor="start" class="h">A     全测通过</text>
+<text x="1206" y="105" text-anchor="end" class="s">MRR     0  –  1    越高越好</text>
+<text x="32" y="143" text-anchor="start" class="s">生成条件</text>
+<text x="241" y="143" text-anchor="middle" class="s">缺陷数</text>
+<text x="362" y="143" text-anchor="middle" class="s">原束序</text>
+<text x="515" y="143" text-anchor="middle" class="s">末位</text>
+<text x="668" y="143" text-anchor="middle" class="s">十位平均</text>
+<text x="821" y="143" text-anchor="middle" class="s">十位加权</text>
+<text x="974" y="143" text-anchor="middle" class="s">ComPass</text>
+<text x="1127" y="143" text-anchor="middle" class="main">熵差</text>
+<text x="32" y="177" text-anchor="start" class="">基础 · 方法</text>
+<text x="241" y="177" text-anchor="middle" class="n">4</text>
+<rect x="289" y="153" width="146" height="35" fill="rgb(110,194,189)"/>
+<text x="362" y="177" text-anchor="middle" class="n">1.0000</text>
+<rect x="442" y="153" width="146" height="35" fill="rgb(110,194,189)"/>
+<text x="515" y="177" text-anchor="middle" class="n">1.0000</text>
+<rect x="595" y="153" width="146" height="35" fill="rgb(127,201,197)"/>
+<text x="668" y="177" text-anchor="middle" class="n">0.8750</text>
+<rect x="748" y="153" width="146" height="35" fill="rgb(153,212,208)"/>
+<text x="821" y="177" text-anchor="middle" class="n">0.6875</text>
+<rect x="901" y="153" width="146" height="35" fill="rgb(171,219,216)"/>
+<text x="974" y="177" text-anchor="middle" class="n">0.5500</text>
+<rect x="1054" y="153" width="146" height="35" fill="rgb(138,206,202)"/>
+<text x="1127" y="177" text-anchor="middle" class="n">0.7917</text>
+<text x="32" y="217" text-anchor="start" class="">基础 · 区域</text>
+<text x="241" y="217" text-anchor="middle" class="n">2</text>
+<rect x="289" y="193" width="146" height="35" fill="rgb(221,240,238)"/>
+<text x="362" y="217" text-anchor="middle" class="n">0.1833</text>
+<rect x="442" y="193" width="146" height="35" fill="rgb(170,219,216)"/>
+<text x="515" y="217" text-anchor="middle" class="n">0.5556</text>
+<rect x="595" y="193" width="146" height="35" fill="rgb(215,237,235)"/>
+<text x="668" y="217" text-anchor="middle" class="n">0.2292</text>
+<rect x="748" y="193" width="146" height="35" fill="rgb(221,240,238)"/>
+<text x="821" y="217" text-anchor="middle" class="n">0.1875</text>
+<rect x="901" y="193" width="146" height="35" fill="rgb(221,240,238)"/>
+<text x="974" y="217" text-anchor="middle" class="n">0.1833</text>
+<rect x="1054" y="193" width="146" height="35" fill="rgb(219,239,237)"/>
+<text x="1127" y="217" text-anchor="middle" class="n">0.2000</text>
+<text x="32" y="257" text-anchor="start" class="">LoRA · 方法</text>
+<text x="241" y="257" text-anchor="middle" class="n">5</text>
+<rect x="289" y="233" width="146" height="35" fill="rgb(146,209,205)"/>
+<text x="362" y="257" text-anchor="middle" class="n">0.7333</text>
+<rect x="442" y="233" width="146" height="35" fill="rgb(124,200,195)"/>
+<text x="515" y="257" text-anchor="middle" class="n">0.9000</text>
+<rect x="595" y="233" width="146" height="35" fill="rgb(170,219,216)"/>
+<text x="668" y="257" text-anchor="middle" class="n">0.5583</text>
+<rect x="748" y="233" width="146" height="35" fill="rgb(156,213,209)"/>
+<text x="821" y="257" text-anchor="middle" class="n">0.6650</text>
+<rect x="901" y="233" width="146" height="35" fill="rgb(180,223,220)"/>
+<text x="974" y="257" text-anchor="middle" class="n">0.4833</text>
+<rect x="1054" y="233" width="146" height="35" fill="rgb(145,209,205)"/>
+<text x="1127" y="257" text-anchor="middle" class="n">0.7400</text>
+<text x="32" y="297" text-anchor="start" class="">LoRA · 区域</text>
+<text x="241" y="297" text-anchor="middle" class="n">5</text>
+<rect x="289" y="273" width="146" height="35" fill="rgb(217,238,236)"/>
+<text x="362" y="297" text-anchor="middle" class="n">0.2152</text>
+<rect x="442" y="273" width="146" height="35" fill="rgb(155,213,209)"/>
+<text x="515" y="297" text-anchor="middle" class="n">0.6667</text>
+<rect x="595" y="273" width="146" height="35" fill="rgb(223,240,239)"/>
+<text x="668" y="297" text-anchor="middle" class="n">0.1702</text>
+<rect x="748" y="273" width="146" height="35" fill="rgb(215,237,235)"/>
+<text x="821" y="297" text-anchor="middle" class="n">0.2305</text>
+<rect x="901" y="273" width="146" height="35" fill="rgb(224,241,239)"/>
+<text x="974" y="297" text-anchor="middle" class="n">0.1652</text>
+<rect x="1054" y="273" width="146" height="35" fill="rgb(157,213,210)"/>
+<text x="1127" y="297" text-anchor="middle" class="n">0.6533</text>
+<text x="32" y="337" text-anchor="start" class="">全量 · 方法</text>
+<text x="241" y="337" text-anchor="middle" class="n">5</text>
+<rect x="289" y="313" width="146" height="35" fill="rgb(162,215,212)"/>
+<text x="362" y="337" text-anchor="middle" class="n">0.6167</text>
+<rect x="442" y="313" width="146" height="35" fill="rgb(160,215,211)"/>
+<text x="515" y="337" text-anchor="middle" class="n">0.6333</text>
+<rect x="595" y="313" width="146" height="35" fill="rgb(179,222,220)"/>
+<text x="668" y="337" text-anchor="middle" class="n">0.4917</text>
+<rect x="748" y="313" width="146" height="35" fill="rgb(168,218,215)"/>
+<text x="821" y="337" text-anchor="middle" class="n">0.5733</text>
+<rect x="901" y="313" width="146" height="35" fill="rgb(194,229,226)"/>
+<text x="974" y="337" text-anchor="middle" class="n">0.3833</text>
+<rect x="1054" y="313" width="146" height="35" fill="rgb(142,207,203)"/>
+<text x="1127" y="337" text-anchor="middle" class="n">0.7667</text>
+<text x="32" y="377" text-anchor="start" class="">全量 · 区域</text>
+<text x="241" y="377" text-anchor="middle" class="n">9</text>
+<rect x="289" y="353" width="146" height="35" fill="rgb(174,220,217)"/>
+<text x="362" y="377" text-anchor="middle" class="n">0.5296</text>
+<rect x="442" y="353" width="146" height="35" fill="rgb(167,218,214)"/>
+<text x="515" y="377" text-anchor="middle" class="n">0.5787</text>
+<rect x="595" y="353" width="146" height="35" fill="rgb(195,229,226)"/>
+<text x="668" y="377" text-anchor="middle" class="n">0.3770</text>
+<rect x="748" y="353" width="146" height="35" fill="rgb(207,234,232)"/>
+<text x="821" y="377" text-anchor="middle" class="n">0.2840</text>
+<rect x="901" y="353" width="146" height="35" fill="rgb(194,229,226)"/>
+<text x="974" y="377" text-anchor="middle" class="n">0.3810</text>
+<rect x="1054" y="353" width="146" height="35" fill="rgb(190,227,224)"/>
+<text x="1127" y="377" text-anchor="middle" class="n">0.4096</text>
+<text x="30" y="451" text-anchor="start" class="h">B     全测通过且参考匹配</text>
+<text x="1206" y="451" text-anchor="end" class="s">MRR     0  –  1    越高越好</text>
+<text x="32" y="489" text-anchor="start" class="s">生成条件</text>
+<text x="241" y="489" text-anchor="middle" class="s">缺陷数</text>
+<text x="362" y="489" text-anchor="middle" class="s">原束序</text>
+<text x="515" y="489" text-anchor="middle" class="s">末位</text>
+<text x="668" y="489" text-anchor="middle" class="s">十位平均</text>
+<text x="821" y="489" text-anchor="middle" class="s">十位加权</text>
+<text x="974" y="489" text-anchor="middle" class="s">ComPass</text>
+<text x="1127" y="489" text-anchor="middle" class="main">熵差</text>
+<text x="32" y="523" text-anchor="start" class="">基础 · 方法</text>
+<text x="241" y="523" text-anchor="middle" class="n">0</text>
+<rect x="289" y="499" width="146" height="35" fill="#f4f4f4"/>
+<text x="362" y="523" text-anchor="middle" class="n">—</text>
+<rect x="442" y="499" width="146" height="35" fill="#f4f4f4"/>
+<text x="515" y="523" text-anchor="middle" class="n">—</text>
+<rect x="595" y="499" width="146" height="35" fill="#f4f4f4"/>
+<text x="668" y="523" text-anchor="middle" class="n">—</text>
+<rect x="748" y="499" width="146" height="35" fill="#f4f4f4"/>
+<text x="821" y="523" text-anchor="middle" class="n">—</text>
+<rect x="901" y="499" width="146" height="35" fill="#f4f4f4"/>
+<text x="974" y="523" text-anchor="middle" class="n">—</text>
+<rect x="1054" y="499" width="146" height="35" fill="#f4f4f4"/>
+<text x="1127" y="523" text-anchor="middle" class="n">—</text>
+<text x="32" y="563" text-anchor="start" class="">基础 · 区域</text>
+<text x="241" y="563" text-anchor="middle" class="n">1</text>
+<rect x="289" y="539" width="146" height="35" fill="rgb(223,241,239)"/>
+<text x="362" y="563" text-anchor="middle" class="n">0.1667</text>
+<rect x="442" y="539" width="146" height="35" fill="rgb(231,244,242)"/>
+<text x="515" y="563" text-anchor="middle" class="n">0.1111</text>
+<rect x="595" y="539" width="146" height="35" fill="rgb(229,243,242)"/>
+<text x="668" y="563" text-anchor="middle" class="n">0.1250</text>
+<rect x="748" y="539" width="146" height="35" fill="rgb(229,243,242)"/>
+<text x="821" y="563" text-anchor="middle" class="n">0.1250</text>
+<rect x="901" y="539" width="146" height="35" fill="rgb(223,241,239)"/>
+<text x="974" y="563" text-anchor="middle" class="n">0.1667</text>
+<rect x="1054" y="539" width="146" height="35" fill="rgb(219,239,237)"/>
+<text x="1127" y="563" text-anchor="middle" class="n">0.2000</text>
+<text x="32" y="603" text-anchor="start" class="">LoRA · 方法</text>
+<text x="241" y="603" text-anchor="middle" class="n">0</text>
+<rect x="289" y="579" width="146" height="35" fill="#f4f4f4"/>
+<text x="362" y="603" text-anchor="middle" class="n">—</text>
+<rect x="442" y="579" width="146" height="35" fill="#f4f4f4"/>
+<text x="515" y="603" text-anchor="middle" class="n">—</text>
+<rect x="595" y="579" width="146" height="35" fill="#f4f4f4"/>
+<text x="668" y="603" text-anchor="middle" class="n">—</text>
+<rect x="748" y="579" width="146" height="35" fill="#f4f4f4"/>
+<text x="821" y="603" text-anchor="middle" class="n">—</text>
+<rect x="901" y="579" width="146" height="35" fill="#f4f4f4"/>
+<text x="974" y="603" text-anchor="middle" class="n">—</text>
+<rect x="1054" y="579" width="146" height="35" fill="#f4f4f4"/>
+<text x="1127" y="603" text-anchor="middle" class="n">—</text>
+<text x="32" y="643" text-anchor="start" class="">LoRA · 区域</text>
+<text x="241" y="643" text-anchor="middle" class="n">2</text>
+<rect x="289" y="619" width="146" height="35" fill="rgb(206,234,232)"/>
+<text x="362" y="643" text-anchor="middle" class="n">0.2917</text>
+<rect x="442" y="619" width="146" height="35" fill="rgb(167,217,214)"/>
+<text x="515" y="643" text-anchor="middle" class="n">0.5833</text>
+<rect x="595" y="619" width="146" height="35" fill="rgb(219,239,237)"/>
+<text x="668" y="643" text-anchor="middle" class="n">0.1964</text>
+<rect x="748" y="619" width="146" height="35" fill="rgb(223,240,239)"/>
+<text x="821" y="643" text-anchor="middle" class="n">0.1714</text>
+<rect x="901" y="619" width="146" height="35" fill="rgb(225,241,240)"/>
+<text x="974" y="643" text-anchor="middle" class="n">0.1548</text>
+<rect x="1054" y="619" width="146" height="35" fill="rgb(167,217,214)"/>
+<text x="1127" y="643" text-anchor="middle" class="n">0.5833</text>
+<text x="32" y="683" text-anchor="start" class="">全量 · 方法</text>
+<text x="241" y="683" text-anchor="middle" class="n">1</text>
+<rect x="289" y="659" width="146" height="35" fill="rgb(201,231,229)"/>
+<text x="362" y="683" text-anchor="middle" class="n">0.3333</text>
+<rect x="442" y="659" width="146" height="35" fill="rgb(201,231,229)"/>
+<text x="515" y="683" text-anchor="middle" class="n">0.3333</text>
+<rect x="595" y="659" width="146" height="35" fill="rgb(229,243,242)"/>
+<text x="668" y="683" text-anchor="middle" class="n">0.1250</text>
+<rect x="748" y="659" width="146" height="35" fill="rgb(219,239,237)"/>
+<text x="821" y="683" text-anchor="middle" class="n">0.2000</text>
+<rect x="901" y="659" width="146" height="35" fill="rgb(212,236,234)"/>
+<text x="974" y="683" text-anchor="middle" class="n">0.2500</text>
+<rect x="1054" y="659" width="146" height="35" fill="rgb(110,194,189)"/>
+<text x="1127" y="683" text-anchor="middle" class="n">1.0000</text>
+<text x="32" y="723" text-anchor="start" class="">全量 · 区域</text>
+<text x="241" y="723" text-anchor="middle" class="n">3</text>
+<rect x="289" y="699" width="146" height="35" fill="rgb(148,210,206)"/>
+<text x="362" y="723" text-anchor="middle" class="n">0.7222</text>
+<rect x="442" y="699" width="146" height="35" fill="rgb(212,236,234)"/>
+<text x="515" y="723" text-anchor="middle" class="n">0.2500</text>
+<rect x="595" y="699" width="146" height="35" fill="rgb(225,241,240)"/>
+<text x="668" y="723" text-anchor="middle" class="n">0.1560</text>
+<rect x="748" y="699" width="146" height="35" fill="rgb(222,240,238)"/>
+<text x="821" y="723" text-anchor="middle" class="n">0.1759</text>
+<rect x="901" y="699" width="146" height="35" fill="rgb(225,241,240)"/>
+<text x="974" y="723" text-anchor="middle" class="n">0.1560</text>
+<rect x="1054" y="699" width="146" height="35" fill="rgb(187,226,223)"/>
+<text x="1127" y="723" text-anchor="middle" class="n">0.4370</text>
+<line x1="30" y1="760" x2="1206" y2="760" stroke="#d9e2e8" stroke-width="1" />
+<text x="30" y="791" text-anchor="start" class="s">六个条件复用同一组开发缺陷。MRR 仅在存在目标候选的缺陷上计算，横线表示无可评价缺陷。</text>
+<text x="30" y="819" text-anchor="start" class="s">每个条件保留全部 30 个适用缺陷。通过但未匹配的补丁单列待定，方法表示替换完整方法，区域表示替换局部代码。</text>
+</svg>
