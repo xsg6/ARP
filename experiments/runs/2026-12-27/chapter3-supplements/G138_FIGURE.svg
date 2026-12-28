@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 846" width="1320" height="846" role="img" aria-labelledby="title desc">
+<title id="title">G138　相同候选类上的外部排序对照</title>
+<desc id="desc">左图比较无改动和解析分组前后不同策略的平均倒数排名，右表为加分组后期望命中数和可变子集表现。下图显示配对区间与全分配条件下的共同未决上下界。</desc>
+<rect width="1320" height="846" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">G138　相同候选类上的外部排序对照</text>
+<text x="1290" y="42" text-anchor="end" class="s">Qwen G1　｜　原始样本 4,880　·　候选类 1,904</text>
+<line x1="30" y1="61" x2="1290" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="30" y="102" text-anchor="start" class="h">A　存在参考匹配的 31 个缺陷</text>
+<circle cx="552" cy="96" r="5" fill="#fff" stroke="#8ba0af" stroke-width="2"/>
+<text x="567" y="102" text-anchor="start" class="s">原策略</text>
+<circle cx="660" cy="96" r="5" fill="#007371" stroke="#007371" stroke-width="2"/>
+<text x="675" y="102" text-anchor="start" class="s">分组后</text>
+<text x="1288" y="102" text-anchor="end" class="s">同分按均匀排列求期望</text>
+<line x1="237" y1="159" x2="237" y2="421" stroke="#d9e2e8" stroke-width="1" />
+<text x="237" y="146" text-anchor="middle" class="n">0.60</text>
+<line x1="357.0000000000001" y1="159" x2="357.0000000000001" y2="421" stroke="#d9e2e8" stroke-width="1" />
+<text x="357.0000000000001" y="146" text-anchor="middle" class="n">0.65</text>
+<line x1="476.99999999999994" y1="159" x2="476.99999999999994" y2="421" stroke="#d9e2e8" stroke-width="1" />
+<text x="476.99999999999994" y="146" text-anchor="middle" class="n">0.70</text>
+<line x1="597" y1="159" x2="597" y2="421" stroke="#d9e2e8" stroke-width="1" />
+<text x="597" y="146" text-anchor="middle" class="n">0.75</text>
+<line x1="717.0000000000002" y1="159" x2="717.0000000000002" y2="421" stroke="#d9e2e8" stroke-width="1" />
+<text x="717.0000000000002" y="146" text-anchor="middle" class="n">0.80</text>
+<text x="32" y="146" text-anchor="start" class="s">排序策略</text>
+<text x="823" y="146" text-anchor="middle" class="s">分组 MRR</text>
+<text x="926" y="146" text-anchor="middle" class="s">首位</text>
+<text x="1029" y="146" text-anchor="middle" class="s">前三</text>
+<text x="1132" y="146" text-anchor="middle" class="s">前五</text>
+<text x="1235" y="146" text-anchor="middle" class="s">可变 MRR</text>
+<text x="32" y="187" text-anchor="start" class="">均匀随机</text>
+<line x1="325.9583180942627" y1="181" x2="379.61346402360243" y2="181" stroke="#4c6980" stroke-width="2.4" />
+<circle cx="325.9583180942627" cy="181" r="5" fill="white" stroke="#8ba0af" stroke-width="2"/>
+<circle cx="379.61346402360243" cy="181" r="5" fill="#007371" stroke="#007371" stroke-width="2"/>
+<text x="823" y="187" text-anchor="middle" class="n">0.6594</text>
+<text x="926" y="187" text-anchor="middle" class="n">14.55</text>
+<text x="1029" y="187" text-anchor="middle" class="n">25.64</text>
+<text x="1132" y="187" text-anchor="middle" class="n">29.32</text>
+<text x="1235" y="187" text-anchor="middle" class="n">0.5601</text>
+<text x="32" y="232" text-anchor="start" class="">最早采样</text>
+<line x1="406.03225806451644" y1="226" x2="500.22580645161304" y2="226" stroke="#4c6980" stroke-width="2.4" />
+<circle cx="406.03225806451644" cy="226" r="5" fill="white" stroke="#8ba0af" stroke-width="2"/>
+<circle cx="500.22580645161304" cy="226" r="5" fill="#007371" stroke="#007371" stroke-width="2"/>
+<text x="823" y="232" text-anchor="middle" class="n">0.7097</text>
+<text x="926" y="232" text-anchor="middle" class="n">16.00</text>
+<text x="1029" y="232" text-anchor="middle" class="n">29.00</text>
+<text x="1132" y="232" text-anchor="middle" class="n">31.00</text>
+<text x="1235" y="232" text-anchor="middle" class="n">0.6250</text>
+<text x="32" y="277" text-anchor="start" class="">频次投票</text>
+<line x1="349.31720430107526" y1="271" x2="392.8655913978496" y2="271" stroke="#4c6980" stroke-width="2.4" />
+<circle cx="349.31720430107526" cy="271" r="5" fill="white" stroke="#8ba0af" stroke-width="2"/>
+<circle cx="392.8655913978496" cy="271" r="5" fill="#007371" stroke="#007371" stroke-width="2"/>
+<text x="823" y="277" text-anchor="middle" class="n">0.6649</text>
+<text x="926" y="277" text-anchor="middle" class="n">13.95</text>
+<text x="1029" y="277" text-anchor="middle" class="n">26.68</text>
+<text x="1132" y="277" text-anchor="middle" class="n">29.92</text>
+<text x="1235" y="277" text-anchor="middle" class="n">0.5672</text>
+<text x="32" y="322" text-anchor="start" class="">自然度</text>
+<line x1="341.51612903225816" y1="316" x2="385.3870967741934" y2="316" stroke="#4c6980" stroke-width="2.4" />
+<circle cx="341.51612903225816" cy="316" r="5" fill="white" stroke="#8ba0af" stroke-width="2"/>
+<circle cx="385.3870967741934" cy="316" r="5" fill="#007371" stroke="#007371" stroke-width="2"/>
+<text x="823" y="322" text-anchor="middle" class="n">0.6618</text>
+<text x="926" y="322" text-anchor="middle" class="n">15.00</text>
+<text x="1029" y="322" text-anchor="middle" class="n">25.00</text>
+<text x="1132" y="322" text-anchor="middle" class="n">29.00</text>
+<text x="1235" y="322" text-anchor="middle" class="n">0.5632</text>
+<text x="32" y="367" text-anchor="start" class="main">CodeT5 相似度</text>
+<line x1="535.0645161290322" y1="361" x2="715.7096774193551" y2="361" stroke="#4c6980" stroke-width="2.4" />
+<circle cx="535.0645161290322" cy="361" r="5" fill="white" stroke="#8ba0af" stroke-width="2"/>
+<circle cx="715.7096774193551" cy="361" r="5" fill="#007371" stroke="#007371" stroke-width="2"/>
+<text x="823" y="367" text-anchor="middle" class="main">0.7995</text>
+<text x="926" y="367" text-anchor="middle" class="main">21.00</text>
+<text x="1029" y="367" text-anchor="middle" class="main">29.00</text>
+<text x="1132" y="367" text-anchor="middle" class="main">31.00</text>
+<text x="1235" y="367" text-anchor="middle" class="main">0.7410</text>
+<text x="32" y="412" text-anchor="start" class="">三项等权融合</text>
+<line x1="451.1935483870967" y1="406" x2="556.5698924731182" y2="406" stroke="#4c6980" stroke-width="2.4" />
+<circle cx="451.1935483870967" cy="406" r="5" fill="white" stroke="#8ba0af" stroke-width="2"/>
+<circle cx="556.5698924731182" cy="406" r="5" fill="#007371" stroke="#007371" stroke-width="2"/>
+<text x="823" y="412" text-anchor="middle" class="n">0.7332</text>
+<text x="926" y="412" text-anchor="middle" class="n">17.33</text>
+<text x="1029" y="412" text-anchor="middle" class="n">28.00</text>
+<text x="1132" y="412" text-anchor="middle" class="n">31.00</text>
+<text x="1235" y="412" text-anchor="middle" class="n">0.6553</text>
+<text x="32" y="451" text-anchor="start" class="s">分组依次后置无改动类与解析失败类。可变 MRR 仅计至少有两类且含参考匹配的 24 个缺陷。</text>
+<line x1="32" y1="474" x2="1288" y2="474" stroke="#97a9b5" stroke-width="1" />
+<text x="32" y="512" text-anchor="start" class="h">B　同缺陷配对的 MRR 差</text>
+<text x="1285" y="512" text-anchor="end" class="s">左侧为参考匹配子集　｜　右侧为全部 488 个分配缺陷</text>
+<text x="32" y="552" text-anchor="start" class="s">预设比较</text>
+<line x1="331" y1="566" x2="331" y2="742" stroke="#e0e6eb" stroke-width="1" />
+<text x="331" y="553" text-anchor="middle" class="n">-0.1</text>
+<line x1="477" y1="566" x2="477" y2="742" stroke="#4c6980" stroke-width="1" />
+<text x="477" y="553" text-anchor="middle" class="n">0.0</text>
+<line x1="623" y1="566" x2="623" y2="742" stroke="#e0e6eb" stroke-width="1" />
+<text x="623" y="553" text-anchor="middle" class="n">0.1</text>
+<line x1="769" y1="566" x2="769" y2="742" stroke="#e0e6eb" stroke-width="1" />
+<text x="769" y="553" text-anchor="middle" class="n">0.2</text>
+<text x="857" y="552" text-anchor="middle" class="s">Holm p</text>
+<text x="1115" y="552" text-anchor="middle" class="s">共同未决界限　× 100</text>
+<text x="32" y="596" text-anchor="start" class="">分组频次 − 频次</text>
+<line x1="483.862" y1="590" x2="528.027" y2="590" stroke="#007371" stroke-width="3" />
+<circle cx="503.499" cy="590" r="5" fill="#007371" stroke="#007371" stroke-width="2"/>
+<text x="857" y="596" text-anchor="middle" class="n">0.2500</text>
+<text x="1115" y="596" text-anchor="middle" class="n">[ +0.0925,   +2.8108 ]</text>
+<text x="32" y="641" text-anchor="start" class="">分组频次 − 仅后置未变</text>
+<line x1="477" y1="635" x2="477" y2="635" stroke="#4c6980" stroke-width="3" />
+<circle cx="477" cy="635" r="5" fill="#4c6980" stroke="#4c6980" stroke-width="2"/>
+<text x="857" y="641" text-anchor="middle" class="n">1.0000</text>
+<text x="1115" y="641" text-anchor="middle" class="n">[ -0.0228,   +0.0810 ]</text>
+<text x="32" y="686" text-anchor="start" class="">分组融合 − 分组频次</text>
+<line x1="474.1676" y1="680" x2="683.3564" y2="680" stroke="#4c6980" stroke-width="3" />
+<circle cx="576.5866" cy="680" r="5" fill="#4c6980" stroke="#4c6980" stroke-width="2"/>
+<text x="857" y="686" text-anchor="middle" class="n">0.6035</text>
+<text x="1115" y="686" text-anchor="middle" class="n">[ -2.0733,   +3.0647 ]</text>
+<text x="32" y="731" text-anchor="start" class="">分组融合 − 分组自然度</text>
+<line x1="463.3928" y1="725" x2="703.8548" y2="725" stroke="#4c6980" stroke-width="3" />
+<circle cx="581.1418" cy="725" r="5" fill="#4c6980" stroke="#4c6980" stroke-width="2"/>
+<text x="857" y="731" text-anchor="middle" class="n">0.2769</text>
+<text x="1115" y="731" text-anchor="middle" class="n">[ -3.9374,   +4.2910 ]</text>
+<line x1="32" y1="766" x2="1288" y2="766" stroke="#d9e2e8" stroke-width="1" />
+<text x="32" y="798" text-anchor="start" class="s">点为均值差，横线为 10,000 次缺陷配对重抽样的 95% 区间。双侧符号检验忽略平局，按四项比较校正。</text>
+<text x="32" y="826" text-anchor="start" class="s">右列在 G-E1 条件下给同一未决类相同的判定，枚举全部可能。数据来源为 Sadnan Nafis 的 G1 公开实验。</text>
+</svg>
