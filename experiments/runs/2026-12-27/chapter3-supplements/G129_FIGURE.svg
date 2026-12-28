@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 828" width="1320" height="828" role="img" aria-labelledby="title desc">
+<title id="title">G129　训练候选范围与验证前排序</title>
+<desc id="desc">左侧为覆盖十五项目的逐项目配对差，右侧对比三种训练口径和固定规则的 MRR 与前五。</desc>
+<rect width="1320" height="828" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">G129　训练候选范围与验证前排序</text>
+<text x="1290" y="42" text-anchor="end" class="s">RepairLLaMA　｜　按项目轮流留出</text>
+<line x1="30" y1="61" x2="1290" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="32" y="103" text-anchor="start" class="h">A　同一项目的 MRR 差</text>
+<text x="551" y="103" text-anchor="end" class="s">正值有利于 C 融合</text>
+<circle cx="42" cy="131" r="5" fill="#007677" stroke="#007677" stroke-width="2"/>
+<text x="58" y="137" text-anchor="start" class="s">C 融合 − P 融合</text>
+<circle cx="264" cy="131" r="5" fill="#fff" stroke="#496884" stroke-width="2"/>
+<text x="280" y="137" text-anchor="start" class="s">C 融合 − G0B</text>
+<text x="32" y="176" text-anchor="start" class="s">目标项目</text>
+<text x="184" y="176" text-anchor="end" class="s">缺陷数</text>
+<text x="205" y="176" text-anchor="middle" class="n">-0.3</text>
+<line x1="205" y1="188" x2="205" y2="693" stroke="#e2e8eb" stroke-width="1" />
+<text x="256.2" y="176" text-anchor="middle" class="n">-0.2</text>
+<line x1="256.2" y1="188" x2="256.2" y2="693" stroke="#e2e8eb" stroke-width="1" />
+<text x="307.4" y="176" text-anchor="middle" class="n">-0.1</text>
+<line x1="307.4" y1="188" x2="307.4" y2="693" stroke="#e2e8eb" stroke-width="1" />
+<text x="358.6" y="176" text-anchor="middle" class="n">0.0</text>
+<line x1="358.6" y1="188" x2="358.6" y2="693" stroke="#637c8a" stroke-width="1.6" />
+<text x="409.8" y="176" text-anchor="middle" class="n">+0.1</text>
+<line x1="409.8" y1="188" x2="409.8" y2="693" stroke="#e2e8eb" stroke-width="1" />
+<text x="461" y="176" text-anchor="middle" class="n">+0.2</text>
+<line x1="461" y1="188" x2="461" y2="693" stroke="#e2e8eb" stroke-width="1" />
+<text x="512.2" y="176" text-anchor="middle" class="n">+0.3</text>
+<line x1="512.2" y1="188" x2="512.2" y2="693" stroke="#e2e8eb" stroke-width="1" />
+<text x="563.4" y="176" text-anchor="middle" class="n">+0.4</text>
+<line x1="563.4" y1="188" x2="563.4" y2="693" stroke="#e2e8eb" stroke-width="1" />
+<text x="32" y="214" text-anchor="start" class="n">Chart</text>
+<text x="183" y="214" text-anchor="end" class="n">9</text>
+<line x1="505.5629629952" y1="205" x2="290.33333335040004" y2="211" stroke="#b0c0c7" stroke-width="1.8" />
+<circle cx="505.5629629952" cy="205" r="4.4" fill="#007677" stroke="#007677" stroke-width="2"/>
+<circle cx="290.33333335040004" cy="211" r="4.4" fill="#fff" stroke="#496884" stroke-width="2"/>
+<text x="32" y="247" text-anchor="start" class="n">Cli</text>
+<text x="183" y="247" text-anchor="end" class="n">6</text>
+<line x1="543.4888888832" y1="238" x2="318.77777776640005" y2="244" stroke="#b0c0c7" stroke-width="1.8" />
+<circle cx="543.4888888832" cy="238" r="4.4" fill="#007677" stroke="#007677" stroke-width="2"/>
+<circle cx="318.77777776640005" cy="244" r="4.4" fill="#fff" stroke="#496884" stroke-width="2"/>
+<text x="32" y="280" text-anchor="start" class="n">Closure</text>
+<text x="183" y="280" text-anchor="end" class="n">21</text>
+<line x1="450.0285714432" y1="271" x2="336.25079362559995" y2="277" stroke="#b0c0c7" stroke-width="1.8" />
+<circle cx="450.0285714432" cy="271" r="4.4" fill="#007677" stroke="#007677" stroke-width="2"/>
+<circle cx="336.25079362559995" cy="277" r="4.4" fill="#fff" stroke="#496884" stroke-width="2"/>
+<text x="32" y="313" text-anchor="start" class="n">Codec</text>
+<text x="183" y="313" text-anchor="end" class="n">3</text>
+<line x1="244.8222222336" y1="304" x2="244.8222222336" y2="310" stroke="#b0c0c7" stroke-width="1.8" />
+<circle cx="244.8222222336" cy="304" r="4.4" fill="#007677" stroke="#007677" stroke-width="2"/>
+<circle cx="244.8222222336" cy="310" r="4.4" fill="#fff" stroke="#496884" stroke-width="2"/>
+<text x="32" y="346" text-anchor="start" class="n">Collections</text>
+<text x="183" y="346" text-anchor="end" class="n">1</text>
+<line x1="426.8666666496" y1="337" x2="358.6" y2="343" stroke="#b0c0c7" stroke-width="1.8" />
+<circle cx="426.8666666496" cy="337" r="4.4" fill="#007677" stroke="#007677" stroke-width="2"/>
+<circle cx="358.6" cy="343" r="4.4" fill="#fff" stroke="#496884" stroke-width="2"/>
+<text x="32" y="379" text-anchor="start" class="n">Compress</text>
+<text x="183" y="379" text-anchor="end" class="n">10</text>
+<line x1="408.09333329919997" y1="370" x2="395.7809523712" y2="376" stroke="#b0c0c7" stroke-width="1.8" />
+<circle cx="408.09333329919997" cy="370" r="4.4" fill="#007677" stroke="#007677" stroke-width="2"/>
+<circle cx="395.7809523712" cy="376" r="4.4" fill="#fff" stroke="#496884" stroke-width="2"/>
+<text x="32" y="412" text-anchor="start" class="n">Csv</text>
+<text x="183" y="412" text-anchor="end" class="n">4</text>
+<line x1="422.6" y1="403" x2="273.2666666496" y2="409" stroke="#b0c0c7" stroke-width="1.8" />
+<circle cx="422.6" cy="403" r="4.4" fill="#007677" stroke="#007677" stroke-width="2"/>
+<circle cx="273.2666666496" cy="409" r="4.4" fill="#fff" stroke="#496884" stroke-width="2"/>
+<text x="32" y="445" text-anchor="start" class="n">Gson</text>
+<text x="183" y="445" text-anchor="end" class="n">5</text>
+<line x1="353.48" y1="436" x2="413.21333335040003" y2="442" stroke="#b0c0c7" stroke-width="1.8" />
+<circle cx="353.48" cy="436" r="4.4" fill="#007677" stroke="#007677" stroke-width="2"/>
+<circle cx="413.21333335040003" cy="442" r="4.4" fill="#fff" stroke="#496884" stroke-width="2"/>
+<text x="32" y="478" text-anchor="start" class="n">JacksonCore</text>
+<text x="183" y="478" text-anchor="end" class="n">3</text>
+<line x1="478.06666664959994" y1="469" x2="307.4" y2="475" stroke="#b0c0c7" stroke-width="1.8" />
+<circle cx="478.06666664959994" cy="469" r="4.4" fill="#007677" stroke="#007677" stroke-width="2"/>
+<circle cx="307.4" cy="475" r="4.4" fill="#fff" stroke="#496884" stroke-width="2"/>
+<text x="32" y="511" text-anchor="start" class="n">JacksonDatabind</text>
+<text x="183" y="511" text-anchor="end" class="n">15</text>
+<line x1="460.471746048" y1="502" x2="318.24952381440005" y2="508" stroke="#b0c0c7" stroke-width="1.8" />
+<circle cx="460.471746048" cy="502" r="4.4" fill="#007677" stroke="#007677" stroke-width="2"/>
+<circle cx="318.24952381440005" cy="508" r="4.4" fill="#fff" stroke="#496884" stroke-width="2"/>
+<text x="32" y="544" text-anchor="start" class="n">Jsoup</text>
+<text x="183" y="544" text-anchor="end" class="n">23</text>
+<line x1="405.50683228160005" y1="535" x2="382.7159420416" y2="541" stroke="#b0c0c7" stroke-width="1.8" />
+<circle cx="405.50683228160005" cy="535" r="4.4" fill="#007677" stroke="#007677" stroke-width="2"/>
+<circle cx="382.7159420416" cy="541" r="4.4" fill="#fff" stroke="#496884" stroke-width="2"/>
+<text x="32" y="577" text-anchor="start" class="n">Lang</text>
+<text x="183" y="577" text-anchor="end" class="n">13</text>
+<line x1="397.9846153728" y1="568" x2="308.7128205312" y2="574" stroke="#b0c0c7" stroke-width="1.8" />
+<circle cx="397.9846153728" cy="568" r="4.4" fill="#007677" stroke="#007677" stroke-width="2"/>
+<circle cx="308.7128205312" cy="574" r="4.4" fill="#fff" stroke="#496884" stroke-width="2"/>
+<text x="32" y="610" text-anchor="start" class="n">Math</text>
+<text x="183" y="610" text-anchor="end" class="n">24</text>
+<line x1="395.044444416" y1="601" x2="319.3111110656" y2="607" stroke="#b0c0c7" stroke-width="1.8" />
+<circle cx="395.044444416" cy="601" r="4.4" fill="#007677" stroke="#007677" stroke-width="2"/>
+<circle cx="319.3111110656" cy="607" r="4.4" fill="#fff" stroke="#496884" stroke-width="2"/>
+<text x="32" y="643" text-anchor="start" class="n">Mockito</text>
+<text x="183" y="643" text-anchor="end" class="n">4</text>
+<line x1="385.2666667008" y1="634" x2="349" y2="640" stroke="#b0c0c7" stroke-width="1.8" />
+<circle cx="385.2666667008" cy="634" r="4.4" fill="#007677" stroke="#007677" stroke-width="2"/>
+<circle cx="349" cy="640" r="4.4" fill="#fff" stroke="#496884" stroke-width="2"/>
+<text x="32" y="676" text-anchor="start" class="n">Time</text>
+<text x="183" y="676" text-anchor="end" class="n">3</text>
+<line x1="313.562962944" y1="667" x2="358.6" y2="673" stroke="#b0c0c7" stroke-width="1.8" />
+<circle cx="313.562962944" cy="667" r="4.4" fill="#007677" stroke="#007677" stroke-width="2"/>
+<circle cx="358.6" cy="673" r="4.4" fill="#fff" stroke="#496884" stroke-width="2"/>
+<line x1="607" y1="88" x2="607" y2="690" stroke="#c8d5dc" stroke-width="1" />
+<text x="644" y="103" text-anchor="start" class="h">B　含已知正确补丁的 144 个缺陷</text>
+<text x="644" y="151" text-anchor="start" class="s">比较方法</text>
+<text x="1036" y="151" text-anchor="middle" class="s">MRR</text>
+<text x="1136" y="151" text-anchor="middle" class="s">首位</text>
+<text x="1243" y="151" text-anchor="middle" class="s">前五</text>
+<text x="644" y="196" text-anchor="start" class="">P　仅已判通过</text>
+<rect x="815" y="180" width="169.39999999999998" height="19" fill="#ebf1f3"/>
+<rect x="815" y="180" width="117.47150022080001" height="19" fill="#8ba5ad"/>
+<text x="1036" y="196" text-anchor="middle" class="n">0.4854</text>
+<text x="1136" y="196" text-anchor="middle" class="n">33</text>
+<text x="1243" y="196" text-anchor="middle" class="n">126</text>
+<text x="644" y="254" text-anchor="start" class="">T　以通过为目标</text>
+<rect x="815" y="238" width="169.39999999999998" height="19" fill="#ebf1f3"/>
+<rect x="815" y="238" width="140.7812059126" height="19" fill="#8ba5ad"/>
+<text x="1036" y="254" text-anchor="middle" class="n">0.5817</text>
+<text x="1136" y="254" text-anchor="middle" class="n">56</text>
+<text x="1243" y="254" text-anchor="middle" class="n">127</text>
+<text x="644" y="312" text-anchor="start" class="main">C　完整池</text>
+<rect x="815" y="296" width="169.39999999999998" height="19" fill="#ebf1f3"/>
+<rect x="815" y="296" width="147.43207119739998" height="19" fill="#007677"/>
+<text x="1036" y="312" text-anchor="middle" class="main">0.6092</text>
+<text x="1136" y="312" text-anchor="middle" class="n">61</text>
+<text x="1243" y="312" text-anchor="middle" class="n">130</text>
+<text x="644" y="370" text-anchor="start" class="">G0B　固定规则</text>
+<rect x="815" y="354" width="169.39999999999998" height="19" fill="#ebf1f3"/>
+<rect x="815" y="354" width="157.9175374876" height="19" fill="#496884"/>
+<text x="1036" y="370" text-anchor="middle" class="n">0.6526</text>
+<text x="1136" y="370" text-anchor="middle" class="n">72</text>
+<text x="1243" y="370" text-anchor="middle" class="n">127</text>
+<line x1="645" y1="405" x2="1284" y2="405" stroke="#d9e2e8" stroke-width="1" />
+<text x="644" y="443" text-anchor="start" class="h">C　配对 MRR 差与 95% 重抽样区间</text>
+<text x="817" y="484" text-anchor="middle" class="n">-0.1</text>
+<line x1="817" y1="495" x2="817" y2="620" stroke="#dce5ea" stroke-width="1" />
+<text x="926" y="484" text-anchor="middle" class="n">0.0</text>
+<line x1="926" y1="495" x2="926" y2="620" stroke="#6b8191" stroke-width="1.5" />
+<text x="1035" y="484" text-anchor="middle" class="n">0.1</text>
+<line x1="1035" y1="495" x2="1035" y2="620" stroke="#dce5ea" stroke-width="1" />
+<text x="1144" y="484" text-anchor="middle" class="n">0.2</text>
+<line x1="1144" y1="495" x2="1144" y2="620" stroke="#dce5ea" stroke-width="1" />
+<text x="644" y="535" text-anchor="start" class="s">C 融合 − P 融合</text>
+<line x1="985.348048917" y1="529" x2="1133.8293099530001" y2="529" stroke="#007677" stroke-width="2.5" />
+<line x1="985.348048917" y1="522" x2="985.348048917" y2="536" stroke="#007677" stroke-width="2" />
+<line x1="1133.8293099530001" y1="522" x2="1133.8293099530001" y2="536" stroke="#007677" stroke-width="2" />
+<circle cx="1060.946373407" cy="529" r="5" fill="#007677" stroke="#007677" stroke-width="2"/>
+<text x="1282" y="535" text-anchor="end" class="n">+0.1238</text>
+<text x="644" y="599" text-anchor="start" class="s">C 融合 − G0B</text>
+<line x1="824.956927951" y1="593" x2="931.550925934" y2="593" stroke="#496884" stroke-width="2.5" />
+<line x1="824.956927951" y1="586" x2="824.956927951" y2="600" stroke="#496884" stroke-width="2" />
+<line x1="931.550925934" y1="586" x2="931.550925934" y2="600" stroke="#496884" stroke-width="2" />
+<circle cx="878.77207343" cy="593" r="5" fill="#496884" stroke="#496884" stroke-width="2"/>
+<text x="1282" y="599" text-anchor="end" class="n">-0.0433</text>
+<text x="645" y="667" text-anchor="start" class="s">两项比较的 Holm 校正符号检验 p 分别为 0.0059 和 0.3961。</text>
+<line x1="32" y1="707" x2="1288" y2="707" stroke="#d9e2e8" stroke-width="1" />
+<text x="32" y="740" text-anchor="start" class="s">P 和 C 均预测首个已知正确补丁。C 在训练中增加编译失败和测试失败的候选。T 的训练标签只反映测试结果。</text>
+<text x="32" y="772" text-anchor="start" class="s">B 中三种学习方法均融合原始生成次序，并与 G0B 采用同一套静态分组。A 保留 15 个有目标的项目，另 2 个项目无目标。</text>
+<text x="32" y="804" text-anchor="start" class="s">C 使用 10,000 次缺陷配对重抽样。各折的训练资料有重合，区间基于已固定的折外预测。</text>
+</svg>
