@@ -1,0 +1,99 @@
+{
+  "receipt": {
+    "groups": [
+      "all",
+      "changed",
+      "deletion",
+      "nonempty",
+      "same",
+      "changed_clear"
+    ],
+    "missing": 20,
+    "observations": [
+      4780,
+      4778,
+      4417
+    ],
+    "pools": 478,
+    "protocol": "02e85a5847dbff054ad65b40673a14c4e1910ff346a897c298d8bbaa011dbe2b",
+    "schemes": {
+      "five": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "last": [
+        10
+      ],
+      "p1": [
+        1
+      ],
+      "p10": [
+        10
+      ],
+      "p2": [
+        2
+      ],
+      "p3": [
+        3
+      ],
+      "p4": [
+        4
+      ],
+      "p5": [
+        5
+      ],
+      "p6": [
+        6
+      ],
+      "p7": [
+        7
+      ],
+      "p8": [
+        8
+      ],
+      "p9": [
+        9
+      ],
+      "ten": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "two": [
+        5,
+        10
+      ]
+    },
+    "sequences": 4417,
+    "sha": "4a14b28e492334c7cab117ce2cdf210ddee5fa7e9b7a77227cb5461c35b54f26",
+    "source": "8b12fca09c293dc9505770de74352d92f4e309ccca0c5fc9f37bf037524feb59",
+    "stage": "verified",
+    "trunc": {
+      "any": 0,
+      "new": 0,
+      "old": 0,
+      "prompt": 0
+    }
+  },
+  "closed": "4ed0a71edee715f902bdafd7919682237dd425ffa9d712a7b225dff99bcbe369",
+  "published_parts": [
+    [
+      "TOKEN",
+      "191d050d875530b80e72506300188b393c80386965a87b7e0f0d322f21a19a10"
+    ],
+    [
+      "LEXICAL",
+      "fade686d5bbbb8bffe58bebf65eba4625faf95acedf88d53af5040fc4e2a29a4"
+    ]
+  ]
+}
