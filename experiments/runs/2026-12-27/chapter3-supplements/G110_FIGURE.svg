@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 650" width="1320" height="650" role="img" aria-labelledby="title desc">
+<title id="title">上下文排序与多位置读出的开发对照</title>
+<desc id="desc">四项目全量开发记录。三种来源前五位的编译失败随结构排序逐步减少。多位置加权对参考命中排名的影响随来源改变。</desc>
+<rect width="1320" height="650" fill="#fff"/>
+<style>text{font-family:'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:20px;font-weight:600}.s{font-size:15px;fill:#455867}.n{font-size:15px;font-family:Arial,sans-serif;fill:#203747}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="40" text-anchor="start" class="t">G110　上下文排序与多位置读出的开发对照</text>
+<text x="1290" y="39" text-anchor="end" class="s">四个项目　320 个候选池　4,206 条记录</text>
+<line x1="30" y1="60" x2="1290" y2="60" stroke="#8193a0"/>
+<text x="30" y="95" text-anchor="start" class="h">A　前五位编译失败率（越低越好）</text>
+<text x="686" y="95" text-anchor="start" class="h">B　首个参考命中的 MRR（越高越好）</text>
+<rect x="30" y="119" width="15" height="12" fill="#798b97"/>
+<text x="52" y="131" text-anchor="start" class="s">原顺序</text>
+<rect x="189" y="119" width="15" height="12" fill="#147597"/>
+<text x="211" y="131" text-anchor="start" class="s">编译分组</text>
+<rect x="348" y="119" width="15" height="12" fill="#007c61"/>
+<text x="370" y="131" text-anchor="start" class="s">上下文＋分组</text>
+<line x1="165" y1="154" x2="165" y2="531" class="grid"/>
+<text x="165" y="555" text-anchor="middle" class="n">0%</text>
+<line x1="244" y1="154" x2="244" y2="531" class="grid"/>
+<text x="244" y="555" text-anchor="middle" class="n">20%</text>
+<line x1="323" y1="154" x2="323" y2="531" class="grid"/>
+<text x="323" y="555" text-anchor="middle" class="n">40%</text>
+<line x1="402" y1="154" x2="402" y2="531" class="grid"/>
+<text x="402" y="555" text-anchor="middle" class="n">60%</text>
+<line x1="481" y1="154" x2="481" y2="531" class="grid"/>
+<text x="481" y="555" text-anchor="middle" class="n">80%</text>
+<line x1="560" y1="154" x2="560" y2="531" class="grid"/>
+<text x="560" y="555" text-anchor="middle" class="n">100%</text>
+<text x="150" y="206" text-anchor="end" class="h">Qwen</text>
+<text x="150" y="232" text-anchor="end" class="s">334 个位置</text>
+<rect x="165" y="175" width="264.910" height="14" fill="#798b97"/>
+<text x="437" y="187" text-anchor="start" class="n">224  (67.1%)</text>
+<rect x="165" y="205" width="238.892" height="14" fill="#147597"/>
+<text x="411" y="217" text-anchor="start" class="n">202  (60.5%)</text>
+<rect x="165" y="235" width="232.979" height="14" fill="#007c61"/>
+<text x="405" y="247" text-anchor="start" class="n">197  (59.0%)</text>
+<line x1="44" y1="274" x2="639" y2="274" class="grid"/>
+<text x="150" y="332" text-anchor="end" class="h">DeepSeek</text>
+<text x="150" y="358" text-anchor="end" class="s">313 个位置</text>
+<rect x="165" y="301" width="316.757" height="14" fill="#798b97"/>
+<text x="489" y="313" text-anchor="start" class="n">251  (80.2%)</text>
+<rect x="165" y="331" width="278.898" height="14" fill="#147597"/>
+<text x="451" y="343" text-anchor="start" class="n">221  (70.6%)</text>
+<rect x="165" y="361" width="275.112" height="14" fill="#007c61"/>
+<text x="447" y="373" text-anchor="start" class="n">218  (69.6%)</text>
+<line x1="44" y1="400" x2="639" y2="400" class="grid"/>
+<text x="150" y="458" text-anchor="end" class="h">双提示</text>
+<text x="150" y="484" text-anchor="end" class="s">874 个位置</text>
+<rect x="165" y="427" width="212.414" height="14" fill="#798b97"/>
+<text x="384" y="439" text-anchor="start" class="n">470  (53.8%)</text>
+<rect x="165" y="457" width="192.529" height="14" fill="#147597"/>
+<text x="365" y="469" text-anchor="start" class="n">426  (48.7%)</text>
+<rect x="165" y="487" width="188.461" height="14" fill="#007c61"/>
+<text x="360" y="499" text-anchor="start" class="n">417  (47.7%)</text>
+<rect x="686" y="119" width="15" height="12" fill="#007c61"/>
+<text x="708" y="131" text-anchor="start" class="s">分组基础</text>
+<rect x="830" y="119" width="15" height="12" fill="#798b97"/>
+<text x="852" y="131" text-anchor="start" class="s">单末位</text>
+<rect x="974" y="119" width="15" height="12" fill="#147597"/>
+<text x="996" y="131" text-anchor="start" class="s">十位平均</text>
+<rect x="1118" y="119" width="15" height="12" fill="#b45822"/>
+<text x="1140" y="131" text-anchor="start" class="s">十位加权</text>
+<line x1="805" y1="154" x2="805" y2="531" class="grid"/>
+<text x="805" y="555" text-anchor="middle" class="n">0.0</text>
+<line x1="884" y1="154" x2="884" y2="531" class="grid"/>
+<text x="884" y="555" text-anchor="middle" class="n">0.2</text>
+<line x1="963" y1="154" x2="963" y2="531" class="grid"/>
+<text x="963" y="555" text-anchor="middle" class="n">0.4</text>
+<line x1="1042" y1="154" x2="1042" y2="531" class="grid"/>
+<text x="1042" y="555" text-anchor="middle" class="n">0.6</text>
+<line x1="1121" y1="154" x2="1121" y2="531" class="grid"/>
+<text x="1121" y="555" text-anchor="middle" class="n">0.8</text>
+<line x1="1200" y1="154" x2="1200" y2="531" class="grid"/>
+<text x="1200" y="555" text-anchor="middle" class="n">1.0</text>
+<text x="790" y="206" text-anchor="end" class="h">Qwen</text>
+<text x="790" y="232" text-anchor="end" class="s">7 个缺陷</text>
+<rect x="805" y="169" width="366.786" height="14" fill="#007c61"/>
+<text x="1179" y="181" text-anchor="start" class="n">0.9286</text>
+<rect x="805" y="193" width="357.381" height="14" fill="#798b97"/>
+<text x="1169" y="205" text-anchor="start" class="n">0.9048</text>
+<rect x="805" y="217" width="329.167" height="14" fill="#147597"/>
+<text x="1141" y="229" text-anchor="start" class="n">0.8333</text>
+<rect x="805" y="241" width="366.786" height="14" fill="#b45822"/>
+<text x="1179" y="253" text-anchor="start" class="n">0.9286</text>
+<line x1="684" y1="274" x2="1279" y2="274" class="grid"/>
+<text x="790" y="332" text-anchor="end" class="h">DeepSeek</text>
+<text x="790" y="358" text-anchor="end" class="s">5 个缺陷</text>
+<rect x="805" y="295" width="316.000" height="14" fill="#007c61"/>
+<text x="1128" y="307" text-anchor="start" class="n">0.8000</text>
+<rect x="805" y="319" width="252.800" height="14" fill="#798b97"/>
+<text x="1065" y="331" text-anchor="start" class="n">0.6400</text>
+<rect x="805" y="343" width="355.500" height="14" fill="#147597"/>
+<text x="1168" y="355" text-anchor="start" class="n">0.9000</text>
+<rect x="805" y="367" width="263.333" height="14" fill="#b45822"/>
+<text x="1075" y="379" text-anchor="start" class="n">0.6667</text>
+<line x1="684" y1="400" x2="1279" y2="400" class="grid"/>
+<text x="790" y="458" text-anchor="end" class="h">双提示</text>
+<text x="790" y="484" text-anchor="end" class="s">5 个缺陷</text>
+<rect x="805" y="421" width="342.333" height="14" fill="#007c61"/>
+<text x="1154" y="433" text-anchor="start" class="n">0.8667</text>
+<rect x="805" y="445" width="256.750" height="14" fill="#798b97"/>
+<text x="1069" y="457" text-anchor="start" class="n">0.6500</text>
+<rect x="805" y="469" width="226.467" height="14" fill="#147597"/>
+<text x="1038" y="481" text-anchor="start" class="n">0.5733</text>
+<rect x="805" y="493" width="190.917" height="14" fill="#b45822"/>
+<text x="1003" y="505" text-anchor="start" class="n">0.4833</text>
+<line x1="30" y1="578" x2="1290" y2="578" stroke="#8193a0"/>
+<text x="30" y="606" text-anchor="start" class="s">左图统计编译失败数及其在实际前五位中的占比。右图固定上下文与编译分组，比较同一批有参考命中的缺陷。</text>
+<text x="30" y="632" text-anchor="start" class="s">Qwen 和 DeepSeek 各分配 70 个缺陷。双提示组覆盖 30 个适用缺陷，每个缺陷 6 个条件，MRR 先在有命中的条件间平均。</text>
+</svg>
