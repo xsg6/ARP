@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 830" width="1320" height="830" role="img" aria-labelledby="title desc">
+<title id="title">十个均匀位置与修改区域的相对位置</title>
+<desc id="desc">上图将每个位置按候选归入相同前缀、差异包围区或相同后缀。下图比较不同点数的直接覆盖率和候选对区分率。</desc>
+<rect width="1320" height="830" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">十个均匀位置与修改区域的相对位置</text>
+<text x="1290" y="42" text-anchor="end" class="s">Qwen2.5-Coder-1.5B  ·  4,077 条候选</text>
+<line x1="30" y1="61" x2="1290" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="32" y="101" text-anchor="start" class="h">A　每个位置实际落在哪里</text>
+<rect x="606" y="86" width="23" height="16" fill="#435f7b"/>
+<text x="639" y="101" text-anchor="start" class="s">相同前缀</text>
+<rect x="821" y="86" width="23" height="16" fill="#007574"/>
+<text x="854" y="101" text-anchor="start" class="s">差异包围区</text>
+<rect x="1052" y="86" width="23" height="16" fill="#d5e0e8"/>
+<text x="1085" y="101" text-anchor="start" class="s">相同后缀</text>
+<line x1="113" y1="405" x2="1270" y2="405" stroke="#d9e2e8" stroke-width="1" />
+<text x="95" y="411" text-anchor="end" class="n">0%</text>
+<line x1="113" y1="341.25" x2="1270" y2="341.25" stroke="#d9e2e8" stroke-width="1" />
+<text x="95" y="347.25" text-anchor="end" class="n">25%</text>
+<line x1="113" y1="277.5" x2="1270" y2="277.5" stroke="#d9e2e8" stroke-width="1" />
+<text x="95" y="283.5" text-anchor="end" class="n">50%</text>
+<line x1="113" y1="213.75" x2="1270" y2="213.75" stroke="#d9e2e8" stroke-width="1" />
+<text x="95" y="219.75" text-anchor="end" class="n">75%</text>
+<line x1="113" y1="150" x2="1270" y2="150" stroke="#d9e2e8" stroke-width="1" />
+<text x="95" y="156" text-anchor="end" class="n">100%</text>
+<rect x="137" y="164.0103016924209" width="74" height="240.9896983075791" fill="#435f7b"/>
+<rect x="137" y="150.25018395879323" width="74" height="13.760117733627668" fill="#007574"/>
+<rect x="137" y="150" width="74" height="0.2501839587932303" fill="#d5e0e8"/>
+<text x="174" y="433" text-anchor="middle" class="n">P1</text>
+<text x="174" y="464" text-anchor="middle" class="main">5.4%</text>
+<rect x="252" y="187.46504782928625" width="74" height="217.53495217071375" fill="#435f7b"/>
+<rect x="252" y="150.93818984547462" width="74" height="36.526857983811624" fill="#007574"/>
+<rect x="252" y="150" width="74" height="0.9381898454746137" fill="#d5e0e8"/>
+<text x="289" y="433" text-anchor="middle" class="n">P2</text>
+<text x="289" y="464" text-anchor="middle" class="main">14.3%</text>
+<rect x="367" y="222.6158940397351" width="74" height="182.3841059602649" fill="#435f7b"/>
+<rect x="367" y="151.25091979396615" width="74" height="71.36497424576895" fill="#007574"/>
+<rect x="367" y="150" width="74" height="1.2509197939661516" fill="#d5e0e8"/>
+<text x="404" y="433" text-anchor="middle" class="n">P3</text>
+<text x="404" y="464" text-anchor="middle" class="main">28.0%</text>
+<rect x="482" y="282.5974981604121" width="74" height="122.40250183958793" fill="#435f7b"/>
+<rect x="482" y="151.3760117733628" width="74" height="131.2214863870493" fill="#007574"/>
+<rect x="482" y="150.00000000000003" width="74" height="1.3760117733627668" fill="#d5e0e8"/>
+<text x="519" y="433" text-anchor="middle" class="n">P4</text>
+<text x="519" y="464" text-anchor="middle" class="main">51.5%</text>
+<rect x="597" y="353.2119205298013" width="74" height="51.788079470198674" fill="#435f7b"/>
+<rect x="597" y="156.504782928624" width="74" height="196.70713760117732" fill="#007574"/>
+<rect x="597" y="150" width="74" height="6.504782928623988" fill="#d5e0e8"/>
+<text x="634" y="433" text-anchor="middle" class="n">P5</text>
+<text x="634" y="464" text-anchor="middle" class="main">77.1%</text>
+<rect x="712" y="384.86019131714494" width="74" height="20.13980868285504" fill="#435f7b"/>
+<rect x="712" y="200.09933774834434" width="74" height="184.7608535688006" fill="#007574"/>
+<rect x="712" y="149.99999999999997" width="74" height="50.09933774834437" fill="#d5e0e8"/>
+<text x="749" y="433" text-anchor="middle" class="n">P6</text>
+<text x="749" y="464" text-anchor="middle" class="main">72.5%</text>
+<rect x="827" y="394.67991169977927" width="74" height="10.32008830022075" fill="#435f7b"/>
+<rect x="827" y="272.8403237674761" width="74" height="121.83958793230316" fill="#007574"/>
+<rect x="827" y="150" width="74" height="122.84032376747608" fill="#d5e0e8"/>
+<text x="864" y="433" text-anchor="middle" class="n">P7</text>
+<text x="864" y="464" text-anchor="middle" class="main">47.8%</text>
+<rect x="942" y="401.6850625459897" width="74" height="3.314937454010302" fill="#435f7b"/>
+<rect x="942" y="322.439293598234" width="74" height="79.2457689477557" fill="#007574"/>
+<rect x="942" y="149.99999999999997" width="74" height="172.439293598234" fill="#d5e0e8"/>
+<text x="979" y="433" text-anchor="middle" class="n">P8</text>
+<text x="979" y="464" text-anchor="middle" class="main">31.1%</text>
+<rect x="1057" y="404.68727005150845" width="74" height="0.3127299484915379" fill="#435f7b"/>
+<rect x="1057" y="356.2141280353201" width="74" height="48.473142016188376" fill="#007574"/>
+<rect x="1057" y="149.99999999999997" width="74" height="206.2141280353201" fill="#d5e0e8"/>
+<text x="1094" y="433" text-anchor="middle" class="n">P9</text>
+<text x="1094" y="464" text-anchor="middle" class="main">19.0%</text>
+<rect x="1172" y="405" width="74" height="0" fill="#435f7b"/>
+<rect x="1172" y="404.8123620309051" width="74" height="0.18763796909492272" fill="#007574"/>
+<rect x="1172" y="150.00000000000003" width="74" height="254.81236203090506" fill="#d5e0e8"/>
+<text x="1209" y="433" text-anchor="middle" class="n">P10</text>
+<text x="1209" y="464" text-anchor="middle" class="main">0.07%</text>
+<text x="28" y="464" text-anchor="start" class="s">区内占比</text>
+<line x1="30" y1="486" x2="1290" y2="486" stroke="#9baebd" stroke-width="1" />
+<text x="32" y="522" text-anchor="start" class="h">B　至少一个位置落在差异区内</text>
+<text x="819" y="522" text-anchor="start" class="h">C　同组内可区分的候选对</text>
+<text x="34" y="571" text-anchor="start" class="">末位</text>
+<line x1="135" y1="566" x2="620" y2="566" stroke="#e5ebf0" stroke-width="10" />
+<line x1="135" y1="566" x2="135.3568800588668" y2="566" stroke="#007574" stroke-width="10" />
+<circle cx="135.3568800588668" cy="566" r="5" fill="#007574" stroke="#007574" stroke-width="2"/>
+<text x="790" y="571" text-anchor="end" class="n">3  (0.07%)</text>
+<line x1="843" y1="566" x2="1041" y2="566" stroke="#e5ebf0" stroke-width="10" />
+<line x1="843" y1="566" x2="1036.2353656887929" y2="566" stroke="#435f7b" stroke-width="10" />
+<text x="1274" y="571" text-anchor="end" class="n">14,438 / 14,794   (97.6%)</text>
+<text x="34" y="617" text-anchor="start" class="">两点</text>
+<line x1="135" y1="612" x2="620" y2="612" stroke="#e5ebf0" stroke-width="10" />
+<line x1="135" y1="612" x2="509.48614177091" y2="612" stroke="#007574" stroke-width="10" />
+<circle cx="509.48614177091" cy="612" r="5" fill="#007574" stroke="#007574" stroke-width="2"/>
+<text x="790" y="617" text-anchor="end" class="n">3,148  (77.2%)</text>
+<line x1="843" y1="612" x2="1041" y2="612" stroke="#e5ebf0" stroke-width="10" />
+<line x1="843" y1="612" x2="1036.2353656887929" y2="612" stroke="#435f7b" stroke-width="10" />
+<text x="1274" y="617" text-anchor="end" class="n">14,438 / 14,794   (97.6%)</text>
+<text x="34" y="663" text-anchor="start" class="">五点</text>
+<line x1="135" y1="658" x2="620" y2="658" stroke="#e5ebf0" stroke-width="10" />
+<line x1="135" y1="658" x2="523.9992641648271" y2="658" stroke="#007574" stroke-width="10" />
+<circle cx="523.9992641648271" cy="658" r="5" fill="#007574" stroke="#007574" stroke-width="2"/>
+<text x="790" y="663" text-anchor="end" class="n">3,270  (80.2%)</text>
+<line x1="843" y1="658" x2="1041" y2="658" stroke="#e5ebf0" stroke-width="10" />
+<line x1="843" y1="658" x2="1036.2353656887929" y2="658" stroke="#435f7b" stroke-width="10" />
+<text x="1274" y="663" text-anchor="end" class="n">14,438 / 14,794   (97.6%)</text>
+<text x="34" y="709" text-anchor="start" class="main">十点</text>
+<line x1="135" y1="704" x2="620" y2="704" stroke="#e5ebf0" stroke-width="10" />
+<line x1="135" y1="704" x2="575.9847927397595" y2="704" stroke="#007574" stroke-width="10" />
+<circle cx="575.9847927397595" cy="704" r="5" fill="#007574" stroke="#007574" stroke-width="2"/>
+<text x="790" y="709" text-anchor="end" class="n">3,707  (90.9%)</text>
+<line x1="843" y1="704" x2="1041" y2="704" stroke="#e5ebf0" stroke-width="10" />
+<line x1="843" y1="704" x2="1036.2353656887929" y2="704" stroke="#435f7b" stroke-width="10" />
+<text x="1274" y="709" text-anchor="end" class="n">14,438 / 14,794   (97.6%)</text>
+<line x1="30" y1="739" x2="1290" y2="739" stroke="#9baebd" stroke-width="1" />
+<text x="34" y="772" text-anchor="start" class="s">按改后词元长度取十分位。两点为 P5 和 P10，五点为偶数点。只统计改后差异区非空的候选。</text>
+<text x="34" y="802" text-anchor="start" class="s">可区分指读取到的输入前缀或位置不同。末位已读过前文，直接落在差异区与读过改动是两个指标。</text>
+</svg>
