@@ -1,0 +1,354 @@
+{
+  "transfer": {
+    "counts": {
+      "defects4j_base": {
+        "empty": 10,
+        "flagged": 303,
+        "inputs": 4206,
+        "missing": 1,
+        "old_inputs": 594,
+        "pools": 478,
+        "same": 233,
+        "unique": 4780
+      },
+      "defects4j_fft": {
+        "empty": 10,
+        "flagged": 596,
+        "inputs": 3792,
+        "missing": 1,
+        "old_inputs": 1221,
+        "pools": 478,
+        "same": 593,
+        "unique": 4780
+      },
+      "defects4j_lora": {
+        "empty": 10,
+        "flagged": 732,
+        "inputs": 4094,
+        "missing": 1,
+        "old_inputs": 1197,
+        "pools": 478,
+        "same": 378,
+        "unique": 4780
+      },
+      "gitbugjava_base": {
+        "empty": 5,
+        "flagged": 90,
+        "inputs": 768,
+        "missing": 0,
+        "old_inputs": 79,
+        "pools": 85,
+        "same": 36,
+        "unique": 850
+      },
+      "gitbugjava_fft": {
+        "empty": 6,
+        "flagged": 69,
+        "inputs": 695,
+        "missing": 0,
+        "old_inputs": 224,
+        "pools": 84,
+        "same": 106,
+        "unique": 840
+      },
+      "gitbugjava_lora": {
+        "flagged": 220,
+        "inputs": 783,
+        "missing": 0,
+        "old_inputs": 204,
+        "pools": 90,
+        "same": 63,
+        "unique": 900
+      },
+      "humanevaljava_base": {
+        "flagged": 41,
+        "inputs": 1202,
+        "missing": 0,
+        "old_inputs": 313,
+        "pools": 162,
+        "same": 59,
+        "unique": 1620
+      },
+      "humanevaljava_fft": {
+        "flagged": 36,
+        "inputs": 1231,
+        "missing": 0,
+        "old_inputs": 616,
+        "pools": 162,
+        "same": 74,
+        "unique": 1620
+      },
+      "humanevaljava_lora": {
+        "flagged": 16,
+        "inputs": 1349,
+        "missing": 0,
+        "old_inputs": 656,
+        "pools": 162,
+        "same": 62,
+        "unique": 1620
+      }
+    },
+    "domain": "30bce6bf9c4b05d0af84a9aaea754394cda693d743513a4ae2aa47855f153b71",
+    "new": "ee6429b4444af4f274973b15230b9590526402390a3f6c4670d65b649ff1ce7d",
+    "new_domain": "c296b4c6bb5b329d3bfa5719564f103c24a6cd82379789d9ad9e9014c260ced0",
+    "novel": 10786,
+    "reused": 2733,
+    "side": "4a748398f1e4e470a17bc3d034d3ee4693355f7ae0b03df5282f9691f3aeda4e",
+    "source": "bc9a713dde60a841437714bd534bd28cb90fc202debe5c44cc6137112f5e56b8",
+    "windows": 13519
+  },
+  "upstream": {
+    "cohorts": {
+      "defects4j": {
+        "base": {
+          "counts": {
+            "absent": 0,
+            "blank": 0,
+            "empty": 10,
+            "execution_records": 4780,
+            "extra": 347,
+            "layers": 478,
+            "missing_original": 1,
+            "no_field": 0,
+            "no_generation": 10,
+            "outside_with_output": 9,
+            "pools": 478,
+            "positions": 4780,
+            "records": 835,
+            "retained": 4780,
+            "roster": 488,
+            "unique": 4780,
+            "unique_executed": 4780
+          },
+          "final": "a09e4e26e0d9a1619cb03a0c776a53ba518e7f578544e4ed9879969e93f5905b",
+          "inputs": "b6db617a36a5cabf19c3c77c4f4a034b0495cc424bb5ef1c1682b903667680d4",
+          "original": "ff04b67de1c5a3b990f37ba0a993927fca64fe8c1a80b0eb22cae903696bf11e"
+        },
+        "fft": {
+          "counts": {
+            "absent": 0,
+            "blank": 0,
+            "empty": 10,
+            "execution_records": 4780,
+            "extra": 347,
+            "layers": 478,
+            "missing_original": 1,
+            "no_field": 0,
+            "no_generation": 10,
+            "outside_with_output": 9,
+            "pools": 478,
+            "positions": 4780,
+            "records": 835,
+            "retained": 4780,
+            "roster": 488,
+            "unique": 4780,
+            "unique_executed": 4780
+          },
+          "final": "585f5f31f5ba324b282fc0f564c07edda452d7ba597968d04f45ff05772e1a2d",
+          "inputs": "33297d680dcd2cbdeee6d88b1a42f9276437a3fef4231820278e0ded743750da",
+          "original": "033b42f283116b5ef19d9093503a13c7af10aec5cae7f94e204f003a57fde079"
+        },
+        "lora": {
+          "counts": {
+            "absent": 5,
+            "blank": 0,
+            "empty": 10,
+            "execution_records": 4780,
+            "extra": 9,
+            "layers": 478,
+            "missing_original": 1,
+            "no_field": 5,
+            "no_generation": 5,
+            "outside_with_output": 9,
+            "pools": 478,
+            "positions": 4780,
+            "records": 492,
+            "retained": 4780,
+            "roster": 488,
+            "unique": 4780,
+            "unique_executed": 4780
+          },
+          "final": "2c0e7d3498583bc2742e34512e39677d6695edca55b582006850fea50f40b5fa",
+          "inputs": "703bb696897bf1e15bd25c51d77153f42fcf94b7cf290248881dc80fe9c477ab",
+          "original": "a5db4e22291705d317f18235dd8b8eaee5cddac0d304f5edf38184e307b1b82d"
+        }
+      },
+      "gitbugjava": {
+        "base": {
+          "counts": {
+            "absent": 0,
+            "blank": 0,
+            "empty": 5,
+            "execution_records": 840,
+            "extra": 109,
+            "layers": 85,
+            "missing_execution_pools": 1,
+            "missing_original": 0,
+            "no_field": 0,
+            "no_generation": 5,
+            "outside_with_output": 5,
+            "pools": 85,
+            "positions": 850,
+            "records": 199,
+            "retained": 850,
+            "roster": 90,
+            "unique": 850,
+            "unique_executed": 840
+          },
+          "final": "2eb114fdbae83bf5221579fc65b1ef369a4b571782a10bbc8b516df27986392e",
+          "inputs": "d4e2b071a4c3337d62f09390949802edd6ab202ed166580c71a3d8854e1e72b7",
+          "original": "bc27f70ac8e071777545b42031e362e884ab0ae311986200266feed61840040e"
+        },
+        "fft": {
+          "counts": {
+            "absent": 0,
+            "blank": 0,
+            "empty": 6,
+            "execution_records": 830,
+            "extra": 0,
+            "layers": 84,
+            "missing_execution_pools": 1,
+            "missing_original": 0,
+            "no_field": 0,
+            "no_generation": 6,
+            "outside_with_output": 0,
+            "pools": 84,
+            "positions": 840,
+            "records": 90,
+            "retained": 840,
+            "roster": 90,
+            "unique": 840,
+            "unique_executed": 830
+          },
+          "final": "637afd33ec97ef508a92e2864d48365acdd858b9bdd7014b050c9fbc91fa0eac",
+          "inputs": "e18701c577177123e12f1513bae919cb390418d5def2595ee87871252f931113",
+          "original": "aecc11eec8da43f57ddb1cca8ad79a36d2eb084a1a042817728ca2ac35c81ad7"
+        },
+        "lora": {
+          "counts": {
+            "absent": 0,
+            "blank": 0,
+            "execution_records": 890,
+            "extra": 0,
+            "layers": 90,
+            "missing_execution_pools": 1,
+            "missing_original": 0,
+            "no_field": 0,
+            "no_generation": 0,
+            "outside_with_output": 0,
+            "pools": 90,
+            "positions": 900,
+            "records": 90,
+            "retained": 900,
+            "roster": 90,
+            "unique": 900,
+            "unique_executed": 890
+          },
+          "final": "c122a0bcd685d3f061a545acc8d51d867f8f216544a8d6ed9c11c32fe13f2c91",
+          "inputs": "e1ab6a9eb8b0d5965962374423ab2a29aebec99ac3533d20b7af99f852e1633b",
+          "original": "489adc908a50328bdc6c2ecff2a2b3b1e2c0153a6cca703b38b61c7067153967"
+        }
+      },
+      "humanevaljava": {
+        "base": {
+          "counts": {
+            "absent": 0,
+            "blank": 0,
+            "execution_records": 1620,
+            "extra": 1,
+            "layers": 162,
+            "missing_original": 0,
+            "no_field": 0,
+            "no_generation": 0,
+            "outside_with_output": 1,
+            "pools": 162,
+            "positions": 1620,
+            "records": 163,
+            "retained": 1620,
+            "roster": 162,
+            "unique": 1620,
+            "unique_executed": 1620
+          },
+          "final": "b82b050fd8b5b81a01ddbcd0d58df7e89dc10886d08066841cb81b80f6da7360",
+          "inputs": "7bdb4b705f52d3f9b2ec411fc91e9094a67505ce892d9510591e35a05d9d7850",
+          "original": "cc776adb6374c1753e077c758db2ffc07d9aa859a4a2a6aa25378e87249ef2d6"
+        },
+        "fft": {
+          "counts": {
+            "absent": 0,
+            "blank": 0,
+            "execution_records": 1620,
+            "extra": 1,
+            "layers": 162,
+            "missing_original": 0,
+            "no_field": 0,
+            "no_generation": 0,
+            "outside_with_output": 1,
+            "pools": 162,
+            "positions": 1620,
+            "records": 163,
+            "retained": 1620,
+            "roster": 162,
+            "unique": 1620,
+            "unique_executed": 1620
+          },
+          "final": "a65923d9c6707750e26e18af2d08d5a1788ae1f30a337fede3aeb6e42572f3d3",
+          "inputs": "aa2bed0e604188eae5114d7e33e3c6038dc617df14b0bec92956156ca0097fb8",
+          "original": "9b8e0d1292fc93564396d97852e59e7809374202310a49f467cca47a9a2b13d3"
+        },
+        "lora": {
+          "counts": {
+            "absent": 0,
+            "blank": 0,
+            "execution_records": 1620,
+            "extra": 1,
+            "layers": 162,
+            "missing_original": 0,
+            "no_field": 0,
+            "no_generation": 0,
+            "outside_with_output": 1,
+            "pools": 162,
+            "positions": 1620,
+            "records": 163,
+            "retained": 1620,
+            "roster": 162,
+            "unique": 1620,
+            "unique_executed": 1620
+          },
+          "final": "f16f79d7fb45ddaa0561160ca74392b22d5d226716e716005abe53c355c950f2",
+          "inputs": "dba490f08ac58c3ad7471a1cff85fc13302a4129ee45a6a8ac631851fbabd84c",
+          "original": "75bf3b472444662fa8bc02a35154470ed363d650964c09fff16120d7e2f10341"
+        }
+      }
+    },
+    "plan": "6f2b3511d408c51e61bae96ad0a3c3b93c65d45e2fcc3e9696b5057cc8e2ac8b"
+  },
+  "objects": {
+    "evaluation_defects4j_deepseek_base": "816dca92ef5c1825ca680f601975e00f777a95c4",
+    "evaluation_defects4j_deepseek_fft": "10a1052b863952a2e61fe04bec401bf2d1b7d8cf",
+    "evaluation_defects4j_deepseek_lora": "2823789a7a9b491fbe5196ddaa11f63728def6d8",
+    "evaluation_gitbugjava_deepseek_base": "8db2a915f87655b7171c705267f50093d813a317",
+    "evaluation_gitbugjava_deepseek_fft": "7a8add4a1d73f649e9536b39a6c0d4cb9a8a8207",
+    "evaluation_gitbugjava_deepseek_lora": "b9499e0c54b9128dc542b12b0f2c4425dc0729bb",
+    "evaluation_humanevaljava_deepseek_base": "d2a1093900aab57496f3eb53311873e560398c64",
+    "evaluation_humanevaljava_deepseek_fft": "a415ae5d23224d5e779a63384b110aa0a5537256",
+    "evaluation_humanevaljava_deepseek_lora": "0762f4340951632e1c082f6f4e1ce7058f4b26aa",
+    "evaluation_defects4j_deepseek_base_martin": "5d61bae2cbcf97f4fe96a0c24fb5a6b745fae73e",
+    "evaluation_defects4j_deepseek_fft_martin": "422c8212c5f53d0a4c673cf5225e8b6dfb98a601",
+    "evaluation_defects4j_deepseek_lora_martin": "a5695c74b185fa26458114db23f73492f57d63d4",
+    "evaluation_gitbugjava_deepseek_base_martin": "115e0413e97d5ed55f522e51468747a6796b906c",
+    "evaluation_gitbugjava_deepseek_fft_martin": "37a9cdc7162a38dd57cab7d7bb87aaf6ee525df9",
+    "evaluation_gitbugjava_deepseek_lora_martin": "afdba658e94f78c61d55be7d8d965cf2eb8c8bb8",
+    "evaluation_humanevaljava_deepseek_base_martin": "9dc170f639b99373d230f7bf0f158243e4491603",
+    "evaluation_humanevaljava_deepseek_fft_martin": "bd5f84b30aecf1b81a442cfe48137160077d1003",
+    "evaluation_humanevaljava_deepseek_lora_martin": "535b405af7f2c2a48628fc529275887991c1049f"
+  },
+  "commit": "cb0ab37b3522d92a25d0b3c9a2a9bf6bc2e1059f",
+  "inputs": "bc9a713dde60a841437714bd534bd28cb90fc202debe5c44cc6137112f5e56b8",
+  "unlabelled": "e85a0265b3429ca63d6c69822d8fba1cbd23819f4dab891e2e624ce550b9f9ce",
+  "plans": {
+    "source": "6f2b3511d408c51e61bae96ad0a3c3b93c65d45e2fcc3e9696b5057cc8e2ac8b",
+    "scope": "411f6e4c1a1ab51328099fc854d28b30eb24dcbbfb94de2539d27eecd64633c6",
+    "transfer": "f73d5fc4ed52110c908d841d18d7e44d3ba27b7c0b05eda058babd320238882b"
+  }
+}
