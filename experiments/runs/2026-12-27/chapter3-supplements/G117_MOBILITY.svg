@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 739" width="1320" height="739" role="img" aria-labelledby="title desc">
+<title id="title">G117　固定修改量后，哪些名次发生了变化</title>
+<desc id="desc">固定每个位置的风险组和修改量，十位置重排在 Qwen 的 7 个有目标缺陷中没有改变首次命中，在 DeepSeek 的 5 个中 1 个退后。</desc>
+<rect width="1320" height="739" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">G117　固定修改量后，哪些名次发生了变化</text>
+<text x="1290" y="42" text-anchor="end" class="s">四个开发项目　|　4,206 个候选　|　320 个池</text>
+<line x1="30" y1="61" x2="1290" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="30" y="99" text-anchor="start" class="h">A　已知正确补丁的平均倒数排名</text>
+<line x1="30" y1="115" x2="1290" y2="115" stroke="#d9e2e8" stroke-width="1" />
+<text x="407" y="145" text-anchor="middle" class="h">Qwen　7 个缺陷</text>
+<line x1="314" y1="158" x2="314" y2="404" stroke="#cedae1" stroke-width="1" />
+<text x="314" y="427" text-anchor="middle" class="n">0</text>
+<line x1="414" y1="158" x2="414" y2="404" stroke="#cedae1" stroke-width="1" />
+<text x="414" y="427" text-anchor="middle" class="n">0.5</text>
+<line x1="514" y1="158" x2="514" y2="404" stroke="#cedae1" stroke-width="1" />
+<text x="514" y="427" text-anchor="middle" class="n">1</text>
+<text x="31" y="183" text-anchor="start" class="">上下文分组后原顺序</text>
+<line x1="314" y1="177" x2="499.71428572" y2="177" stroke="#7d929f" stroke-width="3" />
+<circle cx="499.71428572" cy="177" r="4.3" fill="#7d929f" stroke="#7d929f" stroke-width="2"/>
+<text x="577" y="183" text-anchor="end" class="n">0.9286</text>
+<text x="31" y="225" text-anchor="start" class="">直接用十位置融合</text>
+<line x1="314" y1="219" x2="499.71428572" y2="219" stroke="#7d929f" stroke-width="3" />
+<circle cx="499.71428572" cy="219" r="4.3" fill="#7d929f" stroke="#7d929f" stroke-width="2"/>
+<text x="577" y="225" text-anchor="end" class="n">0.9286</text>
+<text x="31" y="267" text-anchor="start" class="">最小修改优先</text>
+<line x1="314" y1="261" x2="428.08163265999997" y2="261" stroke="#7d929f" stroke-width="3" />
+<circle cx="428.08163265999997" cy="261" r="4.3" fill="#7d929f" stroke="#7d929f" stroke-width="2"/>
+<text x="577" y="267" text-anchor="end" class="n">0.5704</text>
+<text x="31" y="309" text-anchor="start" class="">修改量分位</text>
+<line x1="314" y1="303" x2="485.42857142" y2="303" stroke="#2e5984" stroke-width="3" />
+<circle cx="485.42857142" cy="303" r="4.3" fill="#2e5984" stroke="#2e5984" stroke-width="2"/>
+<text x="577" y="309" text-anchor="end" class="n">0.8571</text>
+<text x="31" y="351" text-anchor="start" class="">同量内用末位重排</text>
+<line x1="314" y1="345" x2="480.66666666000003" y2="345" stroke="#7d929f" stroke-width="3" />
+<circle cx="480.66666666000003" cy="345" r="4.3" fill="#7d929f" stroke="#7d929f" stroke-width="2"/>
+<text x="577" y="351" text-anchor="end" class="n">0.8333</text>
+<text x="31" y="393" text-anchor="start" class="main">同量内用十位置重排</text>
+<line x1="314" y1="387" x2="485.42857142" y2="387" stroke="#006665" stroke-width="3" />
+<circle cx="485.42857142" cy="387" r="4.3" fill="#006665" stroke="#006665" stroke-width="2"/>
+<text x="577" y="393" text-anchor="end" class="main">0.8571</text>
+<text x="760" y="145" text-anchor="middle" class="h">DeepSeek　5 个缺陷</text>
+<line x1="667" y1="158" x2="667" y2="404" stroke="#cedae1" stroke-width="1" />
+<text x="667" y="427" text-anchor="middle" class="n">0</text>
+<line x1="767" y1="158" x2="767" y2="404" stroke="#cedae1" stroke-width="1" />
+<text x="767" y="427" text-anchor="middle" class="n">0.5</text>
+<line x1="867" y1="158" x2="867" y2="404" stroke="#cedae1" stroke-width="1" />
+<text x="867" y="427" text-anchor="middle" class="n">1</text>
+<line x1="667" y1="177" x2="827" y2="177" stroke="#7d929f" stroke-width="3" />
+<circle cx="827" cy="177" r="4.3" fill="#7d929f" stroke="#7d929f" stroke-width="2"/>
+<text x="930" y="183" text-anchor="end" class="n">0.8000</text>
+<line x1="667" y1="219" x2="800.33333334" y2="219" stroke="#7d929f" stroke-width="3" />
+<circle cx="800.33333334" cy="219" r="4.3" fill="#7d929f" stroke="#7d929f" stroke-width="2"/>
+<text x="930" y="225" text-anchor="end" class="n">0.6667</text>
+<line x1="667" y1="261" x2="782.71428572" y2="261" stroke="#7d929f" stroke-width="3" />
+<circle cx="782.71428572" cy="261" r="4.3" fill="#7d929f" stroke="#7d929f" stroke-width="2"/>
+<text x="930" y="267" text-anchor="end" class="n">0.5786</text>
+<line x1="667" y1="303" x2="820.3333333400001" y2="303" stroke="#2e5984" stroke-width="3" />
+<circle cx="820.3333333400001" cy="303" r="4.3" fill="#2e5984" stroke="#2e5984" stroke-width="2"/>
+<text x="930" y="309" text-anchor="end" class="n">0.7667</text>
+<line x1="667" y1="345" x2="800.33333334" y2="345" stroke="#7d929f" stroke-width="3" />
+<circle cx="800.33333334" cy="345" r="4.3" fill="#7d929f" stroke="#7d929f" stroke-width="2"/>
+<text x="930" y="351" text-anchor="end" class="n">0.6667</text>
+<line x1="667" y1="387" x2="800.33333334" y2="387" stroke="#006665" stroke-width="3" />
+<circle cx="800.33333334" cy="387" r="4.3" fill="#006665" stroke="#006665" stroke-width="2"/>
+<text x="930" y="393" text-anchor="end" class="main">0.6667</text>
+<text x="1113" y="145" text-anchor="middle" class="h">双提示　5 个缺陷</text>
+<line x1="1020" y1="158" x2="1020" y2="404" stroke="#cedae1" stroke-width="1" />
+<text x="1020" y="427" text-anchor="middle" class="n">0</text>
+<line x1="1120" y1="158" x2="1120" y2="404" stroke="#cedae1" stroke-width="1" />
+<text x="1120" y="427" text-anchor="middle" class="n">0.5</text>
+<line x1="1220" y1="158" x2="1220" y2="404" stroke="#cedae1" stroke-width="1" />
+<text x="1220" y="427" text-anchor="middle" class="n">1</text>
+<line x1="1020" y1="177" x2="1193.33333334" y2="177" stroke="#7d929f" stroke-width="3" />
+<circle cx="1193.33333334" cy="177" r="4.3" fill="#7d929f" stroke="#7d929f" stroke-width="2"/>
+<text x="1283" y="183" text-anchor="end" class="n">0.8667</text>
+<line x1="1020" y1="219" x2="1116.66666666" y2="219" stroke="#7d929f" stroke-width="3" />
+<circle cx="1116.66666666" cy="219" r="4.3" fill="#7d929f" stroke="#7d929f" stroke-width="2"/>
+<text x="1283" y="225" text-anchor="end" class="n">0.4833</text>
+<line x1="1020" y1="261" x2="1130" y2="261" stroke="#7d929f" stroke-width="3" />
+<circle cx="1130" cy="261" r="4.3" fill="#7d929f" stroke="#7d929f" stroke-width="2"/>
+<text x="1283" y="267" text-anchor="end" class="n">0.5500</text>
+<line x1="1020" y1="303" x2="1130" y2="303" stroke="#2e5984" stroke-width="3" />
+<circle cx="1130" cy="303" r="4.3" fill="#2e5984" stroke="#2e5984" stroke-width="2"/>
+<text x="1283" y="309" text-anchor="end" class="n">0.5500</text>
+<line x1="1020" y1="345" x2="1130" y2="345" stroke="#7d929f" stroke-width="3" />
+<circle cx="1130" cy="345" r="4.3" fill="#7d929f" stroke="#7d929f" stroke-width="2"/>
+<text x="1283" y="351" text-anchor="end" class="n">0.5500</text>
+<line x1="1020" y1="387" x2="1130" y2="387" stroke="#006665" stroke-width="3" />
+<circle cx="1130" cy="387" r="4.3" fill="#006665" stroke="#006665" stroke-width="2"/>
+<text x="1283" y="393" text-anchor="end" class="main">0.5500</text>
+<text x="30" y="469" text-anchor="start" class="h">B　十位置重排相对修改量分位的作用范围</text>
+<line x1="30" y1="482" x2="1290" y2="482" stroke="#d9e2e8" stroke-width="1" />
+<text x="30" y="510" text-anchor="start" class="s">生成档案</text>
+<text x="393" y="510" text-anchor="end" class="s">可调整候选池</text>
+<text x="590" y="510" text-anchor="end" class="s">实际换位池</text>
+<text x="808" y="510" text-anchor="end" class="s">换位项数</text>
+<text x="1071" y="510" text-anchor="end" class="s">有已知目标且换位的缺陷</text>
+<text x="1290" y="510" text-anchor="end" class="s">首命中名次变化的缺陷</text>
+<text x="30" y="546" text-anchor="start" class="">Qwen</text>
+<text x="393" y="546" text-anchor="end" class="n">61 / 70</text>
+<text x="590" y="546" text-anchor="end" class="n">24</text>
+<text x="808" y="546" text-anchor="end" class="n">76</text>
+<text x="1071" y="546" text-anchor="end" class="n">2</text>
+<text x="1290" y="546" text-anchor="end" class="n">0</text>
+<text x="30" y="582" text-anchor="start" class="">DeepSeek</text>
+<text x="393" y="582" text-anchor="end" class="n">55 / 70</text>
+<text x="590" y="582" text-anchor="end" class="n">19</text>
+<text x="808" y="582" text-anchor="end" class="n">48</text>
+<text x="1071" y="582" text-anchor="end" class="n">2</text>
+<text x="1290" y="582" text-anchor="end" class="n">1</text>
+<text x="30" y="618" text-anchor="start" class="">双提示</text>
+<text x="393" y="618" text-anchor="end" class="n">159 / 180</text>
+<text x="590" y="618" text-anchor="end" class="n">52</text>
+<text x="808" y="618" text-anchor="end" class="n">156</text>
+<text x="1071" y="618" text-anchor="end" class="n">2</text>
+<text x="1290" y="618" text-anchor="end" class="n">0</text>
+<line x1="30" y1="638" x2="1290" y2="638" stroke="#8193a0" stroke-width="1" />
+<text x="30" y="674" text-anchor="start" class="s">上下文分组先考虑语法风险和预测编译组。Qwen、DeepSeek 组内使用轻量分，双提示使用束序。双提示无轻量概率，修改量分位沿用最小修改。</text>
+<text x="30" y="711" text-anchor="start" class="s">固定每个名次所属的风险组和修改量，再按既有语义融合顺序重排。双提示在同缺陷的可评价组合内先求均值，随后按缺陷平均。</text>
+</svg>
