@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1308 885" width="1308" height="885" role="img" aria-labelledby="title desc">
+<title id="title">冻结语义方向在完整生成池中的排序表现</title>
+<desc id="desc">固定原序、未变项后置与语法条件，比较单末位与十位置的配对差。</desc>
+<rect width="1308" height="885" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">冻结语义方向在完整生成池中的排序表现</text>
+<text x="1278" y="42" text-anchor="end" class="s">第三章   ·   G126 / G128    |    144 个有已知正确候选的缺陷</text>
+<line x1="30" y1="61" x2="1278" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="30" y="104" text-anchor="start" class="h">A     首个已知正确补丁的平均倒数排名</text>
+<text x="1275" y="104" text-anchor="end" class="s">同池比较    ·    保留全部失败候选</text>
+<text x="302" y="142" text-anchor="middle" class="n">0.500</text>
+<line x1="302" y1="152" x2="302" y2="465" stroke="#d9e2e8" stroke-width="1" />
+<text x="447.50000000000017" y="142" text-anchor="middle" class="n">0.550</text>
+<line x1="447.50000000000017" y1="152" x2="447.50000000000017" y2="465" stroke="#d9e2e8" stroke-width="1" />
+<text x="593" y="142" text-anchor="middle" class="n">0.600</text>
+<line x1="593" y1="152" x2="593" y2="465" stroke="#d9e2e8" stroke-width="1" />
+<text x="738.4999999999999" y="142" text-anchor="middle" class="n">0.650</text>
+<line x1="738.4999999999999" y1="152" x2="738.4999999999999" y2="465" stroke="#d9e2e8" stroke-width="1" />
+<text x="884" y="142" text-anchor="middle" class="n">0.700</text>
+<line x1="884" y1="152" x2="884" y2="465" stroke="#d9e2e8" stroke-width="1" />
+<text x="969" y="142" text-anchor="middle" class="s">MRR</text>
+<text x="1090" y="142" text-anchor="middle" class="s">首位命中</text>
+<text x="1220" y="142" text-anchor="middle" class="s">前五命中</text>
+<text x="32" y="185" text-anchor="start" class="">原生成次序</text>
+<text x="969" y="185" text-anchor="middle" class="n">0.6108</text>
+<text x="1090" y="185" text-anchor="middle" class="n">64</text>
+<text x="1220" y="185" text-anchor="middle" class="n">124</text>
+<circle cx="624.4432044590001" cy="179" r="5" fill="#fff" stroke="#788793" stroke-width="2"/>
+<line x1="30" y1="198" x2="1275" y2="198" stroke="#c3d2d9" stroke-width="1" />
+<text x="32" y="228" text-anchor="start" class="">未变项后置</text>
+<text x="969" y="228" text-anchor="middle" class="n">0.6425</text>
+<text x="1090" y="228" text-anchor="middle" class="n">70</text>
+<text x="1220" y="228" text-anchor="middle" class="n">126</text>
+<circle cx="716.623677203" cy="222" r="5" fill="#fff" stroke="#788793" stroke-width="2"/>
+<text x="32" y="271" text-anchor="start" class="">　＋ 末位融合</text>
+<text x="969" y="271" text-anchor="middle" class="n">0.5678</text>
+<text x="1090" y="271" text-anchor="middle" class="n">54</text>
+<text x="1220" y="271" text-anchor="middle" class="n">126</text>
+<line x1="716.623677203" y1="249" x2="716.623677203" y2="281" stroke="#788793" stroke-width="1.25" stroke-dasharray="3 3"/>
+<line x1="716.623677203" y1="265" x2="499.40815135699995" y2="265" stroke="#185a79" stroke-width="2.5" />
+<circle cx="499.40815135699995" cy="265" r="5" fill="#185a79" stroke="#185a79" stroke-width="2"/>
+<text x="32" y="314" text-anchor="start" class="main">　＋ 十位置融合</text>
+<text x="969" y="314" text-anchor="middle" class="n">0.5534</text>
+<text x="1090" y="314" text-anchor="middle" class="n">52</text>
+<text x="1220" y="314" text-anchor="middle" class="n">127</text>
+<line x1="716.623677203" y1="292" x2="716.623677203" y2="324" stroke="#788793" stroke-width="1.25" stroke-dasharray="3 3"/>
+<line x1="716.623677203" y1="308" x2="457.3315144430002" y2="308" stroke="#006965" stroke-width="2.5" />
+<circle cx="457.3315144430002" cy="308" r="7" fill="#006965" stroke="#006965" stroke-width="2"/>
+<line x1="30" y1="341" x2="1275" y2="341" stroke="#c3d2d9" stroke-width="1" />
+<text x="32" y="371" text-anchor="start" class="">未变项和语法风险后置</text>
+<text x="969" y="371" text-anchor="middle" class="n">0.6526</text>
+<text x="1090" y="371" text-anchor="middle" class="n">72</text>
+<text x="1220" y="371" text-anchor="middle" class="n">127</text>
+<circle cx="745.9257606980001" cy="365" r="5" fill="#fff" stroke="#788793" stroke-width="2"/>
+<text x="32" y="414" text-anchor="start" class="">　＋ 末位融合</text>
+<text x="969" y="414" text-anchor="middle" class="n">0.5742</text>
+<text x="1090" y="414" text-anchor="middle" class="n">55</text>
+<text x="1220" y="414" text-anchor="middle" class="n">127</text>
+<line x1="745.9257606980001" y1="392" x2="745.9257606980001" y2="424" stroke="#788793" stroke-width="1.25" stroke-dasharray="3 3"/>
+<line x1="745.9257606980001" y1="408" x2="517.9324570850001" y2="408" stroke="#185a79" stroke-width="2.5" />
+<circle cx="517.9324570850001" cy="408" r="5" fill="#185a79" stroke="#185a79" stroke-width="2"/>
+<text x="32" y="457" text-anchor="start" class="main">　＋ 十位置融合</text>
+<text x="969" y="457" text-anchor="middle" class="n">0.5708</text>
+<text x="1090" y="457" text-anchor="middle" class="n">55</text>
+<text x="1220" y="457" text-anchor="middle" class="n">129</text>
+<line x1="745.9257606980001" y1="435" x2="745.9257606980001" y2="467" stroke="#788793" stroke-width="1.25" stroke-dasharray="3 3"/>
+<line x1="745.9257606980001" y1="451" x2="507.996693056" y2="451" stroke="#006965" stroke-width="2.5" />
+<circle cx="507.996693056" cy="451" r="7" fill="#006965" stroke="#006965" stroke-width="2"/>
+<line x1="30" y1="491" x2="1275" y2="491" stroke="#90a3b1" stroke-width="1" />
+<text x="30" y="528" text-anchor="start" class="h">B     十位置融合与预先指定对照的 MRR 差</text>
+<text x="1275" y="528" text-anchor="end" class="s">有利于对照    ←    0    →    有利于十位置</text>
+<text x="350" y="570" text-anchor="middle" class="n">-0.16</text>
+<line x1="350" y1="580" x2="350" y2="755" stroke="#d9e2e8" stroke-width="1" />
+<text x="468" y="570" text-anchor="middle" class="n">-0.08</text>
+<line x1="468" y1="580" x2="468" y2="755" stroke="#d9e2e8" stroke-width="1" />
+<text x="586" y="570" text-anchor="middle" class="n">0.00</text>
+<line x1="586" y1="580" x2="586" y2="755" stroke="#546571" stroke-width="1.75" />
+<text x="704" y="570" text-anchor="middle" class="n">+0.08</text>
+<line x1="704" y1="580" x2="704" y2="755" stroke="#d9e2e8" stroke-width="1" />
+<text x="822" y="570" text-anchor="middle" class="n">+0.16</text>
+<line x1="822" y1="580" x2="822" y2="755" stroke="#d9e2e8" stroke-width="1" />
+<text x="970" y="570" text-anchor="middle" class="s">差值  [95% 区间]</text>
+<text x="1205" y="570" text-anchor="middle" class="s">胜 / 平 / 负</text>
+<text x="32" y="612" text-anchor="start" class="">未变项后置　相对末位</text>
+<line x1="469.464919555" y1="606" x2="662.379863935" y2="606" stroke="#9a481e" stroke-width="2.5" />
+<line x1="469.464919555" y1="600" x2="469.464919555" y2="612" stroke="#9a481e" stroke-width="2" />
+<line x1="662.379863935" y1="600" x2="662.379863935" y2="612" stroke="#9a481e" stroke-width="2" />
+<circle cx="564.672495035" cy="606" r="5" fill="#9a481e" stroke="#9a481e" stroke-width="2"/>
+<text x="970" y="612" text-anchor="middle" class="n">-0.0145  [-0.0790, +0.0518]</text>
+<text x="1205" y="612" text-anchor="middle" class="n">50 / 44 / 50</text>
+<text x="32" y="655" text-anchor="start" class="">未变项后置　相对轻量次序</text>
+<line x1="364.01022378" y1="649" x2="543.2393077950001" y2="649" stroke="#9a481e" stroke-width="2.5" />
+<line x1="364.01022378" y1="643" x2="364.01022378" y2="655" stroke="#9a481e" stroke-width="2" />
+<line x1="543.2393077950001" y1="643" x2="543.2393077950001" y2="655" stroke="#9a481e" stroke-width="2" />
+<circle cx="454.5718419" cy="649" r="5" fill="#9a481e" stroke="#9a481e" stroke-width="2"/>
+<text x="970" y="655" text-anchor="middle" class="n">-0.0891  [-0.1505, -0.0290]</text>
+<text x="1205" y="655" text-anchor="middle" class="n">39 / 52 / 53</text>
+<text x="32" y="698" text-anchor="start" class="">双重分组　　相对末位</text>
+<line x1="486.58951999" y1="692" x2="676.8786650925" y2="692" stroke="#9a481e" stroke-width="2.5" />
+<line x1="486.58951999" y1="686" x2="486.58951999" y2="698" stroke="#9a481e" stroke-width="2" />
+<line x1="676.8786650925" y1="686" x2="676.8786650925" y2="698" stroke="#9a481e" stroke-width="2" />
+<circle cx="580.9638309475" cy="692" r="5" fill="#9a481e" stroke="#9a481e" stroke-width="2"/>
+<text x="970" y="698" text-anchor="middle" class="n">-0.0034  [-0.0674, +0.0616]</text>
+<text x="1205" y="698" text-anchor="middle" class="n">51 / 45 / 48</text>
+<text x="32" y="741" text-anchor="start" class="">双重分组　　相对轻量次序</text>
+<line x1="377.6757605625" y1="735" x2="552.5921929675" y2="735" stroke="#9a481e" stroke-width="2.5" />
+<line x1="377.6757605625" y1="729" x2="377.6757605625" y2="741" stroke="#9a481e" stroke-width="2" />
+<line x1="552.5921929675" y1="729" x2="552.5921929675" y2="741" stroke="#9a481e" stroke-width="2" />
+<circle cx="465.4002150025" cy="735" r="5" fill="#9a481e" stroke="#9a481e" stroke-width="2"/>
+<text x="970" y="741" text-anchor="middle" class="n">-0.0818  [-0.1412, -0.0226]</text>
+<text x="1205" y="741" text-anchor="middle" class="n">37 / 57 / 50</text>
+<line x1="30" y1="779" x2="1275" y2="779" stroke="#d9e2e8" stroke-width="1" />
+<text x="30" y="813" text-anchor="start" class="s">上图虚线为各分组下的原组内次序。下图为固定预测下按缺陷成对重抽样 10,000 次的百分位区间。</text>
+<text x="30" y="847" text-anchor="start" class="s">数据来自 RepairLLaMA 的 IR4 × OR2 发布版。480 个有输出缺陷共 4,798 个去重候选，图中两组复用相同输入。</text>
+</svg>
