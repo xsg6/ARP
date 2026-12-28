@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 691" width="1320" height="691" role="img" aria-labelledby="title desc">
+<title id="title">G133　未决项取不同判定时的排序差值范围</title>
+<desc id="desc">每行用同一缺陷内两种方法共享的补丁正确性。实心点为保持原标签，横线为可以达到的极值。</desc>
+<rect width="1320" height="691" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">G133　未决项取不同判定时的排序差值范围</text>
+<text x="1290" y="42" text-anchor="end" class="s">固定次序　｜　196 条未决通过项</text>
+<line x1="30" y1="61" x2="1290" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="31" y="103" text-anchor="start" class="h">成对比较</text>
+<text x="358" y="103" text-anchor="start" class="h">A　首个目标的 MRR 差</text>
+<text x="946" y="103" text-anchor="start" class="h">B　前五命中缺陷数之差</text>
+<text x="355" y="148" text-anchor="middle" class="n">-0.08</text>
+<line x1="355" y1="163" x2="355" y2="557" stroke="#d9e2e6" stroke-width="1" />
+<text x="442.6" y="148" text-anchor="middle" class="n">-0.04</text>
+<line x1="442.6" y1="163" x2="442.6" y2="557" stroke="#d9e2e6" stroke-width="1" />
+<text x="530.2" y="148" text-anchor="middle" class="n">0.00</text>
+<line x1="530.2" y1="163" x2="530.2" y2="557" stroke="#617782" stroke-width="1.5" />
+<text x="617.8" y="148" text-anchor="middle" class="n">+0.04</text>
+<line x1="617.8" y1="163" x2="617.8" y2="557" stroke="#d9e2e6" stroke-width="1" />
+<text x="705.4000000000001" y="148" text-anchor="middle" class="n">+0.08</text>
+<line x1="705.4000000000001" y1="163" x2="705.4000000000001" y2="557" stroke="#d9e2e6" stroke-width="1" />
+<text x="793" y="148" text-anchor="middle" class="n">+0.12</text>
+<line x1="793" y1="163" x2="793" y2="557" stroke="#d9e2e6" stroke-width="1" />
+<text x="880.6" y="148" text-anchor="middle" class="n">+0.16</text>
+<line x1="880.6" y1="163" x2="880.6" y2="557" stroke="#d9e2e6" stroke-width="1" />
+<text x="1022" y="148" text-anchor="middle" class="n">-4</text>
+<line x1="1022" y1="163" x2="1022" y2="557" stroke="#d9e2e6" stroke-width="1" />
+<text x="1062" y="148" text-anchor="middle" class="n">-2</text>
+<line x1="1062" y1="163" x2="1062" y2="557" stroke="#d9e2e6" stroke-width="1" />
+<text x="1102" y="148" text-anchor="middle" class="n">0</text>
+<line x1="1102" y1="163" x2="1102" y2="557" stroke="#617782" stroke-width="1.5" />
+<text x="1142" y="148" text-anchor="middle" class="n">+2</text>
+<line x1="1142" y1="163" x2="1142" y2="557" stroke="#d9e2e6" stroke-width="1" />
+<text x="1182" y="148" text-anchor="middle" class="n">+4</text>
+<line x1="1182" y1="163" x2="1182" y2="557" stroke="#d9e2e6" stroke-width="1" />
+<text x="1222" y="148" text-anchor="middle" class="n">+6</text>
+<line x1="1222" y1="163" x2="1222" y2="557" stroke="#d9e2e6" stroke-width="1" />
+<text x="1262" y="148" text-anchor="middle" class="n">+8</text>
+<line x1="1262" y1="163" x2="1262" y2="557" stroke="#d9e2e6" stroke-width="1" />
+<text x="32" y="193" text-anchor="start" class="n">G0 − G</text>
+<text x="183" y="194" text-anchor="start" class="s">未变项后置</text>
+<line x1="596.6761078042327" y1="188" x2="614.714880952381" y2="188" stroke="#007373" stroke-width="3" />
+<line x1="596.6761078042327" y1="181" x2="596.6761078042327" y2="195" stroke="#007373" stroke-width="2" />
+<line x1="614.714880952381" y1="181" x2="614.714880952381" y2="195" stroke="#007373" stroke-width="2" />
+<circle cx="599.5729332010582" cy="188" r="5.7" fill="#007373" stroke="#007373" stroke-width="2"/>
+<line x1="1122" y1="188" x2="1162" y2="188" stroke="#007373" stroke-width="3" />
+<line x1="1122" y1="181" x2="1122" y2="195" stroke="#007373" stroke-width="2" />
+<line x1="1162" y1="181" x2="1162" y2="195" stroke="#007373" stroke-width="2" />
+<circle cx="1142" cy="188" r="5.7" fill="#007373" stroke="#007373" stroke-width="2"/>
+<text x="32" y="248" text-anchor="start" class="n">G0B − G0</text>
+<text x="183" y="249" text-anchor="start" class="s">增加语法控制</text>
+<line x1="550.9847222222222" y1="243" x2="555.29375" y2="243" stroke="#007373" stroke-width="3" />
+<line x1="550.9847222222222" y1="236" x2="550.9847222222222" y2="250" stroke="#007373" stroke-width="2" />
+<line x1="555.29375" y1="236" x2="555.29375" y2="250" stroke="#007373" stroke-width="2" />
+<circle cx="552.2520833333333" cy="243" r="5.7" fill="#007373" stroke="#007373" stroke-width="2"/>
+<line x1="1122" y1="243" x2="1122" y2="243" stroke="#007373" stroke-width="3" />
+<line x1="1122" y1="236" x2="1122" y2="250" stroke="#007373" stroke-width="2" />
+<line x1="1122" y1="236" x2="1122" y2="250" stroke="#007373" stroke-width="2" />
+<circle cx="1122" cy="243" r="5.7" fill="#007373" stroke="#007373" stroke-width="2"/>
+<text x="32" y="303" text-anchor="start" class="n">G0B − G</text>
+<text x="183" y="304" text-anchor="start" class="s">两项规则合用</text>
+<line x1="618.7281911375662" y1="298" x2="638.5412698412698" y2="298" stroke="#007373" stroke-width="3" />
+<line x1="618.7281911375662" y1="291" x2="618.7281911375662" y2="305" stroke="#007373" stroke-width="2" />
+<line x1="638.5412698412698" y1="291" x2="638.5412698412698" y2="305" stroke="#007373" stroke-width="2" />
+<circle cx="621.6250165343915" cy="298" r="5.7" fill="#007373" stroke="#007373" stroke-width="2"/>
+<line x1="1142" y1="298" x2="1182" y2="298" stroke="#007373" stroke-width="3" />
+<line x1="1142" y1="291" x2="1142" y2="305" stroke="#007373" stroke-width="2" />
+<line x1="1182" y1="291" x2="1182" y2="305" stroke="#007373" stroke-width="2" />
+<circle cx="1162" cy="298" r="5.7" fill="#007373" stroke="#007373" stroke-width="2"/>
+<text x="32" y="371" text-anchor="start" class="n">Cx − Px</text>
+<text x="183" y="372" text-anchor="start" class="s">扩大训练范围</text>
+<line x1="584.1413029100529" y1="366" x2="876.8775793650793" y2="366" stroke="#007373" stroke-width="3" />
+<line x1="584.1413029100529" y1="359" x2="584.1413029100529" y2="373" stroke="#007373" stroke-width="2" />
+<line x1="876.8775793650793" y1="359" x2="876.8775793650793" y2="373" stroke="#007373" stroke-width="2" />
+<circle cx="801.330787037037" cy="366" r="5.7" fill="#007373" stroke="#007373" stroke-width="2"/>
+<line x1="1042" y1="366" x2="1242" y2="366" stroke="#426884" stroke-width="3" />
+<line x1="1042" y1="359" x2="1042" y2="373" stroke="#426884" stroke-width="2" />
+<line x1="1242" y1="359" x2="1242" y2="373" stroke="#426884" stroke-width="2" />
+<circle cx="1182" cy="366" r="5.7" fill="#426884" stroke="#426884" stroke-width="2"/>
+<text x="32" y="426" text-anchor="start" class="n">Cx − G0B</text>
+<text x="183" y="427" text-anchor="start" class="s">完整训练对规则</text>
+<line x1="390.1928075396825" y1="421" x2="514.1588293650793" y2="421" stroke="#b15b30" stroke-width="3" />
+<line x1="390.1928075396825" y1="414" x2="390.1928075396825" y2="428" stroke="#b15b30" stroke-width="2" />
+<line x1="514.1588293650793" y1="414" x2="514.1588293650793" y2="428" stroke="#b15b30" stroke-width="2" />
+<circle cx="435.3108630952381" cy="421" r="5.7" fill="#b15b30" stroke="#b15b30" stroke-width="2"/>
+<line x1="1122" y1="421" x2="1202" y2="421" stroke="#007373" stroke-width="3" />
+<line x1="1122" y1="414" x2="1122" y2="428" stroke="#007373" stroke-width="2" />
+<line x1="1202" y1="414" x2="1202" y2="428" stroke="#007373" stroke-width="2" />
+<circle cx="1162" cy="421" r="5.7" fill="#007373" stroke="#007373" stroke-width="2"/>
+<text x="32" y="481" text-anchor="start" class="n">KCx − Cx</text>
+<text x="183" y="482" text-anchor="start" class="s">固定第一项</text>
+<line x1="559.3493055555556" y1="476" x2="668.3423611111111" y2="476" stroke="#007373" stroke-width="3" />
+<line x1="559.3493055555556" y1="469" x2="559.3493055555556" y2="483" stroke="#007373" stroke-width="2" />
+<line x1="668.3423611111111" y1="469" x2="668.3423611111111" y2="483" stroke="#007373" stroke-width="2" />
+<circle cx="632.85625" cy="476" r="5.7" fill="#007373" stroke="#007373" stroke-width="2"/>
+<line x1="1102" y1="476" x2="1102" y2="476" stroke="#426884" stroke-width="3" />
+<line x1="1102" y1="469" x2="1102" y2="483" stroke="#426884" stroke-width="2" />
+<line x1="1102" y1="469" x2="1102" y2="483" stroke="#426884" stroke-width="2" />
+<circle cx="1102" cy="476" r="5.7" fill="#426884" stroke="#426884" stroke-width="2"/>
+<text x="32" y="536" text-anchor="start" class="n">KCx − G0B</text>
+<text x="183" y="537" text-anchor="start" class="s">固定首位对规则</text>
+<line x1="527.0678075396826" y1="531" x2="544.5754960317461" y2="531" stroke="#426884" stroke-width="3" />
+<line x1="527.0678075396826" y1="524" x2="527.0678075396826" y2="538" stroke="#426884" stroke-width="2" />
+<line x1="544.5754960317461" y1="524" x2="544.5754960317461" y2="538" stroke="#426884" stroke-width="2" />
+<circle cx="537.9671130952381" cy="531" r="5.7" fill="#426884" stroke="#426884" stroke-width="2"/>
+<line x1="1122" y1="531" x2="1202" y2="531" stroke="#007373" stroke-width="3" />
+<line x1="1122" y1="524" x2="1122" y2="538" stroke="#007373" stroke-width="2" />
+<line x1="1202" y1="524" x2="1202" y2="538" stroke="#007373" stroke-width="2" />
+<circle cx="1162" cy="531" r="5.7" fill="#007373" stroke="#007373" stroke-width="2"/>
+<line x1="32" y1="322" x2="1288" y2="322" stroke="#d9e2e8" stroke-width="1" />
+<line x1="30" y1="572" x2="1290" y2="572" stroke="#d9e2e8" stroke-width="1" />
+<circle cx="40" cy="600" r="5" fill="#007373" stroke="#007373" stroke-width="2"/>
+<text x="54" y="606" text-anchor="start" class="s">所有判定下差值为正</text>
+<circle cx="277" cy="600" r="5" fill="#b15b30" stroke="#b15b30" stroke-width="2"/>
+<text x="292" y="606" text-anchor="start" class="s">所有判定下差值为负</text>
+<circle cx="528" cy="600" r="5" fill="#426884" stroke="#426884" stroke-width="2"/>
+<text x="544" y="606" text-anchor="start" class="s">差值可为零或变号</text>
+<text x="1290" y="606" text-anchor="end" class="s">横线为可达范围，不表示抽样区间。</text>
+<text x="32" y="640" text-anchor="start" class="s">G 为原序，G0B 为两项静态规则。Px 和 Cx 分别用已判通过项和完整候选池训练，KCx 将 G0B 第一项移回首位。</text>
+<text x="32" y="669" text-anchor="start" class="s">每个指标均独立求极值。80 个含未决项的缺陷均有明确正例，排名分母固定为 144 个缺陷。</text>
+</svg>
