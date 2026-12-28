@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 788" width="1320" height="788" role="img" aria-labelledby="title desc">
+<title id="title">G114　多位置读出的增量与跨项目差异</title>
+<desc id="desc">58 个缺陷上，十位置相对末位的 MRR 差为 0.0870。五个有可评价样本的项目中，三个提高，一个持平，一个下降。</desc>
+<rect width="1320" height="788" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">G114　多位置读出的增量与跨项目差异</text>
+<text x="1290" y="42" text-anchor="end" class="s">历史开发集　|　六折留一项目　|　仅工具补丁</text>
+<line x1="30" y1="61" x2="1290" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="30" y="101" text-anchor="start" class="h">A　读出方式与排序表现</text>
+<text x="684" y="101" text-anchor="start" class="h">B　十位置等权相对各对照的 MRR 差</text>
+<text x="30" y="141" text-anchor="start" class="s">读出或基线</text>
+<text x="338" y="141" text-anchor="end" class="s">正例在前比例</text>
+<text x="462" y="141" text-anchor="end" class="s">MRR</text>
+<text x="610" y="141" text-anchor="end" class="s">首位命中率</text>
+<line x1="30" y1="154" x2="610" y2="154" stroke="#d9e2e8" stroke-width="1" />
+<text x="30" y="180" text-anchor="start" class="">单末位</text>
+<text x="338" y="180" text-anchor="end" class="n">0.4612</text>
+<text x="462" y="180" text-anchor="end" class="n">0.5221</text>
+<text x="610" y="180" text-anchor="end" class="n">0.3448</text>
+<text x="30" y="216" text-anchor="start" class="">两位置等权</text>
+<text x="338" y="216" text-anchor="end" class="n">0.5360</text>
+<text x="462" y="216" text-anchor="end" class="n">0.5851</text>
+<text x="610" y="216" text-anchor="end" class="n">0.3966</text>
+<text x="30" y="252" text-anchor="start" class="">五位置等权</text>
+<text x="338" y="252" text-anchor="end" class="n">0.5196</text>
+<text x="462" y="252" text-anchor="end" class="n">0.5375</text>
+<text x="610" y="252" text-anchor="end" class="n">0.3448</text>
+<rect x="20" y="264" width="605" height="35" fill="#e4f3f1"/>
+<text x="30" y="288" text-anchor="start" class="main">十位置等权</text>
+<text x="338" y="288" text-anchor="end" class="main">0.6082</text>
+<text x="462" y="288" text-anchor="end" class="main">0.6091</text>
+<text x="610" y="288" text-anchor="end" class="main">0.4310</text>
+<text x="30" y="324" text-anchor="start" class="">十向量先平均</text>
+<text x="338" y="324" text-anchor="end" class="n">0.5573</text>
+<text x="462" y="324" text-anchor="end" class="n">0.5553</text>
+<text x="610" y="324" text-anchor="end" class="n">0.3793</text>
+<text x="30" y="360" text-anchor="start" class="">十位置加权</text>
+<text x="338" y="360" text-anchor="end" class="n">0.6034</text>
+<text x="462" y="360" text-anchor="end" class="n">0.6152</text>
+<text x="610" y="360" text-anchor="end" class="n">0.4483</text>
+<text x="30" y="396" text-anchor="start" class="">最小修改优先</text>
+<text x="338" y="396" text-anchor="end" class="n">0.5613</text>
+<text x="462" y="396" text-anchor="end" class="n">0.5749</text>
+<text x="610" y="396" text-anchor="end" class="n">0.4057</text>
+<text x="30" y="432" text-anchor="start" class="">随机期望</text>
+<text x="338" y="432" text-anchor="end" class="n">0.5000</text>
+<text x="462" y="432" text-anchor="end" class="n">0.5480</text>
+<text x="610" y="432" text-anchor="end" class="n">0.3446</text>
+<line x1="905.06" y1="151" x2="905.06" y2="439" stroke="#d9e2e8" stroke-width="1" />
+<text x="905.06" y="137" text-anchor="middle" class="n">−0.10</text>
+<line x1="1000.36" y1="151" x2="1000.36" y2="439" stroke="#506475" stroke-width="1.7" />
+<text x="1000.36" y="137" text-anchor="middle" class="n">0</text>
+<line x1="1095.66" y1="151" x2="1095.66" y2="439" stroke="#d9e2e8" stroke-width="1" />
+<text x="1095.66" y="137" text-anchor="middle" class="n">+0.10</text>
+<line x1="1190.96" y1="151" x2="1190.96" y2="439" stroke="#d9e2e8" stroke-width="1" />
+<text x="1190.96" y="137" text-anchor="middle" class="n">+0.20</text>
+<text x="684" y="180" text-anchor="start" class="">单末位</text>
+<line x1="1001.0922030514" y1="174" x2="1163.7510570087" y2="174" stroke="#006e6c" stroke-width="2.3" />
+<line x1="1001.0922030514" y1="169" x2="1001.0922030514" y2="179" stroke="#006e6c" stroke-width="1.8" />
+<line x1="1163.7510570087" y1="169" x2="1163.7510570087" y2="179" stroke="#006e6c" stroke-width="1.8" />
+<circle cx="1083.227545106" cy="174" r="4.25" fill="#006e6c" stroke="#006e6c" stroke-width="2"/>
+<text x="1290" y="180" text-anchor="end" class="n">+0.0870</text>
+<text x="684" y="221" text-anchor="start" class="">两位置等权</text>
+<line x1="943.7247610075" y1="215" x2="1103.1732800788" y2="215" stroke="#385d80" stroke-width="2.3" />
+<line x1="943.7247610075" y1="210" x2="943.7247610075" y2="220" stroke="#385d80" stroke-width="1.8" />
+<line x1="1103.1732800788" y1="210" x2="1103.1732800788" y2="220" stroke="#385d80" stroke-width="1.8" />
+<circle cx="1023.2588824146001" cy="215" r="4.25" fill="#385d80" stroke="#385d80" stroke-width="2"/>
+<text x="1290" y="221" text-anchor="end" class="n">+0.0240</text>
+<text x="684" y="262" text-anchor="start" class="">五位置等权</text>
+<line x1="1027.5700354152" y1="256" x2="1114.4822867296" y2="256" stroke="#385d80" stroke-width="2.3" />
+<line x1="1027.5700354152" y1="251" x2="1027.5700354152" y2="261" stroke="#385d80" stroke-width="1.8" />
+<line x1="1114.4822867296" y1="251" x2="1114.4822867296" y2="261" stroke="#385d80" stroke-width="1.8" />
+<circle cx="1068.6103261807" cy="256" r="4.25" fill="#385d80" stroke="#385d80" stroke-width="2"/>
+<text x="1290" y="262" text-anchor="end" class="n">+0.0716</text>
+<text x="684" y="303" text-anchor="start" class="">十向量先平均</text>
+<line x1="973.5505923475" y1="297" x2="1133.0028600443" y2="297" stroke="#385d80" stroke-width="2.3" />
+<line x1="973.5505923475" y1="292" x2="973.5505923475" y2="302" stroke="#385d80" stroke-width="1.8" />
+<line x1="1133.0028600443" y1="292" x2="1133.0028600443" y2="302" stroke="#385d80" stroke-width="1.8" />
+<circle cx="1051.6185500339" cy="297" r="4.25" fill="#385d80" stroke="#385d80" stroke-width="2"/>
+<text x="1290" y="303" text-anchor="end" class="n">+0.0538</text>
+<text x="684" y="344" text-anchor="start" class="">十位置加权</text>
+<line x1="967.4979310542" y1="338" x2="1019.6044887922" y2="338" stroke="#385d80" stroke-width="2.3" />
+<line x1="967.4979310542" y1="333" x2="967.4979310542" y2="343" stroke="#385d80" stroke-width="1.8" />
+<line x1="1019.6044887922" y1="333" x2="1019.6044887922" y2="343" stroke="#385d80" stroke-width="1.8" />
+<circle cx="994.5428373004" cy="338" r="4.25" fill="#385d80" stroke="#385d80" stroke-width="2"/>
+<text x="1290" y="344" text-anchor="end" class="n">−0.0061</text>
+<text x="684" y="385" text-anchor="start" class="">最小修改优先</text>
+<line x1="945.3230939157" y1="379" x2="1117.1611773536" y2="379" stroke="#385d80" stroke-width="2.3" />
+<line x1="945.3230939157" y1="374" x2="945.3230939157" y2="384" stroke="#385d80" stroke-width="1.8" />
+<line x1="1117.1611773536" y1="374" x2="1117.1611773536" y2="384" stroke="#385d80" stroke-width="1.8" />
+<circle cx="1032.9010184938" cy="379" r="4.25" fill="#385d80" stroke="#385d80" stroke-width="2"/>
+<text x="1290" y="385" text-anchor="end" class="n">+0.0341</text>
+<text x="684" y="426" text-anchor="start" class="">随机期望</text>
+<line x1="996.9194525254" y1="420" x2="1123.4854540346" y2="420" stroke="#385d80" stroke-width="2.3" />
+<line x1="996.9194525254" y1="415" x2="996.9194525254" y2="425" stroke="#385d80" stroke-width="1.8" />
+<line x1="1123.4854540346" y1="415" x2="1123.4854540346" y2="425" stroke="#385d80" stroke-width="1.8" />
+<circle cx="1058.5243615146" cy="420" r="4.25" fill="#385d80" stroke="#385d80" stroke-width="2"/>
+<text x="1290" y="426" text-anchor="end" class="n">+0.0610</text>
+<line x1="30" y1="463" x2="1290" y2="463" stroke="#8193a0" stroke-width="1" />
+<text x="30" y="499" text-anchor="start" class="h">C　各项目的十位置与末位对比</text>
+<text x="1290" y="498" text-anchor="end" class="s">标注为可比较缺陷数。删除项目后的其余预测保持不变。</text>
+<text x="355" y="540" text-anchor="middle" class="n">Chart  (9)</text>
+<text x="355" y="580" text-anchor="middle" class="n">+0.2103</text>
+<text x="355" y="616" text-anchor="middle" class="n">+0.1167</text>
+<text x="355" y="652" text-anchor="middle" class="n">+0.0815</text>
+<text x="526" y="540" text-anchor="middle" class="n">Closure  (12)</text>
+<text x="526" y="580" text-anchor="middle" class="n">−0.0153</text>
+<text x="526" y="616" text-anchor="middle" class="n">−0.0088</text>
+<text x="526" y="652" text-anchor="middle" class="n">+0.1119</text>
+<text x="697" y="540" text-anchor="middle" class="n">Lang  (15)</text>
+<text x="697" y="580" text-anchor="middle" class="n">+0.1966</text>
+<text x="697" y="616" text-anchor="middle" class="n">+0.1378</text>
+<text x="697" y="652" text-anchor="middle" class="n">+0.0692</text>
+<text x="868" y="540" text-anchor="middle" class="n">Math  (21)</text>
+<text x="868" y="580" text-anchor="middle" class="n">+0.1604</text>
+<text x="868" y="616" text-anchor="middle" class="n">+0.0968</text>
+<text x="868" y="652" text-anchor="middle" class="n">+0.0814</text>
+<rect x="964" y="515" width="150" height="148" fill="#f2f5f7"/>
+<text x="1039" y="540" text-anchor="middle" class="n">Mockito  (0)</text>
+<text x="1039" y="580" text-anchor="middle" class="n">—</text>
+<text x="1039" y="616" text-anchor="middle" class="n">—</text>
+<text x="1039" y="652" text-anchor="middle" class="n">+0.0870</text>
+<text x="1210" y="540" text-anchor="middle" class="n">Time  (1)</text>
+<text x="1210" y="580" text-anchor="middle" class="n">+0.5000</text>
+<text x="1210" y="616" text-anchor="middle" class="n">0.0000</text>
+<text x="1210" y="652" text-anchor="middle" class="n">+0.0885</text>
+<text x="30" y="580" text-anchor="start" class="">正例在前比例差</text>
+<text x="30" y="616" text-anchor="start" class="">MRR 差</text>
+<text x="30" y="652" text-anchor="start" class="">移除该项目后的 MRR 差</text>
+<line x1="30" y1="552" x2="1290" y2="552" stroke="#d9e2e8" stroke-width="1" />
+<line x1="30" y1="676" x2="1290" y2="676" stroke="#8193a0" stroke-width="1" />
+<text x="30" y="709" text-anchor="start" class="s">A、B 均以 58 个可比较缺陷等权。线段为固定折外预测按项目分层、缺陷配对重采样 10,000 次得到的 95% 逐项描述区间。</text>
+<text x="30" y="743" text-anchor="start" class="s">C 的 Mockito 无正负兼有的工具组，保留为缺失。Time 只有 1 个可比较缺陷。区间没有纳入重新拟合带来的变异。</text>
+<text x="30" y="774" text-anchor="start" class="s">六折使用旧开发资料，同一缺陷按其所属项目生成折外预测。评价对象均已通过测试。</text>
+</svg>
