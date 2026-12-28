@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 830" width="1320" height="830" role="img" aria-labelledby="title desc">
+<title id="title">G135　同组候选对校准与固定融合的比较</title>
+<desc id="desc">按来源顺序、双重静态控制、固定融合、保留首项和训练校准五种策略比较已知目标首位、前五、MRR 和全测通过。对比两项配对差区间。</desc>
+<rect width="1320" height="830" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">G135　同组候选对校准与固定融合的比较</text>
+<text x="1290" y="42" text-anchor="end" class="s">RepairLLaMA IR4 × OR2　｜　17 个项目整体留出</text>
+<line x1="30" y1="61" x2="1290" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="32" y="103" text-anchor="start" class="h">A　首个已知正确补丁的名次</text>
+<text x="1286" y="103" text-anchor="end" class="s">去重候选 4,798 条　　有目标 144 个缺陷　　有通过 196 个缺陷</text>
+<text x="32" y="150" text-anchor="start" class="s">次序方案</text>
+<line x1="268" y1="166" x2="268" y2="396" stroke="#d9e2e8" stroke-width="1" />
+<text x="268" y="150" text-anchor="middle" class="n">0.60</text>
+<line x1="372.0000000000001" y1="166" x2="372.0000000000001" y2="396" stroke="#d9e2e8" stroke-width="1" />
+<text x="372.0000000000001" y="150" text-anchor="middle" class="n">0.62</text>
+<line x1="476.00000000000017" y1="166" x2="476.00000000000017" y2="396" stroke="#d9e2e8" stroke-width="1" />
+<text x="476.00000000000017" y="150" text-anchor="middle" class="n">0.64</text>
+<line x1="580.0000000000002" y1="166" x2="580.0000000000002" y2="396" stroke="#d9e2e8" stroke-width="1" />
+<text x="580.0000000000002" y="150" text-anchor="middle" class="n">0.66</text>
+<line x1="684.0000000000003" y1="166" x2="684.0000000000003" y2="396" stroke="#d9e2e8" stroke-width="1" />
+<text x="684.0000000000003" y="150" text-anchor="middle" class="n">0.68</text>
+<text x="773" y="150" text-anchor="middle" class="s">MRR</text>
+<text x="885" y="150" text-anchor="middle" class="s">首位</text>
+<text x="996" y="150" text-anchor="middle" class="s">前五</text>
+<text x="1115" y="150" text-anchor="middle" class="s">目标前项</text>
+<text x="1235" y="150" text-anchor="middle" class="s">通过前五</text>
+<text x="32" y="190" text-anchor="start" class="">G　生成原序</text>
+<line x1="268" y1="184" x2="324.1871694800001" y2="184" stroke="#8398a9" stroke-width="2.6" />
+<circle cx="324.1871694800001" cy="184" r="5.4" fill="#8398a9" stroke="#8398a9" stroke-width="2"/>
+<text x="773" y="190" text-anchor="middle" class="n">0.6108</text>
+<text x="885" y="190" text-anchor="middle" class="n">64</text>
+<text x="996" y="190" text-anchor="middle" class="n">124</text>
+<text x="1115" y="190" text-anchor="middle" class="n">258</text>
+<text x="1235" y="190" text-anchor="middle" class="n">171</text>
+<text x="32" y="238" text-anchor="start" class="">G0B　静态分组</text>
+<line x1="268" y1="232" x2="541.2694005600001" y2="232" stroke="#456885" stroke-width="2.6" />
+<circle cx="541.2694005600001" cy="232" r="5.4" fill="#456885" stroke="#456885" stroke-width="2"/>
+<text x="773" y="238" text-anchor="middle" class="n">0.6526</text>
+<text x="885" y="238" text-anchor="middle" class="n">72</text>
+<text x="996" y="238" text-anchor="middle" class="n">127</text>
+<text x="1115" y="238" text-anchor="middle" class="n">216</text>
+<text x="1235" y="238" text-anchor="middle" class="n">175</text>
+<text x="32" y="286" text-anchor="start" class="">Cx　固定乘法融合</text>
+<line x1="268" y1="280" x2="315.9618604399999" y2="280" stroke="#b05a32" stroke-width="2.6" />
+<circle cx="315.9618604399999" cy="280" r="5.4" fill="#b05a32" stroke="#b05a32" stroke-width="2"/>
+<text x="773" y="286" text-anchor="middle" class="n">0.6092</text>
+<text x="885" y="286" text-anchor="middle" class="n">61</text>
+<text x="996" y="286" text-anchor="middle" class="n">130</text>
+<text x="1115" y="286" text-anchor="middle" class="n">235</text>
+<text x="1235" y="286" text-anchor="middle" class="n">181</text>
+<text x="32" y="334" text-anchor="start" class="">KCx　固定首位</text>
+<line x1="268" y1="328" x2="559.7118604399999" y2="328" stroke="#456885" stroke-width="2.6" />
+<circle cx="559.7118604399999" cy="328" r="5.4" fill="#ffffff" stroke="#456885" stroke-width="2"/>
+<text x="773" y="334" text-anchor="middle" class="n">0.6561</text>
+<text x="885" y="334" text-anchor="middle" class="n">72</text>
+<text x="996" y="334" text-anchor="middle" class="n">130</text>
+<text x="1115" y="334" text-anchor="middle" class="n">215</text>
+<text x="1235" y="334" text-anchor="middle" class="n">181</text>
+<text x="32" y="382" text-anchor="start" class="main">RC　同组配对校准</text>
+<line x1="268" y1="376" x2="553.5357143600003" y2="376" stroke="#007374" stroke-width="2.6" />
+<circle cx="553.5357143600003" cy="376" r="5.4" fill="#007374" stroke="#007374" stroke-width="2"/>
+<text x="773" y="382" text-anchor="middle" class="main">0.6549</text>
+<text x="885" y="382" text-anchor="middle" class="main">72</text>
+<text x="996" y="382" text-anchor="middle" class="main">131</text>
+<text x="1115" y="382" text-anchor="middle" class="main">210</text>
+<text x="1235" y="382" text-anchor="middle" class="main">184</text>
+<line x1="32" y1="416" x2="1287" y2="416" stroke="#d9e2e8" stroke-width="1" />
+<text x="32" y="457" text-anchor="start" class="h">B　校准方案的 MRR 配对差与前五得失</text>
+<text x="1287" y="456" text-anchor="end" class="s">横线为 10,000 次缺陷重抽样的 95% 区间</text>
+<text x="304" y="502" text-anchor="middle" class="n">-0.02</text>
+<line x1="304" y1="518" x2="304" y2="680" stroke="#dfE6ea" stroke-width="1" />
+<text x="385.4" y="502" text-anchor="middle" class="n">0.00</text>
+<line x1="385.4" y1="518" x2="385.4" y2="680" stroke="#8294a1" stroke-width="1.6" />
+<text x="466.8" y="502" text-anchor="middle" class="n">0.02</text>
+<line x1="466.8" y1="518" x2="466.8" y2="680" stroke="#dfE6ea" stroke-width="1" />
+<text x="548.2" y="502" text-anchor="middle" class="n">0.04</text>
+<line x1="548.2" y1="518" x2="548.2" y2="680" stroke="#dfE6ea" stroke-width="1" />
+<text x="629.6" y="502" text-anchor="middle" class="n">0.06</text>
+<line x1="629.6" y1="518" x2="629.6" y2="680" stroke="#dfE6ea" stroke-width="1" />
+<text x="711" y="502" text-anchor="middle" class="n">0.08</text>
+<line x1="711" y1="518" x2="711" y2="680" stroke="#dfE6ea" stroke-width="1" />
+<text x="792.4000000000001" y="502" text-anchor="middle" class="n">0.10</text>
+<line x1="792.4000000000001" y1="518" x2="792.4000000000001" y2="680" stroke="#dfE6ea" stroke-width="1" />
+<text x="886" y="502" text-anchor="middle" class="s">ΔMRR</text>
+<text x="1019" y="502" text-anchor="middle" class="s">前移 / 平 / 后移</text>
+<text x="1155" y="502" text-anchor="middle" class="s">前五增 / 失</text>
+<text x="1258" y="502" text-anchor="middle" class="s">校正 p</text>
+<text x="34" y="545" text-anchor="start" class="main">RC − G0B</text>
+<text x="190" y="545" text-anchor="middle" class="s">预定比较</text>
+<line x1="347.333476813" y1="539" x2="441.68102959600003" y2="539" stroke="#007374" stroke-width="2.2" />
+<line x1="347.333476813" y1="535" x2="347.333476813" y2="543" stroke="#007374" stroke-width="1.8" />
+<line x1="441.68102959600003" y1="535" x2="441.68102959600003" y2="543" stroke="#007374" stroke-width="1.8" />
+<circle cx="395.000749455" cy="539" r="4.4" fill="#007374" stroke="#007374" stroke-width="2"/>
+<text x="886" y="545" text-anchor="middle" class="n">+0.0024</text>
+<text x="1019" y="545" text-anchor="middle" class="n">17 / 113 / 14</text>
+<text x="1155" y="545" text-anchor="middle" class="n">6 / 2</text>
+<text x="1258" y="545" text-anchor="middle" class="n">0.720</text>
+<text x="34" y="588" text-anchor="start" class="main">RC − Cx</text>
+<text x="190" y="588" text-anchor="middle" class="s">预定比较</text>
+<line x1="382.652121999" y1="582" x2="765.784837767" y2="582" stroke="#007374" stroke-width="2.2" />
+<line x1="382.652121999" y1="578" x2="382.652121999" y2="586" stroke="#007374" stroke-width="1.8" />
+<line x1="765.784837767" y1="578" x2="765.784837767" y2="586" stroke="#007374" stroke-width="1.8" />
+<circle cx="571.347227565" cy="582" r="4.4" fill="#007374" stroke="#007374" stroke-width="2"/>
+<text x="886" y="588" text-anchor="middle" class="n">+0.0457</text>
+<text x="1019" y="588" text-anchor="middle" class="n">41 / 77 / 26</text>
+<text x="1155" y="588" text-anchor="middle" class="n">5 / 4</text>
+<text x="1258" y="588" text-anchor="middle" class="n">0.173</text>
+<text x="34" y="631" text-anchor="start" class="n">RC − KCx</text>
+<text x="190" y="631" text-anchor="middle" class="s">补充对照</text>
+<line x1="328.905869681" y1="625" x2="431.564351882" y2="625" stroke="#456885" stroke-width="2.2" />
+<line x1="328.905869681" y1="621" x2="328.905869681" y2="629" stroke="#456885" stroke-width="1.8" />
+<line x1="431.564351882" y1="621" x2="431.564351882" y2="629" stroke="#456885" stroke-width="1.8" />
+<circle cx="380.565977565" cy="625" r="4.4" fill="#456885" stroke="#456885" stroke-width="2"/>
+<text x="886" y="631" text-anchor="middle" class="n">-0.0012</text>
+<text x="1019" y="631" text-anchor="middle" class="n">19 / 109 / 16</text>
+<text x="1155" y="631" text-anchor="middle" class="n">5 / 4</text>
+<text x="1258" y="631" text-anchor="middle" class="n">—</text>
+<text x="34" y="674" text-anchor="start" class="n">RC − G</text>
+<text x="190" y="674" text-anchor="middle" class="s">补充对照</text>
+<line x1="478.233415917" y1="668" x2="659.02136252" y2="668" stroke="#456885" stroke-width="2.2" />
+<line x1="478.233415917" y1="664" x2="478.233415917" y2="672" stroke="#456885" stroke-width="1.8" />
+<line x1="659.02136252" y1="664" x2="659.02136252" y2="672" stroke="#456885" stroke-width="1.8" />
+<circle cx="564.9093418580001" cy="668" r="4.4" fill="#456885" stroke="#456885" stroke-width="2"/>
+<text x="886" y="674" text-anchor="middle" class="n">+0.0441</text>
+<text x="1019" y="674" text-anchor="middle" class="n">42 / 90 / 12</text>
+<text x="1155" y="674" text-anchor="middle" class="n">9 / 2</text>
+<text x="1258" y="674" text-anchor="middle" class="n">—</text>
+<line x1="32" y1="703" x2="1287" y2="703" stroke="#d9e2e8" stroke-width="1" />
+<text x="32" y="742" text-anchor="start" class="s">首位与前五均统计缺陷数。目标前项为首个已知正确补丁前的候选总数。通过前五以至少有一次全测通过的缺陷为分母。</text>
+<text x="32" y="776" text-anchor="start" class="s">校正 p 来自两项双侧配对符号检验。两项 MRR 差的重抽样区间均跨零。KCx 固定静态分组的第一项，RC 允许首项变化。</text>
+</svg>
