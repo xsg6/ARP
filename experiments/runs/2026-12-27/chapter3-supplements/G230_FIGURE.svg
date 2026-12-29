@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="740" viewBox="0 0 1320 740" role="img" aria-labelledby="title desc"><title id="title">保留代码内部书写形式对三套基准输入可区分性的影响</title><desc id="desc">同一缺陷内不同候选重合率与修改前后窗口相同率。分配不变，样本为有原文的全部候选。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="48" y="54" fill="#17324a" font-size="31" font-weight="700" text-anchor="start">相同代码窗口的比例随书写形式变化</text>
+<text x="1270" y="52" fill="#536b7f" font-size="19" font-weight="500" text-anchor="end">G230    /    输入表示对照</text>
+<text x="48" y="92" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">四种来源同池去重  ·  740 个分配  ·  24,871 个具备原文的候选</text>
+<rect x="884" y="75" width="14" height="14" fill="#384e9e"/>
+<text x="911" y="89" fill="#17324a" font-size="17" font-weight="400" text-anchor="start">统一插入空格</text>
+<circle cx="1092" cy="82" r="7" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1110" y="89" fill="#17324a" font-size="17" font-weight="400" text-anchor="start">保留段内原文</text>
+<line x1="48" y1="116" x2="1270" y2="116" stroke="#17324a" stroke-width="1.5" />
+<rect x="45" y="427" width="1228" height="54" fill="#f2f6f8"/>
+<text x="213" y="157" fill="#17324a" font-size="21" font-weight="600" text-anchor="start">A   同一缺陷内，两个候选输入相同</text>
+<text x="213" y="188" fill="#536b7f" font-size="16" font-weight="400" text-anchor="start">分母为同一缺陷内可配对的不同原串</text>
+<line x1="257" y1="207" x2="257" y2="494" stroke="#536b7f" stroke-width="1" />
+<text x="257" y="520" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0%</text>
+<line x1="347" y1="207" x2="347" y2="494" stroke="#d1dde5" stroke-width="1" />
+<text x="347" y="520" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">2%</text>
+<line x1="437" y1="207" x2="437" y2="494" stroke="#d1dde5" stroke-width="1" />
+<text x="437" y="520" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">4%</text>
+<line x1="527" y1="207" x2="527" y2="494" stroke="#d1dde5" stroke-width="1" />
+<text x="527" y="520" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">6%</text>
+<line x1="617" y1="207" x2="617" y2="494" stroke="#d1dde5" stroke-width="1" />
+<text x="617" y="520" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">8%</text>
+<line x1="257" y1="494" x2="617" y2="494" stroke="#536b7f" stroke-width="1" />
+<text x="49" y="244" fill="#17324a" font-size="18" font-weight="500" text-anchor="start">Defects4J</text>
+<line x1="304.005217340649" y1="238" x2="439.1226894244178" y2="238" stroke="#8398ac" stroke-width="2.5" />
+<rect x="432.1226894244178" y="231" width="14" height="14" fill="#384e9e"/>
+<circle cx="304.005217340649" cy="238" r="6.5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="439.1226894244178" y="223" fill="#384e9e" font-size="16" font-weight="600" text-anchor="middle">4.05%</text>
+<text x="304.005217340649" y="264" fill="#006e67" font-size="16" font-weight="600" text-anchor="middle">1.04%</text>
+<text x="49" y="316" fill="#17324a" font-size="18" font-weight="500" text-anchor="start">GitBug-Java</text>
+<line x1="297.0733368255631" y1="310" x2="387.8276584599266" y2="310" stroke="#8398ac" stroke-width="2.5" />
+<rect x="380.8276584599266" y="303" width="14" height="14" fill="#384e9e"/>
+<circle cx="297.0733368255631" cy="310" r="6.5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="387.8276584599266" y="295" fill="#384e9e" font-size="16" font-weight="600" text-anchor="middle">2.91%</text>
+<text x="297.0733368255631" y="336" fill="#006e67" font-size="16" font-weight="600" text-anchor="middle">0.89%</text>
+<text x="49" y="388" fill="#17324a" font-size="18" font-weight="500" text-anchor="start">HumanEval-Java</text>
+<line x1="272.7732580205845" y1="382" x2="587.2839856221116" y2="382" stroke="#8398ac" stroke-width="2.5" />
+<rect x="580.2839856221116" y="375" width="14" height="14" fill="#384e9e"/>
+<circle cx="272.7732580205845" cy="382" r="6.5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="587.2839856221116" y="367" fill="#384e9e" font-size="16" font-weight="600" text-anchor="middle">7.34%</text>
+<text x="272.7732580205845" y="408" fill="#006e67" font-size="16" font-weight="600" text-anchor="middle">0.35%</text>
+<text x="49" y="460" fill="#17324a" font-size="18" font-weight="700" text-anchor="start">合计</text>
+<line x1="296.419911658028" y1="454" x2="464.33429895019094" y2="454" stroke="#8398ac" stroke-width="2.5" />
+<rect x="457.33429895019094" y="447" width="14" height="14" fill="#384e9e"/>
+<circle cx="296.419911658028" cy="454" r="6.5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="464.33429895019094" y="439" fill="#384e9e" font-size="16" font-weight="600" text-anchor="middle">4.61%</text>
+<text x="296.419911658028" y="480" fill="#006e67" font-size="16" font-weight="600" text-anchor="middle">0.88%</text>
+<text x="781" y="157" fill="#17324a" font-size="21" font-weight="600" text-anchor="start">B   同一候选的修改前后文本相同</text>
+<text x="781" y="188" fill="#536b7f" font-size="16" font-weight="400" text-anchor="start">分母为能够构建窗口的候选数</text>
+<line x1="825" y1="207" x2="825" y2="494" stroke="#536b7f" stroke-width="1" />
+<text x="825" y="520" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0%</text>
+<line x1="925" y1="207" x2="925" y2="494" stroke="#d1dde5" stroke-width="1" />
+<text x="925" y="520" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">2%</text>
+<line x1="1025" y1="207" x2="1025" y2="494" stroke="#d1dde5" stroke-width="1" />
+<text x="1025" y="520" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">4%</text>
+<line x1="1125" y1="207" x2="1125" y2="494" stroke="#d1dde5" stroke-width="1" />
+<text x="1125" y="520" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">6%</text>
+<line x1="1225" y1="207" x2="1225" y2="494" stroke="#d1dde5" stroke-width="1" />
+<text x="1225" y="520" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">8%</text>
+<line x1="825" y1="494" x2="1225" y2="494" stroke="#536b7f" stroke-width="1" />
+<line x1="1017.9201371876532" y1="238" x2="1205.0220480156786" y2="238" stroke="#8398ac" stroke-width="2.5" />
+<rect x="1198.0220480156786" y="231" width="14" height="14" fill="#384e9e"/>
+<circle cx="1017.9201371876532" cy="238" r="6.5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1205.0220480156786" y="223" fill="#384e9e" font-size="16" font-weight="600" text-anchor="middle">7.60%</text>
+<text x="1017.9201371876532" y="264" fill="#006e67" font-size="16" font-weight="600" text-anchor="middle">3.86%</text>
+<line x1="933.4493363548074" y1="310" x2="1160.0598899320169" y2="310" stroke="#8398ac" stroke-width="2.5" />
+<rect x="1153.0598899320169" y="303" width="14" height="14" fill="#384e9e"/>
+<circle cx="933.4493363548074" cy="310" r="6.5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1160.0598899320169" y="295" fill="#384e9e" font-size="16" font-weight="600" text-anchor="middle">6.70%</text>
+<text x="933.4493363548074" y="336" fill="#006e67" font-size="16" font-weight="600" text-anchor="middle">2.17%</text>
+<line x1="962.5137513751375" y1="382" x2="1008.3516685001833" y2="382" stroke="#8398ac" stroke-width="2.5" />
+<rect x="1001.3516685001833" y="375" width="14" height="14" fill="#384e9e"/>
+<circle cx="962.5137513751375" cy="382" r="6.5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1008.3516685001833" y="367" fill="#384e9e" font-size="16" font-weight="600" text-anchor="middle">3.67%</text>
+<text x="962.5137513751375" y="408" fill="#006e67" font-size="16" font-weight="600" text-anchor="middle">2.75%</text>
+<line x1="995.2786377708978" y1="454" x2="1156.3095573157493" y2="454" stroke="#8398ac" stroke-width="2.5" />
+<rect x="1149.3095573157493" y="447" width="14" height="14" fill="#384e9e"/>
+<circle cx="995.2786377708978" cy="454" r="6.5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1156.3095573157493" y="439" fill="#384e9e" font-size="16" font-weight="600" text-anchor="middle">6.63%</text>
+<text x="995.2786377708978" y="480" fill="#006e67" font-size="16" font-weight="600" text-anchor="middle">3.41%</text>
+<line x1="715" y1="143" x2="715" y2="521" stroke="#d1dde5" stroke-width="1" />
+<line x1="48" y1="551" x2="1270" y2="551" stroke="#17324a" stroke-width="1.5" />
+<text x="48" y="595" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">旧窗口相同的候选对</text>
+<text x="48" y="636" fill="#17324a" font-size="31" font-weight="650" text-anchor="start">19,245</text>
+<text x="374" y="595" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">保留原文后分开</text>
+<text x="374" y="636" fill="#006e67" font-size="31" font-weight="650" text-anchor="start">15,586  (81.0%)</text>
+<text x="727" y="595" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">新产生的相同对</text>
+<text x="727" y="636" fill="#17324a" font-size="31" font-weight="650" text-anchor="start">0</text>
+<text x="1013" y="595" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">发生分离的缺陷池</text>
+<text x="1013" y="636" fill="#17324a" font-size="31" font-weight="650" text-anchor="start">720 / 733</text>
+<text x="48" y="696" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">注　两侧取相同词法范围。合计采用各自分母加权，均在模型分词前计数。文本不同的候选可能具有相同执行行为。</text>
+</g></svg>
