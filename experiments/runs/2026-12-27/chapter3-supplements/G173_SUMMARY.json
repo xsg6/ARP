@@ -1,0 +1,281 @@
+{
+  "revision": "35679eb227ca23d42ab0a55b2218f8c509aaffef",
+  "verification": {
+    "source": "99dd355d4aaed24d434966c68fefb37acb25e5a2dd9cfb5d499b183b5ff887f4",
+    "counts": "15eaed354dca7bdd49b3134c68421b9a0b31ed14df5c805a73c655705b68ca63",
+    "input": "2e1a42a5175a6f06a8111e41f4b7dc36518d71bd4eaf280cdafed710edc78171",
+    "review": "cf27a9544e4aeec4379954a5ba3b1dde4b61714624acba66cc4f5147510d476b"
+  },
+  "cohorts": {
+    "qwen_d4j": {
+      "counts": {
+        "all_options": 4798,
+        "assigned": 484,
+        "distinct": 4282,
+        "excluded": 13,
+        "existing": 480,
+        "fallback": 7,
+        "historical": 475,
+        "invalid": 22,
+        "missing_records": 0,
+        "multiple": 478,
+        "no_code": 4,
+        "no_execution": 0,
+        "no_source": 7,
+        "repeated": 494,
+        "singleton": 2,
+        "submitted": 4776,
+        "tied_max": 330,
+        "unreturned": 42
+      },
+      "frequencies": {
+        "1": 4002,
+        "2": 188,
+        "3": 40,
+        "4": 21,
+        "5": 15,
+        "6": 6,
+        "7": 3,
+        "8": 3,
+        "9": 2,
+        "10": 2
+      },
+      "projects": 17,
+      "sizes": {
+        "0": 4,
+        "1": 2,
+        "2": 7,
+        "3": 6,
+        "4": 10,
+        "5": 10,
+        "6": 16,
+        "7": 24,
+        "8": 40,
+        "9": 76,
+        "10": 289
+      }
+    },
+    "qwen_git": {
+      "counts": {
+        "all_options": 900,
+        "assigned": 90,
+        "distinct": 738,
+        "excluded": 0,
+        "existing": 90,
+        "fallback": 0,
+        "historical": 90,
+        "invalid": 41,
+        "missing_records": 10,
+        "multiple": 88,
+        "no_code": 0,
+        "no_execution": 1,
+        "no_source": 0,
+        "repeated": 121,
+        "singleton": 2,
+        "submitted": 859,
+        "tied_max": 51,
+        "unreturned": 0
+      },
+      "frequencies": {
+        "1": 678,
+        "2": 31,
+        "3": 15,
+        "4": 6,
+        "5": 2,
+        "6": 3,
+        "7": 2,
+        "8": 1
+      },
+      "projects": 23,
+      "sizes": {
+        "1": 2,
+        "2": 2,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 4,
+        "7": 6,
+        "8": 15,
+        "9": 15,
+        "10": 38
+      }
+    },
+    "v3_d4j": {
+      "counts": {
+        "all_options": 4838,
+        "assigned": 484,
+        "distinct": 2700,
+        "excluded": 13,
+        "existing": 484,
+        "fallback": 7,
+        "historical": 475,
+        "invalid": 6,
+        "missing_records": 0,
+        "multiple": 439,
+        "no_code": 0,
+        "no_execution": 0,
+        "no_source": 7,
+        "repeated": 2132,
+        "singleton": 45,
+        "submitted": 4832,
+        "tied_max": 124,
+        "unreturned": 2
+      },
+      "frequencies": {
+        "1": 1931,
+        "2": 325,
+        "3": 162,
+        "4": 88,
+        "5": 46,
+        "6": 49,
+        "7": 13,
+        "8": 21,
+        "9": 20,
+        "10": 45
+      },
+      "projects": 17,
+      "sizes": {
+        "1": 45,
+        "2": 35,
+        "3": 43,
+        "4": 57,
+        "5": 62,
+        "6": 50,
+        "7": 47,
+        "8": 58,
+        "9": 45,
+        "10": 42
+      }
+    },
+    "v3_git": {
+      "counts": {
+        "all_options": 900,
+        "assigned": 90,
+        "distinct": 491,
+        "excluded": 0,
+        "existing": 90,
+        "fallback": 0,
+        "historical": 90,
+        "invalid": 1,
+        "missing_records": 10,
+        "multiple": 84,
+        "no_code": 0,
+        "no_execution": 1,
+        "no_source": 0,
+        "repeated": 408,
+        "singleton": 6,
+        "submitted": 899,
+        "tied_max": 20,
+        "unreturned": 0
+      },
+      "frequencies": {
+        "1": 336,
+        "2": 77,
+        "3": 24,
+        "4": 12,
+        "5": 11,
+        "6": 10,
+        "7": 8,
+        "8": 5,
+        "9": 2,
+        "10": 6
+      },
+      "projects": 23,
+      "sizes": {
+        "1": 6,
+        "2": 8,
+        "3": 14,
+        "4": 11,
+        "5": 7,
+        "6": 10,
+        "7": 7,
+        "8": 11,
+        "9": 9,
+        "10": 7
+      }
+    }
+  },
+  "labels": false,
+  "inputs": {
+    "checked": "15eaed354dca7bdd49b3134c68421b9a0b31ed14df5c805a73c655705b68ca63",
+    "counts": {
+      "qwen_d4j": {
+        "distinct": 4282,
+        "empty": 4,
+        "fallback": 7,
+        "reused": 196,
+        "single": 2,
+        "submitted": 4776,
+        "syntax": 74,
+        "unchanged": 123,
+        "windows": 3443
+      },
+      "qwen_git": {
+        "distinct": 738,
+        "empty": 0,
+        "fallback": 0,
+        "reused": 36,
+        "single": 2,
+        "submitted": 859,
+        "syntax": 38,
+        "unchanged": 39,
+        "windows": 615
+      },
+      "v3_d4j": {
+        "distinct": 2700,
+        "empty": 0,
+        "fallback": 7,
+        "reused": 160,
+        "single": 45,
+        "submitted": 4832,
+        "syntax": 2,
+        "unchanged": 59,
+        "windows": 1824
+      },
+      "v3_git": {
+        "distinct": 491,
+        "empty": 0,
+        "fallback": 0,
+        "reused": 30,
+        "single": 6,
+        "submitted": 899,
+        "syntax": 4,
+        "unchanged": 21,
+        "windows": 345
+      }
+    },
+    "domain": "4290628195d1d011c3c32bd92ec54e900f9ba23447954f6ca7d3ba0b0f2dc4d1",
+    "labels": false,
+    "new": "bbead225c522a9e651533ea11e60c8fe42c00e8987f86390f22d11d35192d59e",
+    "new_domain": "21d4efac97f83acc6e66bd33f5ce614326e3f57db96351751a6660d8b0c684a8",
+    "novel": 5651,
+    "projects": 17,
+    "reused": 316,
+    "side": "dadfddd902a3aca8d5d5461aeb53e8c0cc823764dd842150c7b46f80890ddefa",
+    "source": "99dd355d4aaed24d434966c68fefb37acb25e5a2dd9cfb5d499b183b5ff887f4",
+    "windows": 5967
+  },
+  "scope": {
+    "d4j": 484,
+    "gitbug": 90,
+    "assignments": 1148,
+    "codes": 11366,
+    "distinct": 8211,
+    "has_source": 8084,
+    "same_project_aliases": 1
+  },
+  "inputs_sha256": {
+    "qwen_d4j_evaluation.local": "4469023d6cb62d56abf61032fba4d1e466fd054e84ef02a3d084820d47097796",
+    "qwen_d4j_prompts.local": "5f47c5720c9f93eac6c2772d80b2fb567f036f50f84c807412d71f557b89efe4",
+    "qwen_d4j_candidates.local": "36139c5e8d4a6d60b3555ca6b8fa11e5408560b3da1753bb1c70502166723dcd",
+    "qwen_git_evaluation.local": "4397ab671143d8c25951424c94f61ea5a470b4b99bc2bcf451a70ef0792a50bd",
+    "qwen_git_prompts.local": "296a44dce4674601a6c4d4286f88bb35f6a3093c868204e3fb15c8df22f53b5a",
+    "qwen_git_candidates.local": "296a44dce4674601a6c4d4286f88bb35f6a3093c868204e3fb15c8df22f53b5a",
+    "v3_d4j_evaluation.local": "d9f8b33fbbddf9af306fa54a7fd7099e31471165a716bfeb9103493a8464852d",
+    "v3_d4j_prompts.local": "5f47c5720c9f93eac6c2772d80b2fb567f036f50f84c807412d71f557b89efe4",
+    "v3_d4j_candidates.local": "5f47c5720c9f93eac6c2772d80b2fb567f036f50f84c807412d71f557b89efe4",
+    "v3_git_evaluation.local": "d34543bc75ed7bbd9f1570fdb79546462eeb272c3b81a61262e8fa551bdea1df",
+    "v3_git_prompts.local": "296a44dce4674601a6c4d4286f88bb35f6a3093c868204e3fb15c8df22f53b5a",
+    "v3_git_candidates.local": "296a44dce4674601a6c4d4286f88bb35f6a3093c868204e3fb15c8df22f53b5a"
+  }
+}
