@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1510" height="858" viewBox="0 0 1510 858" role="img" aria-labelledby="title desc"><title id="title">不同排序方法在相同候选上的命中数</title><desc id="desc">首位、前五、前十分别使用相同的检查名额。右侧为各名单中含已知正确项的条件 MRR。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="40" y="55" fill="#17324a" font-size="34" font-weight="700" text-anchor="start">十位置之外，哪些方法能把正确补丁提前</text>
+<text x="40" y="98" fill="#536b7f" font-size="20" font-weight="400" text-anchor="start">每个缺陷共享同一候选池。左图按 Defects4J 的 488 个分配计命中，右图按各自含正确项的缺陷或任务计算 MRR。</text>
+<line x1="40" y1="124" x2="1468" y2="124" stroke="#17324a" stroke-width="1.6" />
+<text x="40" y="165" fill="#17324a" font-size="21" font-weight="700" text-anchor="start">排序方法</text>
+<text x="386" y="165" fill="#17324a" font-size="21" font-weight="700" text-anchor="start">A    不同验证名额下的命中数</text>
+<text x="970" y="165" fill="#17324a" font-size="21" font-weight="700" text-anchor="start">B    首个正确项的平均倒数名次</text>
+<rect x="36" y="234" width="1432" height="42" fill="#f2f6f8"/>
+<text x="44" y="262" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">B</text>
+<text x="122" y="262" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">原位交错</text>
+<text x="44" y="305" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">I0D</text>
+<text x="122" y="305" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">按原串及配置投票</text>
+<rect x="36" y="320" width="1432" height="42" fill="#f2f6f8"/>
+<text x="44" y="348" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">TD</text>
+<text x="122" y="348" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">平滑词元投票</text>
+<text x="44" y="391" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">AD</text>
+<text x="122" y="391" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">去注释投票</text>
+<rect x="36" y="406" width="1432" height="42" fill="#fbf0e8"/>
+<text x="44" y="434" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">X10D</text>
+<text x="122" y="434" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">十位置</text>
+<text x="44" y="477" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">X1D</text>
+<text x="122" y="477" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">末位</text>
+<rect x="36" y="492" width="1432" height="42" fill="#f2f6f8"/>
+<text x="44" y="520" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">N2</text>
+<text x="122" y="520" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">分组投票，连续</text>
+<rect x="36" y="535" width="1432" height="42" fill="#e9f5f2"/>
+<text x="44" y="563" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">R2</text>
+<text x="122" y="563" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">分组投票，分轮</text>
+<rect x="36" y="578" width="1432" height="42" fill="#e9f5f2"/>
+<text x="44" y="606" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">CP</text>
+<text x="122" y="606" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">15 维轻量判别</text>
+<text x="44" y="649" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">Cz</text>
+<text x="122" y="649" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">27 维轻量判别</text>
+<rect x="36" y="664" width="1432" height="42" fill="#f2f6f8"/>
+<text x="44" y="692" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">CE</text>
+<text x="122" y="692" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">首位与后续分开</text>
+<text x="1046" y="202" fill="#536b7f" font-size="17" font-weight="600" text-anchor="middle">Defects4J</text>
+<text x="1046" y="223" fill="#536b7f" font-size="15" font-weight="400" text-anchor="middle">n = 197</text>
+<text x="1204" y="202" fill="#536b7f" font-size="17" font-weight="600" text-anchor="middle">GitBug-Java</text>
+<text x="1204" y="223" fill="#536b7f" font-size="15" font-weight="400" text-anchor="middle">n = 23</text>
+<text x="1381" y="202" fill="#536b7f" font-size="17" font-weight="600" text-anchor="middle">HumanEval-Java</text>
+<text x="1381" y="223" fill="#536b7f" font-size="15" font-weight="400" text-anchor="middle">n = 139</text>
+<line x1="397.5" y1="231" x2="397.5" y2="709" stroke="#d1dde5" stroke-width="1.2" />
+<text x="397.5" y="217" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">60</text>
+<line x1="488.5" y1="231" x2="488.5" y2="709" stroke="#d1dde5" stroke-width="1.2" />
+<text x="488.5" y="217" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">80</text>
+<line x1="579.5" y1="231" x2="579.5" y2="709" stroke="#d1dde5" stroke-width="1.2" />
+<text x="579.5" y="217" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">100</text>
+<line x1="670.5" y1="231" x2="670.5" y2="709" stroke="#d1dde5" stroke-width="1.2" />
+<text x="670.5" y="217" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">120</text>
+<line x1="761.5" y1="231" x2="761.5" y2="709" stroke="#d1dde5" stroke-width="1.2" />
+<text x="761.5" y="217" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">140</text>
+<line x1="852.5" y1="231" x2="852.5" y2="709" stroke="#d1dde5" stroke-width="1.2" />
+<text x="852.5" y="217" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">160</text>
+<line x1="943.5" y1="231" x2="943.5" y2="709" stroke="#d1dde5" stroke-width="1.2" />
+<text x="943.5" y="217" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">180</text>
+<line x1="962" y1="140" x2="962" y2="709" stroke="#d1dde5" stroke-width="1.5" />
+<line x1="411.15" y1="255" x2="802.45" y2="255" stroke="#9eb3c1" stroke-width="2" />
+<circle cx="411.15" cy="255" r="5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="398.15" y="261" fill="#384e9e" font-size="17" font-weight="600" text-anchor="end">63</text>
+<circle cx="688.7" cy="255" r="5" fill="white" stroke="#a45932" stroke-width="2"/>
+<circle cx="802.45" cy="255" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="815.45" y="261" fill="#006e67" font-size="17" font-weight="600" text-anchor="start">149</text>
+<text x="1046" y="262" fill="#17324a" font-size="19" font-weight="400" text-anchor="middle">0.46957</text>
+<text x="1204" y="262" fill="#17324a" font-size="19" font-weight="400" text-anchor="middle">0.47223</text>
+<text x="1381" y="262" fill="#17324a" font-size="19" font-weight="400" text-anchor="middle">0.54821</text>
+<line x1="465.75" y1="298" x2="847.95" y2="298" stroke="#9eb3c1" stroke-width="2" />
+<circle cx="465.75" cy="298" r="5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="452.75" y="304" fill="#384e9e" font-size="17" font-weight="600" text-anchor="end">75</text>
+<circle cx="716" cy="298" r="5" fill="white" stroke="#a45932" stroke-width="2"/>
+<circle cx="847.95" cy="298" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="860.95" y="304" fill="#006e67" font-size="17" font-weight="600" text-anchor="start">159</text>
+<text x="1046" y="305" fill="#17324a" font-size="19" font-weight="400" text-anchor="middle">0.52483</text>
+<text x="1204" y="305" fill="#17324a" font-size="19" font-weight="400" text-anchor="middle">0.49798</text>
+<text x="1381" y="305" fill="#17324a" font-size="19" font-weight="400" text-anchor="middle">0.66456</text>
+<line x1="479.4" y1="341" x2="879.8" y2="341" stroke="#9eb3c1" stroke-width="2" />
+<circle cx="479.4" cy="341" r="5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="466.4" y="347" fill="#384e9e" font-size="17" font-weight="600" text-anchor="end">78</text>
+<circle cx="747.8499999999999" cy="341" r="5" fill="white" stroke="#a45932" stroke-width="2"/>
+<circle cx="879.8" cy="341" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="892.8" y="347" fill="#006e67" font-size="17" font-weight="600" text-anchor="start">166</text>
+<text x="1046" y="348" fill="#17324a" font-size="19" font-weight="400" text-anchor="middle">0.53865</text>
+<text x="1204" y="348" fill="#17324a" font-size="19" font-weight="400" text-anchor="middle">0.57920</text>
+<text x="1381" y="348" fill="#17324a" font-size="19" font-weight="400" text-anchor="middle">0.66777</text>
+<line x1="483.95" y1="384" x2="879.8" y2="384" stroke="#9eb3c1" stroke-width="2" />
+<circle cx="483.95" cy="384" r="5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="470.95" y="390" fill="#384e9e" font-size="17" font-weight="600" text-anchor="end">79</text>
+<circle cx="743.3" cy="384" r="5" fill="white" stroke="#a45932" stroke-width="2"/>
+<circle cx="879.8" cy="384" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="892.8" y="390" fill="#006e67" font-size="17" font-weight="600" text-anchor="start">166</text>
+<text x="1046" y="391" fill="#17324a" font-size="19" font-weight="400" text-anchor="middle">0.54159</text>
+<text x="1204" y="391" fill="#17324a" font-size="19" font-weight="400" text-anchor="middle">0.53854</text>
+<text x="1381" y="391" fill="#17324a" font-size="19" font-weight="400" text-anchor="middle">0.60659</text>
+<line x1="483.95" y1="427" x2="879.8" y2="427" stroke="#9eb3c1" stroke-width="2" />
+<circle cx="483.95" cy="427" r="5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="470.95" y="433" fill="#384e9e" font-size="17" font-weight="600" text-anchor="end">79</text>
+<circle cx="747.8499999999999" cy="427" r="5" fill="white" stroke="#a45932" stroke-width="2"/>
+<circle cx="879.8" cy="427" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="892.8" y="433" fill="#006e67" font-size="17" font-weight="600" text-anchor="start">166</text>
+<text x="1046" y="434" fill="#17324a" font-size="19" font-weight="700" text-anchor="middle">0.54727</text>
+<text x="1204" y="434" fill="#17324a" font-size="19" font-weight="700" text-anchor="middle">0.59283</text>
+<text x="1381" y="434" fill="#17324a" font-size="19" font-weight="700" text-anchor="middle">0.65819</text>
+<line x1="493.04999999999995" y1="470" x2="875.25" y2="470" stroke="#9eb3c1" stroke-width="2" />
+<circle cx="493.04999999999995" cy="470" r="5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="480.04999999999995" y="476" fill="#384e9e" font-size="17" font-weight="600" text-anchor="end">81</text>
+<circle cx="761.5" cy="470" r="5" fill="white" stroke="#a45932" stroke-width="2"/>
+<circle cx="875.25" cy="470" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="888.25" y="476" fill="#006e67" font-size="17" font-weight="600" text-anchor="start">165</text>
+<text x="1046" y="477" fill="#17324a" font-size="19" font-weight="400" text-anchor="middle">0.56009</text>
+<text x="1204" y="477" fill="#17324a" font-size="19" font-weight="400" text-anchor="middle">0.57552</text>
+<text x="1381" y="477" fill="#17324a" font-size="19" font-weight="400" text-anchor="middle">0.65400</text>
+<line x1="520.35" y1="513" x2="797.9" y2="513" stroke="#9eb3c1" stroke-width="2" />
+<circle cx="520.35" cy="513" r="5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="507.35" y="519" fill="#384e9e" font-size="17" font-weight="600" text-anchor="end">87</text>
+<circle cx="670.5" cy="513" r="5" fill="white" stroke="#a45932" stroke-width="2"/>
+<circle cx="797.9" cy="513" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="810.9" y="519" fill="#006e67" font-size="17" font-weight="600" text-anchor="start">148</text>
+<text x="1046" y="520" fill="#17324a" font-size="19" font-weight="400" text-anchor="middle">0.52386</text>
+<text x="1204" y="520" fill="#17324a" font-size="19" font-weight="400" text-anchor="middle">0.47988</text>
+<text x="1381" y="520" fill="#17324a" font-size="19" font-weight="400" text-anchor="middle">0.59847</text>
+<line x1="520.35" y1="556" x2="870.6999999999999" y2="556" stroke="#9eb3c1" stroke-width="2" />
+<circle cx="520.35" cy="556" r="5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="507.35" y="562" fill="#384e9e" font-size="17" font-weight="600" text-anchor="end">87</text>
+<circle cx="747.8499999999999" cy="556" r="5" fill="white" stroke="#a45932" stroke-width="2"/>
+<circle cx="870.6999999999999" cy="556" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="883.6999999999999" y="562" fill="#006e67" font-size="17" font-weight="600" text-anchor="start">164</text>
+<text x="1046" y="563" fill="#17324a" font-size="19" font-weight="700" text-anchor="middle">0.56414</text>
+<text x="1204" y="563" fill="#17324a" font-size="19" font-weight="700" text-anchor="middle">0.53717</text>
+<text x="1381" y="563" fill="#17324a" font-size="19" font-weight="700" text-anchor="middle">0.65286</text>
+<line x1="520.35" y1="599" x2="893.4499999999999" y2="599" stroke="#9eb3c1" stroke-width="2" />
+<circle cx="520.35" cy="599" r="5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="507.35" y="605" fill="#384e9e" font-size="17" font-weight="600" text-anchor="end">87</text>
+<circle cx="752.4" cy="599" r="5" fill="white" stroke="#a45932" stroke-width="2"/>
+<circle cx="893.4499999999999" cy="599" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="906.4499999999999" y="605" fill="#006e67" font-size="17" font-weight="600" text-anchor="start">169</text>
+<text x="1046" y="606" fill="#17324a" font-size="19" font-weight="700" text-anchor="middle">0.57485</text>
+<text x="1204" y="606" fill="#17324a" font-size="19" font-weight="700" text-anchor="middle">0.52993</text>
+<text x="1381" y="606" fill="#17324a" font-size="19" font-weight="700" text-anchor="middle">0.66381</text>
+<line x1="529.45" y1="642" x2="888.9" y2="642" stroke="#9eb3c1" stroke-width="2" />
+<circle cx="529.45" cy="642" r="5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="516.45" y="648" fill="#384e9e" font-size="17" font-weight="600" text-anchor="end">89</text>
+<circle cx="752.4" cy="642" r="5" fill="white" stroke="#a45932" stroke-width="2"/>
+<circle cx="888.9" cy="642" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="901.9" y="648" fill="#006e67" font-size="17" font-weight="600" text-anchor="start">168</text>
+<text x="1046" y="649" fill="#17324a" font-size="19" font-weight="400" text-anchor="middle">0.57847</text>
+<text x="1204" y="649" fill="#17324a" font-size="19" font-weight="400" text-anchor="middle">0.52527</text>
+<text x="1381" y="649" fill="#17324a" font-size="19" font-weight="400" text-anchor="middle">0.66069</text>
+<line x1="529.45" y1="685" x2="898" y2="685" stroke="#9eb3c1" stroke-width="2" />
+<circle cx="529.45" cy="685" r="5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="516.45" y="691" fill="#384e9e" font-size="17" font-weight="600" text-anchor="end">89</text>
+<circle cx="747.8499999999999" cy="685" r="5" fill="white" stroke="#a45932" stroke-width="2"/>
+<circle cx="898" cy="685" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="911" y="691" fill="#006e67" font-size="17" font-weight="600" text-anchor="start">170</text>
+<text x="1046" y="692" fill="#17324a" font-size="19" font-weight="400" text-anchor="middle">0.57918</text>
+<text x="1204" y="692" fill="#17324a" font-size="19" font-weight="400" text-anchor="middle">0.52698</text>
+<text x="1381" y="692" fill="#17324a" font-size="19" font-weight="400" text-anchor="middle">0.66198</text>
+<line x1="36" y1="711" x2="1468" y2="711" stroke="#17324a" stroke-width="1.5" />
+<circle cx="49" cy="747" r="5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="70" y="753" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">首位命中</text>
+<circle cx="270" cy="747" r="5" fill="white" stroke="#a45932" stroke-width="2"/>
+<text x="291" y="753" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">前五命中</text>
+<circle cx="488" cy="747" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="509" y="753" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">前十命中</text>
+<text x="732" y="753" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">R2 不训练评分器，CP 学习生成名次、来源支持和组内写法数等。</text>
+<text x="40" y="796" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">三套基准均用于方法开发。含正确补丁的缺陷数不同，各列分别比较。每个位置计一条原串，候选数和执行时间分开衡量。</text>
+</g></svg>
