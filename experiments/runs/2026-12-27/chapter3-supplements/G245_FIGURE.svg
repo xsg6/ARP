@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1470" height="905" viewBox="0 0 1470 905" role="img" aria-labelledby="title desc"><title id="title">名次先验对三种训练方式的影响</title><desc id="desc">同一批 Defects4J 缺陷。名次先验主要改变通过模型的首中 MRR。配对分析中，Cz 高于 Pz，与 R2 的区间跨过零。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="40" y="55" fill="#17324a" font-size="32" font-weight="700" text-anchor="start">名次先验如何影响不同训练方式的排序</text>
+<text x="42" y="99" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">Defects4J    /    488 个分配缺陷中 197 个有已知正确补丁    /    27 个共同输入特征    /    逐项目留出</text>
+<line x1="39" y1="128" x2="1432" y2="128" stroke="#17324a" stroke-width="1.7" />
+<text x="44" y="173" fill="#17324a" font-size="22" font-weight="650" text-anchor="start">A    首个正确补丁的平均倒数排名</text>
+<text x="773" y="173" fill="#17324a" font-size="22" font-weight="650" text-anchor="start">B    相同先验下的配对差值与轻量对照</text>
+<circle cx="82" cy="222" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="101" y="229" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">零先验 z</text>
+<circle cx="245" cy="222" r="6" fill="#fff" stroke="#384e9e" stroke-width="2"/>
+<text x="265" y="229" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">名次先验 r</text>
+<line x1="423" y1="222" x2="465" y2="222" stroke="#a45932" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="479" y="229" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">R2  0.56414</text>
+<line x1="738" y1="156" x2="738" y2="733" stroke="#d1dde5" stroke-width="1" />
+<rect x="39" y="262" width="674" height="114" fill="#f2f6f8"/>
+<text x="58" y="317" fill="#17324a" font-size="20" font-weight="650" text-anchor="start">P   执行通过</text>
+<text x="58" y="349" fill="#536b7f" font-size="16" font-weight="400" text-anchor="start">r − z  +0.1188</text>
+<text x="58" y="459" fill="#17324a" font-size="20" font-weight="650" text-anchor="start">C   通过后正确</text>
+<text x="58" y="491" fill="#536b7f" font-size="16" font-weight="400" text-anchor="start">r − z  -0.0054</text>
+<rect x="39" y="546" width="674" height="114" fill="#f2f6f8"/>
+<text x="58" y="601" fill="#17324a" font-size="20" font-weight="650" text-anchor="start">U   直接正确</text>
+<text x="58" y="633" fill="#536b7f" font-size="16" font-weight="400" text-anchor="start">r − z  +0.0618</text>
+<line x1="225" y1="255" x2="225" y2="665" stroke="#d1dde5" stroke-width="1" />
+<text x="225" y="700" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.42</text>
+<line x1="325.0000000000001" y1="255" x2="325.0000000000001" y2="665" stroke="#d1dde5" stroke-width="1" />
+<text x="325.0000000000001" y="700" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.46</text>
+<line x1="425.00000000000006" y1="255" x2="425.00000000000006" y2="665" stroke="#d1dde5" stroke-width="1" />
+<text x="425.00000000000006" y="700" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.50</text>
+<line x1="525.0000000000001" y1="255" x2="525.0000000000001" y2="665" stroke="#d1dde5" stroke-width="1" />
+<text x="525.0000000000001" y="700" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.54</text>
+<line x1="625" y1="255" x2="625" y2="665" stroke="#d1dde5" stroke-width="1" />
+<text x="625" y="700" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.58</text>
+<line x1="585.3534812215527" y1="255" x2="585.3534812215527" y2="665" stroke="#a45932" stroke-width="1.9" stroke-dasharray="6 5"/>
+<line x1="275.98991563086867" y1="319" x2="573.1047053549057" y2="319" stroke="#17324a" stroke-width="2.6" />
+<circle cx="275.98991563086867" cy="319" r="7" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="573.1047053549057" cy="319" r="7" fill="#fff" stroke="#384e9e" stroke-width="2"/>
+<text x="275.98991563086867" y="296" fill="#006e67" font-size="18" font-weight="650" text-anchor="middle">0.44040</text>
+<text x="573.1047053549057" y="355" fill="#384e9e" font-size="18" font-weight="650" text-anchor="middle">0.55924</text>
+<line x1="621.1788671874909" y1="461" x2="607.7060190774378" y2="461" stroke="#17324a" stroke-width="2.6" />
+<circle cx="621.1788671874909" cy="461" r="7" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="607.7060190774378" cy="461" r="7" fill="#fff" stroke="#384e9e" stroke-width="2"/>
+<text x="621.1788671874909" y="438" fill="#006e67" font-size="18" font-weight="650" text-anchor="middle">0.57847</text>
+<text x="607.7060190774378" y="497" fill="#384e9e" font-size="18" font-weight="650" text-anchor="middle">0.57308</text>
+<line x1="430.1297731967335" y1="603" x2="584.511867648625" y2="603" stroke="#17324a" stroke-width="2.6" />
+<circle cx="430.1297731967335" cy="603" r="7" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="584.511867648625" cy="603" r="7" fill="#fff" stroke="#384e9e" stroke-width="2"/>
+<text x="430.1297731967335" y="580" fill="#006e67" font-size="18" font-weight="650" text-anchor="middle">0.50205</text>
+<text x="584.511867648625" y="639" fill="#384e9e" font-size="18" font-weight="650" text-anchor="middle">0.56380</text>
+<text x="780" y="228" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">比较</text>
+<text x="1111" y="228" fill="#536b7f" font-size="18" font-weight="400" text-anchor="middle">MRR 差值和 95% 区间</text>
+<text x="1375" y="228" fill="#536b7f" font-size="18" font-weight="400" text-anchor="middle">校正 p</text>
+<rect x="767" y="262" width="665" height="68" fill="#f2f6f8"/>
+<rect x="767" y="398" width="665" height="68" fill="#f2f6f8"/>
+<rect x="767" y="534" width="665" height="68" fill="#f2f6f8"/>
+<line x1="945.6923076923077" y1="255" x2="945.6923076923077" y2="666" stroke="#d1dde5" stroke-width="1" />
+<text x="945.6923076923077" y="700" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">-0.05</text>
+<line x1="1014.1538461538462" y1="255" x2="1014.1538461538462" y2="666" stroke="#17324a" stroke-width="1.8" />
+<text x="1014.1538461538462" y="700" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<line x1="1082.6153846153845" y1="255" x2="1082.6153846153845" y2="666" stroke="#d1dde5" stroke-width="1" />
+<text x="1082.6153846153845" y="700" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.05</text>
+<line x1="1151.076923076923" y1="255" x2="1151.076923076923" y2="666" stroke="#d1dde5" stroke-width="1" />
+<text x="1151.076923076923" y="700" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.10</text>
+<line x1="1219.5384615384614" y1="255" x2="1219.5384615384614" y2="666" stroke="#d1dde5" stroke-width="1" />
+<text x="1219.5384615384614" y="700" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.15</text>
+<line x1="1288" y1="255" x2="1288" y2="666" stroke="#d1dde5" stroke-width="1" />
+<text x="1288" y="700" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.20</text>
+<text x="780" y="292" fill="#006e67" font-size="18" font-weight="700" text-anchor="start">Cz − Pz</text>
+<text x="780" y="315" fill="#536b7f" font-size="16" font-weight="400" text-anchor="start">+0.13808</text>
+<line x1="1141.5803844195007" y1="296" x2="1266.0937579333072" y2="296" stroke="#006e67" stroke-width="2.4" />
+<line x1="1141.5803844195007" y1="290" x2="1141.5803844195007" y2="302" stroke="#006e67" stroke-width="2" />
+<line x1="1266.0937579333072" y1="290" x2="1266.0937579333072" y2="302" stroke="#006e67" stroke-width="2" />
+<circle cx="1203.2111796217807" cy="296" r="5.5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1420" y="303" fill="#006e67" font-size="18" font-weight="650" text-anchor="end">0.000261</text>
+<text x="780" y="360" fill="#006e67" font-size="18" font-weight="700" text-anchor="start">Cz − Uz</text>
+<text x="780" y="383" fill="#536b7f" font-size="16" font-weight="400" text-anchor="start">+0.07642</text>
+<line x1="1072.0754869053583" y1="364" x2="1165.0775670863757" y2="364" stroke="#006e67" stroke-width="2.4" />
+<line x1="1072.0754869053583" y1="358" x2="1072.0754869053583" y2="370" stroke="#006e67" stroke-width="2" />
+<line x1="1165.0775670863757" y1="358" x2="1165.0775670863757" y2="370" stroke="#006e67" stroke-width="2" />
+<circle cx="1118.7899653241686" cy="364" r="5.5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1420" y="371" fill="#006e67" font-size="18" font-weight="650" text-anchor="end">0.101547</text>
+<text x="780" y="428" fill="#384e9e" font-size="18" font-weight="700" text-anchor="start">Cr − Pr</text>
+<text x="780" y="451" fill="#536b7f" font-size="16" font-weight="400" text-anchor="start">+0.01384</text>
+<line x1="1005.919839917927" y1="432" x2="1061.126677368611" y2="432" stroke="#384e9e" stroke-width="2.4" />
+<line x1="1005.919839917927" y1="426" x2="1005.919839917927" y2="438" stroke="#384e9e" stroke-width="2" />
+<line x1="1061.126677368611" y1="426" x2="1061.126677368611" y2="438" stroke="#384e9e" stroke-width="2" />
+<circle cx="1033.104719515725" cy="432" r="5.5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="1420" y="439" fill="#384e9e" font-size="18" font-weight="650" text-anchor="end">1.000000</text>
+<text x="780" y="496" fill="#384e9e" font-size="18" font-weight="700" text-anchor="start">Cr − Ur</text>
+<text x="780" y="519" fill="#536b7f" font-size="16" font-weight="400" text-anchor="start">+0.00928</text>
+<line x1="1000.096470895426" y1="500" x2="1053.9006943257466" y2="500" stroke="#384e9e" stroke-width="2.4" />
+<line x1="1000.096470895426" y1="494" x2="1000.096470895426" y2="506" stroke="#384e9e" stroke-width="2" />
+<line x1="1053.9006943257466" y1="494" x2="1053.9006943257466" y2="506" stroke="#384e9e" stroke-width="2" />
+<circle cx="1026.8571044748574" cy="500" r="5.5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="1420" y="507" fill="#384e9e" font-size="18" font-weight="650" text-anchor="end">1.000000</text>
+<text x="780" y="564" fill="#17324a" font-size="18" font-weight="700" text-anchor="start">Cz − R2</text>
+<text x="780" y="587" fill="#536b7f" font-size="16" font-weight="400" text-anchor="start">+0.01433</text>
+<line x1="1011.1058135709895" y1="568" x2="1057.5670287913667" y2="568" stroke="#17324a" stroke-width="2.4" />
+<line x1="1011.1058135709895" y1="562" x2="1011.1058135709895" y2="574" stroke="#17324a" stroke-width="2" />
+<line x1="1057.5670287913667" y1="562" x2="1057.5670287913667" y2="574" stroke="#17324a" stroke-width="2" />
+<circle cx="1033.7751344674984" cy="568" r="5.5" fill="#17324a" stroke="#17324a" stroke-width="2"/>
+<text x="1420" y="575" fill="#17324a" font-size="18" font-weight="650" text-anchor="end">1.000000</text>
+<text x="780" y="632" fill="#17324a" font-size="18" font-weight="700" text-anchor="start">Cz − AD</text>
+<text x="780" y="655" fill="#536b7f" font-size="16" font-weight="400" text-anchor="start">+0.03688</text>
+<line x1="1014.2378187191068" y1="636" x2="1114.8775506722245" y2="636" stroke="#17324a" stroke-width="2.4" />
+<line x1="1014.2378187191068" y1="630" x2="1014.2378187191068" y2="642" stroke="#17324a" stroke-width="2" />
+<line x1="1114.8775506722245" y1="630" x2="1114.8775506722245" y2="642" stroke="#17324a" stroke-width="2" />
+<circle cx="1064.6478529821538" cy="636" r="5.5" fill="#17324a" stroke="#17324a" stroke-width="2"/>
+<text x="1420" y="643" fill="#17324a" font-size="18" font-weight="650" text-anchor="end">0.614485</text>
+<line x1="39" y1="745" x2="1432" y2="745" stroke="#17324a" stroke-width="1.6" />
+<text x="42" y="789" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">A   两种先验都保留名次输入。名次先验将截距和负对数名次系数分别向 −1 和 1 收缩，零先验将所有系数向零收缩。</text>
+<text x="42" y="831" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">B   正值表示左侧方法更早命中。横线表示按缺陷配对重抽样 10,000 次得到的均值差区间。</text>
+<text x="42" y="870" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">     双侧方向检验剔除平局，合并上一轮后对 126 项做 Holm 校正。各项均在同一批公开候选上复核。</text>
+</g></svg>
