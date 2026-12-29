@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="736" viewBox="0 0 1320 736" role="img" aria-labelledby="title desc"><title id="title">首个正确补丁前的候选与理想排序上限</title><desc id="desc">197 个缺陷中，词元分轮法 TD 的首个已知正确补丁前有 837 项，其中 751 项执行失败。理想调整组间顺序占倒数排名提升空间的 93.2%。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="35" y="49" fill="#17324a" font-size="30" font-weight="700" text-anchor="start">第一个正确补丁之前，还要检查哪些候选？</text>
+<text x="37" y="89" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">Defects4J    /    TD 词元组分轮顺序    /    197 个含已知正确补丁的缺陷    /    首中前共 837 个候选</text>
+<line x1="36" y1="119" x2="1284" y2="119" stroke="#17324a" stroke-width="1.6" />
+<text x="37" y="159" fill="#17324a" font-size="22" font-weight="650" text-anchor="start">A    首次命中前的候选构成</text>
+<text x="1281" y="158" fill="#536b7f" font-size="18" font-weight="400" text-anchor="end">按实际次序统计位置</text>
+<text x="46" y="208" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">执行失败</text>
+<rect x="225" y="190" width="800" height="23" fill="#eef2f5"/>
+<rect x="225" y="190" width="717.8016726403823" height="23" fill="#384e9e"/>
+<text x="1129" y="208" fill="#384e9e" font-size="21" font-weight="650" text-anchor="end">751</text>
+<text x="1264" y="208" fill="#384e9e" font-size="19" font-weight="400" text-anchor="end">89.7%</text>
+<text x="46" y="256" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">已知过拟合</text>
+<rect x="225" y="238" width="800" height="23" fill="#eef2f5"/>
+<rect x="225" y="238" width="51.61290322580645" height="23" fill="#a45932"/>
+<text x="1129" y="256" fill="#a45932" font-size="21" font-weight="650" text-anchor="end">54</text>
+<text x="1264" y="256" fill="#a45932" font-size="19" font-weight="400" text-anchor="end">6.5%</text>
+<text x="46" y="304" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">测试通过待判</text>
+<rect x="225" y="286" width="800" height="23" fill="#eef2f5"/>
+<rect x="225" y="286" width="30.58542413381123" height="23" fill="#536b7f"/>
+<text x="1129" y="304" fill="#536b7f" font-size="21" font-weight="650" text-anchor="end">32</text>
+<text x="1264" y="304" fill="#536b7f" font-size="19" font-weight="400" text-anchor="end">3.8%</text>
+<text x="44" y="358" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">按修改内容分组，829 项来自其他组，8 项与该缺陷首个已知正确补丁同组。</text>
+<line x1="36" y1="388" x2="1284" y2="388" stroke="#17324a" stroke-width="1.6" />
+<text x="37" y="428" fill="#17324a" font-size="22" font-weight="650" text-anchor="start">B    各项指标的理论改进空间</text>
+<rect x="824" y="412" width="17" height="17" fill="#006e67"/>
+<text x="854" y="428" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">调整组间次序</text>
+<rect x="1064" y="412" width="17" height="17" fill="#bbccda"/>
+<text x="1093" y="428" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">调整组内次序</text>
+<text x="46" y="475" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">首中 MRR</text>
+<rect x="225" y="456" width="800" height="25" fill="#bbccda"/>
+<rect x="225" y="456" width="745.6039315698187" height="25" fill="#006e67"/>
+<text x="243" y="475" fill="#ffffff" font-size="17" font-weight="650" text-anchor="start">93.2%</text>
+<text x="1270" y="475" fill="#536b7f" font-size="18" font-weight="400" text-anchor="end">可增 0.46135</text>
+<text x="46" y="521" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">首位命中</text>
+<rect x="225" y="502" width="800" height="25" fill="#bbccda"/>
+<rect x="225" y="502" width="759.6638655462184" height="25" fill="#006e67"/>
+<text x="243" y="521" fill="#ffffff" font-size="17" font-weight="650" text-anchor="start">95.0%</text>
+<text x="1270" y="521" fill="#536b7f" font-size="18" font-weight="400" text-anchor="end">可增 119 个缺陷</text>
+<text x="46" y="567" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">前十命中</text>
+<rect x="225" y="548" width="800" height="25" fill="#bbccda"/>
+<rect x="225" y="548" width="619.3548387096774" height="25" fill="#006e67"/>
+<text x="243" y="567" fill="#ffffff" font-size="17" font-weight="650" text-anchor="start">77.4%</text>
+<text x="1270" y="567" fill="#536b7f" font-size="18" font-weight="400" text-anchor="end">可增 31 个缺陷</text>
+<text x="46" y="613" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">首中前项数</text>
+<rect x="225" y="594" width="800" height="25" fill="#bbccda"/>
+<rect x="225" y="594" width="659.4982078853046" height="25" fill="#006e67"/>
+<text x="243" y="613" fill="#ffffff" font-size="17" font-weight="650" text-anchor="start">82.4%</text>
+<text x="1270" y="613" fill="#536b7f" font-size="18" font-weight="400" text-anchor="end">可减 837 项</text>
+<line x1="36" y1="645" x2="1284" y2="645" stroke="#17324a" stroke-width="1.5" />
+<text x="39" y="681" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">B 以已知答案计算上限。固定风险层，将两种调整顺序的边际变化各取一半，条内标示组间次序占比。</text>
+<text x="39" y="713" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">四项指标的跨风险层剩余空间均为零。实际排序器只能使用执行前信息，效果另行实测。</text>
+</g></svg>
