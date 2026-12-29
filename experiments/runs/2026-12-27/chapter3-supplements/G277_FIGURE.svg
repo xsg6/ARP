@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="814" viewBox="0 0 1320 814" role="img" aria-labelledby="title desc"><title id="title">三套基准的单线程排序耗时</title><desc id="desc">四种排序输出相同候选池的完整顺序。每法计时 72 次。横轴为批次用时除以基准分配数。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="40" y="52" fill="#17324a" font-size="30" font-weight="700" text-anchor="start">候选信息就绪后，四种排序需要多长时间</text>
+<text x="41" y="91" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">各方法在每个基准上运行 72 次全量排序，保留空池。各批耗时除以分配数后绘图。</text>
+<rect x="40" y="115" width="1240" height="48" fill="#f2f6f8"/>
+<text x="55" y="146" fill="#17324a" font-size="18" font-weight="700" text-anchor="start">基准与分配数</text>
+<text x="255" y="146" fill="#17324a" font-size="18" font-weight="700" text-anchor="start">排序</text>
+<text x="650" y="146" fill="#17324a" font-size="18" font-weight="700" text-anchor="middle">均摊时间（微秒 / 项）</text>
+<text x="1054" y="146" fill="#17324a" font-size="18" font-weight="700" text-anchor="middle">均摊中位数</text>
+<text x="1198" y="146" fill="#17324a" font-size="18" font-weight="700" text-anchor="middle">整批中位数</text>
+<line x1="389" y1="171" x2="389" y2="665" stroke="#d1dde5" stroke-width="1" />
+<text x="389" y="693" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<line x1="500.6" y1="171" x2="500.6" y2="665" stroke="#d1dde5" stroke-width="1" />
+<text x="500.6" y="693" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">45</text>
+<line x1="612.2" y1="171" x2="612.2" y2="665" stroke="#d1dde5" stroke-width="1" />
+<text x="612.2" y="693" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">90</text>
+<line x1="723.8" y1="171" x2="723.8" y2="665" stroke="#d1dde5" stroke-width="1" />
+<text x="723.8" y="693" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">135</text>
+<line x1="835.4" y1="171" x2="835.4" y2="665" stroke="#d1dde5" stroke-width="1" />
+<text x="835.4" y="693" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">180</text>
+<line x1="947" y1="171" x2="947" y2="665" stroke="#d1dde5" stroke-width="1" />
+<text x="947" y="693" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">225</text>
+<text x="55" y="236" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">Defects4J</text>
+<text x="55" y="268" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">488 项</text>
+<text x="255" y="200" fill="#536b7f" font-size="19" font-weight="700" text-anchor="start">TD</text>
+<line x1="503.47855327868854" y1="194" x2="514.6711032786885" y2="194" stroke="#536b7f" stroke-width="1.5" />
+<line x1="503.47855327868854" y1="194" x2="510.3601721311475" y2="194" stroke="#536b7f" stroke-width="6" />
+<line x1="514.6711032786885" y1="188" x2="514.6711032786885" y2="200" stroke="#536b7f" stroke-width="2" />
+<circle cx="507.7645573770492" cy="194" r="3.6" fill="white" stroke="#536b7f" stroke-width="2"/>
+<text x="1054" y="200" fill="#17324a" font-size="17" font-weight="400" text-anchor="middle">47.89 μs</text>
+<text x="1198" y="200" fill="#17324a" font-size="17" font-weight="400" text-anchor="middle">23.37 ms</text>
+<text x="255" y="236" fill="#006e67" font-size="19" font-weight="700" text-anchor="start">R2</text>
+<line x1="515.5441598360655" y1="230" x2="536.1737450819672" y2="230" stroke="#006e67" stroke-width="1.5" />
+<line x1="515.5441598360655" y1="230" x2="524.9455450819672" y2="230" stroke="#006e67" stroke-width="6" />
+<line x1="536.1737450819672" y1="224" x2="536.1737450819672" y2="236" stroke="#006e67" stroke-width="2" />
+<circle cx="521.6723770491803" cy="230" r="3.6" fill="white" stroke="#006e67" stroke-width="2"/>
+<text x="1054" y="236" fill="#17324a" font-size="17" font-weight="400" text-anchor="middle">53.50 μs</text>
+<text x="1198" y="236" fill="#17324a" font-size="17" font-weight="400" text-anchor="middle">26.11 ms</text>
+<text x="255" y="272" fill="#384e9e" font-size="19" font-weight="700" text-anchor="start">CP</text>
+<line x1="703.3859918032788" y1="266" x2="731.9675344262296" y2="266" stroke="#384e9e" stroke-width="1.5" />
+<line x1="703.3859918032788" y1="266" x2="722.9983196721312" y2="266" stroke="#384e9e" stroke-width="6" />
+<line x1="731.9675344262296" y1="260" x2="731.9675344262296" y2="272" stroke="#384e9e" stroke-width="2" />
+<circle cx="717.2119918032787" cy="266" r="3.6" fill="white" stroke="#384e9e" stroke-width="2"/>
+<text x="1054" y="272" fill="#17324a" font-size="17" font-weight="400" text-anchor="middle">132.34 μs</text>
+<text x="1198" y="272" fill="#17324a" font-size="17" font-weight="400" text-anchor="middle">64.58 ms</text>
+<text x="255" y="308" fill="#a45932" font-size="19" font-weight="700" text-anchor="start">C</text>
+<line x1="818.7631639344263" y1="302" x2="860.8530073770492" y2="302" stroke="#a45932" stroke-width="1.5" />
+<line x1="818.7631639344263" y1="302" x2="841.8798893442623" y2="302" stroke="#a45932" stroke-width="6" />
+<line x1="860.8530073770492" y1="296" x2="860.8530073770492" y2="308" stroke="#a45932" stroke-width="2" />
+<circle cx="831.6380737704918" cy="302" r="3.6" fill="white" stroke="#a45932" stroke-width="2"/>
+<text x="1054" y="308" fill="#17324a" font-size="17" font-weight="400" text-anchor="middle">178.48 μs</text>
+<text x="1198" y="308" fill="#17324a" font-size="17" font-weight="400" text-anchor="middle">87.10 ms</text>
+<line x1="40" y1="336" x2="1280" y2="336" stroke="#d1dde5" stroke-width="1" />
+<text x="55" y="404" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">GitBug-Java</text>
+<text x="55" y="436" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">90 项</text>
+<text x="255" y="368" fill="#536b7f" font-size="19" font-weight="700" text-anchor="start">TD</text>
+<line x1="508.85082222222223" y1="362" x2="521.6848222222222" y2="362" stroke="#536b7f" stroke-width="1.5" />
+<line x1="508.85082222222223" y1="362" x2="515.5950444444445" y2="362" stroke="#536b7f" stroke-width="6" />
+<line x1="521.6848222222222" y1="356" x2="521.6848222222222" y2="368" stroke="#536b7f" stroke-width="2" />
+<circle cx="512.1168444444445" cy="362" r="3.6" fill="white" stroke="#536b7f" stroke-width="2"/>
+<text x="1054" y="368" fill="#17324a" font-size="17" font-weight="400" text-anchor="middle">49.64 μs</text>
+<text x="1198" y="368" fill="#17324a" font-size="17" font-weight="400" text-anchor="middle">4.47 ms</text>
+<text x="255" y="404" fill="#006e67" font-size="19" font-weight="700" text-anchor="start">R2</text>
+<line x1="518.0123555555556" y1="398" x2="536.6352266666667" y2="398" stroke="#006e67" stroke-width="1.5" />
+<line x1="518.0123555555556" y1="398" x2="528.1865555555555" y2="398" stroke="#006e67" stroke-width="6" />
+<line x1="536.6352266666667" y1="392" x2="536.6352266666667" y2="404" stroke="#006e67" stroke-width="2" />
+<circle cx="525.0045777777777" cy="398" r="3.6" fill="white" stroke="#006e67" stroke-width="2"/>
+<text x="1054" y="404" fill="#17324a" font-size="17" font-weight="400" text-anchor="middle">54.84 μs</text>
+<text x="1198" y="404" fill="#17324a" font-size="17" font-weight="400" text-anchor="middle">4.94 ms</text>
+<text x="255" y="440" fill="#384e9e" font-size="19" font-weight="700" text-anchor="start">CP</text>
+<line x1="716.8987111111111" y1="434" x2="765.7687644444444" y2="434" stroke="#384e9e" stroke-width="1.5" />
+<line x1="716.8987111111111" y1="434" x2="743.8886888888889" y2="434" stroke="#384e9e" stroke-width="6" />
+<line x1="765.7687644444444" y1="428" x2="765.7687644444444" y2="440" stroke="#384e9e" stroke-width="2" />
+<circle cx="732.0088000000001" cy="434" r="3.6" fill="white" stroke="#384e9e" stroke-width="2"/>
+<text x="1054" y="440" fill="#17324a" font-size="17" font-weight="400" text-anchor="middle">138.31 μs</text>
+<text x="1198" y="440" fill="#17324a" font-size="17" font-weight="400" text-anchor="middle">12.45 ms</text>
+<text x="255" y="476" fill="#a45932" font-size="19" font-weight="700" text-anchor="start">C</text>
+<line x1="831.2301555555555" y1="470" x2="901.5670888888889" y2="470" stroke="#a45932" stroke-width="1.5" />
+<line x1="831.2301555555555" y1="470" x2="869.1996444444444" y2="470" stroke="#a45932" stroke-width="6" />
+<line x1="901.5670888888889" y1="464" x2="901.5670888888889" y2="476" stroke="#a45932" stroke-width="2" />
+<circle cx="853.0121333333334" cy="470" r="3.6" fill="white" stroke="#a45932" stroke-width="2"/>
+<text x="1054" y="476" fill="#17324a" font-size="17" font-weight="400" text-anchor="middle">187.10 μs</text>
+<text x="1198" y="476" fill="#17324a" font-size="17" font-weight="400" text-anchor="middle">16.84 ms</text>
+<line x1="40" y1="504" x2="1280" y2="504" stroke="#d1dde5" stroke-width="1" />
+<text x="55" y="572" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">HumanEval-Java</text>
+<text x="55" y="604" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">162 项</text>
+<text x="255" y="536" fill="#536b7f" font-size="19" font-weight="700" text-anchor="start">TD</text>
+<line x1="498.1953950617284" y1="530" x2="512.4850172839506" y2="530" stroke="#536b7f" stroke-width="1.5" />
+<line x1="498.1953950617284" y1="530" x2="506.4260864197531" y2="530" stroke="#536b7f" stroke-width="6" />
+<line x1="512.4850172839506" y1="524" x2="512.4850172839506" y2="536" stroke="#536b7f" stroke-width="2" />
+<circle cx="504.1584938271605" cy="530" r="3.6" fill="white" stroke="#536b7f" stroke-width="2"/>
+<text x="1054" y="536" fill="#17324a" font-size="17" font-weight="400" text-anchor="middle">46.43 μs</text>
+<text x="1198" y="536" fill="#17324a" font-size="17" font-weight="400" text-anchor="middle">7.52 ms</text>
+<text x="255" y="572" fill="#006e67" font-size="19" font-weight="700" text-anchor="start">R2</text>
+<line x1="507.8448148148148" y1="566" x2="528.3916913580247" y2="566" stroke="#006e67" stroke-width="1.5" />
+<line x1="507.8448148148148" y1="566" x2="520.7346913580247" y2="566" stroke="#006e67" stroke-width="6" />
+<line x1="528.3916913580247" y1="560" x2="528.3916913580247" y2="572" stroke="#006e67" stroke-width="2" />
+<circle cx="515.1041728395062" cy="566" r="3.6" fill="white" stroke="#006e67" stroke-width="2"/>
+<text x="1054" y="572" fill="#17324a" font-size="17" font-weight="400" text-anchor="middle">50.85 μs</text>
+<text x="1198" y="572" fill="#17324a" font-size="17" font-weight="400" text-anchor="middle">8.24 ms</text>
+<text x="255" y="608" fill="#384e9e" font-size="19" font-weight="700" text-anchor="start">CP</text>
+<line x1="670.0873333333333" y1="602" x2="704.8374913580246" y2="602" stroke="#384e9e" stroke-width="1.5" />
+<line x1="670.0873333333333" y1="602" x2="687.8736790123457" y2="602" stroke="#384e9e" stroke-width="6" />
+<line x1="704.8374913580246" y1="596" x2="704.8374913580246" y2="608" stroke="#384e9e" stroke-width="2" />
+<circle cx="680.6081975308641" cy="602" r="3.6" fill="white" stroke="#384e9e" stroke-width="2"/>
+<text x="1054" y="608" fill="#17324a" font-size="17" font-weight="400" text-anchor="middle">117.58 μs</text>
+<text x="1198" y="608" fill="#17324a" font-size="17" font-weight="400" text-anchor="middle">19.05 ms</text>
+<text x="255" y="644" fill="#a45932" font-size="19" font-weight="700" text-anchor="start">C</text>
+<line x1="766.0767283950618" y1="638" x2="810.2214172839506" y2="638" stroke="#a45932" stroke-width="1.5" />
+<line x1="766.0767283950618" y1="638" x2="791.8308395061729" y2="638" stroke="#a45932" stroke-width="6" />
+<line x1="810.2214172839506" y1="632" x2="810.2214172839506" y2="644" stroke="#a45932" stroke-width="2" />
+<circle cx="782.8423703703704" cy="638" r="3.6" fill="white" stroke="#a45932" stroke-width="2"/>
+<text x="1054" y="644" fill="#17324a" font-size="17" font-weight="400" text-anchor="middle">158.81 μs</text>
+<text x="1198" y="644" fill="#17324a" font-size="17" font-weight="400" text-anchor="middle">25.73 ms</text>
+<line x1="40" y1="717" x2="1280" y2="717" stroke="#d1dde5" stroke-width="1" />
+<line x1="56" y1="746" x2="141" y2="746" stroke="#17324a" stroke-width="1.5" />
+<line x1="56" y1="746" x2="102" y2="746" stroke="#17324a" stroke-width="6" />
+<circle cx="79" cy="746" r="3.6" fill="white" stroke="#17324a" stroke-width="2"/>
+<line x1="141" y1="740" x2="141" y2="752" stroke="#17324a" stroke-width="2" />
+<text x="160" y="752" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">粗线为四分位区间，圆点为中位数，右端竖线为第 95 百分位。</text>
+<text x="56" y="788" fill="#536b7f" font-size="16" font-weight="400" text-anchor="start">TD 平滑投票　 R2 按模型投票　 CP 15 维评分　 C 27 维评分。计时包含分组投票、分轮、评分和排序，不含特征预处理和编译测试。</text>
+</g></svg>
