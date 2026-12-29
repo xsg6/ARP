@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1410" height="839" viewBox="0 0 1410 839" role="img" aria-labelledby="title desc"><title id="title">保留书写形式后，十位置排序与八种同池对照的差异</title><desc id="desc">Defects4J。Z10D 在有已知正确补丁的 197 个缺陷上与对照逐一配对，点为 MRR 差值，线为 95% 重抽样区间。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="38" y="50" fill="#17324a" font-size="30" font-weight="700" text-anchor="start">保留书写形式后，十位置排序与八种同池对照的差异</text>
+<text x="39" y="92" fill="#536b7f" font-size="20" font-weight="400" text-anchor="start">Defects4J    /    Z10D    /    MRR  0.54785    /    首位命中 80 个缺陷    /    前十命中 164 个缺陷</text>
+<line x1="36" y1="116" x2="1374" y2="116" stroke="#17324a" stroke-width="1.8" />
+<text x="68" y="149" fill="#17324a" font-size="19" font-weight="600" text-anchor="middle">对照</text>
+<text x="182" y="149" fill="#17324a" font-size="19" font-weight="600" text-anchor="middle">控制条件</text>
+<text x="555" y="149" fill="#17324a" font-size="19" font-weight="600" text-anchor="middle">MRR 差值及 95% 区间</text>
+<text x="880" y="149" fill="#17324a" font-size="19" font-weight="600" text-anchor="middle">差值</text>
+<text x="1017" y="149" fill="#17324a" font-size="19" font-weight="600" text-anchor="middle">胜 / 平 / 负</text>
+<text x="1160" y="149" fill="#17324a" font-size="19" font-weight="600" text-anchor="middle">校正 p</text>
+<text x="1300" y="149" fill="#17324a" font-size="19" font-weight="600" text-anchor="middle">对照前十命中</text>
+<line x1="36" y1="165" x2="1374" y2="165" stroke="#d1dde5" stroke-width="1" />
+<rect x="36" y="166" width="1338" height="65" fill="#f2f6f8"/>
+<rect x="36" y="296" width="1338" height="65" fill="#f2f6f8"/>
+<rect x="36" y="426" width="1338" height="65" fill="#f2f6f8"/>
+<rect x="36" y="556" width="1338" height="65" fill="#f2f6f8"/>
+<line x1="330" y1="166" x2="330" y2="686" stroke="#d1dde5" stroke-width="1" />
+<text x="330" y="715" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">-0.04</text>
+<line x1="406" y1="166" x2="406" y2="686" stroke="#d1dde5" stroke-width="1" />
+<text x="406" y="715" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">-0.02</text>
+<line x1="482" y1="166" x2="482" y2="686" stroke="#536b7f" stroke-width="2" />
+<text x="482" y="715" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<line x1="558" y1="166" x2="558" y2="686" stroke="#d1dde5" stroke-width="1" />
+<text x="558" y="715" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.02</text>
+<line x1="634" y1="166" x2="634" y2="686" stroke="#d1dde5" stroke-width="1" />
+<text x="634" y="715" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.04</text>
+<line x1="710" y1="166" x2="710" y2="686" stroke="#d1dde5" stroke-width="1" />
+<text x="710" y="715" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.06</text>
+<line x1="786" y1="166" x2="786" y2="686" stroke="#d1dde5" stroke-width="1" />
+<text x="786" y="715" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.08</text>
+<text x="51" y="205" fill="#384e9e" font-size="19" font-weight="700" text-anchor="start">X10D</text>
+<text x="138" y="205" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">旧输入十点</text>
+<line x1="463.89984213290325" y1="198" x2="510.25059434242576" y2="198" stroke="#384e9e" stroke-width="2.5" />
+<line x1="463.89984213290325" y1="192" x2="463.89984213290325" y2="204" stroke="#384e9e" stroke-width="1.8" />
+<line x1="510.25059434242576" y1="192" x2="510.25059434242576" y2="204" stroke="#384e9e" stroke-width="1.8" />
+<circle cx="484.2270284706833" cy="198" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="880" y="204" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">+0.00059</text>
+<text x="1017" y="204" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">23 / 147 / 27</text>
+<text x="1160" y="204" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">1.0000</text>
+<text x="1300" y="204" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">166</text>
+<text x="51" y="270" fill="#384e9e" font-size="19" font-weight="700" text-anchor="start">Z1D</text>
+<text x="138" y="270" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">新输入末位</text>
+<line x1="418.146834540677" y1="263" x2="506.7928627724089" y2="263" stroke="#384e9e" stroke-width="2.5" />
+<line x1="418.146834540677" y1="257" x2="418.146834540677" y2="269" stroke="#384e9e" stroke-width="1.8" />
+<line x1="506.7928627724089" y1="257" x2="506.7928627724089" y2="269" stroke="#384e9e" stroke-width="1.8" />
+<circle cx="458.6930452391719" cy="263" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="880" y="269" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">-0.00613</text>
+<text x="1017" y="269" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">18 / 136 / 43</text>
+<text x="1160" y="269" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">0.1252</text>
+<text x="1300" y="269" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">163</text>
+<text x="51" y="335" fill="#384e9e" font-size="19" font-weight="700" text-anchor="start">Z5D</text>
+<text x="138" y="335" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">新输入五点</text>
+<line x1="471.24585231960566" y1="328" x2="490.515045847663" y2="328" stroke="#384e9e" stroke-width="2.5" />
+<line x1="471.24585231960566" y1="322" x2="471.24585231960566" y2="334" stroke="#384e9e" stroke-width="1.8" />
+<line x1="490.515045847663" y1="322" x2="490.515045847663" y2="334" stroke="#384e9e" stroke-width="1.8" />
+<circle cx="480.4386922577362" cy="328" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="880" y="334" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">-0.00041</text>
+<text x="1017" y="334" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">10 / 166 / 21</text>
+<text x="1160" y="334" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">1.0000</text>
+<text x="1300" y="334" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">164</text>
+<text x="51" y="400" fill="#384e9e" font-size="19" font-weight="700" text-anchor="start">ZWD</text>
+<text x="138" y="400" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">十点递增加权</text>
+<line x1="473.36433517159105" y1="393" x2="495.3054720765848" y2="393" stroke="#384e9e" stroke-width="2.5" />
+<line x1="473.36433517159105" y1="387" x2="473.36433517159105" y2="399" stroke="#384e9e" stroke-width="1.8" />
+<line x1="495.3054720765848" y1="387" x2="495.3054720765848" y2="399" stroke="#384e9e" stroke-width="1.8" />
+<circle cx="484.36966427500266" cy="393" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="880" y="399" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">+0.00062</text>
+<text x="1017" y="399" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">15 / 166 / 16</text>
+<text x="1160" y="399" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">1.0000</text>
+<text x="1300" y="399" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">165</text>
+<text x="51" y="465" fill="#384e9e" font-size="19" font-weight="700" text-anchor="start">X0D</text>
+<text x="138" y="465" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">静态方向</text>
+<line x1="453.4980079473959" y1="458" x2="531.4273169552553" y2="458" stroke="#384e9e" stroke-width="2.5" />
+<line x1="453.4980079473959" y1="452" x2="453.4980079473959" y2="464" stroke="#384e9e" stroke-width="1.8" />
+<line x1="531.4273169552553" y1="452" x2="531.4273169552553" y2="464" stroke="#384e9e" stroke-width="1.8" />
+<circle cx="485.3406869663961" cy="458" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="880" y="464" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">+0.00088</text>
+<text x="1017" y="464" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">17 / 152 / 28</text>
+<text x="1160" y="464" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">1.0000</text>
+<text x="1300" y="464" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">167</text>
+<text x="51" y="530" fill="#006e67" font-size="19" font-weight="700" text-anchor="start">TD</text>
+<text x="138" y="530" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">词元组分轮</text>
+<line x1="467.16334097088895" y1="523" x2="574.6209684943635" y2="523" stroke="#006e67" stroke-width="2.5" />
+<line x1="467.16334097088895" y1="517" x2="467.16334097088895" y2="529" stroke="#006e67" stroke-width="1.8" />
+<line x1="574.6209684943635" y1="517" x2="574.6209684943635" y2="529" stroke="#006e67" stroke-width="1.8" />
+<circle cx="516.9553988847742" cy="523" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="880" y="529" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">+0.00920</text>
+<text x="1017" y="529" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">38 / 128 / 31</text>
+<text x="1160" y="529" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">1.0000</text>
+<text x="1300" y="529" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">166</text>
+<text x="51" y="595" fill="#006e67" font-size="19" font-weight="700" text-anchor="start">B0</text>
+<text x="138" y="595" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">风险分层交错</text>
+<line x1="409.3290936288666" y1="588" x2="743.364078215588" y2="588" stroke="#006e67" stroke-width="2.5" />
+<line x1="409.3290936288666" y1="582" x2="409.3290936288666" y2="594" stroke="#006e67" stroke-width="1.8" />
+<line x1="743.364078215588" y1="582" x2="743.364078215588" y2="594" stroke="#006e67" stroke-width="1.8" />
+<circle cx="576.9327511272688" cy="588" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="880" y="594" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">+0.02498</text>
+<text x="1017" y="594" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">77 / 65 / 55</text>
+<text x="1160" y="594" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">1.0000</text>
+<text x="1300" y="594" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">155</text>
+<text x="51" y="660" fill="#006e67" font-size="19" font-weight="700" text-anchor="start">AD</text>
+<text x="138" y="660" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">一致投票分轮</text>
+<line x1="362.15639306890426" y1="653" x2="649.4395567691945" y2="653" stroke="#006e67" stroke-width="2.5" />
+<line x1="362.15639306890426" y1="647" x2="362.15639306890426" y2="659" stroke="#006e67" stroke-width="1.8" />
+<line x1="649.4395567691945" y1="647" x2="649.4395567691945" y2="659" stroke="#006e67" stroke-width="1.8" />
+<circle cx="505.779554049031" cy="653" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="880" y="659" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">+0.00626</text>
+<text x="1017" y="659" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">53 / 94 / 50</text>
+<text x="1160" y="659" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">1.0000</text>
+<text x="1300" y="659" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">166</text>
+<line x1="36" y1="735" x2="1374" y2="735" stroke="#17324a" stroke-width="1.6" />
+<text x="39" y="773" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">点估计为 Z10D 减对照。按 197 个含已知正确补丁的缺陷配对重抽样 10,000 次。正值对应 Z10D 平均排名更靠前。</text>
+<text x="39" y="807" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">胜、平、负按首次命中名次统计。双侧方向检验在三套基准的 72 项中作 Holm 校正。前十命中按全部 488 个分配缺陷统计。</text>
+</g></svg>
