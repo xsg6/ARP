@@ -1,0 +1,4 @@
+benchmark,B0_different10,B0_different40,N2_different10,N2_different40,V_different10,V_different40,assigned,both,java_groups,java_only,neither,nonempty,pools_java_only,pools_ws_only,strings,total,white_groups,ws_only
+defects4j,334,450,408,453,335,450,488,2006,11605,8916,190202,483,457,5,16366,201146,14843,22
+gitbugjava,20,63,43,64,20,63,90,908,2329,606,37359,90,66,1,3089,38889,2521,16
+humanevaljava,125,154,147,155,125,154,162,1784,3154,4790,73064,162,156,0,5454,79638,4238,0
