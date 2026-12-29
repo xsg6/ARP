@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1330" height="770" viewBox="0 0 1330 770" role="img" aria-labelledby="title desc"><title id="title">相同风险分层和分轮规则下的首次命中排名</title><desc id="desc">Defects4J 197 个有已知正确补丁的缺陷。点为 TD 与同预算对照的平均倒数排名差，线为 95% 配对重抽样区间。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="32" y="48" fill="#17324a" font-size="30" font-weight="700" text-anchor="start">相同风险分层和分轮规则下的首次命中排名</text>
+<text x="33" y="86" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">Defects4J    /    分配 488 个缺陷，197 个有已知正确候选    /    TD 的 MRR 为 0.53865</text>
+<circle cx="51" cy="126" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="70" y="132" fill="#384e9e" font-size="19" font-weight="400" text-anchor="start">配对差值</text>
+<line x1="196" y1="126" x2="247" y2="126" stroke="#384e9e" stroke-width="2.2" />
+<text x="263" y="132" fill="#384e9e" font-size="19" font-weight="400" text-anchor="start">95% 区间</text>
+<text x="1290" y="132" fill="#536b7f" font-size="18" font-weight="400" text-anchor="end">差值为正时，TD 平均更早命中</text>
+<line x1="32" y1="154" x2="1298" y2="154" stroke="#17324a" stroke-width="1.7" />
+<text x="46" y="187" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">配平对照</text>
+<text x="588" y="187" fill="#17324a" font-size="19" font-weight="700" text-anchor="middle">MRR 差值及 95% 区间</text>
+<text x="944" y="187" fill="#17324a" font-size="19" font-weight="700" text-anchor="middle">差值</text>
+<text x="1064" y="187" fill="#17324a" font-size="19" font-weight="700" text-anchor="middle">校正 p</text>
+<text x="1228" y="187" fill="#17324a" font-size="19" font-weight="700" text-anchor="middle">前十命中数</text>
+<line x1="32" y1="203" x2="1298" y2="203" stroke="#d1dde5" stroke-width="1" />
+<rect x="32" y="204" width="1266" height="86" fill="#f2f6f8"/>
+<text x="46" y="253" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">AD</text>
+<text x="106" y="253" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">一致投票</text>
+<text x="46" y="339" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">CD</text>
+<text x="106" y="339" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">词元中心</text>
+<rect x="32" y="376" width="1266" height="86" fill="#f2f6f8"/>
+<text x="46" y="425" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">VD</text>
+<text x="106" y="425" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">Borda 投票</text>
+<text x="46" y="511" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">KD</text>
+<text x="106" y="511" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">Copeland 投票</text>
+<rect x="32" y="548" width="1266" height="86" fill="#f2f6f8"/>
+<text x="46" y="597" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">SD</text>
+<text x="106" y="597" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">最小修改</text>
+<line x1="345" y1="207" x2="345" y2="633" stroke="#d1dde5" stroke-width="1" />
+<text x="345" y="665" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">-0.05</text>
+<line x1="428.06451612903226" y1="207" x2="428.06451612903226" y2="633" stroke="#536b7f" stroke-width="1.7" />
+<text x="428.06451612903226" y="665" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.00</text>
+<line x1="511.1290322580645" y1="207" x2="511.1290322580645" y2="633" stroke="#d1dde5" stroke-width="1" />
+<text x="511.1290322580645" y="665" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">+0.05</text>
+<line x1="594.1935483870968" y1="207" x2="594.1935483870968" y2="633" stroke="#d1dde5" stroke-width="1" />
+<text x="594.1935483870968" y="665" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">+0.10</text>
+<line x1="677.258064516129" y1="207" x2="677.258064516129" y2="633" stroke="#d1dde5" stroke-width="1" />
+<text x="677.258064516129" y="665" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">+0.15</text>
+<line x1="760.3225806451613" y1="207" x2="760.3225806451613" y2="633" stroke="#d1dde5" stroke-width="1" />
+<text x="760.3225806451613" y="665" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">+0.20</text>
+<line x1="843.3870967741934" y1="207" x2="843.3870967741934" y2="633" stroke="#d1dde5" stroke-width="1" />
+<text x="843.3870967741934" y="665" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">+0.25</text>
+<line x1="443.544751097759" y1="247" x2="538.5964882699172" y2="247" stroke="#384e9e" stroke-width="2.3" />
+<line x1="443.544751097759" y1="242" x2="443.544751097759" y2="252" stroke="#384e9e" stroke-width="1.7" />
+<line x1="538.5964882699172" y1="242" x2="538.5964882699172" y2="252" stroke="#384e9e" stroke-width="1.7" />
+<circle cx="490.8529768568945" cy="247" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="944" y="253" fill="#384e9e" font-size="18" font-weight="600" text-anchor="middle">+0.0378</text>
+<text x="1064" y="253" fill="#384e9e" font-size="18" font-weight="400" text-anchor="middle">1.0000</text>
+<text x="1228" y="253" fill="#384e9e" font-size="18" font-weight="400" text-anchor="middle">159</text>
+<line x1="499.28220272977865" y1="333" x2="651.3465449370681" y2="333" stroke="#384e9e" stroke-width="2.3" />
+<line x1="499.28220272977865" y1="328" x2="499.28220272977865" y2="338" stroke="#384e9e" stroke-width="1.7" />
+<line x1="651.3465449370681" y1="328" x2="651.3465449370681" y2="338" stroke="#384e9e" stroke-width="1.7" />
+<circle cx="575.2560776137345" cy="333" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="944" y="339" fill="#384e9e" font-size="18" font-weight="600" text-anchor="middle">+0.0886</text>
+<text x="1064" y="339" fill="#384e9e" font-size="18" font-weight="400" text-anchor="middle">0.0005</text>
+<text x="1228" y="339" fill="#384e9e" font-size="18" font-weight="400" text-anchor="middle">157</text>
+<line x1="521.8189930110464" y1="419" x2="676.0135311858473" y2="419" stroke="#384e9e" stroke-width="2.3" />
+<line x1="521.8189930110464" y1="414" x2="521.8189930110464" y2="424" stroke="#384e9e" stroke-width="1.7" />
+<line x1="676.0135311858473" y1="414" x2="676.0135311858473" y2="424" stroke="#384e9e" stroke-width="1.7" />
+<circle cx="599.0910814239733" cy="419" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="944" y="425" fill="#384e9e" font-size="18" font-weight="600" text-anchor="middle">+0.1029</text>
+<text x="1064" y="425" fill="#384e9e" font-size="18" font-weight="400" text-anchor="middle">&lt;0.0001</text>
+<text x="1228" y="425" fill="#384e9e" font-size="18" font-weight="400" text-anchor="middle">155</text>
+<line x1="514.6095916281809" y1="505" x2="672.5570953891206" y2="505" stroke="#384e9e" stroke-width="2.3" />
+<line x1="514.6095916281809" y1="500" x2="514.6095916281809" y2="510" stroke="#384e9e" stroke-width="1.7" />
+<line x1="672.5570953891206" y1="500" x2="672.5570953891206" y2="510" stroke="#384e9e" stroke-width="1.7" />
+<circle cx="594.123456879341" cy="505" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="944" y="511" fill="#384e9e" font-size="18" font-weight="600" text-anchor="middle">+0.1000</text>
+<text x="1064" y="511" fill="#384e9e" font-size="18" font-weight="400" text-anchor="middle">&lt;0.0001</text>
+<text x="1228" y="511" fill="#384e9e" font-size="18" font-weight="400" text-anchor="middle">152</text>
+<line x1="662.8644491503746" y1="591" x2="845.4740183932107" y2="591" stroke="#384e9e" stroke-width="2.3" />
+<line x1="662.8644491503746" y1="586" x2="662.8644491503746" y2="596" stroke="#384e9e" stroke-width="1.7" />
+<line x1="845.4740183932107" y1="586" x2="845.4740183932107" y2="596" stroke="#384e9e" stroke-width="1.7" />
+<circle cx="754.570131902479" cy="591" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="944" y="597" fill="#384e9e" font-size="18" font-weight="600" text-anchor="middle">+0.1965</text>
+<text x="1064" y="597" fill="#384e9e" font-size="18" font-weight="400" text-anchor="middle">&lt;0.0001</text>
+<text x="1228" y="597" fill="#384e9e" font-size="18" font-weight="400" text-anchor="middle">138</text>
+<line x1="32" y1="683" x2="1298" y2="683" stroke="#17324a" stroke-width="1.5" />
+<text x="35" y="717" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">点估计为 TD 减对照。按缺陷配对重抽样 10,000 次，双侧方向检验按 30 项作 Holm 校正。</text>
+<text x="35" y="747" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">前十列为各对照在 488 个分配缺陷上的命中数。TD 命中 166 个。相同缺陷在各行中配对使用。</text>
+</g></svg>
