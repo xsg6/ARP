@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1430" height="808" viewBox="0 0 1430 808" role="img" aria-labelledby="title desc"><title id="title">APOSTLE 适配的检索覆盖与前十命中</title><desc id="desc">先检查触发测试是否可用，再分别展示无下限适配在全分配及固定可移动位置下的前十缺陷覆盖。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="46" y="55" fill="#17324a" font-size="32" font-weight="700" text-anchor="start">APOSTLE 适配实验的检索覆盖与前十命中</text>
+<text x="46" y="98" fill="#536b7f" font-size="21" font-weight="400" text-anchor="start">Defects4J    /    488 个分配缺陷    /    483 个非空池    /    197 个有已知正确候选的缺陷</text>
+<line x1="46" y1="128" x2="1384" y2="128" stroke="#17324a" stroke-width="1.6" />
+<text x="46" y="174" fill="#17324a" font-size="22" font-weight="700" text-anchor="start">A   触发测试、历史近邻与可排序缺陷</text>
+<text x="738" y="174" fill="#17324a" font-size="22" font-weight="700" text-anchor="start">B   每个缺陷最多验证十项时命中的缺陷数</text>
+<line x1="696" y1="160" x2="696" y2="659" stroke="#d1dde5" stroke-width="1" />
+<text x="48" y="264" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">全部分配</text>
+<rect x="282" y="249" width="303" height="18" fill="#f2f6f8"/>
+<rect x="282" y="249" width="303" height="18" fill="#17324a"/>
+<text x="643" y="265" fill="#17324a" font-size="21" font-weight="700" text-anchor="end">488</text>
+<text x="48" y="330" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">有可用触发测试</text>
+<rect x="282" y="315" width="303" height="18" fill="#f2f6f8"/>
+<rect x="282" y="315" width="301.13729508196724" height="18" fill="#17324a"/>
+<text x="643" y="331" fill="#17324a" font-size="21" font-weight="700" text-anchor="end">485</text>
+<text x="48" y="396" fill="#a45932" font-size="19" font-weight="400" text-anchor="start">门槛 0.8 检索成功</text>
+<rect x="282" y="381" width="303" height="18" fill="#f2f6f8"/>
+<circle cx="282" cy="390" r="6" fill="white" stroke="#a45932" stroke-width="2"/>
+<text x="643" y="397" fill="#a45932" font-size="21" font-weight="700" text-anchor="end">0</text>
+<text x="48" y="462" fill="#006e67" font-size="19" font-weight="400" text-anchor="start">无下限检索成功</text>
+<rect x="282" y="447" width="303" height="18" fill="#f2f6f8"/>
+<rect x="282" y="447" width="301.13729508196724" height="18" fill="#006e67"/>
+<text x="643" y="463" fill="#006e67" font-size="21" font-weight="700" text-anchor="end">485</text>
+<text x="48" y="528" fill="#006e67" font-size="19" font-weight="400" text-anchor="start">无下限可区分候选</text>
+<rect x="282" y="513" width="303" height="18" fill="#f2f6f8"/>
+<rect x="282" y="513" width="296.7909836065574" height="18" fill="#006e67"/>
+<text x="643" y="529" fill="#006e67" font-size="21" font-weight="700" text-anchor="end">478</text>
+<text x="48" y="594" fill="#006e67" font-size="19" font-weight="400" text-anchor="start">全部候选均可评分</text>
+<rect x="282" y="579" width="303" height="18" fill="#f2f6f8"/>
+<rect x="282" y="579" width="53.39754098360656" height="18" fill="#006e67"/>
+<text x="643" y="595" fill="#006e67" font-size="21" font-weight="700" text-anchor="end">86</text>
+<text x="48" y="653" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">无下限的 478 个可排序缺陷中，392 个仅部分候选可评分。</text>
+<circle cx="794" cy="216" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="815" y="223" fill="#384e9e" font-size="18" font-weight="400" text-anchor="start">全分配（488 个）</text>
+<circle cx="1045" cy="216" r="6" fill="#fff" stroke="#006e67" stroke-width="2"/>
+<text x="1064" y="223" fill="#006e67" font-size="18" font-weight="400" text-anchor="start">固定可移动位置（478 个）</text>
+<line x1="865" y1="251" x2="865" y2="601" stroke="#d1dde5" stroke-width="1" />
+<text x="865" y="628" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">50</text>
+<line x1="927.4" y1="251" x2="927.4" y2="601" stroke="#d1dde5" stroke-width="1" />
+<text x="927.4" y="628" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">70</text>
+<line x1="989.8" y1="251" x2="989.8" y2="601" stroke="#d1dde5" stroke-width="1" />
+<text x="989.8" y="628" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">90</text>
+<line x1="1052.2" y1="251" x2="1052.2" y2="601" stroke="#d1dde5" stroke-width="1" />
+<text x="1052.2" y="628" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">110</text>
+<line x1="1114.6" y1="251" x2="1114.6" y2="601" stroke="#d1dde5" stroke-width="1" />
+<text x="1114.6" y="628" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">130</text>
+<line x1="1177" y1="251" x2="1177" y2="601" stroke="#d1dde5" stroke-width="1" />
+<text x="1177" y="628" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">150</text>
+<line x1="1239.4" y1="251" x2="1239.4" y2="601" stroke="#d1dde5" stroke-width="1" />
+<text x="1239.4" y="628" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">170</text>
+<text x="739" y="281" fill="#17324a" font-size="20" font-weight="600" text-anchor="start">B</text>
+<line x1="1173.88" y1="269" x2="1170.76" y2="279" stroke="#536b7f" stroke-width="2" />
+<circle cx="1173.88" cy="269" r="5.5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<circle cx="1170.76" cy="279" r="5.5" fill="#fff" stroke="#006e67" stroke-width="2"/>
+<text x="1320" y="281" fill="#384e9e" font-size="20" font-weight="600" text-anchor="end">149</text>
+<text x="1384" y="281" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">148</text>
+<text x="739" y="332" fill="#17324a" font-size="20" font-weight="600" text-anchor="start">TD</text>
+<line x1="1226.92" y1="320" x2="1205.08" y2="330" stroke="#536b7f" stroke-width="2" />
+<circle cx="1226.92" cy="320" r="5.5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<circle cx="1205.08" cy="330" r="5.5" fill="#fff" stroke="#006e67" stroke-width="2"/>
+<text x="1320" y="332" fill="#384e9e" font-size="20" font-weight="600" text-anchor="end">166</text>
+<text x="1384" y="332" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">159</text>
+<text x="739" y="383" fill="#17324a" font-size="20" font-weight="600" text-anchor="start">AD</text>
+<line x1="1226.92" y1="371" x2="1201.96" y2="381" stroke="#536b7f" stroke-width="2" />
+<circle cx="1226.92" cy="371" r="5.5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<circle cx="1201.96" cy="381" r="5.5" fill="#fff" stroke="#006e67" stroke-width="2"/>
+<text x="1320" y="383" fill="#384e9e" font-size="20" font-weight="600" text-anchor="end">166</text>
+<text x="1384" y="383" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">158</text>
+<text x="739" y="434" fill="#17324a" font-size="20" font-weight="600" text-anchor="start">X1D</text>
+<line x1="1223.8" y1="422" x2="1211.32" y2="432" stroke="#536b7f" stroke-width="2" />
+<circle cx="1223.8" cy="422" r="5.5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<circle cx="1211.32" cy="432" r="5.5" fill="#fff" stroke="#006e67" stroke-width="2"/>
+<text x="1320" y="434" fill="#384e9e" font-size="20" font-weight="600" text-anchor="end">165</text>
+<text x="1384" y="434" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">161</text>
+<text x="739" y="485" fill="#17324a" font-size="20" font-weight="600" text-anchor="start">X10D</text>
+<line x1="1226.92" y1="473" x2="1214.44" y2="483" stroke="#536b7f" stroke-width="2" />
+<circle cx="1226.92" cy="473" r="5.5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<circle cx="1214.44" cy="483" r="5.5" fill="#fff" stroke="#006e67" stroke-width="2"/>
+<text x="1320" y="485" fill="#384e9e" font-size="20" font-weight="600" text-anchor="end">166</text>
+<text x="1384" y="485" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">162</text>
+<text x="739" y="536" fill="#17324a" font-size="20" font-weight="600" text-anchor="start">APall</text>
+<line x1="918.04" y1="524" x2="914.92" y2="534" stroke="#536b7f" stroke-width="2" />
+<circle cx="918.04" cy="524" r="5.5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<circle cx="914.92" cy="534" r="5.5" fill="#fff" stroke="#006e67" stroke-width="2"/>
+<text x="1320" y="536" fill="#384e9e" font-size="20" font-weight="600" text-anchor="end">67</text>
+<text x="1384" y="536" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">66</text>
+<text x="739" y="587" fill="#17324a" font-size="20" font-weight="600" text-anchor="start">APallD</text>
+<line x1="958.6" y1="575" x2="955.48" y2="585" stroke="#536b7f" stroke-width="2" />
+<circle cx="958.6" cy="575" r="5.5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<circle cx="955.48" cy="585" r="5.5" fill="#fff" stroke="#006e67" stroke-width="2"/>
+<text x="1320" y="587" fill="#384e9e" font-size="20" font-weight="600" text-anchor="end">80</text>
+<text x="1384" y="587" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">79</text>
+<line x1="46" y1="687" x2="1384" y2="687" stroke="#17324a" stroke-width="1.5" />
+<text x="46" y="729" fill="#536b7f" font-size="20" font-weight="400" text-anchor="start">门槛 0.8 下没有检索匹配，排序全部回退到 B。APall、APallD 为取消检索下限后的原始排序和分轮排序。</text>
+<text x="46" y="769" fill="#536b7f" font-size="20" font-weight="400" text-anchor="start">右图两列所含缺陷与可移动位置不同，按列比较。固定位置时 196 个缺陷含已知正确项，所有方法只调整相同候选。</text>
+</g></svg>
