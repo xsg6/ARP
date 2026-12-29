@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1510" height="810" viewBox="0 0 1510 810" role="img" aria-labelledby="title desc"><title id="title">三项排序规则的贡献和判定敏感性</title><desc id="desc">左侧为缺陷配对区间，右侧固定同一批候选，改变未决原串的正确性判定。两者有不同的含义。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="40" y="55" fill="#17324a" font-size="34" font-weight="700" text-anchor="start">同一批补丁上，三项排序规则各贡献了多少</text>
+<text x="40" y="100" fill="#536b7f" font-size="22" font-weight="400" text-anchor="start">Defects4J   /   四配置池   /   16,366 条原串   /   A111 相对 A000 首个正确补丁的 MRR 变化</text>
+<line x1="40" y1="130" x2="1470" y2="130" stroke="#17324a" stroke-width="1.6" />
+<text x="44" y="181" fill="#17324a" font-size="21" font-weight="700" text-anchor="start">设计变化</text>
+<text x="205" y="181" fill="#17324a" font-size="21" font-weight="700" text-anchor="start">现有判定</text>
+<text x="367" y="181" fill="#17324a" font-size="22" font-weight="700" text-anchor="start">A    95% 配对区间</text>
+<text x="945" y="181" fill="#17324a" font-size="22" font-weight="700" text-anchor="start">B    580 条未定补丁的可达范围</text>
+<rect x="40" y="210" width="1430" height="74" fill="#f2f6f8"/>
+<rect x="40" y="374" width="1430" height="74" fill="#f2f6f8"/>
+<rect x="40" y="490" width="1430" height="74" fill="#e5f3ef"/>
+<line x1="40" y1="468" x2="1470" y2="468" stroke="#d1dde5" stroke-width="1.3" />
+<line x1="900" y1="154" x2="900" y2="638" stroke="#d1dde5" stroke-width="1.6" />
+<text x="45" y="254" fill="#17324a" font-size="21" font-weight="500" text-anchor="start">计票对象</text>
+<text x="302" y="254" fill="#17324a" font-size="21" font-weight="700" text-anchor="end">+0.01147</text>
+<line x1="366" y1="208" x2="366" y2="564" stroke="#d1dde5" stroke-width="1" />
+<text x="366" y="597" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">-0.01</text>
+<line x1="425.1" y1="208" x2="425.1" y2="564" stroke="#536b7f" stroke-width="1.8" stroke-dasharray="6 5"/>
+<text x="425.1" y="597" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0.00</text>
+<line x1="484.2" y1="208" x2="484.2" y2="564" stroke="#d1dde5" stroke-width="1" />
+<text x="484.2" y="597" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.01</text>
+<line x1="543.3" y1="208" x2="543.3" y2="564" stroke="#d1dde5" stroke-width="1" />
+<text x="543.3" y="597" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.02</text>
+<line x1="602.4" y1="208" x2="602.4" y2="564" stroke="#d1dde5" stroke-width="1" />
+<text x="602.4" y="597" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.03</text>
+<line x1="661.5" y1="208" x2="661.5" y2="564" stroke="#d1dde5" stroke-width="1" />
+<text x="661.5" y="597" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.04</text>
+<line x1="720.6" y1="208" x2="720.6" y2="564" stroke="#d1dde5" stroke-width="1" />
+<text x="720.6" y="597" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.05</text>
+<line x1="779.6999999999999" y1="208" x2="779.6999999999999" y2="564" stroke="#d1dde5" stroke-width="1" />
+<text x="779.6999999999999" y="597" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.06</text>
+<line x1="838.8" y1="208" x2="838.8" y2="564" stroke="#d1dde5" stroke-width="1" />
+<text x="838.8" y="597" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.07</text>
+<line x1="410.28113964495543" y1="247" x2="574.8602870942267" y2="247" stroke="#384e9e" stroke-width="3" />
+<line x1="410.28113964495543" y1="238" x2="410.28113964495543" y2="256" stroke="#384e9e" stroke-width="2" />
+<line x1="574.8602870942267" y1="238" x2="574.8602870942267" y2="256" stroke="#384e9e" stroke-width="2" />
+<circle cx="492.87632229168605" cy="247" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<line x1="942" y1="208" x2="942" y2="564" stroke="#d1dde5" stroke-width="1" />
+<text x="942" y="597" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">-0.01</text>
+<line x1="1001.1" y1="208" x2="1001.1" y2="564" stroke="#536b7f" stroke-width="1.8" stroke-dasharray="6 5"/>
+<text x="1001.1" y="597" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0.00</text>
+<line x1="1060.2" y1="208" x2="1060.2" y2="564" stroke="#d1dde5" stroke-width="1" />
+<text x="1060.2" y="597" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.01</text>
+<line x1="1119.3" y1="208" x2="1119.3" y2="564" stroke="#d1dde5" stroke-width="1" />
+<text x="1119.3" y="597" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.02</text>
+<line x1="1178.4" y1="208" x2="1178.4" y2="564" stroke="#d1dde5" stroke-width="1" />
+<text x="1178.4" y="597" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.03</text>
+<line x1="1237.5" y1="208" x2="1237.5" y2="564" stroke="#d1dde5" stroke-width="1" />
+<text x="1237.5" y="597" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.04</text>
+<line x1="1296.6" y1="208" x2="1296.6" y2="564" stroke="#d1dde5" stroke-width="1" />
+<text x="1296.6" y="597" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.05</text>
+<line x1="1355.6999999999998" y1="208" x2="1355.6999999999998" y2="564" stroke="#d1dde5" stroke-width="1" />
+<text x="1355.6999999999998" y="597" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.06</text>
+<line x1="1414.8" y1="208" x2="1414.8" y2="564" stroke="#d1dde5" stroke-width="1" />
+<text x="1414.8" y="597" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.07</text>
+<line x1="979.7082403736041" y1="247" x2="1106.5084866959094" y2="247" stroke="#006e67" stroke-width="3" />
+<line x1="979.7082403736041" y1="238" x2="979.7082403736041" y2="256" stroke="#006e67" stroke-width="2" />
+<line x1="1106.5084866959094" y1="238" x2="1106.5084866959094" y2="256" stroke="#006e67" stroke-width="2" />
+<circle cx="1068.8763222916862" cy="247" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="1015.8323545905499" cy="247" r="5" fill="white" stroke="#a45932" stroke-width="2"/>
+<text x="45" y="336" fill="#17324a" font-size="21" font-weight="500" text-anchor="start">来源计数</text>
+<text x="302" y="336" fill="#17324a" font-size="21" font-weight="700" text-anchor="end">+0.01345</text>
+<line x1="415.5354210604211" y1="329" x2="600.9397184242773" y2="329" stroke="#384e9e" stroke-width="3" />
+<line x1="415.5354210604211" y1="320" x2="415.5354210604211" y2="338" stroke="#384e9e" stroke-width="2" />
+<line x1="600.9397184242773" y1="320" x2="600.9397184242773" y2="338" stroke="#384e9e" stroke-width="2" />
+<circle cx="504.61028856620965" cy="329" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<line x1="997.6837151396362" y1="329" x2="1144.758831608135" y2="329" stroke="#006e67" stroke-width="3" />
+<line x1="997.6837151396362" y1="320" x2="997.6837151396362" y2="338" stroke="#006e67" stroke-width="2" />
+<line x1="1144.758831608135" y1="320" x2="1144.758831608135" y2="338" stroke="#006e67" stroke-width="2" />
+<circle cx="1080.6102885662096" cy="329" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="1058.5919676369317" cy="329" r="5" fill="white" stroke="#a45932" stroke-width="2"/>
+<text x="45" y="418" fill="#17324a" font-size="21" font-weight="500" text-anchor="start">同分决胜</text>
+<text x="302" y="418" fill="#17324a" font-size="21" font-weight="700" text-anchor="end">+0.01439</text>
+<line x1="415.9491852646264" y1="411" x2="611.7120344524757" y2="411" stroke="#384e9e" stroke-width="3" />
+<line x1="415.9491852646264" y1="402" x2="415.9491852646264" y2="420" stroke="#384e9e" stroke-width="2" />
+<line x1="611.7120344524757" y1="402" x2="611.7120344524757" y2="420" stroke="#384e9e" stroke-width="2" />
+<circle cx="510.1712025790973" cy="411" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<line x1="1018.3645518072799" y1="411" x2="1140.2723930552877" y2="411" stroke="#006e67" stroke-width="3" />
+<line x1="1018.3645518072799" y1="402" x2="1018.3645518072799" y2="420" stroke="#006e67" stroke-width="2" />
+<line x1="1140.2723930552877" y1="402" x2="1140.2723930552877" y2="420" stroke="#006e67" stroke-width="2" />
+<circle cx="1086.1712025790973" cy="411" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="1072.858679777154" cy="411" r="5" fill="white" stroke="#a45932" stroke-width="2"/>
+<text x="45" y="534" fill="#17324a" font-size="21" font-weight="700" text-anchor="start">三项合计</text>
+<text x="302" y="534" fill="#006e67" font-size="21" font-weight="700" text-anchor="end">+0.03932</text>
+<line x1="515.2422314785317" y1="527" x2="804.0766568484835" y2="527" stroke="#384e9e" stroke-width="3" />
+<line x1="515.2422314785317" y1="518" x2="515.2422314785317" y2="536" stroke="#384e9e" stroke-width="2" />
+<line x1="804.0766568484835" y1="518" x2="804.0766568484835" y2="536" stroke="#384e9e" stroke-width="2" />
+<circle cx="657.4578134369931" cy="527" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<line x1="1100.7561008792272" y1="527" x2="1280.3257788049584" y2="527" stroke="#006e67" stroke-width="3" />
+<line x1="1100.7561008792272" y1="518" x2="1100.7561008792272" y2="536" stroke="#006e67" stroke-width="2" />
+<line x1="1280.3257788049584" y1="518" x2="1280.3257788049584" y2="536" stroke="#006e67" stroke-width="2" />
+<circle cx="1233.457813436993" cy="527" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="1145.0830020046358" cy="527" r="5" fill="white" stroke="#a45932" stroke-width="2"/>
+<line x1="40" y1="644" x2="1470" y2="644" stroke="#17324a" stroke-width="1.5" />
+<circle cx="50" cy="686" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="70" y="694" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">左图固定判定，按缺陷重抽样 10,000 次。前三项来自六条改变规则的路径，最后一行直接比较两种顺序。</text>
+<circle cx="50" cy="732" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="70" y="740" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">右图固定排序。实心点是当前值，</text>
+<circle cx="356" cy="732" r="5" fill="white" stroke="#a45932" stroke-width="2"/>
+<text x="373" y="740" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">空心点是把所有未定原串都补为正确时的值。横线为所有共同判定能达到的最小值至最大值。</text>
+<text x="70" y="780" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">同一原串在八种组合中采用同一判定。单个设计的极值可能对应不同的判定组合。</text>
+</g></svg>
