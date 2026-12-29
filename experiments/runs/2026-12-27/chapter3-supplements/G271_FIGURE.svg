@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1490" height="865" viewBox="0 0 1490 865" role="img" aria-labelledby="title desc"><title id="title">保留目标与验证工作量</title><desc id="desc">比较四种上限在不同项目上达到 95% 目标的方法数，并列同一校准规则在九种排序下的入选原串数。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="36" y="52" fill="#17324a" font-size="34" font-weight="700" text-anchor="start">把验证名额留得更充足，跨项目覆盖如何变化</text>
+<text x="36" y="99" fill="#536b7f" font-size="21" font-weight="400" text-anchor="start">Defects4J   /   14 种排序   /   三组项目轮换   /   197 个有已知正确项的缺陷，至少命中 188 个才合计达标</text>
+<line x1="36" y1="129" x2="1455" y2="129" stroke="#17324a" stroke-width="1.6" />
+<text x="38" y="176" fill="#17324a" font-size="23" font-weight="700" text-anchor="start">A    达到 95% 覆盖目标的方法数</text>
+<text x="676" y="176" fill="#17324a" font-size="23" font-weight="700" text-anchor="start">B    同用 T90 时的验证数量与实际命中</text>
+<line x1="634" y1="149" x2="634" y2="693" stroke="#d1dde5" stroke-width="1.5" />
+<line x1="220" y1="237" x2="220" y2="657" stroke="#d1dde5" stroke-width="1" />
+<text x="220" y="223" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<line x1="268" y1="237" x2="268" y2="657" stroke="#d1dde5" stroke-width="1" />
+<text x="268" y="223" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">2</text>
+<line x1="316" y1="237" x2="316" y2="657" stroke="#d1dde5" stroke-width="1" />
+<text x="316" y="223" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">4</text>
+<line x1="364" y1="237" x2="364" y2="657" stroke="#d1dde5" stroke-width="1" />
+<text x="364" y="223" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">6</text>
+<line x1="412" y1="237" x2="412" y2="657" stroke="#d1dde5" stroke-width="1" />
+<text x="412" y="223" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">8</text>
+<line x1="460" y1="237" x2="460" y2="657" stroke="#d1dde5" stroke-width="1" />
+<text x="460" y="223" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">10</text>
+<line x1="508" y1="237" x2="508" y2="657" stroke="#d1dde5" stroke-width="1" />
+<text x="508" y="223" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">12</text>
+<line x1="556" y1="237" x2="556" y2="657" stroke="#d1dde5" stroke-width="1" />
+<text x="556" y="223" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">14</text>
+<text x="42" y="286" fill="#17324a" font-size="23" font-weight="700" text-anchor="start">E</text>
+<text x="42" y="315" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">经验分位</text>
+<rect x="220" y="271" width="48" height="18" fill="#384e9e"/>
+<text x="278" y="286" fill="#384e9e" font-size="17" font-weight="700" text-anchor="start">2</text>
+<rect x="220" y="298" width="0" height="18" fill="#006e67"/>
+<text x="230" y="313" fill="#006e67" font-size="17" font-weight="700" text-anchor="start">0</text>
+<text x="42" y="387" fill="#17324a" font-size="23" font-weight="700" text-anchor="start">S</text>
+<text x="42" y="416" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">分割共形</text>
+<rect x="220" y="372" width="216" height="18" fill="#384e9e"/>
+<text x="446" y="387" fill="#384e9e" font-size="17" font-weight="700" text-anchor="start">9</text>
+<rect x="220" y="399" width="24" height="18" fill="#006e67"/>
+<text x="254" y="414" fill="#006e67" font-size="17" font-weight="700" text-anchor="start">1</text>
+<text x="42" y="488" fill="#17324a" font-size="23" font-weight="700" text-anchor="start">T90</text>
+<text x="42" y="517" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">容忍上限 90%</text>
+<rect x="220" y="473" width="336" height="18" fill="#384e9e"/>
+<text x="566" y="488" fill="#384e9e" font-size="17" font-weight="700" text-anchor="start">14</text>
+<rect x="220" y="500" width="336" height="18" fill="#006e67"/>
+<text x="566" y="515" fill="#006e67" font-size="17" font-weight="700" text-anchor="start">14</text>
+<text x="42" y="589" fill="#17324a" font-size="23" font-weight="700" text-anchor="start">T95</text>
+<text x="42" y="618" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">容忍上限 95%</text>
+<rect x="220" y="574" width="336" height="18" fill="#384e9e"/>
+<text x="566" y="589" fill="#384e9e" font-size="17" font-weight="700" text-anchor="start">14</text>
+<rect x="220" y="601" width="336" height="18" fill="#006e67"/>
+<text x="566" y="616" fill="#006e67" font-size="17" font-weight="700" text-anchor="start">14</text>
+<rect x="44" y="685" width="19" height="14" fill="#384e9e"/>
+<text x="78" y="700" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">三折合计达标</text>
+<rect x="294" y="685" width="19" height="14" fill="#006e67"/>
+<text x="328" y="700" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">三折分别达标</text>
+<text x="676" y="219" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">排序</text>
+<text x="1332" y="219" fill="#536b7f" font-size="17" font-weight="400" text-anchor="end">候选数</text>
+<text x="1449" y="219" fill="#536b7f" font-size="17" font-weight="400" text-anchor="end">命中数</text>
+<rect x="666" y="241" width="788" height="46" fill="#f2f6f8"/>
+<text x="675" y="270" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">B</text>
+<text x="738" y="270" fill="#17324a" font-size="17" font-weight="400" text-anchor="start">原位交错</text>
+<text x="1332" y="270" fill="#17324a" font-size="18" font-weight="600" text-anchor="end">14,505</text>
+<text x="1448" y="270" fill="#17324a" font-size="18" font-weight="500" text-anchor="end">194 / 197</text>
+<text x="675" y="319" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">Q</text>
+<text x="738" y="319" fill="#17324a" font-size="17" font-weight="400" text-anchor="start">重读概率</text>
+<text x="1332" y="319" fill="#17324a" font-size="18" font-weight="600" text-anchor="end">14,670</text>
+<text x="1448" y="319" fill="#17324a" font-size="18" font-weight="500" text-anchor="end">194 / 197</text>
+<rect x="666" y="339" width="788" height="46" fill="#f2f6f8"/>
+<text x="675" y="368" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">QD</text>
+<text x="738" y="368" fill="#17324a" font-size="17" font-weight="400" text-anchor="start">重读概率分轮</text>
+<text x="1332" y="368" fill="#17324a" font-size="18" font-weight="600" text-anchor="end">12,809</text>
+<text x="1448" y="368" fill="#17324a" font-size="18" font-weight="500" text-anchor="end">194 / 197</text>
+<text x="675" y="417" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">TD</text>
+<text x="738" y="417" fill="#17324a" font-size="17" font-weight="400" text-anchor="start">平滑投票分轮</text>
+<text x="1332" y="417" fill="#17324a" font-size="18" font-weight="600" text-anchor="end">12,130</text>
+<text x="1448" y="417" fill="#17324a" font-size="18" font-weight="500" text-anchor="end">194 / 197</text>
+<rect x="666" y="437" width="788" height="46" fill="#f2f6f8"/>
+<text x="675" y="466" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">AD</text>
+<text x="738" y="466" fill="#17324a" font-size="17" font-weight="400" text-anchor="start">去注释投票分轮</text>
+<text x="1332" y="466" fill="#17324a" font-size="18" font-weight="600" text-anchor="end">11,756</text>
+<text x="1448" y="466" fill="#17324a" font-size="18" font-weight="500" text-anchor="end">194 / 197</text>
+<text x="675" y="515" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">B0D</text>
+<text x="738" y="515" fill="#17324a" font-size="17" font-weight="400" text-anchor="start">风险分层分轮</text>
+<text x="1332" y="515" fill="#17324a" font-size="18" font-weight="600" text-anchor="end">11,756</text>
+<text x="1448" y="515" fill="#384e9e" font-size="18" font-weight="500" text-anchor="end">195 / 197</text>
+<rect x="666" y="535" width="788" height="46" fill="#f2f6f8"/>
+<text x="675" y="564" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">I0D</text>
+<text x="738" y="564" fill="#17324a" font-size="17" font-weight="400" text-anchor="start">原串投票分轮</text>
+<text x="1332" y="564" fill="#17324a" font-size="18" font-weight="600" text-anchor="end">11,756</text>
+<text x="1448" y="564" fill="#384e9e" font-size="18" font-weight="500" text-anchor="end">195 / 197</text>
+<rect x="666" y="584" width="788" height="46" fill="#e7f3f0"/>
+<text x="675" y="613" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">R2</text>
+<text x="738" y="613" fill="#17324a" font-size="17" font-weight="400" text-anchor="start">两模型投票分轮</text>
+<text x="1332" y="613" fill="#17324a" font-size="18" font-weight="600" text-anchor="end">11,879</text>
+<text x="1448" y="613" fill="#17324a" font-size="18" font-weight="500" text-anchor="end">194 / 197</text>
+<rect x="666" y="633" width="788" height="46" fill="#e7f3f0"/>
+<text x="675" y="662" fill="#17324a" font-size="19" font-weight="700" text-anchor="start">CP</text>
+<text x="738" y="662" fill="#17324a" font-size="17" font-weight="400" text-anchor="start">15 维判别</text>
+<text x="1332" y="662" fill="#17324a" font-size="18" font-weight="600" text-anchor="end">12,005</text>
+<text x="1448" y="662" fill="#17324a" font-size="18" font-weight="500" text-anchor="end">194 / 197</text>
+<line x1="900" y1="235" x2="900" y2="681" stroke="#d1dde5" stroke-width="1.2" />
+<text x="900" y="219" fill="#536b7f" font-size="15" font-weight="400" text-anchor="middle">11,000</text>
+<line x1="978" y1="235" x2="978" y2="681" stroke="#d1dde5" stroke-width="1.2" />
+<text x="978" y="219" fill="#536b7f" font-size="15" font-weight="400" text-anchor="middle">12,000</text>
+<line x1="1056" y1="235" x2="1056" y2="681" stroke="#d1dde5" stroke-width="1.2" />
+<text x="1056" y="219" fill="#536b7f" font-size="15" font-weight="400" text-anchor="middle">13,000</text>
+<line x1="1134" y1="235" x2="1134" y2="681" stroke="#d1dde5" stroke-width="1.2" />
+<text x="1134" y="219" fill="#536b7f" font-size="15" font-weight="400" text-anchor="middle">14,000</text>
+<line x1="1212" y1="235" x2="1212" y2="681" stroke="#d1dde5" stroke-width="1.2" />
+<text x="1212" y="219" fill="#536b7f" font-size="15" font-weight="400" text-anchor="middle">15,000</text>
+<circle cx="1173.3899999999999" cy="264" r="6.3" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<circle cx="1186.26" cy="313" r="6.3" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<circle cx="1041.102" cy="362" r="6.3" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<circle cx="988.14" cy="411" r="6.3" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<circle cx="958.968" cy="460" r="6.3" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<circle cx="958.968" cy="509" r="6.3" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<circle cx="958.968" cy="558" r="6.3" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<circle cx="968.562" cy="607" r="6.3" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="978.39" cy="656" r="6.3" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<line x1="36" y1="730" x2="1455" y2="730" stroke="#17324a" stroke-width="1.6" />
+<text x="40" y="773" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">T90 下全部 14 种排序均在三折分别达标。右图展示其中 9 种，分组投票分轮与 15 维判别均命中 194 个缺陷。</text>
+<text x="40" y="814" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">Q 是冻结模型的重读概率。T90、T95 的 90 和 95 是校准规则的名义置信水平。四种规则的实际覆盖目标均为 95%。</text>
+</g></svg>
