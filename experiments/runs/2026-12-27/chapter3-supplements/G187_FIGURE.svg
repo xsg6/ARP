@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 814" width="1300" height="814" role="img" aria-labelledby="title desc">
+<title id="title">多位置读出对通过测试的工具补丁排序有何影响</title>
+<desc id="desc">在 58 个可比较缺陷内，以十位置等权减各对照。横线为描述性配对区间。按缺陷和按项目的符号检验结果分列。</desc>
+<rect width="1300" height="814" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">多位置读出对通过测试的工具补丁排序有何影响</text>
+<text x="1270" y="42" text-anchor="end" class="s">G187  /  项目外预测  ·  58 个缺陷  ·  588 条补丁</text>
+<line x1="30" y1="61" x2="1270" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="32" y="104" text-anchor="start" class="h">A   十位置等权与各对照的缺陷均值差</text>
+<text x="1267" y="104" text-anchor="end" class="s">点为观察差值，横线为项目内配对重抽样的 95% 区间</text>
+<text x="33" y="151" text-anchor="start" class="s">减去的对照</text>
+<text x="378" y="151" text-anchor="middle" class="h">正负顺序一致率差</text>
+<text x="665" y="151" text-anchor="middle" class="s">缺陷胜 / 平 / 负</text>
+<line x1="198" y1="171" x2="198" y2="446" stroke="#e2e8ed" stroke-width="1" />
+<text x="198" y="471" text-anchor="middle" class="n">-0.10</text>
+<line x1="252.28571428571428" y1="171" x2="252.28571428571428" y2="446" stroke="#e2e8ed" stroke-width="1" />
+<text x="252.28571428571428" y="471" text-anchor="middle" class="n">-0.05</text>
+<line x1="306.57142857142856" y1="171" x2="306.57142857142856" y2="446" stroke="#748894" stroke-width="1.65" />
+<text x="306.57142857142856" y="471" text-anchor="middle" class="n">0</text>
+<line x1="360.8571428571429" y1="171" x2="360.8571428571429" y2="446" stroke="#e2e8ed" stroke-width="1" />
+<text x="360.8571428571429" y="471" text-anchor="middle" class="n">0.05</text>
+<line x1="415.14285714285717" y1="171" x2="415.14285714285717" y2="446" stroke="#e2e8ed" stroke-width="1" />
+<text x="415.14285714285717" y="471" text-anchor="middle" class="n">0.10</text>
+<line x1="469.42857142857144" y1="171" x2="469.42857142857144" y2="446" stroke="#e2e8ed" stroke-width="1" />
+<text x="469.42857142857144" y="471" text-anchor="middle" class="n">0.15</text>
+<line x1="523.7142857142858" y1="171" x2="523.7142857142858" y2="446" stroke="#e2e8ed" stroke-width="1" />
+<text x="523.7142857142858" y="471" text-anchor="middle" class="n">0.20</text>
+<line x1="578" y1="171" x2="578" y2="446" stroke="#e2e8ed" stroke-width="1" />
+<text x="578" y="471" text-anchor="middle" class="n">0.25</text>
+<text x="34" y="198" text-anchor="start" class="main">单末位</text>
+<line x1="362.89044001714285" y1="192" x2="569.2519527942857" y2="192" stroke="#006c70" stroke-width="2.5" />
+<line x1="362.89044001714285" y1="187" x2="362.89044001714285" y2="197" stroke="#006c70" stroke-width="1.6" />
+<line x1="569.2519527942857" y1="187" x2="569.2519527942857" y2="197" stroke="#006c70" stroke-width="1.6" />
+<circle cx="466.1664948685715" cy="192" r="5" fill="#006c70" stroke="#006c70" stroke-width="2"/>
+<text x="665" y="198" text-anchor="middle" class="n">36 / 9 / 13</text>
+<text x="34" y="237" text-anchor="start" class="">两位置</text>
+<line x1="291.8254963257143" y1="231" x2="482.83489000000003" y2="231" stroke="#006c70" stroke-width="2.5" />
+<line x1="291.8254963257143" y1="226" x2="291.8254963257143" y2="236" stroke="#006c70" stroke-width="1.6" />
+<line x1="482.83489000000003" y1="226" x2="482.83489000000003" y2="236" stroke="#006c70" stroke-width="1.6" />
+<circle cx="384.91724207428575" cy="231" r="5" fill="#006c70" stroke="#006c70" stroke-width="2"/>
+<text x="665" y="237" text-anchor="middle" class="n">25 / 15 / 18</text>
+<text x="34" y="276" text-anchor="start" class="">五位置</text>
+<line x1="326.4483959371429" y1="270" x2="485.97735591428574" y2="270" stroke="#006c70" stroke-width="2.5" />
+<line x1="326.4483959371429" y1="265" x2="326.4483959371429" y2="275" stroke="#006c70" stroke-width="1.6" />
+<line x1="485.97735591428574" y1="265" x2="485.97735591428574" y2="275" stroke="#006c70" stroke-width="1.6" />
+<circle cx="402.7536834857143" cy="270" r="5" fill="#006c70" stroke="#006c70" stroke-width="2"/>
+<text x="665" y="276" text-anchor="middle" class="n">23 / 21 / 14</text>
+<text x="34" y="315" text-anchor="start" class="">先平均向量</text>
+<line x1="259.8251906" y1="309" x2="469.26108034857145" y2="309" stroke="#006c70" stroke-width="2.5" />
+<line x1="259.8251906" y1="304" x2="259.8251906" y2="314" stroke="#006c70" stroke-width="1.6" />
+<line x1="469.26108034857145" y1="304" x2="469.26108034857145" y2="314" stroke="#006c70" stroke-width="1.6" />
+<circle cx="361.81568200000004" cy="309" r="5" fill="#006c70" stroke="#006c70" stroke-width="2"/>
+<text x="665" y="315" text-anchor="middle" class="n">24 / 14 / 20</text>
+<text x="34" y="354" text-anchor="start" class="">训练权重</text>
+<line x1="305.2021633885714" y1="348" x2="318.7469194342857" y2="348" stroke="#006c70" stroke-width="2.5" />
+<line x1="305.2021633885714" y1="343" x2="305.2021633885714" y2="353" stroke="#006c70" stroke-width="1.6" />
+<line x1="318.7469194342857" y1="343" x2="318.7469194342857" y2="353" stroke="#006c70" stroke-width="1.6" />
+<circle cx="311.7161148114286" cy="348" r="5" fill="#006c70" stroke="#006c70" stroke-width="2"/>
+<text x="665" y="354" text-anchor="middle" class="n">9 / 43 / 6</text>
+<text x="34" y="393" text-anchor="start" class="">最小修改</text>
+<line x1="243.65189757714288" y1="387" x2="472.7332281828572" y2="387" stroke="#006c70" stroke-width="2.5" />
+<line x1="243.65189757714288" y1="382" x2="243.65189757714288" y2="392" stroke="#006c70" stroke-width="1.6" />
+<line x1="472.7332281828572" y1="382" x2="472.7332281828572" y2="392" stroke="#006c70" stroke-width="1.6" />
+<circle cx="357.4588764685714" cy="387" r="5" fill="#006c70" stroke="#006c70" stroke-width="2"/>
+<text x="665" y="393" text-anchor="middle" class="n">30 / 8 / 20</text>
+<text x="34" y="432" text-anchor="start" class="">随机期望</text>
+<line x1="343.8700333657143" y1="426" x2="503.03770964571424" y2="426" stroke="#006c70" stroke-width="2.5" />
+<line x1="343.8700333657143" y1="421" x2="343.8700333657143" y2="431" stroke="#006c70" stroke-width="1.6" />
+<line x1="503.03770964571424" y1="421" x2="503.03770964571424" y2="431" stroke="#006c70" stroke-width="1.6" />
+<circle cx="424.01808492" cy="426" r="5" fill="#006c70" stroke="#006c70" stroke-width="2"/>
+<text x="665" y="432" text-anchor="middle" class="n">38 / 3 / 17</text>
+<text x="928" y="151" text-anchor="middle" class="h">首个正确补丁的 MRR 差</text>
+<text x="1215" y="151" text-anchor="middle" class="s">缺陷胜 / 平 / 负</text>
+<line x1="748" y1="171" x2="748" y2="446" stroke="#e2e8ed" stroke-width="1" />
+<text x="748" y="471" text-anchor="middle" class="n">-0.10</text>
+<line x1="802.2857142857143" y1="171" x2="802.2857142857143" y2="446" stroke="#e2e8ed" stroke-width="1" />
+<text x="802.2857142857143" y="471" text-anchor="middle" class="n">-0.05</text>
+<line x1="856.5714285714286" y1="171" x2="856.5714285714286" y2="446" stroke="#748894" stroke-width="1.65" />
+<text x="856.5714285714286" y="471" text-anchor="middle" class="n">0</text>
+<line x1="910.8571428571429" y1="171" x2="910.8571428571429" y2="446" stroke="#e2e8ed" stroke-width="1" />
+<text x="910.8571428571429" y="471" text-anchor="middle" class="n">0.05</text>
+<line x1="965.1428571428571" y1="171" x2="965.1428571428571" y2="446" stroke="#e2e8ed" stroke-width="1" />
+<text x="965.1428571428571" y="471" text-anchor="middle" class="n">0.10</text>
+<line x1="1019.4285714285714" y1="171" x2="1019.4285714285714" y2="446" stroke="#e2e8ed" stroke-width="1" />
+<text x="1019.4285714285714" y="471" text-anchor="middle" class="n">0.15</text>
+<line x1="1073.7142857142858" y1="171" x2="1073.7142857142858" y2="446" stroke="#e2e8ed" stroke-width="1" />
+<text x="1073.7142857142858" y="471" text-anchor="middle" class="n">0.20</text>
+<line x1="1128" y1="171" x2="1128" y2="446" stroke="#e2e8ed" stroke-width="1" />
+<text x="1128" y="471" text-anchor="middle" class="n">0.25</text>
+<line x1="857.40559784" y1="192" x2="1042.7162394342859" y2="192" stroke="#325681" stroke-width="2.5" />
+<line x1="857.40559784" y1="187" x2="857.40559784" y2="197" stroke="#325681" stroke-width="1.6" />
+<line x1="1042.7162394342859" y1="187" x2="1042.7162394342859" y2="197" stroke="#325681" stroke-width="1.6" />
+<circle cx="950.9790650285714" cy="192" r="5" fill="#325681" stroke="#325681" stroke-width="2"/>
+<text x="1215" y="198" text-anchor="middle" class="n">30 / 18 / 10</text>
+<line x1="792.0491955714285" y1="231" x2="973.7024327085715" y2="231" stroke="#325681" stroke-width="2.5" />
+<line x1="792.0491955714285" y1="226" x2="792.0491955714285" y2="236" stroke="#325681" stroke-width="1.6" />
+<line x1="973.7024327085715" y1="226" x2="973.7024327085715" y2="236" stroke="#325681" stroke-width="1.6" />
+<circle cx="882.6591974742857" cy="231" r="5" fill="#325681" stroke="#325681" stroke-width="2"/>
+<text x="1215" y="237" text-anchor="middle" class="n">20 / 22 / 16</text>
+<line x1="887.5707194057143" y1="270" x2="986.58632576" y2="270" stroke="#325681" stroke-width="2.5" />
+<line x1="887.5707194057143" y1="265" x2="887.5707194057143" y2="275" stroke="#325681" stroke-width="1.6" />
+<line x1="986.58632576" y1="265" x2="986.58632576" y2="275" stroke="#325681" stroke-width="1.6" />
+<circle cx="934.3262597771429" cy="270" r="5" fill="#325681" stroke="#325681" stroke-width="2"/>
+<text x="1215" y="276" text-anchor="middle" class="n">19 / 32 / 7</text>
+<line x1="826.0285567142857" y1="309" x2="1007.6860645085715" y2="309" stroke="#325681" stroke-width="2.5" />
+<line x1="826.0285567142857" y1="304" x2="826.0285567142857" y2="314" stroke="#325681" stroke-width="1.6" />
+<line x1="1007.6860645085715" y1="304" x2="1007.6860645085715" y2="314" stroke="#325681" stroke-width="1.6" />
+<circle cx="914.9682176971429" cy="309" r="5" fill="#325681" stroke="#325681" stroke-width="2"/>
+<text x="1215" y="315" text-anchor="middle" class="n">22 / 21 / 15</text>
+<line x1="819.1330049485714" y1="348" x2="878.4958948914286" y2="348" stroke="#325681" stroke-width="2.5" />
+<line x1="819.1330049485714" y1="343" x2="819.1330049485714" y2="353" stroke="#325681" stroke-width="1.6" />
+<line x1="878.4958948914286" y1="343" x2="878.4958948914286" y2="353" stroke="#325681" stroke-width="1.6" />
+<circle cx="849.9441708114286" cy="348" r="5" fill="#325681" stroke="#325681" stroke-width="2"/>
+<text x="1215" y="354" text-anchor="middle" class="n">3 / 53 / 2</text>
+<line x1="793.8701114914286" y1="387" x2="989.6382773028572" y2="387" stroke="#325681" stroke-width="2.5" />
+<line x1="793.8701114914286" y1="382" x2="793.8701114914286" y2="392" stroke="#325681" stroke-width="1.6" />
+<line x1="989.6382773028572" y1="382" x2="989.6382773028572" y2="392" stroke="#325681" stroke-width="1.6" />
+<circle cx="893.6440924228572" cy="387" r="5" fill="#325681" stroke="#325681" stroke-width="2"/>
+<text x="1215" y="393" text-anchor="middle" class="n">25 / 18 / 15</text>
+<line x1="852.6517522400001" y1="426" x2="996.8432694742858" y2="426" stroke="#325681" stroke-width="2.5" />
+<line x1="852.6517522400001" y1="421" x2="852.6517522400001" y2="431" stroke="#325681" stroke-width="1.6" />
+<line x1="996.8432694742858" y1="421" x2="996.8432694742858" y2="431" stroke="#325681" stroke-width="1.6" />
+<circle cx="922.8357289028571" cy="426" r="5" fill="#325681" stroke="#325681" stroke-width="2"/>
+<text x="1215" y="432" text-anchor="middle" class="n">29 / 0 / 29</text>
+<line x1="30" y1="499" x2="1270" y2="499" stroke="#8193a0" stroke-width="1" />
+<text x="32" y="538" text-anchor="start" class="h">B   十位置与单末位的方向检验</text>
+<text x="1267" y="538" text-anchor="end" class="s">以缺陷为单位时改变校正范围，另以项目为单位复算</text>
+<rect x="31" y="560" width="1238" height="42" fill="#eef4f7"/>
+<text x="35" y="587" text-anchor="start" class="s">指标</text>
+<text x="293" y="587" text-anchor="middle" class="s">原始 p</text>
+<text x="455" y="587" text-anchor="middle" class="s">2 项 Holm</text>
+<text x="602" y="587" text-anchor="middle" class="s">32 项 Holm</text>
+<text x="764" y="587" text-anchor="middle" class="s">128 项 Holm</text>
+<text x="920" y="587" text-anchor="middle" class="s">项目 p</text>
+<text x="1158" y="587" text-anchor="middle" class="s">项目胜 / 平 / 负</text>
+<text x="35" y="633" text-anchor="start" class="">顺序一致率</text>
+<text x="293" y="633" text-anchor="middle" class="n">0.00140</text>
+<text x="455" y="633" text-anchor="middle" class="n">0.00281</text>
+<text x="602" y="633" text-anchor="middle" class="n">0.04489</text>
+<text x="764" y="633" text-anchor="middle" class="n">0.17113</text>
+<text x="920" y="633" text-anchor="middle" class="n">0.37500</text>
+<text x="1158" y="633" text-anchor="middle" class="n">4 / 0 / 1</text>
+<text x="35" y="675" text-anchor="start" class="">MRR</text>
+<text x="293" y="675" text-anchor="middle" class="n">0.00222</text>
+<text x="455" y="675" text-anchor="middle" class="n">0.00281</text>
+<text x="602" y="675" text-anchor="middle" class="n">0.06886</text>
+<text x="764" y="675" text-anchor="middle" class="n">0.26657</text>
+<text x="920" y="675" text-anchor="middle" class="n">0.62500</text>
+<text x="1158" y="675" text-anchor="middle" class="n">3 / 1 / 1</text>
+<line x1="32" y1="698" x2="1268" y2="698" stroke="#9babb6" stroke-width="1" />
+<text x="32" y="738" text-anchor="start" class="s">主范围排除开发者补丁。五个项目有可比较缺陷，项目层最小可达双侧 p 为 0.0625。</text>
+<text x="32" y="774" text-anchor="start" class="s">32 项覆盖主范围的八对方法和四项指标。128 项再覆盖四个重叠范围。符号检验衡量改善与下降次数的差异。</text>
+</svg>
