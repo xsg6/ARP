@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="826" viewBox="0 0 1360 826" role="img" aria-labelledby="title desc"><title id="title">同组删除时的判定记录与首轮覆盖的收益构成</title><desc id="desc">Defects4J 中每组只留首条后失去全部已知正确补丁的缺陷，及按已有证据来源划分的首轮覆盖和直接排序的首次命中变化。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="42" y="54" fill="#17324a" font-size="29" font-weight="700" text-anchor="start">保留同组后续候选，保护了哪些已知正确项</text>
+<text x="43" y="94" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">Defects4J   ·   两模型名次票   ·   统计均沿用每条原串自己的正确性记录。</text>
+<text x="43" y="150" fill="#17324a" font-size="21" font-weight="600" text-anchor="start">A    只留各组第一条后，失去全部已知正确项的 6 个缺陷</text>
+<text x="48" y="195" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">保留的代表记录</text>
+<text x="458" y="195" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">涉及缺陷</text>
+<text x="753" y="195" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">涉及修改组</text>
+<text x="1095" y="195" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">被删的已知正确原串</text>
+<line x1="43" y1="212" x2="1317" y2="212" stroke="#d1dde5" stroke-width="1" />
+<rect x="42" y="222" width="1275" height="39" fill="#f2f6f8"/>
+<text x="48" y="251" fill="#17324a" font-size="19" font-weight="600" text-anchor="start">执行未通过</text>
+<text x="458" y="251" fill="#17324a" font-size="19" font-weight="600" text-anchor="middle">3</text>
+<text x="753" y="251" fill="#17324a" font-size="19" font-weight="600" text-anchor="middle">3</text>
+<text x="1095" y="251" fill="#a45932" font-size="19" font-weight="600" text-anchor="middle">5</text>
+<text x="48" y="292" fill="#17324a" font-size="19" font-weight="600" text-anchor="start">明确过拟合</text>
+<text x="458" y="292" fill="#17324a" font-size="19" font-weight="600" text-anchor="middle">2</text>
+<text x="753" y="292" fill="#17324a" font-size="19" font-weight="600" text-anchor="middle">2</text>
+<text x="1095" y="292" fill="#a45932" font-size="19" font-weight="600" text-anchor="middle">2</text>
+<rect x="42" y="304" width="1275" height="39" fill="#f2f6f8"/>
+<text x="48" y="333" fill="#17324a" font-size="19" font-weight="600" text-anchor="start">过测未决</text>
+<text x="458" y="333" fill="#17324a" font-size="19" font-weight="600" text-anchor="middle">1</text>
+<text x="753" y="333" fill="#17324a" font-size="19" font-weight="600" text-anchor="middle">1</text>
+<text x="1095" y="333" fill="#a45932" font-size="19" font-weight="600" text-anchor="middle">3</text>
+<text x="44" y="388" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">一个缺陷可以涉及多个组。即使把所有保留的过测未决项都判为正确，仍有 4 个缺陷失去全部正确项。</text>
+<text x="43" y="441" fill="#17324a" font-size="21" font-weight="600" text-anchor="start">B    首轮覆盖后按原序补齐，相对直接排序的首次命中变化</text>
+<text x="47" y="491" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">正确性依据</text>
+<text x="350" y="491" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">有目标</text>
+<text x="553" y="491" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">直接排序</text>
+<text x="760" y="491" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">首轮覆盖</text>
+<text x="978" y="491" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">MRR 差</text>
+<text x="1195" y="491" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">提前 / 平 / 退后</text>
+<line x1="43" y1="508" x2="1316" y2="508" stroke="#d1dde5" stroke-width="1" />
+<text x="47" y="545" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">仅自动参考匹配</text>
+<text x="350" y="545" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">160</text>
+<text x="553" y="545" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">0.55984</text>
+<text x="760" y="545" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">0.60363</text>
+<text x="978" y="545" fill="#006e67" font-size="18" font-weight="600" text-anchor="middle">+0.04380</text>
+<text x="1195" y="545" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">73  /  86  /  1</text>
+<text x="47" y="597" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">仅公开语义证据</text>
+<text x="350" y="597" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">27</text>
+<text x="553" y="597" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">0.30417</text>
+<text x="760" y="597" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">0.32494</text>
+<text x="978" y="597" fill="#006e67" font-size="18" font-weight="600" text-anchor="middle">+0.02077</text>
+<text x="1195" y="597" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">15  /  6  /  6</text>
+<text x="47" y="649" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">两类兼有</text>
+<text x="350" y="649" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">10</text>
+<text x="553" y="649" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">0.54143</text>
+<text x="760" y="649" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">0.57864</text>
+<text x="978" y="649" fill="#006e67" font-size="18" font-weight="600" text-anchor="middle">+0.03722</text>
+<text x="1195" y="649" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">4  /  4  /  2</text>
+<rect x="42" y="669" width="1275" height="48" fill="#f2f6f8"/>
+<text x="47" y="701" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">全部</text>
+<text x="350" y="701" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">197</text>
+<text x="553" y="701" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">0.52386</text>
+<text x="760" y="701" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">0.56417</text>
+<text x="978" y="701" fill="#006e67" font-size="18" font-weight="600" text-anchor="middle">+0.04031</text>
+<text x="1195" y="701" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">92  /  96  /  9</text>
+<line x1="43" y1="747" x2="1316" y2="747" stroke="#d1dde5" stroke-width="1" />
+<text x="43" y="790" fill="#536b7f" font-size="16" font-weight="400" text-anchor="start">直接排序和首轮覆盖两列均为条件 MRR。自动匹配要求通过测试，且与参考修复的文本或语法树一致。</text>
+<text x="1314" y="790" fill="#536b7f" font-size="15" font-weight="400" text-anchor="end">G286</text>
+</g></svg>
