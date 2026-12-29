@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="774" viewBox="0 0 1360 774" role="img" aria-labelledby="title desc"><title id="title">不同未决判定下，十位置分轮与六种对照的 MRR 差</title><desc id="desc">Defects4J 上，十位置相对末位和静态校准的全部范围均在零以下。相对其余四个对照，未决判定可以使差值改变方向。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="44" y="54" fill="#17324a" font-size="31" font-weight="700" text-anchor="start">补齐 580 条未决记录能否改变比较结论</text>
+<text x="45" y="91" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">Defects4J   /   四种生成配置    ·    保持预测顺序不变，计算十位置分轮 X10D 减去各对照的 MRR</text>
+<line x1="44" y1="113" x2="1316" y2="113" stroke="#17324a" stroke-width="1.5" />
+<circle cx="53" cy="152" r="6" fill="#17324a" stroke="#17324a" stroke-width="2"/>
+<text x="69" y="159" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">现有判定</text>
+<circle cx="202" cy="152" r="6" fill="#ffffff" stroke="#384e9e" stroke-width="2"/>
+<text x="218" y="159" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">未决项全部判为正确</text>
+<line x1="451" y1="152" x2="492" y2="152" stroke="#006e67" stroke-width="4" />
+<line x1="451" y1="144" x2="451" y2="160" stroke="#006e67" stroke-width="2" />
+<line x1="492" y1="144" x2="492" y2="160" stroke="#006e67" stroke-width="2" />
+<text x="507" y="159" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">两法对同一候选使用相同判定时的范围</text>
+<text x="45" y="207" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">对照方法</text>
+<text x="1116" y="207" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">当前差值</text>
+<text x="1250" y="207" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">触零最少条数</text>
+<line x1="331" y1="220" x2="331" y2="598" stroke="#d1dde5" stroke-width="1" />
+<text x="331" y="625" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">-0.02</text>
+<line x1="400.7" y1="220" x2="400.7" y2="598" stroke="#d1dde5" stroke-width="1" />
+<text x="400.7" y="625" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">-0.01</text>
+<line x1="470.4" y1="220" x2="470.4" y2="598" stroke="#17324a" stroke-width="1.7" />
+<text x="470.4" y="625" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0.00</text>
+<line x1="540.1" y1="220" x2="540.1" y2="598" stroke="#d1dde5" stroke-width="1" />
+<text x="540.1" y="625" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0.01</text>
+<line x1="609.8" y1="220" x2="609.8" y2="598" stroke="#d1dde5" stroke-width="1" />
+<text x="609.8" y="625" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0.02</text>
+<line x1="679.5" y1="220" x2="679.5" y2="598" stroke="#d1dde5" stroke-width="1" />
+<text x="679.5" y="625" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0.03</text>
+<line x1="749.2" y1="220" x2="749.2" y2="598" stroke="#d1dde5" stroke-width="1" />
+<text x="749.2" y="625" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0.04</text>
+<line x1="818.9000000000001" y1="220" x2="818.9000000000001" y2="598" stroke="#d1dde5" stroke-width="1" />
+<text x="818.9000000000001" y="625" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0.05</text>
+<line x1="888.6" y1="220" x2="888.6" y2="598" stroke="#d1dde5" stroke-width="1" />
+<text x="888.6" y="625" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0.06</text>
+<line x1="958.3000000000001" y1="220" x2="958.3000000000001" y2="598" stroke="#d1dde5" stroke-width="1" />
+<text x="958.3000000000001" y="625" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0.07</text>
+<text x="45" y="256" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">末位分轮</text>
+<text x="288" y="256" fill="#536b7f" font-size="18" font-weight="500" text-anchor="end">X1D</text>
+<line x1="367.4848688669955" y1="250" x2="415.58264913542837" y2="250" stroke="#a45932" stroke-width="4" />
+<line x1="367.4848688669955" y1="241" x2="367.4848688669955" y2="259" stroke="#a45932" stroke-width="2" />
+<line x1="415.58264913542837" y1="241" x2="415.58264913542837" y2="259" stroke="#a45932" stroke-width="2" />
+<circle cx="405.05342745881865" cy="250" r="6.5" fill="#ffffff" stroke="#384e9e" stroke-width="2"/>
+<circle cx="381.0386377698174" cy="250" r="4.6" fill="#17324a" stroke="#17324a" stroke-width="2"/>
+<text x="1116" y="256" fill="#a45932" font-size="18" font-weight="600" text-anchor="middle">-0.01282</text>
+<text x="1250" y="256" fill="#a45932" font-size="18" font-weight="600" text-anchor="middle">不可达</text>
+<text x="45" y="319" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">静态校准分轮</text>
+<text x="288" y="319" fill="#536b7f" font-size="18" font-weight="500" text-anchor="end">XSD</text>
+<line x1="435.0317889403501" y1="313" x2="459.46669999598635" y2="313" stroke="#a45932" stroke-width="4" />
+<line x1="435.0317889403501" y1="304" x2="435.0317889403501" y2="322" stroke="#a45932" stroke-width="2" />
+<line x1="459.46669999598635" y1="304" x2="459.46669999598635" y2="322" stroke="#a45932" stroke-width="2" />
+<circle cx="453.7745904885783" cy="313" r="6.5" fill="#ffffff" stroke="#384e9e" stroke-width="2"/>
+<circle cx="441.1589544683653" cy="313" r="4.6" fill="#17324a" stroke="#17324a" stroke-width="2"/>
+<text x="1116" y="319" fill="#a45932" font-size="18" font-weight="600" text-anchor="middle">-0.00420</text>
+<text x="1250" y="319" fill="#a45932" font-size="18" font-weight="600" text-anchor="middle">不可达</text>
+<text x="45" y="382" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">等维静态方向分轮</text>
+<text x="288" y="382" fill="#536b7f" font-size="18" font-weight="500" text-anchor="end">X0D</text>
+<line x1="390.65836883157215" y1="376" x2="560.1794214841356" y2="376" stroke="#006e67" stroke-width="4" />
+<line x1="390.65836883157215" y1="367" x2="390.65836883157215" y2="385" stroke="#006e67" stroke-width="2" />
+<line x1="560.1794214841356" y1="367" x2="560.1794214841356" y2="385" stroke="#006e67" stroke-width="2" />
+<circle cx="479.09408768378756" cy="376" r="6.5" fill="#ffffff" stroke="#384e9e" stroke-width="2"/>
+<circle cx="472.4426841355575" cy="376" r="4.6" fill="#17324a" stroke="#17324a" stroke-width="2"/>
+<text x="1116" y="382" fill="#006e67" font-size="18" font-weight="600" text-anchor="middle">+0.00029</text>
+<text x="1250" y="382" fill="#006e67" font-size="18" font-weight="600" text-anchor="middle">1</text>
+<text x="45" y="445" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">词元支持度分轮</text>
+<text x="288" y="445" fill="#536b7f" font-size="18" font-weight="500" text-anchor="end">TD</text>
+<line x1="465.08743548483454" y1="439" x2="677.0947118917932" y2="439" stroke="#006e67" stroke-width="4" />
+<line x1="465.08743548483454" y1="430" x2="465.08743548483454" y2="448" stroke="#006e67" stroke-width="2" />
+<line x1="677.0947118917932" y1="430" x2="677.0947118917932" y2="448" stroke="#006e67" stroke-width="2" />
+<circle cx="609.8969552192558" cy="439" r="6.5" fill="#ffffff" stroke="#384e9e" stroke-width="2"/>
+<circle cx="530.4307215226879" cy="439" r="4.6" fill="#17324a" stroke="#17324a" stroke-width="2"/>
+<text x="1116" y="445" fill="#006e67" font-size="18" font-weight="600" text-anchor="middle">+0.00861</text>
+<text x="1250" y="445" fill="#006e67" font-size="18" font-weight="600" text-anchor="middle">5</text>
+<text x="45" y="508" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">原位交错分层</text>
+<text x="288" y="508" fill="#536b7f" font-size="18" font-weight="500" text-anchor="end">B0</text>
+<line x1="353.12711545629855" y1="502" x2="953.4630019342353" y2="502" stroke="#006e67" stroke-width="4" />
+<line x1="353.12711545629855" y1="493" x2="353.12711545629855" y2="511" stroke="#006e67" stroke-width="2" />
+<line x1="953.4630019342353" y1="493" x2="953.4630019342353" y2="511" stroke="#006e67" stroke-width="2" />
+<circle cx="681.005905060938" cy="502" r="6.5" fill="#ffffff" stroke="#384e9e" stroke-width="2"/>
+<circle cx="640.4418123464213" cy="502" r="4.6" fill="#17324a" stroke="#17324a" stroke-width="2"/>
+<text x="1116" y="508" fill="#006e67" font-size="18" font-weight="600" text-anchor="middle">+0.02440</text>
+<text x="1250" y="508" fill="#006e67" font-size="18" font-weight="600" text-anchor="middle">7</text>
+<text x="45" y="571" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">名次倒数融合</text>
+<text x="288" y="571" fill="#536b7f" font-size="18" font-weight="500" text-anchor="end">I0</text>
+<line x1="417.32376829176724" y1="565" x2="948.1813011084188" y2="565" stroke="#006e67" stroke-width="4" />
+<line x1="417.32376829176724" y1="556" x2="417.32376829176724" y2="574" stroke="#006e67" stroke-width="2" />
+<line x1="948.1813011084188" y1="556" x2="948.1813011084188" y2="574" stroke="#006e67" stroke-width="2" />
+<circle cx="705.501033870187" cy="565" r="6.5" fill="#ffffff" stroke="#384e9e" stroke-width="2"/>
+<circle cx="681.7603103206766" cy="565" r="4.6" fill="#17324a" stroke="#17324a" stroke-width="2"/>
+<text x="1116" y="571" fill="#006e67" font-size="18" font-weight="600" text-anchor="middle">+0.03032</text>
+<text x="1250" y="571" fill="#006e67" font-size="18" font-weight="600" text-anchor="middle">13</text>
+<text x="648" y="654" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">条件 MRR 差值，向右表示十位置分轮更早</text>
+<line x1="44" y1="678" x2="1316" y2="678" stroke="#17324a" stroke-width="1" />
+<text x="44" y="711" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">横线表示允许改变未决判定所能达到的两端。各行可以由不同的判定组合达到，区间不表示抽样误差。</text>
+<text x="44" y="746" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">所有缺陷中，首个正确项可评价的缺陷数为 197 至 201 个。触零条数指让当前差值达到零或变号所需的最少新增正确项数。</text>
+</g></svg>
