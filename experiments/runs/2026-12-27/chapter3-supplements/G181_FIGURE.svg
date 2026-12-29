@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1460 813" width="1460" height="813" role="img" aria-labelledby="title desc">
+<title id="title">逐项复核后的评价范围</title>
+<desc id="desc">左图是所有通过项的标注构成，右图是各组有自动目标或新增语义目标的缺陷数，最右一项列可同时比较正确和过拟合补丁的缺陷数。</desc>
+<rect width="1460" height="813" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">逐项复核后的评价范围</text>
+<text x="1430" y="42" text-anchor="end" class="s">G181    /    DeepSeek-Coder 6.7B</text>
+<line x1="30" y1="61" x2="1430" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="36" y="98" text-anchor="start" class="h">（a）执行通过的候选</text>
+<text x="776" y="98" text-anchor="start" class="h">（b）有可评价目标的缺陷</text>
+<rect x="48" y="121" width="19" height="14" fill="#205978"/>
+<text x="74" y="135" text-anchor="start" class="s">自动正向</text>
+<rect x="178" y="121" width="19" height="14" fill="#088177"/>
+<text x="204" y="135" text-anchor="start" class="s">核实正向</text>
+<rect x="308" y="121" width="19" height="14" fill="#b85227"/>
+<text x="334" y="135" text-anchor="start" class="s">核实负向</text>
+<rect x="438" y="121" width="19" height="14" fill="#dce3e8"/>
+<text x="464" y="135" text-anchor="start" class="s">未决</text>
+<text x="707" y="135" text-anchor="end" class="s">通过数</text>
+<text x="1013" y="135" text-anchor="middle" class="s">自动覆盖 + 语义新增</text>
+<text x="1226" y="135" text-anchor="middle" class="s">合计 / 名单</text>
+<text x="1364" y="135" text-anchor="middle" class="s">正负皆有</text>
+<rect x="28" y="154" width="1404" height="52" fill="#f5f8fa"/>
+<text x="42" y="183" text-anchor="start" class="n">Defects4J</text>
+<text x="203" y="183" text-anchor="middle" class="n">Base</text>
+<rect x="268" y="167" width="103.43283582089552" height="22" fill="#205978"/>
+<rect x="371.43283582089555" y="167" width="22.16417910447761" height="22" fill="#088177"/>
+<rect x="393.5970149253732" y="167" width="107.46268656716417" height="22" fill="#b85227"/>
+<rect x="501.05970149253733" y="167" width="126.94029850746269" height="22" fill="#dce3e8"/>
+<text x="708" y="183" text-anchor="end" class="n">536</text>
+<rect x="772" y="168" width="226" height="20" fill="#e2e8ee"/>
+<rect x="772" y="168" width="40.75409836065574" height="20" fill="#205978"/>
+<rect x="812.7540983606557" y="168" width="7.409836065573771" height="20" fill="#088177"/>
+<text x="1073" y="183" text-anchor="middle" class="main">88 + 16</text>
+<text x="1226" y="183" text-anchor="middle" class="n">104 / 488</text>
+<text x="1364" y="183" text-anchor="middle" class="n">4</text>
+<text x="42" y="241" text-anchor="start" class="n">Defects4J</text>
+<text x="203" y="241" text-anchor="middle" class="n">LoRA</text>
+<rect x="268" y="225" width="120.45889101338433" height="22" fill="#205978"/>
+<rect x="388.45889101338435" y="225" width="30.97514340344168" height="22" fill="#088177"/>
+<rect x="419.434034416826" y="225" width="92.23709369024857" height="22" fill="#b85227"/>
+<rect x="511.6711281070746" y="225" width="116.32887189292543" height="22" fill="#dce3e8"/>
+<text x="708" y="241" text-anchor="end" class="n">523</text>
+<rect x="772" y="226" width="226" height="20" fill="#e2e8ee"/>
+<rect x="772" y="226" width="52.33196721311476" height="20" fill="#205978"/>
+<rect x="824.3319672131148" y="226" width="6.483606557377049" height="20" fill="#088177"/>
+<text x="1073" y="241" text-anchor="middle" class="main">113 + 14</text>
+<text x="1226" y="241" text-anchor="middle" class="n">127 / 488</text>
+<text x="1364" y="241" text-anchor="middle" class="n">2</text>
+<rect x="28" y="270" width="1404" height="52" fill="#f5f8fa"/>
+<text x="42" y="299" text-anchor="start" class="n">Defects4J</text>
+<text x="203" y="299" text-anchor="middle" class="n">FFT</text>
+<rect x="268" y="283" width="143.84937238493725" height="22" fill="#205978"/>
+<rect x="411.8493723849373" y="283" width="23.347280334728033" height="22" fill="#088177"/>
+<rect x="435.19665271966534" y="283" width="84.35146443514644" height="22" fill="#b85227"/>
+<rect x="519.5481171548117" y="283" width="108.4518828451883" height="22" fill="#dce3e8"/>
+<text x="708" y="299" text-anchor="end" class="n">478</text>
+<rect x="772" y="284" width="226" height="20" fill="#e2e8ee"/>
+<rect x="772" y="284" width="56.96311475409836" height="20" fill="#205978"/>
+<rect x="828.9631147540983" y="284" width="6.483606557377049" height="20" fill="#088177"/>
+<text x="1073" y="299" text-anchor="middle" class="main">123 + 14</text>
+<text x="1226" y="299" text-anchor="middle" class="n">137 / 488</text>
+<text x="1364" y="299" text-anchor="middle" class="n">3</text>
+<line x1="30" y1="325" x2="1430" y2="325" stroke="#9caeb9" stroke-width="1" />
+<text x="42" y="357" text-anchor="start" class="n">GitBug-Java</text>
+<text x="203" y="357" text-anchor="middle" class="n">Base</text>
+<rect x="268" y="341" width="96.92307692307692" height="22" fill="#205978"/>
+<rect x="364.9230769230769" y="341" width="20.76923076923077" height="22" fill="#088177"/>
+<rect x="385.6923076923077" y="341" width="152.3076923076923" height="22" fill="#b85227"/>
+<rect x="538" y="341" width="90" height="22" fill="#dce3e8"/>
+<text x="708" y="357" text-anchor="end" class="n">52</text>
+<rect x="772" y="342" width="226" height="20" fill="#e2e8ee"/>
+<rect x="772" y="342" width="27.62222222222222" height="20" fill="#205978"/>
+<rect x="799.6222222222223" y="342" width="5.022222222222222" height="20" fill="#088177"/>
+<text x="1073" y="357" text-anchor="middle" class="main">11 + 2</text>
+<text x="1226" y="357" text-anchor="middle" class="n">13 / 90</text>
+<text x="1364" y="357" text-anchor="middle" class="n">1</text>
+<rect x="28" y="386" width="1404" height="52" fill="#f5f8fa"/>
+<text x="42" y="415" text-anchor="start" class="n">GitBug-Java</text>
+<text x="203" y="415" text-anchor="middle" class="n">LoRA</text>
+<rect x="268" y="399" width="128.57142857142858" height="22" fill="#205978"/>
+<rect x="396.57142857142856" y="399" width="42.857142857142854" height="22" fill="#088177"/>
+<rect x="439.4285714285714" y="399" width="85.71428571428571" height="22" fill="#b85227"/>
+<rect x="525.1428571428571" y="399" width="102.85714285714285" height="22" fill="#dce3e8"/>
+<text x="708" y="415" text-anchor="end" class="n">42</text>
+<rect x="772" y="400" width="226" height="20" fill="#e2e8ee"/>
+<rect x="772" y="400" width="30.133333333333333" height="20" fill="#205978"/>
+<rect x="802.1333333333333" y="400" width="2.511111111111111" height="20" fill="#088177"/>
+<text x="1073" y="415" text-anchor="middle" class="main">12 + 1</text>
+<text x="1226" y="415" text-anchor="middle" class="n">13 / 90</text>
+<text x="1364" y="415" text-anchor="middle" class="n">0</text>
+<text x="42" y="473" text-anchor="start" class="n">GitBug-Java</text>
+<text x="203" y="473" text-anchor="middle" class="n">FFT</text>
+<rect x="268" y="457" width="110.76923076923077" height="22" fill="#205978"/>
+<rect x="378.7692307692308" y="457" width="44.30769230769231" height="22" fill="#088177"/>
+<rect x="423.0769230769231" y="457" width="88.61538461538461" height="22" fill="#b85227"/>
+<rect x="511.69230769230774" y="457" width="116.30769230769232" height="22" fill="#dce3e8"/>
+<text x="708" y="473" text-anchor="end" class="n">65</text>
+<rect x="772" y="458" width="226" height="20" fill="#e2e8ee"/>
+<rect x="772" y="458" width="37.666666666666664" height="20" fill="#205978"/>
+<rect x="809.6666666666666" y="458" width="7.533333333333333" height="20" fill="#088177"/>
+<text x="1073" y="473" text-anchor="middle" class="main">15 + 3</text>
+<text x="1226" y="473" text-anchor="middle" class="n">18 / 90</text>
+<text x="1364" y="473" text-anchor="middle" class="n">1</text>
+<rect x="28" y="502" width="1404" height="52" fill="#f5f8fa"/>
+<line x1="30" y1="499" x2="1430" y2="499" stroke="#9caeb9" stroke-width="1" />
+<text x="42" y="531" text-anchor="start" class="n">HumanEval-Java</text>
+<text x="203" y="531" text-anchor="middle" class="n">Base</text>
+<rect x="268" y="515" width="146.39652677279307" height="22" fill="#205978"/>
+<rect x="414.3965267727931" y="515" width="67.72793053545585" height="22" fill="#088177"/>
+<rect x="482.12445730824896" y="515" width="3.1259044862518093" height="22" fill="#b85227"/>
+<rect x="485.25036179450075" y="515" width="142.74963820549928" height="22" fill="#dce3e8"/>
+<text x="708" y="531" text-anchor="end" class="n">691</text>
+<rect x="772" y="516" width="226" height="20" fill="#e2e8ee"/>
+<rect x="772" y="516" width="115.79012345679013" height="20" fill="#205978"/>
+<rect x="887.7901234567901" y="516" width="37.666666666666664" height="20" fill="#088177"/>
+<text x="1073" y="531" text-anchor="middle" class="main">83 + 27</text>
+<text x="1226" y="531" text-anchor="middle" class="n">110 / 162</text>
+<text x="1364" y="531" text-anchor="middle" class="n">0</text>
+<text x="42" y="589" text-anchor="start" class="n">HumanEval-Java</text>
+<text x="203" y="589" text-anchor="middle" class="n">LoRA</text>
+<rect x="268" y="573" width="159.16398713826368" height="22" fill="#205978"/>
+<rect x="427.1639871382637" y="573" width="31.254019292604504" height="22" fill="#088177"/>
+<rect x="458.41800643086816" y="573" width="11.57556270096463" height="22" fill="#b85227"/>
+<rect x="469.99356913183277" y="573" width="158.0064308681672" height="22" fill="#dce3e8"/>
+<text x="708" y="589" text-anchor="end" class="n">622</text>
+<rect x="772" y="574" width="226" height="20" fill="#e2e8ee"/>
+<rect x="772" y="574" width="149.2716049382716" height="20" fill="#205978"/>
+<rect x="921.2716049382716" y="574" width="23.71604938271605" height="20" fill="#088177"/>
+<text x="1073" y="589" text-anchor="middle" class="main">107 + 17</text>
+<text x="1226" y="589" text-anchor="middle" class="n">124 / 162</text>
+<text x="1364" y="589" text-anchor="middle" class="n">0</text>
+<rect x="28" y="618" width="1404" height="52" fill="#f5f8fa"/>
+<text x="42" y="647" text-anchor="start" class="n">HumanEval-Java</text>
+<text x="203" y="647" text-anchor="middle" class="n">FFT</text>
+<rect x="268" y="631" width="178.21192052980132" height="22" fill="#205978"/>
+<rect x="446.2119205298013" y="631" width="39.93377483443709" height="22" fill="#088177"/>
+<rect x="486.1456953642384" y="631" width="11.324503311258278" height="22" fill="#b85227"/>
+<rect x="497.4701986754967" y="631" width="130.52980132450332" height="22" fill="#dce3e8"/>
+<text x="708" y="647" text-anchor="end" class="n">604</text>
+<rect x="772" y="632" width="226" height="20" fill="#e2e8ee"/>
+<rect x="772" y="632" width="140.90123456790124" height="20" fill="#205978"/>
+<rect x="912.9012345679013" y="632" width="25.11111111111111" height="20" fill="#088177"/>
+<text x="1073" y="647" text-anchor="middle" class="main">101 + 18</text>
+<text x="1226" y="647" text-anchor="middle" class="n">119 / 162</text>
+<text x="1364" y="647" text-anchor="middle" class="n">0</text>
+<line x1="30" y1="687" x2="1430" y2="687" stroke="#8497a5" stroke-width="1" />
+<text x="37" y="726" text-anchor="start" class="s">左图每行合计为该组全部测试通过项的 100%。右图色条显示该组占全部分配缺陷的比例，灰色表示无核实目标。</text>
+<text x="37" y="759" text-anchor="start" class="s">正负皆有指同一缺陷既有正确候选，又有通过测试且被明确判为过拟合的候选。各组存在名单重合，不能把它们相加作为样本量。</text>
+<text x="37" y="792" text-anchor="start" class="s">自动正向要求测试通过且有文本或 AST 匹配。核实正负要求候选原文、缺陷及公开记录吻合。未决项保留在排序中。</text>
+</svg>
