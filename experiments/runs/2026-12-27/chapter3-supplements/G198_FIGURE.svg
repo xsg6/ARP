@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1380 803" width="1380" height="803" role="img" aria-labelledby="title desc">
+<title id="title">词元分组对缺陷覆盖和正确补丁保留量的影响</title>
+<desc id="desc">相同候选池的四种排序，按缺陷和按补丁分别计数。</desc>
+<rect width="1380" height="803" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">词元分组对缺陷覆盖和正确补丁保留量的影响</text>
+<text x="1350" y="42" text-anchor="end" class="s">Defects4J    /    488 个分配缺陷    ·    每种排序 4,780 次验证上限</text>
+<line x1="30" y1="61" x2="1350" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="33" y="106" text-anchor="start" class="h">A   验证前 k 项找到正确补丁的缺陷数</text>
+<text x="742" y="106" text-anchor="start" class="h">B   每个缺陷至多验证十项</text>
+<line x1="132" y1="469" x2="664" y2="469" stroke="#d9e2e8" stroke-width="1" />
+<text x="117" y="474" text-anchor="end" class="n">60</text>
+<line x1="132" y1="416.8" x2="664" y2="416.8" stroke="#d9e2e8" stroke-width="1" />
+<text x="117" y="421.8" text-anchor="end" class="n">80</text>
+<line x1="132" y1="364.6" x2="664" y2="364.6" stroke="#d9e2e8" stroke-width="1" />
+<text x="117" y="369.6" text-anchor="end" class="n">100</text>
+<line x1="132" y1="312.4" x2="664" y2="312.4" stroke="#d9e2e8" stroke-width="1" />
+<text x="117" y="317.4" text-anchor="end" class="n">120</text>
+<line x1="132" y1="260.20000000000005" x2="664" y2="260.20000000000005" stroke="#d9e2e8" stroke-width="1" />
+<text x="117" y="265.20000000000005" text-anchor="end" class="n">140</text>
+<line x1="132" y1="208" x2="664" y2="208" stroke="#d9e2e8" stroke-width="1" />
+<text x="117" y="213" text-anchor="end" class="n">160</text>
+<line x1="132" y1="179.29000000000002" x2="664" y2="179.29000000000002" stroke="#d9e2e8" stroke-width="1" />
+<text x="117" y="184.29000000000002" text-anchor="end" class="n">171</text>
+<text x="132" y="497" text-anchor="middle" class="n">1</text>
+<line x1="132" y1="469" x2="132" y2="474" stroke="#7b909e" stroke-width="1" />
+<text x="188" y="497" text-anchor="middle" class="n">3</text>
+<line x1="188" y1="469" x2="188" y2="474" stroke="#7b909e" stroke-width="1" />
+<text x="244" y="497" text-anchor="middle" class="n">5</text>
+<line x1="244" y1="469" x2="244" y2="474" stroke="#7b909e" stroke-width="1" />
+<text x="328" y="497" text-anchor="middle" class="n">8</text>
+<line x1="328" y1="469" x2="328" y2="474" stroke="#7b909e" stroke-width="1" />
+<text x="384" y="497" text-anchor="middle" class="n">10</text>
+<line x1="384" y1="469" x2="384" y2="474" stroke="#7b909e" stroke-width="1" />
+<line x1="384" y1="179.29000000000002" x2="384" y2="470" stroke="#8395a6" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="440" y="497" text-anchor="middle" class="n">12</text>
+<line x1="440" y1="469" x2="440" y2="474" stroke="#7b909e" stroke-width="1" />
+<text x="524" y="497" text-anchor="middle" class="n">15</text>
+<line x1="524" y1="469" x2="524" y2="474" stroke="#7b909e" stroke-width="1" />
+<text x="608" y="497" text-anchor="middle" class="n">18</text>
+<line x1="608" y1="469" x2="608" y2="474" stroke="#7b909e" stroke-width="1" />
+<text x="664" y="497" text-anchor="middle" class="n">20</text>
+<line x1="664" y1="469" x2="664" y2="474" stroke="#7b909e" stroke-width="1" />
+<text x="401" y="531" text-anchor="middle" class="s">每个缺陷的验证上限 k</text>
+<line x1="104" y1="145" x2="148" y2="145" stroke="#68788a" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="159" y="151" text-anchor="start" class="n">R0</text>
+<line x1="246" y1="145" x2="290" y2="145" stroke="#37669d" stroke-width="3" stroke-dasharray="2 3"/>
+<text x="301" y="151" text-anchor="start" class="n">D0</text>
+<line x1="388" y1="145" x2="432" y2="145" stroke="#bb622d" stroke-width="3" stroke-dasharray="8 3 2 3"/>
+<text x="443" y="151" text-anchor="start" class="n">T0</text>
+<line x1="530" y1="145" x2="574" y2="145" stroke="#006965" stroke-width="3" stroke-dasharray=""/>
+<text x="585" y="151" text-anchor="start" class="n">TD</text>
+<path d="M132 437.68 L160 401.14 L188 356.77 L216 330.67 L244 317.62 L272 294.13 L300 275.86 L328 262.81 L356 252.37 L384 249.76000000000002 L412 247.15 L440 241.93 L468 228.88000000000002 L496 223.66000000000003 L524 215.83 L552 215.83 L580 208 L608 202.78000000000003 L636 194.95 L664 187.12" stroke="#68788a" fill="none" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M132 437.68 L160 398.53 L188 361.99 L216 330.67 L244 317.62 L272 296.74 L300 275.86 L328 262.81 L356 254.98000000000002 L384 247.15 L412 241.93 L440 236.71 L468 226.27 L496 208 L524 208 L552 202.78000000000003 L580 200.17000000000002 L608 194.95 L636 187.12 L664 181.90000000000003" stroke="#37669d" fill="none" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="2 3"/>
+<path d="M132 432.46 L160 408.97 L188 382.87 L216 367.21000000000004 L244 328.06 L272 307.18 L300 288.90999999999997 L328 275.86 L356 260.20000000000005 L384 249.76000000000002 L412 249.76000000000002 L440 241.93 L468 234.10000000000002 L496 228.88000000000002 L524 218.44 L552 213.22 L580 205.39 L608 200.17000000000002 L636 192.34000000000003 L664 189.73000000000002" stroke="#bb622d" fill="none" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="8 3 2 3"/>
+<path d="M132 432.46 L160 375.04 L188 333.28 L216 315.01 L244 294.13 L272 281.08000000000004 L300 265.42 L328 252.37 L356 239.32000000000002 L384 234.10000000000002 L412 226.27 L440 223.66000000000003 L468 213.22 L496 202.78000000000003 L524 200.17000000000002 L552 197.56 L580 194.95 L608 194.95 L636 184.51 L664 181.90000000000003" stroke="#006965" fill="none" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<circle cx="384" cy="234.10000000000002" r="5" fill="#006965" stroke="#006965" stroke-width="2"/>
+<line x1="390" y1="239.10000000000002" x2="438" y2="295" stroke="#006965" stroke-width="1.3" />
+<text x="444" y="301" text-anchor="start" class="main">TD 命中 150 个</text>
+<line x1="708" y1="82" x2="708" y2="536" stroke="#b8c6cf" stroke-width="1" />
+<text x="809" y="152" text-anchor="start" class="s">命中缺陷数 / 171</text>
+<text x="1080" y="152" text-anchor="start" class="s">保留正确补丁数 / 491</text>
+<text x="752" y="207" text-anchor="start" class="n">R0</text>
+<rect x="810" y="192" width="190" height="20" fill="#eef2f5"/>
+<rect x="810" y="192" width="160" height="20" fill="#68788a"/>
+<text x="1013" y="208" text-anchor="start" class="n">144</text>
+<rect x="1081" y="192" width="190" height="20" fill="#eef2f5"/>
+<rect x="1081" y="192" width="110.28513238289206" height="20" fill="#68788a"/>
+<text x="1284" y="208" text-anchor="start" class="n">285</text>
+<text x="752" y="293" text-anchor="start" class="n">D0</text>
+<rect x="810" y="278" width="190" height="20" fill="#eef2f5"/>
+<rect x="810" y="278" width="161.11111111111111" height="20" fill="#37669d"/>
+<text x="1013" y="294" text-anchor="start" class="n">145</text>
+<rect x="1081" y="278" width="190" height="20" fill="#eef2f5"/>
+<rect x="1081" y="278" width="77.0061099796334" height="20" fill="#37669d"/>
+<text x="1284" y="294" text-anchor="start" class="n">199</text>
+<text x="752" y="379" text-anchor="start" class="n">T0</text>
+<rect x="810" y="364" width="190" height="20" fill="#eef2f5"/>
+<rect x="810" y="364" width="160" height="20" fill="#bb622d"/>
+<text x="1013" y="380" text-anchor="start" class="n">144</text>
+<rect x="1081" y="364" width="190" height="20" fill="#eef2f5"/>
+<rect x="1081" y="364" width="147.0468431771894" height="20" fill="#bb622d"/>
+<text x="1284" y="380" text-anchor="start" class="n">380</text>
+<text x="752" y="465" text-anchor="start" class="main">TD</text>
+<rect x="810" y="450" width="190" height="20" fill="#eef2f5"/>
+<rect x="810" y="450" width="166.66666666666666" height="20" fill="#006965"/>
+<text x="1013" y="466" text-anchor="start" class="main">150</text>
+<rect x="1081" y="450" width="190" height="20" fill="#eef2f5"/>
+<rect x="1081" y="450" width="78.16700610997962" height="20" fill="#006965"/>
+<text x="1284" y="466" text-anchor="start" class="main">202</text>
+<text x="810" y="527" text-anchor="start" class="s">两列按各自分母从零起算。每个缺陷可含多个正确补丁。</text>
+<line x1="33" y1="555" x2="1347" y2="555" stroke="#91a5b6" stroke-width="1" />
+<text x="33" y="595" text-anchor="start" class="h">C   排序因素与评价对象</text>
+<text x="33" y="637" text-anchor="start" class="s">R0 只按相同代码融合排名，T0 先按跨配置的词元组融合排名。D0 和 TD 分别在这两种次序上加入分轮验证。</text>
+<text x="33" y="677" text-anchor="start" class="s">分轮时，同一风险层内每个词元组先取第一项，再取第二项，依次类推。所有候选分别保留计费与判定。</text>
+<text x="33" y="717" text-anchor="start" class="s">TD 相对 T0，首个正确补丁 MRR 从 0.53828 升至 0.57427，全池正负顺序一致率从 0.78318 降至 0.60950。</text>
+<text x="33" y="757" text-anchor="start" class="s">图 A 展示前 20 项，完整曲线延伸至第 30 项。图 B 左列按有目标的缺陷计，右列按已知正确补丁计。</text>
+</svg>
