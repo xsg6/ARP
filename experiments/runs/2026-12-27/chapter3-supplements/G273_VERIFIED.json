@@ -1,0 +1,157 @@
+{
+  "overall": {
+    "same": [
+      79,
+      485
+    ],
+    "changed": [
+      0,
+      0
+    ],
+    "missing_old": [
+      0,
+      0
+    ],
+    "missing_current": [
+      0,
+      0
+    ],
+    "missing_both": [
+      0,
+      0
+    ],
+    "all": [
+      79,
+      485
+    ]
+  },
+  "by_group": {
+    "fit": {
+      "same": [
+        59,
+        311
+      ],
+      "changed": [
+        0,
+        0
+      ],
+      "missing_old": [
+        0,
+        0
+      ],
+      "missing_current": [
+        0,
+        0
+      ],
+      "missing_both": [
+        0,
+        0
+      ],
+      "all": [
+        59,
+        311
+      ]
+    },
+    "dev": {
+      "same": [
+        20,
+        174
+      ],
+      "changed": [
+        0,
+        0
+      ],
+      "missing_old": [
+        0,
+        0
+      ],
+      "missing_current": [
+        0,
+        0
+      ],
+      "missing_both": [
+        0,
+        0
+      ],
+      "all": [
+        20,
+        174
+      ]
+    }
+  },
+  "by_release": {
+    "1.2.0": {
+      "same": [
+        59,
+        311
+      ],
+      "changed": [
+        0,
+        0
+      ],
+      "missing_old": [
+        0,
+        0
+      ],
+      "missing_current": [
+        0,
+        0
+      ],
+      "missing_both": [
+        0,
+        0
+      ],
+      "all": [
+        59,
+        311
+      ]
+    },
+    "2.0.0": {
+      "same": [
+        20,
+        174
+      ],
+      "changed": [
+        0,
+        0
+      ],
+      "missing_old": [
+        0,
+        0
+      ],
+      "missing_current": [
+        0,
+        0
+      ],
+      "missing_both": [
+        0,
+        0
+      ],
+      "all": [
+        20,
+        174
+      ]
+    }
+  },
+  "directories": 14,
+  "positions_found": 158,
+  "positions_checked": 158,
+  "positions_requested": 158,
+  "pending": [
+    0,
+    0
+  ],
+  "unit": [
+    "defects",
+    "public_entries"
+  ],
+  "retired_excluded": [
+    1,
+    4
+  ],
+  "actual_checkouts": 0,
+  "new_labels": 0,
+  "additional_evaluable_defects": 0,
+  "source": "git-tree",
+  "complete": true
+}
