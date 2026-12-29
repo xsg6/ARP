@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1270 660" width="1270" height="660" role="img" aria-labelledby="title desc">
+<title id="title">未决判定对首个正确补丁排名的影响</title>
+<desc id="desc">共同候选统一改变正确性判定后，六组比较可达到的范围。</desc>
+<rect width="1270" height="660" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">未决判定对首个正确补丁排名的影响</text>
+<text x="1240" y="42" text-anchor="end" class="s">Defects4J  /  全名单 488 个缺陷  /  固定轻量次序</text>
+<line x1="30" y1="61" x2="1240" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="32" y="103" text-anchor="start" class="h">A　580 条通过测试但正确性未决的候选</text>
+<rect x="42" y="129" width="470.7310344827586" height="21" fill="#006769"/>
+<rect x="512.7310344827586" y="129" width="3.268965517241379" height="21" fill="#a45325"/>
+<text x="42" y="184" text-anchor="start" class="main">576 条位于已有正确项的 124 个缺陷中</text>
+<text x="548" y="141" text-anchor="start" class="">另 4 条分别来自 4 个没有已知正确项的缺陷。</text>
+<text x="548" y="180" text-anchor="start" class="h">可评价缺陷数最低 197 个，最高 201 个。</text>
+<line x1="30" y1="208" x2="1240" y2="208" stroke="#d9e2e8" stroke-width="1" />
+<text x="32" y="249" text-anchor="start" class="h">B　不同判定下，MRR 差值能否改变方向</text>
+<text x="880" y="249" text-anchor="middle" class="h">可达区间</text>
+<text x="1142" y="249" text-anchor="middle" class="h">触零所需最少条数</text>
+<line x1="220" y1="272" x2="220" y2="528" stroke="#e0e7e9" stroke-width="1" />
+<text x="220" y="555" text-anchor="middle" class="n">-0.04</text>
+<line x1="318.54545454545456" y1="272" x2="318.54545454545456" y2="528" stroke="#e0e7e9" stroke-width="1" />
+<text x="318.54545454545456" y="555" text-anchor="middle" class="n">-0.02</text>
+<line x1="417.0909090909091" y1="272" x2="417.0909090909091" y2="528" stroke="#607985" stroke-width="1.6" />
+<text x="417.0909090909091" y="555" text-anchor="middle" class="n">0.00</text>
+<line x1="515.6363636363636" y1="272" x2="515.6363636363636" y2="528" stroke="#e0e7e9" stroke-width="1" />
+<text x="515.6363636363636" y="555" text-anchor="middle" class="n">0.02</text>
+<line x1="614.1818181818182" y1="272" x2="614.1818181818182" y2="528" stroke="#e0e7e9" stroke-width="1" />
+<text x="614.1818181818182" y="555" text-anchor="middle" class="n">0.04</text>
+<line x1="712.7272727272727" y1="272" x2="712.7272727272727" y2="528" stroke="#e0e7e9" stroke-width="1" />
+<text x="712.7272727272727" y="555" text-anchor="middle" class="n">0.06</text>
+<text x="40" y="300" text-anchor="start" class="n">B0 − B</text>
+<line x1="671.9369758311284" y1="294" x2="743.246020212711" y2="294" stroke="#006769" stroke-width="3" />
+<line x1="671.9369758311284" y1="288" x2="671.9369758311284" y2="300" stroke="#006769" stroke-width="2" />
+<line x1="743.246020212711" y1="288" x2="743.246020212711" y2="300" stroke="#006769" stroke-width="2" />
+<circle cx="679.6999528407327" cy="294" r="5" fill="#006769" stroke="#006769" stroke-width="2"/>
+<text x="880" y="300" text-anchor="middle" class="n">[+0.05172, +0.06619]</text>
+<text x="1142" y="300" text-anchor="middle" class="">不可达</text>
+<text x="40" y="342" text-anchor="start" class="n">TD − B0</text>
+<line x1="268.69116736906835" y1="336" x2="676.2736286041645" y2="336" stroke="#a45325" stroke-width="3" />
+<line x1="268.69116736906835" y1="330" x2="268.69116736906835" y2="342" stroke="#a45325" stroke-width="2" />
+<line x1="676.2736286041645" y1="330" x2="676.2736286041645" y2="342" stroke="#a45325" stroke-width="2" />
+<circle cx="494.86058592208616" cy="336" r="5" fill="#a45325" stroke="#a45325" stroke-width="2"/>
+<text x="880" y="342" text-anchor="middle" class="n">[-0.03012, +0.05260]</text>
+<text x="1142" y="342" text-anchor="middle" class="">4</text>
+<text x="40" y="384" text-anchor="start" class="n">TD − D0</text>
+<line x1="501.8642505012675" y1="378" x2="715.3132641785392" y2="378" stroke="#006769" stroke-width="3" />
+<line x1="501.8642505012675" y1="372" x2="501.8642505012675" y2="384" stroke="#006769" stroke-width="2" />
+<line x1="715.3132641785392" y1="372" x2="715.3132641785392" y2="384" stroke="#006769" stroke-width="2" />
+<circle cx="606.6520325731451" cy="378" r="5" fill="#006769" stroke="#006769" stroke-width="2"/>
+<text x="880" y="384" text-anchor="middle" class="n">[+0.01720, +0.06052]</text>
+<text x="1142" y="384" text-anchor="middle" class="">不可达</text>
+<text x="40" y="426" text-anchor="start" class="n">TD − I0</text>
+<line x1="352.3775365261489" y1="420" x2="650.4871351824058" y2="420" stroke="#a45325" stroke-width="3" />
+<line x1="352.3775365261489" y1="414" x2="352.3775365261489" y2="426" stroke="#a45325" stroke-width="2" />
+<line x1="650.4871351824058" y1="414" x2="650.4871351824058" y2="426" stroke="#a45325" stroke-width="2" />
+<circle cx="524.069697572075" cy="420" r="5" fill="#a45325" stroke="#a45325" stroke-width="2"/>
+<text x="880" y="426" text-anchor="middle" class="n">[-0.01313, +0.04737]</text>
+<text x="1142" y="426" text-anchor="middle" class="">10</text>
+<text x="40" y="468" text-anchor="start" class="n">TD − R0</text>
+<line x1="497.3838742513311" y1="462" x2="734.9165839831053" y2="462" stroke="#006769" stroke-width="3" />
+<line x1="497.3838742513311" y1="456" x2="497.3838742513311" y2="468" stroke="#006769" stroke-width="2" />
+<line x1="734.9165839831053" y1="456" x2="734.9165839831053" y2="468" stroke="#006769" stroke-width="2" />
+<circle cx="623.1884615697038" cy="462" r="5" fill="#006769" stroke="#006769" stroke-width="2"/>
+<text x="880" y="468" text-anchor="middle" class="n">[+0.01630, +0.06450]</text>
+<text x="1142" y="468" text-anchor="middle" class="">不可达</text>
+<text x="40" y="510" text-anchor="start" class="n">TD − T0</text>
+<line x1="493.63853624568685" y1="504" x2="684.5712586174346" y2="504" stroke="#006769" stroke-width="3" />
+<line x1="493.63853624568685" y1="498" x2="493.63853624568685" y2="510" stroke="#006769" stroke-width="2" />
+<line x1="684.5712586174346" y1="498" x2="684.5712586174346" y2="510" stroke="#006769" stroke-width="2" />
+<circle cx="664.1020525334928" cy="504" r="5" fill="#006769" stroke="#006769" stroke-width="2"/>
+<text x="880" y="510" text-anchor="middle" class="n">[+0.01554, +0.05429]</text>
+<text x="1142" y="510" text-anchor="middle" class="">不可达</text>
+<text x="478" y="589" text-anchor="middle" class="s">MRR 差值（左侧方法减右侧方法）</text>
+<line x1="30" y1="604" x2="1240" y2="604" stroke="#d9e2e8" stroke-width="1" />
+<text x="32" y="637" text-anchor="start" class="s">圆点代表现有判定下的差值。线段表示可能的判定范围。橙色线段跨越零点，端点按每个方法对分别计算。</text>
+</svg>
