@@ -1,0 +1,8 @@
+benchmark,left,right,metric,max_unadjusted_p,other_tests_with_min_p_at_least_this_large,holm_multiplier_at_least,attained_max_holm
+defects4j,Cz,Pz,failures,0.026075562236,88,89,1
+defects4j,Cz,Pz,mrr,0.056822688923,73,74,1
+defects4j,Pz,Pr,mrr,0.39657015815,28,29,1
+humanevaljava,Cz,Pz,mrr,1,6,7,1
+humanevaljava,Pz,Pr,failures,0.091914549816,67,68,1
+humanevaljava,Pz,Pr,mrr,0.89907631365,6,7,1
+humanevaljava,Uz,Ur,mrr,0.32223632036,38,39,1
