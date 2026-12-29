@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1490" height="850" viewBox="0 0 1490 850" role="img" aria-labelledby="title desc"><title id="title">训练对照与首次命中排名</title><desc id="desc">Defects4J 逐一留项目预测。左边为完整候选池中首个正确项的条件平均倒数名次，右边为首中 MRR 的配对均值差和区间。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="42" y="54" fill="#17324a" font-size="32" font-weight="700" text-anchor="start">同一缺陷内的训练样本与排序目标</text>
+<text x="43" y="97" fill="#536b7f" font-size="21" font-weight="400" text-anchor="start">Defects4J   /   开发实验   /   197 个含已知正确补丁的缺陷   /   同一批 16,366 个候选   /   按缺陷配对</text>
+<line x1="43" y1="125" x2="1445" y2="125" stroke="#17324a" stroke-width="1.6" />
+<text x="43" y="168" fill="#17324a" font-size="22" font-weight="700" text-anchor="start">A    首中 MRR（越高越好）</text>
+<text x="782" y="168" fill="#17324a" font-size="22" font-weight="700" text-anchor="start">B    首中 MRR 差值与 95% 配对区间</text>
+<line x1="747" y1="150" x2="747" y2="708" stroke="#d1dde5" stroke-width="1.5" />
+<rect x="42" y="192" width="1400" height="52" fill="#f2f6f8"/>
+<rect x="42" y="306" width="1400" height="52" fill="#f2f6f8"/>
+<rect x="42" y="420" width="1400" height="52" fill="#f2f6f8"/>
+<rect x="42" y="534" width="1400" height="52" fill="#f2f6f8"/>
+<line x1="320" y1="193" x2="320" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="320" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.35</text>
+<line x1="379.4" y1="193" x2="379.4" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="379.4" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.40</text>
+<line x1="438.79999999999995" y1="193" x2="438.79999999999995" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="438.79999999999995" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.45</text>
+<line x1="498.20000000000005" y1="193" x2="498.20000000000005" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="498.20000000000005" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.50</text>
+<line x1="557.6000000000001" y1="193" x2="557.6000000000001" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="557.6000000000001" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.55</text>
+<line x1="617" y1="193" x2="617" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="617" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.60</text>
+<line x1="979.6666666666666" y1="193" x2="979.6666666666666" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="979.6666666666666" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">-0.1</text>
+<line x1="1063" y1="193" x2="1063" y2="641" stroke="#536b7f" stroke-width="1.7" stroke-dasharray="5 5"/>
+<text x="1063" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.0</text>
+<line x1="1146.3333333333333" y1="193" x2="1146.3333333333333" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="1146.3333333333333" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">+0.1</text>
+<line x1="1229.6666666666667" y1="193" x2="1229.6666666666667" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="1229.6666666666667" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">+0.2</text>
+<line x1="1313" y1="193" x2="1313" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="1313" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">+0.3</text>
+<text x="49" y="225" fill="#a45932" font-size="20" font-weight="700" text-anchor="start">DC</text>
+<text x="115" y="225" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">过拟合负例 · 成对</text>
+<circle cx="344.55770037198545" cy="218" r="6" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="710" y="225" fill="#a45932" font-size="20" font-weight="700" text-anchor="end">0.3707</text>
+<text x="785" y="225" fill="#384e9e" font-size="19" font-weight="700" text-anchor="start">DU − MU</text>
+<line x1="1052.9455371581118" y1="218" x2="1065.4539546263104" y2="218" stroke="#384e9e" stroke-width="2.5" />
+<line x1="1052.9455371581118" y1="212" x2="1052.9455371581118" y2="224" stroke="#384e9e" stroke-width="1.8" />
+<line x1="1065.4539546263104" y1="212" x2="1065.4539546263104" y2="224" stroke="#384e9e" stroke-width="1.8" />
+<circle cx="1059.9768760820227" cy="218" r="5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="1436" y="225" fill="#384e9e" font-size="20" font-weight="600" text-anchor="end">-0.0036</text>
+<text x="49" y="282" fill="#536b7f" font-size="20" font-weight="700" text-anchor="start">MC</text>
+<text x="115" y="282" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">过拟合负例 · 分别</text>
+<circle cx="458.92567282203254" cy="275" r="6" fill="#536b7f" stroke="#536b7f" stroke-width="2"/>
+<text x="710" y="282" fill="#536b7f" font-size="20" font-weight="700" text-anchor="end">0.4669</text>
+<text x="785" y="282" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">DU − PU</text>
+<line x1="1092.7483736923632" y1="275" x2="1148.3080936995066" y2="275" stroke="#006e67" stroke-width="2.5" />
+<line x1="1092.7483736923632" y1="269" x2="1092.7483736923632" y2="281" stroke="#006e67" stroke-width="1.8" />
+<line x1="1148.3080936995066" y1="269" x2="1148.3080936995066" y2="281" stroke="#006e67" stroke-width="1.8" />
+<circle cx="1120.9160586091157" cy="275" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1436" y="282" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">+0.0695</text>
+<text x="49" y="339" fill="#536b7f" font-size="20" font-weight="700" text-anchor="start">PU</text>
+<text x="115" y="339" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">全体代表 · 分别</text>
+<circle cx="500.63766822308776" cy="332" r="6" fill="#536b7f" stroke="#536b7f" stroke-width="2"/>
+<text x="710" y="339" fill="#536b7f" font-size="20" font-weight="700" text-anchor="end">0.5021</text>
+<text x="785" y="339" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">DU − DC</text>
+<line x1="1181.309855369723" y1="332" x2="1279.6241381378607" y2="332" stroke="#006e67" stroke-width="2.5" />
+<line x1="1181.309855369723" y1="326" x2="1181.309855369723" y2="338" stroke="#006e67" stroke-width="1.8" />
+<line x1="1279.6241381378607" y1="326" x2="1279.6241381378607" y2="338" stroke="#006e67" stroke-width="1.8" />
+<circle cx="1230.3997622083737" cy="332" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1436" y="339" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">+0.2009</text>
+<text x="49" y="396" fill="#384e9e" font-size="20" font-weight="700" text-anchor="start">MU</text>
+<text x="115" y="396" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">同对端点 · 分别</text>
+<circle cx="587.5125668337114" cy="389" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="710" y="396" fill="#384e9e" font-size="20" font-weight="700" text-anchor="end">0.5752</text>
+<text x="785" y="396" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">DC − MC</text>
+<line x1="951.2603373427421" y1="389" x2="1012.8497804380208" y2="389" stroke="#a45932" stroke-width="2.5" />
+<line x1="951.2603373427421" y1="383" x2="951.2603373427421" y2="395" stroke="#a45932" stroke-width="1.8" />
+<line x1="1012.8497804380208" y1="383" x2="1012.8497804380208" y2="395" stroke="#a45932" stroke-width="1.8" />
+<circle cx="982.7755524340298" cy="389" r="5" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="1436" y="396" fill="#a45932" font-size="20" font-weight="600" text-anchor="end">-0.0963</text>
+<text x="49" y="453" fill="#006e67" font-size="20" font-weight="700" text-anchor="start">DU</text>
+<text x="115" y="453" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">同对端点 · 成对</text>
+<circle cx="583.202801376243" cy="446" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="710" y="453" fill="#006e67" font-size="20" font-weight="700" text-anchor="end">0.5716</text>
+<text x="785" y="453" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">DU − TD</text>
+<line x1="1069.0362197148534" y1="446" x2="1112.5066295847676" y2="446" stroke="#006e67" stroke-width="2.5" />
+<line x1="1069.0362197148534" y1="440" x2="1069.0362197148534" y2="452" stroke="#006e67" stroke-width="1.8" />
+<line x1="1112.5066295847676" y1="440" x2="1112.5066295847676" y2="452" stroke="#006e67" stroke-width="1.8" />
+<circle cx="1090.4152416416" cy="446" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1436" y="453" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">+0.0329</text>
+<text x="49" y="510" fill="#536b7f" font-size="20" font-weight="700" text-anchor="start">TD</text>
+<text x="115" y="510" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">词元分轮</text>
+<circle cx="544.1196328919781" cy="503" r="6" fill="#536b7f" stroke="#536b7f" stroke-width="2"/>
+<text x="710" y="510" fill="#536b7f" font-size="20" font-weight="700" text-anchor="end">0.5387</text>
+<text x="785" y="510" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">DU − AD</text>
+<line x1="1057.4782766826384" y1="503" x2="1118.1630132149032" y2="503" stroke="#006e67" stroke-width="2.5" />
+<line x1="1057.4782766826384" y1="497" x2="1057.4782766826384" y2="509" stroke="#006e67" stroke-width="1.8" />
+<line x1="1118.1630132149032" y1="497" x2="1118.1630132149032" y2="509" stroke="#006e67" stroke-width="1.8" />
+<circle cx="1087.9643984758668" cy="503" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1436" y="510" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">+0.0300</text>
+<text x="49" y="567" fill="#536b7f" font-size="20" font-weight="700" text-anchor="start">Cz</text>
+<text x="115" y="567" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">静态正确性</text>
+<circle cx="591.4241976874957" cy="560" r="6" fill="#536b7f" stroke="#536b7f" stroke-width="2"/>
+<text x="710" y="567" fill="#536b7f" font-size="20" font-weight="700" text-anchor="end">0.5785</text>
+<text x="785" y="567" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">DU − Cz</text>
+<line x1="1048.2980035141966" y1="560" x2="1064.655965820901" y2="560" stroke="#a45932" stroke-width="2.5" />
+<line x1="1048.2980035141966" y1="554" x2="1048.2980035141966" y2="566" stroke="#a45932" stroke-width="1.8" />
+<line x1="1064.655965820901" y1="554" x2="1064.655965820901" y2="566" stroke="#a45932" stroke-width="1.8" />
+<circle cx="1057.2330272788631" cy="560" r="5" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="1436" y="567" fill="#a45932" font-size="20" font-weight="600" text-anchor="end">-0.0069</text>
+<text x="49" y="624" fill="#536b7f" font-size="20" font-weight="700" text-anchor="start">CE</text>
+<text x="115" y="624" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">固定首项再排</text>
+<circle cx="592.2606251337901" cy="617" r="6" fill="#536b7f" stroke="#536b7f" stroke-width="2"/>
+<text x="710" y="624" fill="#536b7f" font-size="20" font-weight="700" text-anchor="end">0.5792</text>
+<text x="785" y="624" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">DU − CE</text>
+<line x1="1046.8372616809672" y1="617" x2="1065.021606806976" y2="617" stroke="#a45932" stroke-width="2.5" />
+<line x1="1046.8372616809672" y1="611" x2="1046.8372616809672" y2="623" stroke="#a45932" stroke-width="1.8" />
+<line x1="1065.021606806976" y1="611" x2="1065.021606806976" y2="623" stroke="#a45932" stroke-width="1.8" />
+<circle cx="1056.6463076897116" cy="617" r="5" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="1436" y="624" fill="#a45932" font-size="20" font-weight="600" text-anchor="end">-0.0076</text>
+<line x1="42" y1="716" x2="1448" y2="716" stroke="#17324a" stroke-width="1.6" />
+<text x="45" y="756" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">右图第一行为预定主对照。差值按左侧方法减右侧方法计算。区间来自 10,000 次缺陷配对重抽样。</text>
+<text x="45" y="798" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">成对损失学习两条补丁的相对次序，分别判别以相同权重学习每个端点。DU 与 DC 同时改变了负例和可训练缺陷的范围。</text>
+</g></svg>
