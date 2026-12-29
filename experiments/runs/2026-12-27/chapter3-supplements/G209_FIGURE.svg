@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 785" width="1320" height="785" role="img" aria-labelledby="title desc">
+<title id="title">相同缺陷的代码输入与可比范围</title>
+<desc id="desc">Defects4J 的 488 个缺陷中有 398 个四来源满足输入可比条件并有执行资料。横向比较位置上限十项的五种分配与四十项覆盖上限。</desc>
+<rect width="1320" height="785" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">相同缺陷的代码输入与可比范围</text>
+<text x="1290" y="42" text-anchor="end" class="s">Defects4J    /    四个生成配置</text>
+<line x1="30" y1="61" x2="1290" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="30" y="102" text-anchor="start" class="h">A   对齐 RepairLLaMA 与 DeepSeek 的原文</text>
+<rect x="30" y="129" width="252.0327868852459" height="39" fill="#213e5b"/>
+<rect x="283.0327868852459" y="129" width="773.5901639344263" height="39" fill="#007779"/>
+<rect x="1057.6229508196723" y="129" width="195.22950819672133" height="39" fill="#ab5b32"/>
+<rect x="1253.8524590163936" y="129" width="35.14754098360656" height="39" fill="#b4c2cd"/>
+<rect x="30" y="196" width="16" height="16" fill="#213e5b"/>
+<text x="56" y="211" text-anchor="start" class="">原文逐字符相同   98</text>
+<rect x="316" y="196" width="16" height="16" fill="#007779"/>
+<text x="342" y="211" text-anchor="start" class="">注释有变化，词元相同   300</text>
+<rect x="677" y="196" width="16" height="16" fill="#ab5b32"/>
+<text x="703" y="211" text-anchor="start" class="">一侧是另一侧的片段   76</text>
+<rect x="1010" y="196" width="16" height="16" fill="#b4c2cd"/>
+<text x="1036" y="211" text-anchor="start" class="">缺原文或缺一侧候选   14</text>
+<text x="30" y="258" text-anchor="start" class="s">前两组共 398 个缺陷，14,229 个候选用两份原文构造的窗口均相同。片段组的 2,735 个候选窗口均不同。</text>
+<line x1="30" y1="287" x2="1290" y2="287" stroke="#acbbc6" stroke-width="1" />
+<text x="30" y="330" text-anchor="start" class="h">B   398 个输入可比且四种配置均有执行记录的缺陷</text>
+<circle cx="960" cy="322" r="5" fill="#007779" stroke="#007779" stroke-width="2"/>
+<text x="978" y="328" text-anchor="start" class="s">已知正确</text>
+<circle cx="1126" cy="322" r="5" fill="#fff" stroke="#ab5b32" stroke-width="2"/>
+<text x="1143" y="328" text-anchor="start" class="s">自动匹配</text>
+<text x="295" y="368" text-anchor="middle" class="n">0</text>
+<line x1="295" y1="385" x2="295" y2="684" stroke="#d9e2e8" stroke-width="1" />
+<text x="450.4" y="368" text-anchor="middle" class="n">30</text>
+<line x1="450.4" y1="385" x2="450.4" y2="684" stroke="#d9e2e8" stroke-width="1" />
+<text x="605.8" y="368" text-anchor="middle" class="n">60</text>
+<line x1="605.8" y1="385" x2="605.8" y2="684" stroke="#d9e2e8" stroke-width="1" />
+<text x="761.2" y="368" text-anchor="middle" class="n">90</text>
+<line x1="761.2" y1="385" x2="761.2" y2="684" stroke="#d9e2e8" stroke-width="1" />
+<text x="916.5999999999999" y="368" text-anchor="middle" class="n">120</text>
+<line x1="916.5999999999999" y1="385" x2="916.5999999999999" y2="684" stroke="#d9e2e8" stroke-width="1" />
+<text x="1072" y="368" text-anchor="middle" class="n">150</text>
+<line x1="1072" y1="385" x2="1072" y2="684" stroke="#d9e2e8" stroke-width="1" />
+<text x="1227.4" y="368" text-anchor="middle" class="n">180</text>
+<line x1="1227.4" y1="385" x2="1227.4" y2="684" stroke="#d9e2e8" stroke-width="1" />
+<text x="33" y="410" text-anchor="start" class="">RepairLLaMA</text>
+<line x1="859.62" y1="404" x2="942.5" y2="404" stroke="#b4c2cd" stroke-width="4" />
+<circle cx="859.62" cy="404" r="5" fill="#fff" stroke="#ab5b32" stroke-width="2"/>
+<circle cx="942.5" cy="404" r="5" fill="#007779" stroke="#007779" stroke-width="2"/>
+<text x="846.62" y="410" text-anchor="end" class="n">109</text>
+<text x="955.5" y="410" text-anchor="start" class="n">125</text>
+<text x="33" y="453" text-anchor="start" class="">DeepSeek FFT</text>
+<line x1="854.4399999999999" y1="447" x2="921.78" y2="447" stroke="#b4c2cd" stroke-width="4" />
+<circle cx="854.4399999999999" cy="447" r="5" fill="#fff" stroke="#ab5b32" stroke-width="2"/>
+<circle cx="921.78" cy="447" r="5" fill="#007779" stroke="#007779" stroke-width="2"/>
+<text x="841.4399999999999" y="453" text-anchor="end" class="n">108</text>
+<text x="934.78" y="453" text-anchor="start" class="n">121</text>
+<text x="33" y="496" text-anchor="start" class="">DeepSeek LoRA</text>
+<line x1="802.64" y1="490" x2="869.98" y2="490" stroke="#b4c2cd" stroke-width="4" />
+<circle cx="802.64" cy="490" r="5" fill="#fff" stroke="#ab5b32" stroke-width="2"/>
+<circle cx="869.98" cy="490" r="5" fill="#007779" stroke="#007779" stroke-width="2"/>
+<text x="789.64" y="496" text-anchor="end" class="n">98</text>
+<text x="882.98" y="496" text-anchor="start" class="n">111</text>
+<text x="33" y="539" text-anchor="start" class="">DeepSeek Base</text>
+<line x1="688.68" y1="533" x2="766.38" y2="533" stroke="#b4c2cd" stroke-width="4" />
+<circle cx="688.68" cy="533" r="5" fill="#fff" stroke="#ab5b32" stroke-width="2"/>
+<circle cx="766.38" cy="533" r="5" fill="#007779" stroke="#007779" stroke-width="2"/>
+<text x="675.68" y="539" text-anchor="end" class="n">76</text>
+<text x="779.38" y="539" text-anchor="start" class="n">91</text>
+<line x1="30" y1="555" x2="1290" y2="555" stroke="#aebec9" stroke-width="1" />
+<text x="33" y="582" text-anchor="start" class="main">两种来源各取五项</text>
+<line x1="890.6999999999999" y1="576" x2="968.4" y2="576" stroke="#b4c2cd" stroke-width="4" />
+<circle cx="890.6999999999999" cy="576" r="5" fill="#fff" stroke="#ab5b32" stroke-width="2"/>
+<circle cx="968.4" cy="576" r="5" fill="#007779" stroke="#007779" stroke-width="2"/>
+<text x="877.6999999999999" y="582" text-anchor="end" class="n">115</text>
+<text x="981.4" y="582" text-anchor="start" class="n">130</text>
+<text x="33" y="625" text-anchor="start" class="">四配置均衡取十项</text>
+<line x1="885.52" y1="619" x2="952.86" y2="619" stroke="#b4c2cd" stroke-width="4" />
+<circle cx="885.52" cy="619" r="5" fill="#fff" stroke="#ab5b32" stroke-width="2"/>
+<circle cx="952.86" cy="619" r="5" fill="#007779" stroke="#007779" stroke-width="2"/>
+<text x="872.52" y="625" text-anchor="end" class="n">114</text>
+<text x="965.86" y="625" text-anchor="start" class="n">127</text>
+<line x1="30" y1="641" x2="1290" y2="641" stroke="#aebec9" stroke-width="1" />
+<text x="33" y="668" text-anchor="start" class="main">四配置合计四十项</text>
+<line x1="1082.36" y1="662" x2="1211.86" y2="662" stroke="#b4c2cd" stroke-width="4" />
+<circle cx="1082.36" cy="662" r="5" fill="#fff" stroke="#ab5b32" stroke-width="2"/>
+<circle cx="1211.86" cy="662" r="5" fill="#007779" stroke="#007779" stroke-width="2"/>
+<text x="1069.36" y="668" text-anchor="end" class="n">152</text>
+<text x="1224.86" y="668" text-anchor="start" class="n">177</text>
+<text x="746" y="715" text-anchor="middle" class="s">至少有一个目标的缺陷数</text>
+<text x="30" y="755" text-anchor="start" class="s">前六行每个缺陷取十个发布位置。最后一行给出四来源的完整并集，用于衡量生成覆盖。各方法的排序增量需另行比较。</text>
+</svg>
