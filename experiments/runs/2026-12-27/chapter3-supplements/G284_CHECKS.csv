@@ -1,0 +1,9 @@
+length,group_patterns,orders_per_pattern,all_pattern_order_pairs,prefix_maximal_pairs,unique_minima_verified,max_min_inversions
+0,1,1,1,1,1,0
+1,1,1,1,1,1,0
+2,2,2,4,4,2,0
+3,5,6,30,24,5,1
+4,15,24,360,216,15,2
+5,52,120,6240,2760,52,4
+6,203,720,146160,47520,203,6
+7,877,5040,4420080,1058400,877,9
