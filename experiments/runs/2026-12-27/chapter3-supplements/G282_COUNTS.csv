@@ -1,0 +1,4 @@
+benchmark,assigned,nonempty,positions,strings,groups,repeated_positions,additional_variants,groups_multiple_strings,FT_match_top1,FT_match_order,CT_match_top1,CT_match_order,MT_match_top1,MT_match_order
+defects4j,488,483,18370,16366,11605,2004,4761,2651,284,21,327,44,316,45
+gitbugjava,90,90,3430,3089,2329,341,760,443,52,5,62,9,60,9
+humanevaljava,162,162,6460,5454,3154,1006,2300,1085,101,5,124,10,124,9
