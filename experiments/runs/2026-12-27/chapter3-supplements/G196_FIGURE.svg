@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1330 784" width="1330" height="784" role="img" aria-labelledby="title desc">
+<title id="title">同一缺陷合并三种生成配置后的可评价范围</title>
+<desc id="desc">在 488 个 Defects4J 分配缺陷中，合并后三种配置共覆盖 171 个含正确补丁的缺陷。通过集内可比较正负项的有 28 个，严格判定后为 27 个。</desc>
+<rect width="1330" height="784" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">同一缺陷合并三种生成配置后的可评价范围</text>
+<text x="1300" y="42" text-anchor="end" class="s">Defects4J   /   DeepSeek-Coder-6.7B</text>
+<line x1="30" y1="61" x2="1300" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="34" y="100" text-anchor="start" class="h">A   至少有一个已知正确补丁的缺陷</text>
+<text x="738" y="100" text-anchor="start" class="h">B   通过测试后，正确与过拟合同时出现</text>
+<rect x="35" y="124" width="24" height="14" fill="#345d86"/>
+<text x="69" y="139" text-anchor="start" class="s">自动匹配覆盖</text>
+<rect x="257" y="124" width="24" height="14" fill="#19917f"/>
+<text x="291" y="139" text-anchor="start" class="s">额外语义覆盖</text>
+<text x="736" y="139" text-anchor="start" class="s">缺陷数</text>
+<text x="1286" y="139" text-anchor="end" class="s">正负候选对数</text>
+<line x1="697" y1="89" x2="697" y2="439" stroke="#9cafbd" stroke-width="1" />
+<line x1="149" y1="172" x2="149" y2="403" stroke="#d9e2e8" stroke-width="1" />
+<text x="149" y="432" text-anchor="middle" class="n">0</text>
+<line x1="230" y1="172" x2="230" y2="403" stroke="#d9e2e8" stroke-width="1" />
+<text x="230" y="432" text-anchor="middle" class="n">30</text>
+<line x1="311" y1="172" x2="311" y2="403" stroke="#d9e2e8" stroke-width="1" />
+<text x="311" y="432" text-anchor="middle" class="n">60</text>
+<line x1="392" y1="172" x2="392" y2="403" stroke="#d9e2e8" stroke-width="1" />
+<text x="392" y="432" text-anchor="middle" class="n">90</text>
+<line x1="473" y1="172" x2="473" y2="403" stroke="#d9e2e8" stroke-width="1" />
+<text x="473" y="432" text-anchor="middle" class="n">120</text>
+<line x1="554" y1="172" x2="554" y2="403" stroke="#d9e2e8" stroke-width="1" />
+<text x="554" y="432" text-anchor="middle" class="n">150</text>
+<line x1="635" y1="172" x2="635" y2="403" stroke="#d9e2e8" stroke-width="1" />
+<text x="635" y="432" text-anchor="middle" class="n">180</text>
+<line x1="753" y1="172" x2="753" y2="403" stroke="#d9e2e8" stroke-width="1" />
+<text x="753" y="432" text-anchor="middle" class="n">0</text>
+<line x1="818" y1="172" x2="818" y2="403" stroke="#d9e2e8" stroke-width="1" />
+<text x="818" y="432" text-anchor="middle" class="n">5</text>
+<line x1="883" y1="172" x2="883" y2="403" stroke="#d9e2e8" stroke-width="1" />
+<text x="883" y="432" text-anchor="middle" class="n">10</text>
+<line x1="948" y1="172" x2="948" y2="403" stroke="#d9e2e8" stroke-width="1" />
+<text x="948" y="432" text-anchor="middle" class="n">15</text>
+<line x1="1013" y1="172" x2="1013" y2="403" stroke="#d9e2e8" stroke-width="1" />
+<text x="1013" y="432" text-anchor="middle" class="n">20</text>
+<line x1="1078" y1="172" x2="1078" y2="403" stroke="#d9e2e8" stroke-width="1" />
+<text x="1078" y="432" text-anchor="middle" class="n">25</text>
+<line x1="1143" y1="172" x2="1143" y2="403" stroke="#d9e2e8" stroke-width="1" />
+<text x="1143" y="432" text-anchor="middle" class="n">30</text>
+<text x="36" y="204" text-anchor="start" class="n">Base</text>
+<rect x="149" y="185" width="237.60000000000002" height="26" fill="#345d86"/>
+<rect x="386.6" y="185" width="43.2" height="26" fill="#19917f"/>
+<text x="441.8" y="204" text-anchor="start" class="n">104</text>
+<line x1="753" y1="198" x2="805" y2="198" stroke="#778fa4" stroke-width="3" />
+<circle cx="805" cy="198" r="6" fill="#345d86" stroke="#345d86" stroke-width="2"/>
+<text x="820" y="204" text-anchor="start" class="n">4</text>
+<text x="1286" y="204" text-anchor="end" class="n">12</text>
+<text x="36" y="263" text-anchor="start" class="n">LoRA</text>
+<rect x="149" y="244" width="305.1" height="26" fill="#345d86"/>
+<rect x="454.1" y="244" width="37.800000000000004" height="26" fill="#19917f"/>
+<text x="503.90000000000003" y="263" text-anchor="start" class="n">127</text>
+<line x1="753" y1="257" x2="779" y2="257" stroke="#778fa4" stroke-width="3" />
+<circle cx="779" cy="257" r="6" fill="#345d86" stroke="#345d86" stroke-width="2"/>
+<text x="794" y="263" text-anchor="start" class="n">2</text>
+<text x="1286" y="263" text-anchor="end" class="n">5</text>
+<text x="36" y="322" text-anchor="start" class="n">FFT</text>
+<rect x="149" y="303" width="332.1" height="26" fill="#345d86"/>
+<rect x="481.1" y="303" width="37.800000000000004" height="26" fill="#19917f"/>
+<text x="530.9000000000001" y="322" text-anchor="start" class="n">137</text>
+<line x1="753" y1="316" x2="792" y2="316" stroke="#778fa4" stroke-width="3" />
+<circle cx="792" cy="316" r="6" fill="#345d86" stroke="#345d86" stroke-width="2"/>
+<text x="807" y="322" text-anchor="start" class="n">3</text>
+<text x="1286" y="322" text-anchor="end" class="n">6</text>
+<text x="36" y="381" text-anchor="start" class="main">三组合并</text>
+<rect x="149" y="362" width="407.70000000000005" height="26" fill="#345d86"/>
+<rect x="556.7" y="362" width="54" height="26" fill="#19917f"/>
+<text x="622.7" y="381" text-anchor="start" class="main">171</text>
+<line x1="753" y1="375" x2="1117" y2="375" stroke="#778fa4" stroke-width="3" />
+<circle cx="1117" cy="375" r="6" fill="#00736d" stroke="#00736d" stroke-width="2"/>
+<text x="1132" y="381" text-anchor="start" class="main">28</text>
+<text x="1286" y="381" text-anchor="end" class="main">189</text>
+<line x1="32" y1="471" x2="1295" y2="471" stroke="#9cafbd" stroke-width="1" />
+<text x="34" y="511" text-anchor="start" class="h">C   488 个分配缺陷中，有多少种配置生成了已知正确补丁</text>
+<rect x="35" y="542" width="816.483606557377" height="44" fill="#dfe7ef"/>
+<text x="444.2418032786885" y="615" text-anchor="middle" class="n">无 · 317</text>
+<rect x="853.483606557377" y="542" width="111.60655737704917" height="44" fill="#b8d4e3"/>
+<text x="910.2868852459017" y="615" text-anchor="middle" class="n">1 种 · 44</text>
+<rect x="967.0901639344262" y="542" width="145.17213114754097" height="44" fill="#78b9ba"/>
+<text x="1040.6762295081967" y="615" text-anchor="middle" class="n">2 种 · 57</text>
+<rect x="1114.262295081967" y="542" width="178.7377049180328" height="44" fill="#15847a"/>
+<text x="1204.6311475409834" y="615" text-anchor="middle" class="n">3 种 · 70</text>
+<text x="34" y="674" text-anchor="start" class="s">三种配置合计 14,340 个生成位置。同一缺陷内严格按原串合并后得到 12,338 个候选，保留全部来源及名次。</text>
+<text x="34" y="709" text-anchor="start" class="s">同一缺陷可以在多个配置中命中。三组均命中的 70 个缺陷各计一次，不要求它们生成相同的代码。</text>
+<text x="34" y="744" text-anchor="start" class="s">图 B 只在已通过测试的候选中比较。对同串重复位置采用更严格的一致判定后，合并组有 27 个缺陷、184 对。</text>
+</svg>
