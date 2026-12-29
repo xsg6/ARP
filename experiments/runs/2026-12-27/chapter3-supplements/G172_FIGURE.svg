@@ -1,0 +1,312 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 928" width="1440" height="928" role="img"><title>同一候选池中首个目标的平均倒数排名</title>
+<rect width="1440" height="928" fill="#fff"/><style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#21364a;font-size:16px} .s{fill:#4f6071} .n{font-family:Arial,sans-serif;font-size:16px} .h{font-size:20px;font-weight:bold} .b{font-size:25px;font-weight:bold}</style>
+<text x="32" y="43" class="b" text-anchor="start">同一候选池中首个目标的平均倒数排名</text>
+<text x="1405" y="43" class="s" text-anchor="end">DS27  /  四项目开发组     ·     30 个适用缺陷</text>
+<line x1="32" y1="63" x2="1405" y2="63" stroke="#8299aa" stroke-width="1"/>
+<text x="34" y="104" class="h" text-anchor="start">A   通过且匹配参考</text>
+<text x="1405" y="104" class="s" text-anchor="end">MRR 取值 0 至 1，向右更高</text>
+<text x="34" y="144" class="s" text-anchor="start">生成配置</text>
+<text x="201" y="144" class="s" text-anchor="end">缺陷</text>
+<text x="326" y="144" class="t" text-anchor="middle">原始束序</text>
+<text x="520" y="144" class="t" text-anchor="middle">末位</text>
+<text x="714" y="144" class="t" text-anchor="middle">平均</text>
+<text x="908" y="144" class="t" text-anchor="middle">多位置</text>
+<text x="1102" y="144" class="t" text-anchor="middle">ComPass 适配</text>
+<text x="1296" y="144" class="t" text-anchor="middle">ODS</text>
+<line x1="33" y1="159" x2="1405" y2="159" stroke="#97a9b8" stroke-width="1"/>
+<text x="34" y="191" class="t" text-anchor="start">Base · 方法</text>
+<text x="201" y="191" class="n" text-anchor="end">0</text>
+<text x="413" y="191" class="n" text-anchor="end">—</text>
+<text x="607" y="191" class="n" text-anchor="end">—</text>
+<text x="801" y="191" class="n" text-anchor="end">—</text>
+<text x="995" y="191" class="n" text-anchor="end">—</text>
+<text x="1189" y="191" class="n" text-anchor="end">—</text>
+<text x="1383" y="191" class="n" text-anchor="end">—</text>
+<text x="34" y="234" class="t" text-anchor="start">Base · 区域</text>
+<text x="201" y="234" class="n" text-anchor="end">1</text>
+<line x1="242" y1="228" x2="353" y2="228" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="242" y1="228" x2="260.5" y2="228" stroke="#557590" stroke-width="4"/>
+<circle cx="260.5" cy="228" r="4.5" fill="#557590"/>
+<text x="413" y="234" class="n" text-anchor="end">0.167</text>
+<line x1="436" y1="228" x2="547" y2="228" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="436" y1="228" x2="448.33" y2="228" stroke="#557590" stroke-width="4"/>
+<circle cx="448.33" cy="228" r="4.5" fill="#557590"/>
+<text x="607" y="234" class="n" text-anchor="end">0.111</text>
+<line x1="630" y1="228" x2="741" y2="228" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="630" y1="228" x2="643.88" y2="228" stroke="#557590" stroke-width="4"/>
+<circle cx="643.88" cy="228" r="4.5" fill="#557590"/>
+<text x="801" y="234" class="n" text-anchor="end">0.125</text>
+<line x1="824" y1="228" x2="935" y2="228" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="824" y1="228" x2="837.88" y2="228" stroke="#006d70" stroke-width="4"/>
+<circle cx="837.88" cy="228" r="4.5" fill="#006d70"/>
+<text x="995" y="234" class="n" text-anchor="end">0.125</text>
+<line x1="1018" y1="228" x2="1129" y2="228" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="1018" y1="228" x2="1036.5" y2="228" stroke="#557590" stroke-width="4"/>
+<circle cx="1036.5" cy="228" r="4.5" fill="#557590"/>
+<text x="1189" y="234" class="n" text-anchor="end">0.167</text>
+<line x1="1212" y1="228" x2="1323" y2="228" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="1212" y1="228" x2="1224.33" y2="228" stroke="#a55227" stroke-width="4"/>
+<circle cx="1224.33" cy="228" r="4.5" fill="#a55227"/>
+<text x="1383" y="234" class="n" text-anchor="end">0.111</text>
+<line x1="33" y1="250" x2="1405" y2="250" stroke="#d7e0e6" stroke-width="1"/>
+<text x="34" y="277" class="t" text-anchor="start">LoRA · 方法</text>
+<text x="201" y="277" class="n" text-anchor="end">0</text>
+<text x="413" y="277" class="n" text-anchor="end">—</text>
+<text x="607" y="277" class="n" text-anchor="end">—</text>
+<text x="801" y="277" class="n" text-anchor="end">—</text>
+<text x="995" y="277" class="n" text-anchor="end">—</text>
+<text x="1189" y="277" class="n" text-anchor="end">—</text>
+<text x="1383" y="277" class="n" text-anchor="end">—</text>
+<text x="34" y="320" class="t" text-anchor="start">LoRA · 区域</text>
+<text x="201" y="320" class="n" text-anchor="end">2</text>
+<line x1="242" y1="314" x2="353" y2="314" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="242" y1="314" x2="274.38" y2="314" stroke="#557590" stroke-width="4"/>
+<circle cx="274.38" cy="314" r="4.5" fill="#557590"/>
+<text x="413" y="320" class="n" text-anchor="end">0.292</text>
+<line x1="436" y1="314" x2="547" y2="314" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="436" y1="314" x2="500.75" y2="314" stroke="#557590" stroke-width="4"/>
+<circle cx="500.75" cy="314" r="4.5" fill="#557590"/>
+<text x="607" y="320" class="n" text-anchor="end">0.583</text>
+<line x1="630" y1="314" x2="741" y2="314" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="630" y1="314" x2="651.8" y2="314" stroke="#557590" stroke-width="4"/>
+<circle cx="651.8" cy="314" r="4.5" fill="#557590"/>
+<text x="801" y="320" class="n" text-anchor="end">0.196</text>
+<line x1="824" y1="314" x2="935" y2="314" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="824" y1="314" x2="843.03" y2="314" stroke="#006d70" stroke-width="4"/>
+<circle cx="843.03" cy="314" r="4.5" fill="#006d70"/>
+<text x="995" y="320" class="n" text-anchor="end">0.171</text>
+<line x1="1018" y1="314" x2="1129" y2="314" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="1018" y1="314" x2="1035.18" y2="314" stroke="#557590" stroke-width="4"/>
+<circle cx="1035.18" cy="314" r="4.5" fill="#557590"/>
+<text x="1189" y="320" class="n" text-anchor="end">0.155</text>
+<line x1="1212" y1="314" x2="1323" y2="314" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="1212" y1="314" x2="1239.75" y2="314" stroke="#a55227" stroke-width="4"/>
+<circle cx="1239.75" cy="314" r="4.5" fill="#a55227"/>
+<text x="1383" y="320" class="n" text-anchor="end">0.250</text>
+<line x1="33" y1="336" x2="1405" y2="336" stroke="#d7e0e6" stroke-width="1"/>
+<text x="34" y="363" class="t" text-anchor="start">FFT · 方法</text>
+<text x="201" y="363" class="n" text-anchor="end">1</text>
+<line x1="242" y1="357" x2="353" y2="357" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="242" y1="357" x2="279.0" y2="357" stroke="#557590" stroke-width="4"/>
+<circle cx="279.0" cy="357" r="4.5" fill="#557590"/>
+<text x="413" y="363" class="n" text-anchor="end">0.333</text>
+<line x1="436" y1="357" x2="547" y2="357" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="436" y1="357" x2="473.0" y2="357" stroke="#557590" stroke-width="4"/>
+<circle cx="473.0" cy="357" r="4.5" fill="#557590"/>
+<text x="607" y="363" class="n" text-anchor="end">0.333</text>
+<line x1="630" y1="357" x2="741" y2="357" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="630" y1="357" x2="643.88" y2="357" stroke="#557590" stroke-width="4"/>
+<circle cx="643.88" cy="357" r="4.5" fill="#557590"/>
+<text x="801" y="363" class="n" text-anchor="end">0.125</text>
+<line x1="824" y1="357" x2="935" y2="357" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="824" y1="357" x2="846.2" y2="357" stroke="#006d70" stroke-width="4"/>
+<circle cx="846.2" cy="357" r="4.5" fill="#006d70"/>
+<text x="995" y="363" class="n" text-anchor="end">0.200</text>
+<line x1="1018" y1="357" x2="1129" y2="357" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="1018" y1="357" x2="1045.75" y2="357" stroke="#557590" stroke-width="4"/>
+<circle cx="1045.75" cy="357" r="4.5" fill="#557590"/>
+<text x="1189" y="363" class="n" text-anchor="end">0.250</text>
+<line x1="1212" y1="357" x2="1323" y2="357" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="1212" y1="357" x2="1249.0" y2="357" stroke="#a55227" stroke-width="4"/>
+<circle cx="1249.0" cy="357" r="4.5" fill="#a55227"/>
+<text x="1383" y="363" class="n" text-anchor="end">0.333</text>
+<text x="34" y="406" class="t" text-anchor="start">FFT · 区域</text>
+<text x="201" y="406" class="n" text-anchor="end">3</text>
+<line x1="242" y1="400" x2="353" y2="400" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="242" y1="400" x2="322.17" y2="400" stroke="#557590" stroke-width="4"/>
+<circle cx="322.17" cy="400" r="4.5" fill="#557590"/>
+<text x="413" y="406" class="n" text-anchor="end">0.722</text>
+<line x1="436" y1="400" x2="547" y2="400" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="436" y1="400" x2="463.75" y2="400" stroke="#557590" stroke-width="4"/>
+<circle cx="463.75" cy="400" r="4.5" fill="#557590"/>
+<text x="607" y="406" class="n" text-anchor="end">0.250</text>
+<line x1="630" y1="400" x2="741" y2="400" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="630" y1="400" x2="647.31" y2="400" stroke="#557590" stroke-width="4"/>
+<circle cx="647.31" cy="400" r="4.5" fill="#557590"/>
+<text x="801" y="406" class="n" text-anchor="end">0.156</text>
+<line x1="824" y1="400" x2="935" y2="400" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="824" y1="400" x2="843.53" y2="400" stroke="#006d70" stroke-width="4"/>
+<circle cx="843.53" cy="400" r="4.5" fill="#006d70"/>
+<text x="995" y="406" class="n" text-anchor="end">0.176</text>
+<line x1="1018" y1="400" x2="1129" y2="400" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="1018" y1="400" x2="1035.31" y2="400" stroke="#557590" stroke-width="4"/>
+<circle cx="1035.31" cy="400" r="4.5" fill="#557590"/>
+<text x="1189" y="406" class="n" text-anchor="end">0.156</text>
+<line x1="1212" y1="400" x2="1323" y2="400" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="1212" y1="400" x2="1292.17" y2="400" stroke="#a55227" stroke-width="4"/>
+<circle cx="1292.17" cy="400" r="4.5" fill="#a55227"/>
+<text x="1383" y="406" class="n" text-anchor="end">0.722</text>
+<line x1="33" y1="422" x2="1405" y2="422" stroke="#d7e0e6" stroke-width="1"/>
+<text x="34" y="486" class="h" text-anchor="start">B   通过已有测试</text>
+<text x="1405" y="486" class="s" text-anchor="end">MRR 取值 0 至 1，向右更高</text>
+<text x="34" y="526" class="s" text-anchor="start">生成配置</text>
+<text x="201" y="526" class="s" text-anchor="end">缺陷</text>
+<text x="326" y="526" class="t" text-anchor="middle">原始束序</text>
+<text x="520" y="526" class="t" text-anchor="middle">末位</text>
+<text x="714" y="526" class="t" text-anchor="middle">平均</text>
+<text x="908" y="526" class="t" text-anchor="middle">多位置</text>
+<text x="1102" y="526" class="t" text-anchor="middle">ComPass 适配</text>
+<text x="1296" y="526" class="t" text-anchor="middle">ODS</text>
+<line x1="33" y1="541" x2="1405" y2="541" stroke="#97a9b8" stroke-width="1"/>
+<text x="34" y="573" class="t" text-anchor="start">Base · 方法</text>
+<text x="201" y="573" class="n" text-anchor="end">4</text>
+<line x1="242" y1="567" x2="353" y2="567" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="242" y1="567" x2="353.0" y2="567" stroke="#557590" stroke-width="4"/>
+<circle cx="353.0" cy="567" r="4.5" fill="#557590"/>
+<text x="413" y="573" class="n" text-anchor="end">1.000</text>
+<line x1="436" y1="567" x2="547" y2="567" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="436" y1="567" x2="547.0" y2="567" stroke="#557590" stroke-width="4"/>
+<circle cx="547.0" cy="567" r="4.5" fill="#557590"/>
+<text x="607" y="573" class="n" text-anchor="end">1.000</text>
+<line x1="630" y1="567" x2="741" y2="567" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="630" y1="567" x2="727.12" y2="567" stroke="#557590" stroke-width="4"/>
+<circle cx="727.12" cy="567" r="4.5" fill="#557590"/>
+<text x="801" y="573" class="n" text-anchor="end">0.875</text>
+<line x1="824" y1="567" x2="935" y2="567" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="824" y1="567" x2="900.31" y2="567" stroke="#006d70" stroke-width="4"/>
+<circle cx="900.31" cy="567" r="4.5" fill="#006d70"/>
+<text x="995" y="573" class="n" text-anchor="end">0.688</text>
+<line x1="1018" y1="567" x2="1129" y2="567" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="1018" y1="567" x2="1079.05" y2="567" stroke="#557590" stroke-width="4"/>
+<circle cx="1079.05" cy="567" r="4.5" fill="#557590"/>
+<text x="1189" y="573" class="n" text-anchor="end">0.550</text>
+<line x1="1212" y1="567" x2="1323" y2="567" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="1212" y1="567" x2="1323.0" y2="567" stroke="#a55227" stroke-width="4"/>
+<circle cx="1323.0" cy="567" r="4.5" fill="#a55227"/>
+<text x="1383" y="573" class="n" text-anchor="end">1.000</text>
+<text x="34" y="616" class="t" text-anchor="start">Base · 区域</text>
+<text x="201" y="616" class="n" text-anchor="end">2</text>
+<line x1="242" y1="610" x2="353" y2="610" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="242" y1="610" x2="262.35" y2="610" stroke="#557590" stroke-width="4"/>
+<circle cx="262.35" cy="610" r="4.5" fill="#557590"/>
+<text x="413" y="616" class="n" text-anchor="end">0.183</text>
+<line x1="436" y1="610" x2="547" y2="610" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="436" y1="610" x2="497.67" y2="610" stroke="#557590" stroke-width="4"/>
+<circle cx="497.67" cy="610" r="4.5" fill="#557590"/>
+<text x="607" y="616" class="n" text-anchor="end">0.556</text>
+<line x1="630" y1="610" x2="741" y2="610" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="630" y1="610" x2="655.44" y2="610" stroke="#557590" stroke-width="4"/>
+<circle cx="655.44" cy="610" r="4.5" fill="#557590"/>
+<text x="801" y="616" class="n" text-anchor="end">0.229</text>
+<line x1="824" y1="610" x2="935" y2="610" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="824" y1="610" x2="844.81" y2="610" stroke="#006d70" stroke-width="4"/>
+<circle cx="844.81" cy="610" r="4.5" fill="#006d70"/>
+<text x="995" y="616" class="n" text-anchor="end">0.188</text>
+<line x1="1018" y1="610" x2="1129" y2="610" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="1018" y1="610" x2="1038.35" y2="610" stroke="#557590" stroke-width="4"/>
+<circle cx="1038.35" cy="610" r="4.5" fill="#557590"/>
+<text x="1189" y="616" class="n" text-anchor="end">0.183</text>
+<line x1="1212" y1="610" x2="1323" y2="610" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="1212" y1="610" x2="1229.27" y2="610" stroke="#a55227" stroke-width="4"/>
+<circle cx="1229.27" cy="610" r="4.5" fill="#a55227"/>
+<text x="1383" y="616" class="n" text-anchor="end">0.156</text>
+<line x1="33" y1="632" x2="1405" y2="632" stroke="#d7e0e6" stroke-width="1"/>
+<text x="34" y="659" class="t" text-anchor="start">LoRA · 方法</text>
+<text x="201" y="659" class="n" text-anchor="end">5</text>
+<line x1="242" y1="653" x2="353" y2="653" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="242" y1="653" x2="323.4" y2="653" stroke="#557590" stroke-width="4"/>
+<circle cx="323.4" cy="653" r="4.5" fill="#557590"/>
+<text x="413" y="659" class="n" text-anchor="end">0.733</text>
+<line x1="436" y1="653" x2="547" y2="653" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="436" y1="653" x2="535.9" y2="653" stroke="#557590" stroke-width="4"/>
+<circle cx="535.9" cy="653" r="4.5" fill="#557590"/>
+<text x="607" y="659" class="n" text-anchor="end">0.900</text>
+<line x1="630" y1="653" x2="741" y2="653" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="630" y1="653" x2="691.98" y2="653" stroke="#557590" stroke-width="4"/>
+<circle cx="691.98" cy="653" r="4.5" fill="#557590"/>
+<text x="801" y="659" class="n" text-anchor="end">0.558</text>
+<line x1="824" y1="653" x2="935" y2="653" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="824" y1="653" x2="897.81" y2="653" stroke="#006d70" stroke-width="4"/>
+<circle cx="897.81" cy="653" r="4.5" fill="#006d70"/>
+<text x="995" y="659" class="n" text-anchor="end">0.665</text>
+<line x1="1018" y1="653" x2="1129" y2="653" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="1018" y1="653" x2="1071.65" y2="653" stroke="#557590" stroke-width="4"/>
+<circle cx="1071.65" cy="653" r="4.5" fill="#557590"/>
+<text x="1189" y="659" class="n" text-anchor="end">0.483</text>
+<line x1="1212" y1="653" x2="1323" y2="653" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="1212" y1="653" x2="1291.55" y2="653" stroke="#a55227" stroke-width="4"/>
+<circle cx="1291.55" cy="653" r="4.5" fill="#a55227"/>
+<text x="1383" y="659" class="n" text-anchor="end">0.717</text>
+<text x="34" y="702" class="t" text-anchor="start">LoRA · 区域</text>
+<text x="201" y="702" class="n" text-anchor="end">5</text>
+<line x1="242" y1="696" x2="353" y2="696" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="242" y1="696" x2="265.89" y2="696" stroke="#557590" stroke-width="4"/>
+<circle cx="265.89" cy="696" r="4.5" fill="#557590"/>
+<text x="413" y="702" class="n" text-anchor="end">0.215</text>
+<line x1="436" y1="696" x2="547" y2="696" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="436" y1="696" x2="510.0" y2="696" stroke="#557590" stroke-width="4"/>
+<circle cx="510.0" cy="696" r="4.5" fill="#557590"/>
+<text x="607" y="702" class="n" text-anchor="end">0.667</text>
+<line x1="630" y1="696" x2="741" y2="696" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="630" y1="696" x2="648.9" y2="696" stroke="#557590" stroke-width="4"/>
+<circle cx="648.9" cy="696" r="4.5" fill="#557590"/>
+<text x="801" y="702" class="n" text-anchor="end">0.170</text>
+<line x1="824" y1="696" x2="935" y2="696" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="824" y1="696" x2="849.58" y2="696" stroke="#006d70" stroke-width="4"/>
+<circle cx="849.58" cy="696" r="4.5" fill="#006d70"/>
+<text x="995" y="702" class="n" text-anchor="end">0.230</text>
+<line x1="1018" y1="696" x2="1129" y2="696" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="1018" y1="696" x2="1036.34" y2="696" stroke="#557590" stroke-width="4"/>
+<circle cx="1036.34" cy="696" r="4.5" fill="#557590"/>
+<text x="1189" y="702" class="n" text-anchor="end">0.165</text>
+<line x1="1212" y1="696" x2="1323" y2="696" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="1212" y1="696" x2="1233.64" y2="696" stroke="#a55227" stroke-width="4"/>
+<circle cx="1233.64" cy="696" r="4.5" fill="#a55227"/>
+<text x="1383" y="702" class="n" text-anchor="end">0.195</text>
+<line x1="33" y1="718" x2="1405" y2="718" stroke="#d7e0e6" stroke-width="1"/>
+<text x="34" y="745" class="t" text-anchor="start">FFT · 方法</text>
+<text x="201" y="745" class="n" text-anchor="end">5</text>
+<line x1="242" y1="739" x2="353" y2="739" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="242" y1="739" x2="310.45" y2="739" stroke="#557590" stroke-width="4"/>
+<circle cx="310.45" cy="739" r="4.5" fill="#557590"/>
+<text x="413" y="745" class="n" text-anchor="end">0.617</text>
+<line x1="436" y1="739" x2="547" y2="739" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="436" y1="739" x2="506.3" y2="739" stroke="#557590" stroke-width="4"/>
+<circle cx="506.3" cy="739" r="4.5" fill="#557590"/>
+<text x="607" y="745" class="n" text-anchor="end">0.633</text>
+<line x1="630" y1="739" x2="741" y2="739" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="630" y1="739" x2="684.57" y2="739" stroke="#557590" stroke-width="4"/>
+<circle cx="684.57" cy="739" r="4.5" fill="#557590"/>
+<text x="801" y="745" class="n" text-anchor="end">0.492</text>
+<line x1="824" y1="739" x2="935" y2="739" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="824" y1="739" x2="887.64" y2="739" stroke="#006d70" stroke-width="4"/>
+<circle cx="887.64" cy="739" r="4.5" fill="#006d70"/>
+<text x="995" y="745" class="n" text-anchor="end">0.573</text>
+<line x1="1018" y1="739" x2="1129" y2="739" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="1018" y1="739" x2="1060.55" y2="739" stroke="#557590" stroke-width="4"/>
+<circle cx="1060.55" cy="739" r="4.5" fill="#557590"/>
+<text x="1189" y="745" class="n" text-anchor="end">0.383</text>
+<line x1="1212" y1="739" x2="1323" y2="739" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="1212" y1="739" x2="1269.35" y2="739" stroke="#a55227" stroke-width="4"/>
+<circle cx="1269.35" cy="739" r="4.5" fill="#a55227"/>
+<text x="1383" y="745" class="n" text-anchor="end">0.517</text>
+<text x="34" y="788" class="t" text-anchor="start">FFT · 区域</text>
+<text x="201" y="788" class="n" text-anchor="end">9</text>
+<line x1="242" y1="782" x2="353" y2="782" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="242" y1="782" x2="300.79" y2="782" stroke="#557590" stroke-width="4"/>
+<circle cx="300.79" cy="782" r="4.5" fill="#557590"/>
+<text x="413" y="788" class="n" text-anchor="end">0.530</text>
+<line x1="436" y1="782" x2="547" y2="782" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="436" y1="782" x2="500.24" y2="782" stroke="#557590" stroke-width="4"/>
+<circle cx="500.24" cy="782" r="4.5" fill="#557590"/>
+<text x="607" y="788" class="n" text-anchor="end">0.579</text>
+<line x1="630" y1="782" x2="741" y2="782" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="630" y1="782" x2="671.85" y2="782" stroke="#557590" stroke-width="4"/>
+<circle cx="671.85" cy="782" r="4.5" fill="#557590"/>
+<text x="801" y="788" class="n" text-anchor="end">0.377</text>
+<line x1="824" y1="782" x2="935" y2="782" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="824" y1="782" x2="855.52" y2="782" stroke="#006d70" stroke-width="4"/>
+<circle cx="855.52" cy="782" r="4.5" fill="#006d70"/>
+<text x="995" y="788" class="n" text-anchor="end">0.284</text>
+<line x1="1018" y1="782" x2="1129" y2="782" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="1018" y1="782" x2="1060.29" y2="782" stroke="#557590" stroke-width="4"/>
+<circle cx="1060.29" cy="782" r="4.5" fill="#557590"/>
+<text x="1189" y="788" class="n" text-anchor="end">0.381</text>
+<line x1="1212" y1="782" x2="1323" y2="782" stroke="#dbe4ea" stroke-width="4"/>
+<line x1="1212" y1="782" x2="1276.96" y2="782" stroke="#a55227" stroke-width="4"/>
+<circle cx="1276.96" cy="782" r="4.5" fill="#a55227"/>
+<text x="1383" y="788" class="n" text-anchor="end">0.585</text>
+<line x1="33" y1="804" x2="1405" y2="804" stroke="#d7e0e6" stroke-width="1"/>
+<text x="33" y="853" class="s" text-anchor="start">每行固定模型配置、输入范围和提交集合。缺陷数表示该行至少有一个目标的缺陷数。没有目标时留空。</text>
+<text x="33" y="888" class="s" text-anchor="start">绿色为多位置，棕色为 ODS。方法与区域共用缺陷。相同分数依原始束序决定先后，缺分时整池回退。</text>
+</svg>
