@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1490" height="850" viewBox="0 0 1490 850" role="img" aria-labelledby="title desc"><title id="title">代码静态量、生成来源与名次校正</title><desc id="desc">Defects4J 逐一留项目预测。左边为完整候选池中首个正确项的条件平均倒数名次，右边为首中 MRR 的配对均值差和区间。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="42" y="54" fill="#17324a" font-size="32" font-weight="700" text-anchor="start">删除名次特征后，哪些信息仍有助于安排验证顺序</text>
+<text x="43" y="97" fill="#536b7f" font-size="21" font-weight="400" text-anchor="start">Defects4J   /   开发实验   /   197 个含已知正确补丁的缺陷   /   同一批 16,366 个候选   /   按缺陷配对</text>
+<line x1="43" y1="125" x2="1445" y2="125" stroke="#17324a" stroke-width="1.6" />
+<text x="43" y="168" fill="#17324a" font-size="22" font-weight="700" text-anchor="start">A    首中 MRR（越高越好）</text>
+<text x="782" y="168" fill="#17324a" font-size="22" font-weight="700" text-anchor="start">B    首中 MRR 差值与 95% 配对区间</text>
+<line x1="747" y1="150" x2="747" y2="708" stroke="#d1dde5" stroke-width="1.5" />
+<rect x="42" y="192" width="1400" height="52" fill="#f2f6f8"/>
+<rect x="42" y="306" width="1400" height="52" fill="#f2f6f8"/>
+<rect x="42" y="420" width="1400" height="52" fill="#f2f6f8"/>
+<rect x="42" y="534" width="1400" height="52" fill="#f2f6f8"/>
+<line x1="343" y1="193" x2="343" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="343" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.30</text>
+<line x1="388.66666666666663" y1="193" x2="388.66666666666663" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="388.66666666666663" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.35</text>
+<line x1="434.33333333333337" y1="193" x2="434.33333333333337" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="434.33333333333337" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.40</text>
+<line x1="480" y1="193" x2="480" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="480" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.45</text>
+<line x1="525.6666666666667" y1="193" x2="525.6666666666667" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="525.6666666666667" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.50</text>
+<line x1="571.3333333333334" y1="193" x2="571.3333333333334" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="571.3333333333334" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.55</text>
+<line x1="617.0000000000001" y1="193" x2="617.0000000000001" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="617.0000000000001" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.60</text>
+<line x1="938" y1="193" x2="938" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="938" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">-0.1</text>
+<line x1="1031.75" y1="193" x2="1031.75" y2="641" stroke="#536b7f" stroke-width="1.7" stroke-dasharray="5 5"/>
+<text x="1031.75" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.0</text>
+<line x1="1125.5" y1="193" x2="1125.5" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="1125.5" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">+0.1</text>
+<line x1="1219.25" y1="193" x2="1219.25" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="1219.25" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">+0.2</text>
+<line x1="1313" y1="193" x2="1313" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="1313" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">+0.3</text>
+<text x="49" y="225" fill="#a45932" font-size="20" font-weight="700" text-anchor="start">SN</text>
+<text x="99" y="225" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">静态 · 过拟合</text>
+<circle cx="363.67903733316797" cy="218" r="6" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="710" y="225" fill="#a45932" font-size="20" font-weight="700" text-anchor="end">0.3226</text>
+<text x="785" y="225" fill="#384e9e" font-size="19" font-weight="700" text-anchor="start">交互差*</text>
+<line x1="1010.4391908120186" y1="218" x2="1115.9556058150629" y2="218" stroke="#384e9e" stroke-width="2.5" />
+<line x1="1010.4391908120186" y1="212" x2="1010.4391908120186" y2="224" stroke="#384e9e" stroke-width="1.8" />
+<line x1="1115.9556058150629" y1="212" x2="1115.9556058150629" y2="224" stroke="#384e9e" stroke-width="1.8" />
+<circle cx="1064.044138785407" cy="218" r="5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="1436" y="225" fill="#384e9e" font-size="20" font-weight="600" text-anchor="end">+0.0344</text>
+<text x="49" y="282" fill="#006e67" font-size="20" font-weight="700" text-anchor="start">SF</text>
+<text x="99" y="282" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">静态 · 失败</text>
+<circle cx="349.95937135804786" cy="275" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="710" y="282" fill="#006e67" font-size="20" font-weight="700" text-anchor="end">0.3076</text>
+<text x="785" y="282" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">SF − SN</text>
+<line x1="983.956894936662" y1="275" x2="1050.934339559774" y2="275" stroke="#a45932" stroke-width="2.5" />
+<line x1="983.956894936662" y1="269" x2="983.956894936662" y2="281" stroke="#a45932" stroke-width="1.8" />
+<line x1="1050.934339559774" y1="269" x2="1050.934339559774" y2="281" stroke="#a45932" stroke-width="1.8" />
+<circle cx="1017.6673136660492" cy="275" r="5" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="1436" y="282" fill="#a45932" font-size="20" font-weight="600" text-anchor="end">-0.0150</text>
+<text x="49" y="339" fill="#a45932" font-size="20" font-weight="700" text-anchor="start">MN</text>
+<text x="99" y="339" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">加来源和组大小 · 过拟合</text>
+<circle cx="352.2871963977952" cy="332" r="6" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="710" y="339" fill="#a45932" font-size="20" font-weight="700" text-anchor="end">0.3102</text>
+<text x="785" y="339" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">MF − MN</text>
+<line x1="1138.7696982205414" y1="332" x2="1233.2195789837117" y2="332" stroke="#006e67" stroke-width="2.5" />
+<line x1="1138.7696982205414" y1="326" x2="1138.7696982205414" y2="338" stroke="#006e67" stroke-width="1.8" />
+<line x1="1233.2195789837117" y1="326" x2="1233.2195789837117" y2="338" stroke="#006e67" stroke-width="1.8" />
+<circle cx="1186.5056095282716" cy="332" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1436" y="339" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">+0.1651</text>
+<text x="49" y="396" fill="#006e67" font-size="20" font-weight="700" text-anchor="start">MF</text>
+<text x="99" y="396" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">加来源和组大小 · 失败</text>
+<circle cx="503.0535502137825" cy="389" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="710" y="396" fill="#006e67" font-size="20" font-weight="700" text-anchor="end">0.4752</text>
+<text x="785" y="396" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">MF − SF</text>
+<line x1="1146.0244606901933" y1="389" x2="1232.2027491522335" y2="389" stroke="#006e67" stroke-width="2.5" />
+<line x1="1146.0244606901933" y1="383" x2="1146.0244606901933" y2="395" stroke="#006e67" stroke-width="1.8" />
+<line x1="1232.2027491522335" y1="383" x2="1232.2027491522335" y2="395" stroke="#006e67" stroke-width="1.8" />
+<circle cx="1188.8950284787422" cy="389" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1436" y="396" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">+0.1676</text>
+<text x="49" y="453" fill="#a45932" font-size="20" font-weight="700" text-anchor="start">QN</text>
+<text x="99" y="453" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">全特征 · 过拟合</text>
+<circle cx="407.54660466308644" cy="446" r="6" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="710" y="453" fill="#a45932" font-size="20" font-weight="700" text-anchor="end">0.3707</text>
+<text x="785" y="453" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">QF − QN</text>
+<line x1="1163.359526351034" y1="446" x2="1273.82090595155" y2="446" stroke="#006e67" stroke-width="2.5" />
+<line x1="1163.359526351034" y1="440" x2="1163.359526351034" y2="452" stroke="#006e67" stroke-width="1.8" />
+<line x1="1273.82090595155" y1="440" x2="1273.82090595155" y2="452" stroke="#006e67" stroke-width="1.8" />
+<circle cx="1218.7997483136787" cy="446" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1436" y="453" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">+0.1995</text>
+<text x="49" y="510" fill="#006e67" font-size="20" font-weight="700" text-anchor="start">QF</text>
+<text x="99" y="510" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">全特征 · 失败</text>
+<circle cx="589.7746261313459" cy="503" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="710" y="510" fill="#006e67" font-size="20" font-weight="700" text-anchor="end">0.5702</text>
+<text x="785" y="510" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">QF − MF</text>
+<line x1="1076.7277335933454" y1="503" x2="1163.8165639838069" y2="503" stroke="#006e67" stroke-width="2.5" />
+<line x1="1076.7277335933454" y1="497" x2="1076.7277335933454" y2="509" stroke="#006e67" stroke-width="1.8" />
+<line x1="1163.8165639838069" y1="497" x2="1163.8165639838069" y2="509" stroke="#006e67" stroke-width="1.8" />
+<circle cx="1120.765702926331" cy="503" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1436" y="510" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">+0.0950</text>
+<text x="49" y="567" fill="#a45932" font-size="20" font-weight="700" text-anchor="start">AN</text>
+<text x="99" y="567" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">固定名次项 · 过拟合</text>
+<circle cx="496.5368435779965" cy="560" r="6" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="710" y="567" fill="#a45932" font-size="20" font-weight="700" text-anchor="end">0.4681</text>
+<text x="785" y="567" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">AF − AN</text>
+<line x1="1095.8435183787003" y1="560" x2="1165.9227791196226" y2="560" stroke="#006e67" stroke-width="2.5" />
+<line x1="1095.8435183787003" y1="554" x2="1095.8435183787003" y2="566" stroke="#006e67" stroke-width="1.8" />
+<line x1="1165.9227791196226" y1="554" x2="1165.9227791196226" y2="566" stroke="#006e67" stroke-width="1.8" />
+<circle cx="1130.6805568262055" cy="560" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1436" y="567" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">+0.1055</text>
+<text x="49" y="624" fill="#006e67" font-size="20" font-weight="700" text-anchor="start">AF</text>
+<text x="99" y="624" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">固定名次项 · 失败</text>
+<circle cx="592.9171904949042" cy="617" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="710" y="624" fill="#006e67" font-size="20" font-weight="700" text-anchor="end">0.5736</text>
+<text x="785" y="624" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">AX − TD</text>
+<line x1="1022.631626322315" y1="617" x2="1079.6062375855429" y2="617" stroke="#006e67" stroke-width="2.5" />
+<line x1="1022.631626322315" y1="611" x2="1022.631626322315" y2="623" stroke="#006e67" stroke-width="1.8" />
+<line x1="1079.6062375855429" y1="611" x2="1079.6062375855429" y2="623" stroke="#006e67" stroke-width="1.8" />
+<circle cx="1051.029506132537" cy="617" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1436" y="624" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">+0.0206</text>
+<line x1="42" y1="716" x2="1448" y2="716" stroke="#17324a" stroke-width="1.6" />
+<text x="45" y="756" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">* 交互差为 (QF − QN) − (MF − MN)，按缺陷配对计算。区间来自 10,000 次缺陷重抽样。</text>
+<text x="45" y="798" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">组大小为同层、同一词元组的原串数。AX 固定名次项并使用全部匹配失败负例。TD 为轻量投票分轮。</text>
+</g></svg>
