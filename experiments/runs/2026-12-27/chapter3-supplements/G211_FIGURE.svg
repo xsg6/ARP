@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 664" width="1300" height="664" role="img" aria-labelledby="title desc">
+<title id="title">不同代码组轮流验证，能让更多缺陷较早命中</title>
+<desc id="desc">同样的 4830 个验证位置，TD 比 T0 覆盖的缺陷多 20 个，保留的已知正确候选少 278 条。</desc>
+<rect width="1300" height="664" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">不同代码组轮流验证，能让更多缺陷较早命中</text>
+<text x="1270" y="42" text-anchor="end" class="s">Defects4J   /   488 个缺陷   /   197 个含已知正确候选</text>
+<line x1="30" y1="61" x2="1270" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="32" y="102" text-anchor="start" class="h">A　验证上限与累计命中缺陷数</text>
+<text x="782" y="102" text-anchor="start" class="h">B　每个缺陷最多验证十个候选</text>
+<line x1="83" y1="506" x2="718" y2="506" stroke="#dbe4e8" stroke-width="1" />
+<text x="69" y="512" text-anchor="end" class="n">60</text>
+<line x1="83" y1="453" x2="718" y2="453" stroke="#dbe4e8" stroke-width="1" />
+<text x="69" y="459" text-anchor="end" class="n">80</text>
+<line x1="83" y1="400" x2="718" y2="400" stroke="#dbe4e8" stroke-width="1" />
+<text x="69" y="406" text-anchor="end" class="n">100</text>
+<line x1="83" y1="347" x2="718" y2="347" stroke="#dbe4e8" stroke-width="1" />
+<text x="69" y="353" text-anchor="end" class="n">120</text>
+<line x1="83" y1="294" x2="718" y2="294" stroke="#dbe4e8" stroke-width="1" />
+<text x="69" y="300" text-anchor="end" class="n">140</text>
+<line x1="83" y1="241" x2="718" y2="241" stroke="#dbe4e8" stroke-width="1" />
+<text x="69" y="247" text-anchor="end" class="n">160</text>
+<line x1="83" y1="188" x2="718" y2="188" stroke="#dbe4e8" stroke-width="1" />
+<text x="69" y="194" text-anchor="end" class="n">180</text>
+<line x1="83" y1="142.95" x2="718" y2="142.95" stroke="#dbe4e8" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="69" y="148.95" text-anchor="end" class="n">197</text>
+<line x1="88" y1="506" x2="88" y2="512" stroke="#4b607d" stroke-width="1" />
+<text x="88" y="535" text-anchor="middle" class="n">1</text>
+<line x1="153.3" y1="506" x2="153.3" y2="512" stroke="#4b607d" stroke-width="1" />
+<text x="153.3" y="535" text-anchor="middle" class="n">3</text>
+<line x1="218.6" y1="506" x2="218.6" y2="512" stroke="#4b607d" stroke-width="1" />
+<text x="218.6" y="535" text-anchor="middle" class="n">5</text>
+<line x1="283.9" y1="506" x2="283.9" y2="512" stroke="#4b607d" stroke-width="1" />
+<text x="283.9" y="535" text-anchor="middle" class="n">7</text>
+<line x1="381.84999999999997" y1="506" x2="381.84999999999997" y2="512" stroke="#4b607d" stroke-width="1" />
+<text x="381.84999999999997" y="535" text-anchor="middle" class="n">10</text>
+<line x1="479.79999999999995" y1="506" x2="479.79999999999995" y2="512" stroke="#4b607d" stroke-width="1" />
+<text x="479.79999999999995" y="535" text-anchor="middle" class="n">13</text>
+<line x1="545.0999999999999" y1="506" x2="545.0999999999999" y2="512" stroke="#4b607d" stroke-width="1" />
+<text x="545.0999999999999" y="535" text-anchor="middle" class="n">15</text>
+<line x1="610.4" y1="506" x2="610.4" y2="512" stroke="#4b607d" stroke-width="1" />
+<text x="610.4" y="535" text-anchor="middle" class="n">17</text>
+<line x1="708.35" y1="506" x2="708.35" y2="512" stroke="#4b607d" stroke-width="1" />
+<text x="708.35" y="535" text-anchor="middle" class="n">20</text>
+<line x1="381.84999999999997" y1="146" x2="381.84999999999997" y2="506" stroke="#809096" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="95" y1="136" x2="129" y2="136" stroke="#00676b" stroke-width="3" />
+<text x="136" y="142" text-anchor="start" class="s">TD  词元分轮</text>
+<polyline points="88,458.3 120.65,386.75 153.3,344.35 185.95,317.85 218.6,301.95000000000005 251.25,294 283.9,270.15 316.54999999999995,262.20000000000005 349.2,238.35000000000002 381.84999999999997,225.10000000000002 414.5,214.5 447.15,206.55 479.79999999999995,198.60000000000002 512.45,193.3 545.0999999999999,188 577.75,185.35000000000002 610.4,182.7 643.05,174.75 675.6999999999999,172.10000000000002 708.35,172.10000000000002" stroke="#00676b" stroke-width="3" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<circle cx="88" cy="458.3" r="3.4" fill="#00676b" stroke="#00676b" stroke-width="2"/>
+<circle cx="218.6" cy="301.95000000000005" r="3.4" fill="#00676b" stroke="#00676b" stroke-width="2"/>
+<circle cx="381.84999999999997" cy="225.10000000000002" r="5.1" fill="#00676b" stroke="#00676b" stroke-width="2"/>
+<circle cx="545.0999999999999" cy="188" r="3.4" fill="#00676b" stroke="#00676b" stroke-width="2"/>
+<circle cx="708.35" cy="172.10000000000002" r="3.4" fill="#00676b" stroke="#00676b" stroke-width="2"/>
+<line x1="295" y1="136" x2="329" y2="136" stroke="#a74e18" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="336" y="142" text-anchor="start" class="s">T0  词元连续</text>
+<polyline points="88,458.3 120.65,439.75 153.3,415.9 185.95,386.75 218.6,354.95000000000005 251.25,347 283.9,323.15 316.54999999999995,307.25 349.2,294 381.84999999999997,278.1 414.5,270.15 447.15,262.20000000000005 479.79999999999995,254.25 512.45,246.3 545.0999999999999,238.35000000000002 577.75,222.45 610.4,217.15000000000003 643.05,211.85000000000002 675.6999999999999,201.25 708.35,193.3" stroke="#a74e18" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 5" fill="none"/>
+<circle cx="88" cy="458.3" r="3.4" fill="#fff" stroke="#a74e18" stroke-width="2"/>
+<circle cx="218.6" cy="354.95000000000005" r="3.4" fill="#fff" stroke="#a74e18" stroke-width="2"/>
+<circle cx="381.84999999999997" cy="278.1" r="5.1" fill="#fff" stroke="#a74e18" stroke-width="2"/>
+<circle cx="545.0999999999999" cy="238.35000000000002" r="3.4" fill="#fff" stroke="#a74e18" stroke-width="2"/>
+<circle cx="708.35" cy="193.3" r="3.4" fill="#fff" stroke="#a74e18" stroke-width="2"/>
+<line x1="495" y1="136" x2="529" y2="136" stroke="#4b607d" stroke-width="3" stroke-dasharray="3 4"/>
+<text x="536" y="142" text-anchor="start" class="s">B0  分层交错</text>
+<polyline points="88,458.3 120.65,402.65 153.3,362.9 185.95,336.4 218.6,320.5 251.25,312.55 283.9,288.70000000000005 316.54999999999995,270.15 349.2,264.85 381.84999999999997,254.25 414.5,243.65000000000003 447.15,238.35000000000002 479.79999999999995,227.75 512.45,219.8 545.0999999999999,206.55 577.75,203.90000000000003 610.4,193.3 643.05,188 675.6999999999999,177.40000000000003 708.35,174.75" stroke="#4b607d" stroke-width="3" stroke-linejoin="round" stroke-dasharray="3 4" fill="none"/>
+<circle cx="88" cy="458.3" r="3.4" fill="#fff" stroke="#4b607d" stroke-width="2"/>
+<circle cx="218.6" cy="320.5" r="3.4" fill="#fff" stroke="#4b607d" stroke-width="2"/>
+<circle cx="381.84999999999997" cy="254.25" r="5.1" fill="#fff" stroke="#4b607d" stroke-width="2"/>
+<circle cx="545.0999999999999" cy="206.55" r="3.4" fill="#fff" stroke="#4b607d" stroke-width="2"/>
+<circle cx="708.35" cy="174.75" r="3.4" fill="#fff" stroke="#4b607d" stroke-width="2"/>
+<text x="400" y="574" text-anchor="middle" class="s">每个缺陷的验证上限（候选数）</text>
+<line x1="747" y1="124" x2="747" y2="570" stroke="#dbe4e8" stroke-width="1" />
+<text x="782" y="157" text-anchor="start" class="h">至少一个已知正确补丁的缺陷数</text>
+<text x="784" y="203" text-anchor="start" class="n">TD</text>
+<rect x="852" y="188" width="318" height="18" fill="#e9eef2"/>
+<rect x="852" y="188" width="267.9593908629442" height="18" fill="#00676b"/>
+<text x="1267" y="203" text-anchor="end" class="n">166 / 197</text>
+<text x="784" y="246" text-anchor="start" class="n">T0</text>
+<rect x="852" y="231" width="318" height="18" fill="#e9eef2"/>
+<rect x="852" y="231" width="235.6751269035533" height="18" fill="#a74e18"/>
+<text x="1267" y="246" text-anchor="end" class="n">146 / 197</text>
+<text x="784" y="289" text-anchor="start" class="n">B0</text>
+<rect x="852" y="274" width="318" height="18" fill="#e9eef2"/>
+<rect x="852" y="274" width="250.2030456852792" height="18" fill="#4b607d"/>
+<text x="1267" y="289" text-anchor="end" class="n">155 / 197</text>
+<text x="782" y="332" text-anchor="start" class="s">分轮新增命中 27 个，失去 7 个，净增 20 个。</text>
+<text x="782" y="387" text-anchor="start" class="h">前十保留的已知正确补丁条数</text>
+<text x="784" y="433" text-anchor="start" class="n">TD</text>
+<rect x="852" y="418" width="318" height="18" fill="#e9eef2"/>
+<rect x="852" y="418" width="97.95328467153284" height="18" fill="#00676b"/>
+<text x="1267" y="433" text-anchor="end" class="n">211 / 685</text>
+<text x="784" y="476" text-anchor="start" class="n">T0</text>
+<rect x="852" y="461" width="318" height="18" fill="#e9eef2"/>
+<rect x="852" y="461" width="227.0102189781022" height="18" fill="#a74e18"/>
+<text x="1267" y="476" text-anchor="end" class="n">489 / 685</text>
+<text x="784" y="519" text-anchor="start" class="n">B0</text>
+<rect x="852" y="504" width="318" height="18" fill="#e9eef2"/>
+<rect x="852" y="504" width="157.83941605839416" height="18" fill="#4b607d"/>
+<text x="1267" y="519" text-anchor="end" class="n">340 / 685</text>
+<text x="782" y="562" text-anchor="start" class="s">分轮少保留 278 条，变化来自验证位置的分配。</text>
+<line x1="30" y1="596" x2="1270" y2="596" stroke="#87969e" stroke-width="1" />
+<text x="32" y="631" text-anchor="start" class="s">三种方法在同一候选池内排序。前十共用 4,830 个验证位置，5 个空池保留在全名单中。左图展示上限 1 至 20，完整数据覆盖至 40。</text>
+</svg>
