@@ -1,0 +1,32 @@
+{
+  "nonempty": 483,
+  "possible": 481,
+  "comparable": 481,
+  "complete": 86,
+  "overlap": 0,
+  "originals": 481,
+  "sides": 11534,
+  "checked_aggregate": {
+    "assigned": 488,
+    "candidates": 16366,
+    "clip": 551,
+    "clip_new": 221,
+    "clip_old": 431,
+    "collapse": 6,
+    "distinct": 14992,
+    "empty_both": 1144,
+    "empty_new": 2426,
+    "empty_old": 4745,
+    "fallback_candidate_clean": 83,
+    "fallback_source_clean": 0,
+    "long": 991,
+    "no_source": 38,
+    "no_source_pools": 2,
+    "pools": 483,
+    "same": 1330,
+    "same_nonempty_after_clip": 192,
+    "same_nonempty_before_clip": 186
+  },
+  "partial": 395,
+  "clip_both": 101
+}
