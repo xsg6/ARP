@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1430" height="762" viewBox="0 0 1430 762" role="img" aria-labelledby="title desc"><title id="title">不同训练目标的首中排名与验证结果</title><desc id="desc">在 197 个含已知正确补丁的缺陷上，C 的 MRR 为 0.57847，H 为 0.56737，R2 为 0.56414。展示完整样本的数值和 H 对各方法的配对区间。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="40" y="51" fill="#17324a" font-size="31" font-weight="700" text-anchor="start">训练目标如何影响首轮代表的排序</text>
+<text x="40" y="95" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">Defects4J    /    488 个分配缺陷    /    197 个含已知正确补丁的缺陷    /    17 个项目轮流留出</text>
+<line x1="38" y1="126" x2="1391" y2="126" stroke="#17324a" stroke-width="1.7" />
+<text x="68" y="162" fill="#17324a" font-size="19" font-weight="620" text-anchor="middle">方法</text>
+<text x="206" y="162" fill="#17324a" font-size="19" font-weight="620" text-anchor="middle">训练依据</text>
+<text x="420" y="162" fill="#17324a" font-size="19" font-weight="620" text-anchor="middle">MRR</text>
+<text x="564" y="162" fill="#17324a" font-size="19" font-weight="620" text-anchor="middle">前十命中</text>
+<text x="714" y="162" fill="#17324a" font-size="19" font-weight="620" text-anchor="middle">失败前项</text>
+<text x="1023" y="162" fill="#17324a" font-size="19" font-weight="620" text-anchor="middle">H 减对照的 MRR 差值</text>
+<text x="1314" y="162" fill="#17324a" font-size="19" font-weight="620" text-anchor="middle">均值差</text>
+<line x1="38" y1="182" x2="1391" y2="182" stroke="#d1dde5" stroke-width="1" />
+<rect x="38" y="184" width="1353" height="67" fill="#f2f6f8"/>
+<rect x="38" y="318" width="1353" height="67" fill="#f2f6f8"/>
+<rect x="38" y="452" width="1353" height="67" fill="#f2f6f8"/>
+<line x1="820" y1="253" x2="820" y2="585" stroke="#d1dde5" stroke-width="1" />
+<text x="820" y="616" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">-0.03</text>
+<line x1="898.5" y1="253" x2="898.5" y2="585" stroke="#d1dde5" stroke-width="1" />
+<text x="898.5" y="616" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">-0.02</text>
+<line x1="977" y1="253" x2="977" y2="585" stroke="#d1dde5" stroke-width="1" />
+<text x="977" y="616" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">-0.01</text>
+<line x1="1055.5" y1="253" x2="1055.5" y2="585" stroke="#17324a" stroke-width="1.7" />
+<text x="1055.5" y="616" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<line x1="1134" y1="253" x2="1134" y2="585" stroke="#d1dde5" stroke-width="1" />
+<text x="1134" y="616" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.01</text>
+<line x1="1212.5" y1="253" x2="1212.5" y2="585" stroke="#d1dde5" stroke-width="1" />
+<text x="1212.5" y="616" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.02</text>
+<text x="49" y="224" fill="#006e67" font-size="19" font-weight="670" text-anchor="start">H</text>
+<text x="122" y="224" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">通过与条件正确联合</text>
+<text x="420" y="224" fill="#006e67" font-size="19" font-weight="660" text-anchor="middle">0.56737</text>
+<text x="564" y="224" fill="#006e67" font-size="19" font-weight="660" text-anchor="middle">167</text>
+<text x="714" y="224" fill="#006e67" font-size="19" font-weight="660" text-anchor="middle">725</text>
+<text x="1020" y="224" fill="#006e67" font-size="18" font-weight="600" text-anchor="middle">参照方法</text>
+<text x="1314" y="224" fill="#006e67" font-size="18" font-weight="400" text-anchor="middle">—</text>
+<text x="49" y="291" fill="#384e9e" font-size="19" font-weight="670" text-anchor="start">R2</text>
+<text x="122" y="291" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">合并计票</text>
+<text x="420" y="291" fill="#384e9e" font-size="19" font-weight="500" text-anchor="middle">0.56414</text>
+<text x="564" y="291" fill="#384e9e" font-size="19" font-weight="500" text-anchor="middle">164</text>
+<text x="714" y="291" fill="#384e9e" font-size="19" font-weight="500" text-anchor="middle">739</text>
+<line x1="1042.1961140228418" y1="285" x2="1118.8672560861353" y2="285" stroke="#384e9e" stroke-width="2.3" />
+<line x1="1042.1961140228418" y1="279" x2="1042.1961140228418" y2="291" stroke="#384e9e" stroke-width="1.8" />
+<line x1="1118.8672560861353" y1="279" x2="1118.8672560861353" y2="291" stroke="#384e9e" stroke-width="1.8" />
+<circle cx="1080.8519287452064" cy="285" r="5.5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="1314" y="291" fill="#384e9e" font-size="19" font-weight="400" text-anchor="middle">+0.00323</text>
+<text x="49" y="358" fill="#384e9e" font-size="19" font-weight="670" text-anchor="start">P</text>
+<text x="122" y="358" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">执行通过</text>
+<text x="420" y="358" fill="#384e9e" font-size="19" font-weight="500" text-anchor="middle">0.55924</text>
+<text x="564" y="358" fill="#384e9e" font-size="19" font-weight="500" text-anchor="middle">164</text>
+<text x="714" y="358" fill="#384e9e" font-size="19" font-weight="500" text-anchor="middle">760</text>
+<line x1="1070.7311319128005" y1="352" x2="1179.72432893606" y2="352" stroke="#384e9e" stroke-width="2.3" />
+<line x1="1070.7311319128005" y1="346" x2="1070.7311319128005" y2="358" stroke="#384e9e" stroke-width="1.8" />
+<line x1="1179.72432893606" y1="346" x2="1179.72432893606" y2="358" stroke="#384e9e" stroke-width="1.8" />
+<circle cx="1119.3130849664776" cy="352" r="5.5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="1314" y="358" fill="#384e9e" font-size="19" font-weight="400" text-anchor="middle">+0.00813</text>
+<text x="49" y="425" fill="#384e9e" font-size="19" font-weight="670" text-anchor="start">C</text>
+<text x="122" y="425" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">通过后的正确性</text>
+<text x="420" y="425" fill="#384e9e" font-size="19" font-weight="500" text-anchor="middle">0.57847</text>
+<text x="564" y="425" fill="#384e9e" font-size="19" font-weight="500" text-anchor="middle">168</text>
+<text x="714" y="425" fill="#384e9e" font-size="19" font-weight="500" text-anchor="middle">707</text>
+<line x1="847.6238776088354" y1="419" x2="1083.842913190796" y2="419" stroke="#384e9e" stroke-width="2.3" />
+<line x1="847.6238776088354" y1="413" x2="847.6238776088354" y2="425" stroke="#384e9e" stroke-width="1.8" />
+<line x1="1083.842913190796" y1="413" x2="1083.842913190796" y2="425" stroke="#384e9e" stroke-width="1.8" />
+<circle cx="968.3602168121604" cy="419" r="5.5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="1314" y="425" fill="#384e9e" font-size="19" font-weight="400" text-anchor="middle">-0.01110</text>
+<text x="49" y="492" fill="#384e9e" font-size="19" font-weight="670" text-anchor="start">U</text>
+<text x="122" y="492" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">全部已知正负项</text>
+<text x="420" y="492" fill="#384e9e" font-size="19" font-weight="500" text-anchor="middle">0.56380</text>
+<text x="564" y="492" fill="#384e9e" font-size="19" font-weight="500" text-anchor="middle">165</text>
+<text x="714" y="492" fill="#384e9e" font-size="19" font-weight="500" text-anchor="middle">745</text>
+<line x1="1044.7441174164787" y1="486" x2="1121.9163739118721" y2="486" stroke="#384e9e" stroke-width="2.3" />
+<line x1="1044.7441174164787" y1="480" x2="1044.7441174164787" y2="492" stroke="#384e9e" stroke-width="1.8" />
+<line x1="1121.9163739118721" y1="480" x2="1121.9163739118721" y2="492" stroke="#384e9e" stroke-width="1.8" />
+<circle cx="1083.4945953641993" cy="486" r="5.5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="1314" y="492" fill="#384e9e" font-size="19" font-weight="400" text-anchor="middle">+0.00357</text>
+<text x="49" y="559" fill="#384e9e" font-size="19" font-weight="670" text-anchor="start">HP</text>
+<text x="122" y="559" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">联合，仅位置及风险</text>
+<text x="420" y="559" fill="#384e9e" font-size="19" font-weight="500" text-anchor="middle">0.56819</text>
+<text x="564" y="559" fill="#384e9e" font-size="19" font-weight="500" text-anchor="middle">168</text>
+<text x="714" y="559" fill="#384e9e" font-size="19" font-weight="500" text-anchor="middle">715</text>
+<line x1="1009.9050898061129" y1="553" x2="1086.430369599294" y2="553" stroke="#384e9e" stroke-width="2.3" />
+<line x1="1009.9050898061129" y1="547" x2="1009.9050898061129" y2="559" stroke="#384e9e" stroke-width="1.8" />
+<line x1="1086.430369599294" y1="547" x2="1086.430369599294" y2="559" stroke="#384e9e" stroke-width="1.8" />
+<circle cx="1049.0854803114999" cy="553" r="5.5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="1314" y="559" fill="#384e9e" font-size="19" font-weight="400" text-anchor="middle">-0.00082</text>
+<line x1="38" y1="640" x2="1391" y2="640" stroke="#17324a" stroke-width="1.6" />
+<text x="40" y="678" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">失败前项指从开始验证到首个已知正确补丁之前，编译或测试失败的候选总数。前十命中按全部分配缺陷计。</text>
+<text x="40" y="714" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">圆点与线段为 H 减对照的均值差和 95% 缺陷配对重抽样区间。仅改变首轮顺序，后续轮次保持 R2。</text>
+</g></svg>
