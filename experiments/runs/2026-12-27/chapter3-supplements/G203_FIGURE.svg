@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="728" viewBox="0 0 1440 728" role="img" aria-labelledby="title desc"><title id="title">同一生成模型三种配置下的首中排名与前十配对差</title><desc id="desc">Defects4J 公开候选的十位置分轮 P10D 减各对照。标出平均差和缺陷配对重抽样的 95% 区间。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="40" y="50" fill="#17324a" font-size="31" font-weight="700" text-anchor="start">同一生成模型的三种配置下，十位置分轮与对照的配对差</text>
+<text x="41" y="97" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">Defects4J    /    DeepSeek-Coder-6.7B    /    488 个分配缺陷    /    12,338 条候选    /    171 个含正确补丁的缺陷</text>
+<line x1="40" y1="128" x2="1400" y2="128" stroke="#17324a" stroke-width="1.6" />
+<text x="48" y="170" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">对照</text>
+<text x="160" y="170" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">排序方法</text>
+<rect x="39" y="190" width="1360" height="54" fill="#f2f6f8"/>
+<text x="48" y="224" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">P1D</text>
+<text x="155" y="224" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">末位分轮</text>
+<text x="48" y="282" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">P0D</text>
+<text x="155" y="282" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">静态方向分轮</text>
+<rect x="39" y="306" width="1360" height="54" fill="#f2f6f8"/>
+<text x="48" y="340" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">PSD</text>
+<text x="155" y="340" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">基础特征分轮</text>
+<text x="48" y="398" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">TD</text>
+<text x="155" y="398" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">词元投票分轮</text>
+<rect x="39" y="422" width="1360" height="54" fill="#f2f6f8"/>
+<text x="48" y="456" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">I0</text>
+<text x="155" y="456" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">原串倒数名次</text>
+<text x="48" y="514" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">R0</text>
+<text x="155" y="514" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">原串平滑名次</text>
+<text x="535.5" y="170" fill="#17324a" font-size="20" font-weight="700" text-anchor="middle">首中 MRR 差</text>
+<line x1="352" y1="190" x2="352" y2="535" stroke="#d1dde5" stroke-width="1" />
+<text x="352" y="570" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">-0.030</text>
+<line x1="413.1666666666667" y1="190" x2="413.1666666666667" y2="535" stroke="#d1dde5" stroke-width="1" />
+<text x="413.1666666666667" y="570" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">-0.015</text>
+<line x1="474.3333333333333" y1="190" x2="474.3333333333333" y2="535" stroke="#536b7f" stroke-width="1.9" stroke-dasharray="5 5"/>
+<text x="474.3333333333333" y="570" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.000</text>
+<line x1="535.5" y1="190" x2="535.5" y2="535" stroke="#d1dde5" stroke-width="1" />
+<text x="535.5" y="570" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.015</text>
+<line x1="596.6666666666666" y1="190" x2="596.6666666666666" y2="535" stroke="#d1dde5" stroke-width="1" />
+<text x="596.6666666666666" y="570" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.030</text>
+<line x1="657.8333333333333" y1="190" x2="657.8333333333333" y2="535" stroke="#d1dde5" stroke-width="1" />
+<text x="657.8333333333333" y="570" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.045</text>
+<line x1="719" y1="190" x2="719" y2="535" stroke="#d1dde5" stroke-width="1" />
+<text x="719" y="570" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.060</text>
+<line x1="391.35940757283663" y1="217" x2="472.50188212095645" y2="217" stroke="#a45932" stroke-width="2.4" />
+<line x1="391.35940757283663" y1="210" x2="391.35940757283663" y2="224" stroke="#a45932" stroke-width="2" />
+<line x1="472.50188212095645" y1="210" x2="472.50188212095645" y2="224" stroke="#a45932" stroke-width="2" />
+<circle cx="436.0370927466152" cy="217" r="6" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="833" y="224" fill="#a45932" font-size="20" font-weight="600" text-anchor="end">-0.00939</text>
+<line x1="454.57637639345836" y1="275" x2="480.598286131255" y2="275" stroke="#a45932" stroke-width="2.4" />
+<line x1="454.57637639345836" y1="268" x2="454.57637639345836" y2="282" stroke="#a45932" stroke-width="2" />
+<line x1="480.598286131255" y1="268" x2="480.598286131255" y2="282" stroke="#a45932" stroke-width="2" />
+<circle cx="467.9483960422811" cy="275" r="6" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="833" y="282" fill="#a45932" font-size="20" font-weight="600" text-anchor="end">-0.00157</text>
+<line x1="451.5667490324091" y1="333" x2="480.0718231483339" y2="333" stroke="#a45932" stroke-width="2.4" />
+<line x1="451.5667490324091" y1="326" x2="451.5667490324091" y2="340" stroke="#a45932" stroke-width="2" />
+<line x1="480.0718231483339" y1="326" x2="480.0718231483339" y2="340" stroke="#a45932" stroke-width="2" />
+<circle cx="466.77972075323544" cy="333" r="6" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="833" y="340" fill="#a45932" font-size="20" font-weight="600" text-anchor="end">-0.00185</text>
+<line x1="426.00275512462514" y1="391" x2="499.01164616765493" y2="391" stroke="#a45932" stroke-width="2.4" />
+<line x1="426.00275512462514" y1="384" x2="426.00275512462514" y2="398" stroke="#a45932" stroke-width="2" />
+<line x1="499.01164616765493" y1="384" x2="499.01164616765493" y2="398" stroke="#a45932" stroke-width="2" />
+<circle cx="465.003089571809" cy="391" r="6" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="833" y="398" fill="#a45932" font-size="20" font-weight="600" text-anchor="end">-0.00229</text>
+<line x1="390.08343792058673" y1="449" x2="678.6088615834317" y2="449" stroke="#006e67" stroke-width="2.4" />
+<line x1="390.08343792058673" y1="442" x2="390.08343792058673" y2="456" stroke="#006e67" stroke-width="2" />
+<line x1="678.6088615834317" y1="442" x2="678.6088615834317" y2="456" stroke="#006e67" stroke-width="2" />
+<circle cx="536.9888102718655" cy="449" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="833" y="456" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">+0.01537</text>
+<line x1="445.2209452179699" y1="507" x2="707.380551154886" y2="507" stroke="#006e67" stroke-width="2.4" />
+<line x1="445.2209452179699" y1="500" x2="445.2209452179699" y2="514" stroke="#006e67" stroke-width="2" />
+<line x1="707.380551154886" y1="500" x2="707.380551154886" y2="514" stroke="#006e67" stroke-width="2" />
+<circle cx="575.947807559323" cy="507" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="833" y="514" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">+0.02492</text>
+<text x="1075" y="170" fill="#17324a" font-size="20" font-weight="700" text-anchor="middle">前十命中率差（百分点）</text>
+<line x1="893" y1="190" x2="893" y2="535" stroke="#d1dde5" stroke-width="1" />
+<text x="893" y="570" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">-2</text>
+<line x1="953.6666666666666" y1="190" x2="953.6666666666666" y2="535" stroke="#d1dde5" stroke-width="1" />
+<text x="953.6666666666666" y="570" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">-1</text>
+<line x1="1014.3333333333334" y1="190" x2="1014.3333333333334" y2="535" stroke="#536b7f" stroke-width="1.9" stroke-dasharray="5 5"/>
+<text x="1014.3333333333334" y="570" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<line x1="1075" y1="190" x2="1075" y2="535" stroke="#d1dde5" stroke-width="1" />
+<text x="1075" y="570" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">1</text>
+<line x1="1135.6666666666667" y1="190" x2="1135.6666666666667" y2="535" stroke="#d1dde5" stroke-width="1" />
+<text x="1135.6666666666667" y="570" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">2</text>
+<line x1="1196.3333333333333" y1="190" x2="1196.3333333333333" y2="535" stroke="#d1dde5" stroke-width="1" />
+<text x="1196.3333333333333" y="570" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">3</text>
+<line x1="1257" y1="190" x2="1257" y2="535" stroke="#d1dde5" stroke-width="1" />
+<text x="1257" y="570" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">4</text>
+<line x1="939.7431693989072" y1="217" x2="1064.0601092896175" y2="217" stroke="#a45932" stroke-width="2.4" />
+<line x1="939.7431693989072" y1="210" x2="939.7431693989072" y2="224" stroke="#a45932" stroke-width="2" />
+<line x1="1064.0601092896175" y1="210" x2="1064.0601092896175" y2="224" stroke="#a45932" stroke-width="2" />
+<circle cx="1001.9016393442623" cy="217" r="6" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="1371" y="224" fill="#a45932" font-size="20" font-weight="600" text-anchor="end">-0.205</text>
+<line x1="939.7431693989072" y1="275" x2="1039.1967213114754" y2="275" stroke="#a45932" stroke-width="2.4" />
+<line x1="939.7431693989072" y1="268" x2="939.7431693989072" y2="282" stroke="#a45932" stroke-width="2" />
+<line x1="1039.1967213114754" y1="268" x2="1039.1967213114754" y2="282" stroke="#a45932" stroke-width="2" />
+<circle cx="989.4699453551912" cy="275" r="6" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="1371" y="282" fill="#a45932" font-size="20" font-weight="600" text-anchor="end">-0.410</text>
+<line x1="939.7431693989072" y1="333" x2="1039.1967213114754" y2="333" stroke="#a45932" stroke-width="2.4" />
+<line x1="939.7431693989072" y1="326" x2="939.7431693989072" y2="340" stroke="#a45932" stroke-width="2" />
+<line x1="1039.1967213114754" y1="326" x2="1039.1967213114754" y2="340" stroke="#a45932" stroke-width="2" />
+<circle cx="989.4699453551912" cy="333" r="6" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="1371" y="340" fill="#a45932" font-size="20" font-weight="600" text-anchor="end">-0.410</text>
+<line x1="939.7431693989072" y1="391" x2="1064.0601092896175" y2="391" stroke="#a45932" stroke-width="2.4" />
+<line x1="939.7431693989072" y1="384" x2="939.7431693989072" y2="398" stroke="#a45932" stroke-width="2" />
+<line x1="1064.0601092896175" y1="384" x2="1064.0601092896175" y2="398" stroke="#a45932" stroke-width="2" />
+<circle cx="1001.9016393442623" cy="391" r="6" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="1371" y="398" fill="#a45932" font-size="20" font-weight="600" text-anchor="end">-0.205</text>
+<line x1="977.0382513661202" y1="449" x2="1200.808743169399" y2="449" stroke="#006e67" stroke-width="2.4" />
+<line x1="977.0382513661202" y1="442" x2="977.0382513661202" y2="456" stroke="#006e67" stroke-width="2" />
+<line x1="1200.808743169399" y1="442" x2="1200.808743169399" y2="456" stroke="#006e67" stroke-width="2" />
+<circle cx="1088.9234972677596" cy="449" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1371" y="456" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">+1.230</text>
+<line x1="977.0382513661202" y1="507" x2="1188.3770491803277" y2="507" stroke="#006e67" stroke-width="2.4" />
+<line x1="977.0382513661202" y1="500" x2="977.0382513661202" y2="514" stroke="#006e67" stroke-width="2" />
+<line x1="1188.3770491803277" y1="500" x2="1188.3770491803277" y2="514" stroke="#006e67" stroke-width="2" />
+<circle cx="1076.4918032786886" cy="507" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1371" y="514" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">+1.025</text>
+<line x1="40" y1="604" x2="1400" y2="604" stroke="#17324a" stroke-width="1.6" />
+<text x="42" y="645" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">每行取 P10D 减去对应对照。点为平均差，线为缺陷配对重抽样 10,000 次得到的 95% 区间，竖虚线标记零。</text>
+<text x="42" y="689" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">首中 MRR 对 171 个含正确项的缺陷计算，前十命中率按 488 个分配计算。各排序的前十合计检查 4,780 个位置。</text>
+</g></svg>
