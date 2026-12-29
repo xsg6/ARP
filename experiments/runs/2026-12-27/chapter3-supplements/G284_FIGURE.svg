@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="969" viewBox="0 0 1400 969" role="img" aria-labelledby="title desc"><title id="title">候选补丁首轮覆盖与原有次序保留</title><desc id="desc">同一风险层内，将各组首项移到前部，后面的候选保持原有相对顺序。展示同一批已知正确项上的条件 MRR、首位和前十。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="45" y="53" fill="#17324a" font-size="30" font-weight="700" text-anchor="start">优先覆盖不同修改，同时尽量保留原排序</text>
+<text x="46" y="94" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">A    同一风险层内的六条示意候选。字母表示修改组，数字表示组内先后。</text>
+<text x="46" y="152" fill="#17324a" font-size="19" font-weight="600" text-anchor="start">基础排序</text>
+<text x="46" y="315" fill="#17324a" font-size="19" font-weight="600" text-anchor="start">首轮覆盖后</text>
+<line x1="384" y1="177" x2="622" y2="276" stroke="#384e9e" stroke-width="2.5" />
+<line x1="503" y1="177" x2="741" y2="276" stroke="#384e9e" stroke-width="2.5" />
+<line x1="741" y1="177" x2="860" y2="276" stroke="#384e9e" stroke-width="2.5" />
+<line x1="265" y1="177" x2="265" y2="276" stroke="#006e67" stroke-width="2.5" />
+<line x1="622" y1="177" x2="384" y2="276" stroke="#006e67" stroke-width="2.5" />
+<line x1="860" y1="177" x2="503" y2="276" stroke="#006e67" stroke-width="2.5" />
+<rect x="220" y="120" width="90" height="50" fill="#deefeb"/>
+<text x="265" y="153" fill="#006e67" font-size="21" font-weight="600" text-anchor="middle">A1</text>
+<rect x="220" y="282" width="90" height="50" fill="#deefeb"/>
+<text x="265" y="315" fill="#006e67" font-size="21" font-weight="600" text-anchor="middle">A1</text>
+<rect x="339" y="120" width="90" height="50" fill="#e9edf9"/>
+<text x="384" y="153" fill="#384e9e" font-size="21" font-weight="600" text-anchor="middle">A2</text>
+<rect x="339" y="282" width="90" height="50" fill="#deefeb"/>
+<text x="384" y="315" fill="#006e67" font-size="21" font-weight="600" text-anchor="middle">B1</text>
+<rect x="458" y="120" width="90" height="50" fill="#e9edf9"/>
+<text x="503" y="153" fill="#384e9e" font-size="21" font-weight="600" text-anchor="middle">A3</text>
+<rect x="458" y="282" width="90" height="50" fill="#deefeb"/>
+<text x="503" y="315" fill="#006e67" font-size="21" font-weight="600" text-anchor="middle">C1</text>
+<rect x="577" y="120" width="90" height="50" fill="#deefeb"/>
+<text x="622" y="153" fill="#006e67" font-size="21" font-weight="600" text-anchor="middle">B1</text>
+<rect x="577" y="282" width="90" height="50" fill="#e9edf9"/>
+<text x="622" y="315" fill="#384e9e" font-size="21" font-weight="600" text-anchor="middle">A2</text>
+<rect x="696" y="120" width="90" height="50" fill="#e9edf9"/>
+<text x="741" y="153" fill="#384e9e" font-size="21" font-weight="600" text-anchor="middle">B2</text>
+<rect x="696" y="282" width="90" height="50" fill="#e9edf9"/>
+<text x="741" y="315" fill="#384e9e" font-size="21" font-weight="600" text-anchor="middle">A3</text>
+<rect x="815" y="120" width="90" height="50" fill="#deefeb"/>
+<text x="860" y="153" fill="#006e67" font-size="21" font-weight="600" text-anchor="middle">C1</text>
+<rect x="815" y="282" width="90" height="50" fill="#e9edf9"/>
+<text x="860" y="315" fill="#384e9e" font-size="21" font-weight="600" text-anchor="middle">B2</text>
+<line x1="562" y1="277" x2="562" y2="346" stroke="#17324a" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="380" y="368" fill="#006e67" font-size="17" font-weight="600" text-anchor="middle">各组第一条，保持原序</text>
+<text x="741" y="368" fill="#384e9e" font-size="17" font-weight="600" text-anchor="middle">同组其余项，保持原序</text>
+<rect x="983" y="124" width="370" height="249" fill="#f2f6f8"/>
+<text x="1009" y="165" fill="#17324a" font-size="20" font-weight="600" text-anchor="start">前 3 个名额</text>
+<text x="1009" y="206" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">覆盖组数从 1 增至 3</text>
+<text x="1009" y="244" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">首条位置为 1、4、6</text>
+<text x="1009" y="282" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">最少改变的候选对数</text>
+<text x="1009" y="327" fill="#006e67" font-size="20" font-weight="600" text-anchor="start">(1−1) + (4−2) + (6−3) = 5</text>
+<line x1="45" y1="402" x2="1354" y2="402" stroke="#d1dde5" stroke-width="1" />
+<text x="46" y="448" fill="#17324a" font-size="23" font-weight="700" text-anchor="start">B    Defects4J 同池比较</text>
+<text x="46" y="485" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">条件 MRR 按 197 个有已知正确补丁的缺陷计算。首位与前十为 488 个已分配缺陷中的命中数。</text>
+<text x="429" y="536" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0.50</text>
+<line x1="429" y1="552" x2="429" y2="864" stroke="#d1dde5" stroke-width="1" />
+<text x="547.0000000000001" y="536" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0.52</text>
+<line x1="547.0000000000001" y1="552" x2="547.0000000000001" y2="864" stroke="#d1dde5" stroke-width="1" />
+<text x="665.0000000000002" y="536" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0.54</text>
+<line x1="665.0000000000002" y1="552" x2="665.0000000000002" y2="864" stroke="#d1dde5" stroke-width="1" />
+<text x="783.0000000000003" y="536" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0.56</text>
+<line x1="783.0000000000003" y1="552" x2="783.0000000000003" y2="864" stroke="#d1dde5" stroke-width="1" />
+<text x="900.9999999999998" y="536" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0.58</text>
+<line x1="900.9999999999998" y1="552" x2="900.9999999999998" y2="864" stroke="#d1dde5" stroke-width="1" />
+<text x="1018.9999999999999" y="536" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0.60</text>
+<line x1="1018.9999999999999" y1="552" x2="1018.9999999999999" y2="864" stroke="#d1dde5" stroke-width="1" />
+<text x="48" y="536" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">排序方法</text>
+<text x="1120" y="536" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">条件 MRR</text>
+<text x="1240" y="536" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">首位</text>
+<text x="1332" y="536" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">前十</text>
+<text x="49" y="585" fill="#17324a" font-size="18" font-weight="500" text-anchor="start">两模型票，直接排序</text>
+<line x1="429" y1="579" x2="569.7739999999999" y2="579" stroke="#384e9e" stroke-width="2" />
+<circle cx="569.7739999999999" cy="579" r="6.5" fill="#fff" stroke="#384e9e" stroke-width="2"/>
+<text x="1120" y="585" fill="#384e9e" font-size="18" font-weight="600" text-anchor="middle">0.52386</text>
+<text x="1240" y="585" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">87</text>
+<text x="1332" y="585" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">148</text>
+<text x="49" y="636" fill="#006e67" font-size="18" font-weight="700" text-anchor="start">两模型票，先覆盖一轮</text>
+<line x1="429" y1="630" x2="807.6029999999997" y2="630" stroke="#006e67" stroke-width="2" />
+<circle cx="807.6029999999997" cy="630" r="6.5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1120" y="636" fill="#006e67" font-size="18" font-weight="600" text-anchor="middle">0.56417</text>
+<text x="1240" y="636" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">87</text>
+<text x="1332" y="636" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">164</text>
+<text x="49" y="687" fill="#17324a" font-size="18" font-weight="500" text-anchor="start">两模型票，持续分轮</text>
+<line x1="429" y1="681" x2="807.4259999999999" y2="681" stroke="#384e9e" stroke-width="2" />
+<circle cx="807.4259999999999" cy="681" r="6.5" fill="#fff" stroke="#384e9e" stroke-width="2"/>
+<text x="1120" y="687" fill="#384e9e" font-size="18" font-weight="600" text-anchor="middle">0.56414</text>
+<text x="1240" y="687" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">87</text>
+<text x="1332" y="687" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">164</text>
+<text x="49" y="738" fill="#17324a" font-size="18" font-weight="500" text-anchor="start">十位置重读后分轮</text>
+<line x1="429" y1="732" x2="707.8930000000003" y2="732" stroke="#a45932" stroke-width="2" />
+<circle cx="707.8930000000003" cy="732" r="6.5" fill="#fff" stroke="#a45932" stroke-width="2"/>
+<text x="1120" y="738" fill="#a45932" font-size="18" font-weight="600" text-anchor="middle">0.54727</text>
+<text x="1240" y="738" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">79</text>
+<text x="1332" y="738" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">166</text>
+<text x="49" y="789" fill="#17324a" font-size="18" font-weight="500" text-anchor="start">末位重读后分轮</text>
+<line x1="429" y1="783" x2="783.5309999999998" y2="783" stroke="#a45932" stroke-width="2" />
+<circle cx="783.5309999999998" cy="783" r="6.5" fill="#fff" stroke="#a45932" stroke-width="2"/>
+<text x="1120" y="789" fill="#a45932" font-size="18" font-weight="600" text-anchor="middle">0.56009</text>
+<text x="1240" y="789" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">81</text>
+<text x="1332" y="789" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">165</text>
+<text x="49" y="840" fill="#17324a" font-size="18" font-weight="500" text-anchor="start">27 维轻量重排</text>
+<line x1="429" y1="834" x2="891.9730000000002" y2="834" stroke="#384e9e" stroke-width="2" />
+<circle cx="891.9730000000002" cy="834" r="6.5" fill="#fff" stroke="#384e9e" stroke-width="2"/>
+<text x="1120" y="840" fill="#384e9e" font-size="18" font-weight="600" text-anchor="middle">0.57847</text>
+<text x="1240" y="840" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">89</text>
+<text x="1332" y="840" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">168</text>
+<line x1="44" y1="887" x2="1354" y2="887" stroke="#d1dde5" stroke-width="1" />
+<text x="46" y="929" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">横轴从 0.50 开始。图 A 只说明排序规则。下方点图依据 G274、G283 的同池开发结果。</text>
+<text x="1350" y="929" fill="#536b7f" font-size="16" font-weight="500" text-anchor="end">G284</text>
+</g></svg>
