@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="902" viewBox="0 0 1440 902" role="img" aria-labelledby="title desc"><title id="title">Java 词元分组和空白规范化分组的比较</title><desc id="desc">固定基础排序和保留策略，两种分组都先取代表再按原序补齐。按缺陷或任务计算条件 MRR 的配对均值差和自助区间。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="42" y="54" fill="#17324a" font-size="30" font-weight="700" text-anchor="start">Java 词元分组与空白规范化分组的差别</text>
+<text x="43" y="96" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">两种方法均先覆盖一轮，再按原序补齐。横线为 95% 配对自助区间，正值表示词元分组的首个正确项更靠前。</text>
+<text x="579" y="151" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">-0.06</text>
+<line x1="579" y1="165" x2="579" y2="802" stroke="#d1dde5" stroke-width="1" />
+<text x="688" y="151" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">-0.03</text>
+<line x1="688" y1="165" x2="688" y2="802" stroke="#d1dde5" stroke-width="1" />
+<text x="797" y="151" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0.00</text>
+<line x1="797" y1="165" x2="797" y2="802" stroke="#17324a" stroke-width="1.5" />
+<text x="906" y="151" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.03</text>
+<line x1="906" y1="165" x2="906" y2="802" stroke="#d1dde5" stroke-width="1" />
+<text x="1015" y="151" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.06</text>
+<line x1="1015" y1="165" x2="1015" y2="802" stroke="#d1dde5" stroke-width="1" />
+<text x="44" y="150" fill="#536b7f" font-size="17" font-weight="500" text-anchor="start">基础次序</text>
+<text x="312" y="150" fill="#536b7f" font-size="17" font-weight="500" text-anchor="middle">空白组 MRR</text>
+<text x="474" y="150" fill="#536b7f" font-size="17" font-weight="500" text-anchor="middle">词元组 MRR</text>
+<text x="1197" y="150" fill="#536b7f" font-size="17" font-weight="500" text-anchor="middle">差与 95% 区间</text>
+<rect x="41" y="178" width="1356" height="43" fill="#f2f6f8"/>
+<text x="52" y="207" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">Defects4J     ·     197 个有目标的缺陷或任务</text>
+<text x="44" y="263" fill="#17324a" font-size="18" font-weight="500" text-anchor="start">分层后交错</text>
+<text x="312" y="263" fill="#536b7f" font-size="18" font-weight="400" text-anchor="middle">0.52483</text>
+<text x="474" y="263" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">0.52884</text>
+<line x1="779.9611025043451" y1="257" x2="839.0166811461172" y2="257" stroke="#006e67" stroke-width="3" />
+<line x1="779.9611025043451" y1="251" x2="779.9611025043451" y2="263" stroke="#006e67" stroke-width="1.9" />
+<line x1="839.0166811461172" y1="251" x2="839.0166811461172" y2="263" stroke="#006e67" stroke-width="1.9" />
+<circle cx="811.5677524499014" cy="257" r="6" fill="#fff" stroke="#006e67" stroke-width="2"/>
+<text x="1197" y="263" fill="#006e67" font-size="17" font-weight="600" text-anchor="middle">+0.0040    [-0.0047,  +0.0116]</text>
+<text x="44" y="315" fill="#17324a" font-size="18" font-weight="500" text-anchor="start">原串名次票</text>
+<text x="312" y="315" fill="#536b7f" font-size="18" font-weight="400" text-anchor="middle">0.51846</text>
+<text x="474" y="315" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">0.52499</text>
+<line x1="795.3854064292314" y1="309" x2="844.1317977681406" y2="309" stroke="#384e9e" stroke-width="3" />
+<line x1="795.3854064292314" y1="303" x2="795.3854064292314" y2="315" stroke="#384e9e" stroke-width="1.9" />
+<line x1="844.1317977681406" y1="303" x2="844.1317977681406" y2="315" stroke="#384e9e" stroke-width="1.9" />
+<circle cx="820.739575349467" cy="309" r="6" fill="#fff" stroke="#384e9e" stroke-width="2"/>
+<text x="1197" y="315" fill="#384e9e" font-size="17" font-weight="600" text-anchor="middle">+0.0065    [-0.0004,  +0.0130]</text>
+<text x="44" y="367" fill="#17324a" font-size="18" font-weight="500" text-anchor="start">词元组名次票</text>
+<text x="312" y="367" fill="#536b7f" font-size="18" font-weight="400" text-anchor="middle">0.53620</text>
+<text x="474" y="367" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">0.56417</text>
+<line x1="855.538070601061" y1="361" x2="941.2680072339476" y2="361" stroke="#384e9e" stroke-width="3" />
+<line x1="855.538070601061" y1="355" x2="855.538070601061" y2="367" stroke="#384e9e" stroke-width="1.9" />
+<line x1="941.2680072339476" y1="355" x2="941.2680072339476" y2="367" stroke="#384e9e" stroke-width="1.9" />
+<circle cx="898.6296743512867" cy="361" r="6" fill="#fff" stroke="#384e9e" stroke-width="2"/>
+<text x="1197" y="367" fill="#384e9e" font-size="17" font-weight="600" text-anchor="middle">+0.0280    [+0.0161,  +0.0397]</text>
+<rect x="41" y="390" width="1356" height="43" fill="#f2f6f8"/>
+<text x="52" y="419" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">GitBug-Java     ·     23 个有目标的缺陷或任务</text>
+<text x="44" y="475" fill="#17324a" font-size="18" font-weight="500" text-anchor="start">分层后交错</text>
+<text x="312" y="475" fill="#536b7f" font-size="18" font-weight="400" text-anchor="middle">0.54813</text>
+<text x="474" y="475" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">0.55211</text>
+<line x1="792.085346215781" y1="469" x2="838.7494824016563" y2="469" stroke="#384e9e" stroke-width="3" />
+<line x1="792.085346215781" y1="463" x2="792.085346215781" y2="475" stroke="#384e9e" stroke-width="1.9" />
+<line x1="838.7494824016563" y1="463" x2="838.7494824016563" y2="475" stroke="#384e9e" stroke-width="1.9" />
+<circle cx="811.4681389463998" cy="469" r="6" fill="#fff" stroke="#384e9e" stroke-width="2"/>
+<text x="1197" y="475" fill="#384e9e" font-size="17" font-weight="600" text-anchor="middle">+0.0040    [-0.0014,  +0.0115]</text>
+<text x="44" y="527" fill="#17324a" font-size="18" font-weight="500" text-anchor="start">原串名次票</text>
+<text x="312" y="527" fill="#536b7f" font-size="18" font-weight="400" text-anchor="middle">0.49589</text>
+<text x="474" y="527" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">0.50028</text>
+<line x1="792.085346215781" y1="521" x2="847.024154589372" y2="521" stroke="#384e9e" stroke-width="3" />
+<line x1="792.085346215781" y1="515" x2="792.085346215781" y2="527" stroke="#384e9e" stroke-width="1.9" />
+<line x1="847.024154589372" y1="515" x2="847.024154589372" y2="527" stroke="#384e9e" stroke-width="1.9" />
+<circle cx="812.9726247987118" cy="521" r="6" fill="#fff" stroke="#384e9e" stroke-width="2"/>
+<text x="1197" y="527" fill="#384e9e" font-size="17" font-weight="600" text-anchor="middle">+0.0044    [-0.0014,  +0.0138]</text>
+<text x="44" y="579" fill="#17324a" font-size="18" font-weight="500" text-anchor="start">词元组名次票</text>
+<text x="312" y="579" fill="#536b7f" font-size="18" font-weight="400" text-anchor="middle">0.52969</text>
+<text x="474" y="579" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">0.53681</text>
+<line x1="762.7729468599034" y1="573" x2="886.2034736599954" y2="573" stroke="#384e9e" stroke-width="3" />
+<line x1="762.7729468599034" y1="567" x2="762.7729468599034" y2="579" stroke="#384e9e" stroke-width="1.9" />
+<line x1="886.2034736599954" y1="567" x2="886.2034736599954" y2="579" stroke="#384e9e" stroke-width="1.9" />
+<circle cx="822.8479027681926" cy="573" r="6" fill="#fff" stroke="#384e9e" stroke-width="2"/>
+<text x="1197" y="579" fill="#384e9e" font-size="17" font-weight="600" text-anchor="middle">+0.0071    [-0.0094,  +0.0246]</text>
+<rect x="41" y="602" width="1356" height="43" fill="#f2f6f8"/>
+<text x="52" y="631" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">HumanEval-Java     ·     139 个有目标的缺陷或任务</text>
+<text x="44" y="687" fill="#17324a" font-size="18" font-weight="500" text-anchor="start">分层后交错</text>
+<text x="312" y="687" fill="#536b7f" font-size="18" font-weight="400" text-anchor="middle">0.56996</text>
+<text x="474" y="687" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">0.56360</text>
+<line x1="726.8746550633476" y1="681" x2="812.1940140660034" y2="681" stroke="#384e9e" stroke-width="3" />
+<line x1="726.8746550633476" y1="675" x2="726.8746550633476" y2="687" stroke="#384e9e" stroke-width="1.9" />
+<line x1="812.1940140660034" y1="675" x2="812.1940140660034" y2="687" stroke="#384e9e" stroke-width="1.9" />
+<circle cx="773.8685323306062" cy="681" r="6" fill="#fff" stroke="#384e9e" stroke-width="2"/>
+<text x="1197" y="687" fill="#384e9e" font-size="17" font-weight="600" text-anchor="middle">-0.0064    [-0.0193,  +0.0042]</text>
+<text x="44" y="739" fill="#17324a" font-size="18" font-weight="500" text-anchor="start">原串名次票</text>
+<text x="312" y="739" fill="#536b7f" font-size="18" font-weight="400" text-anchor="middle">0.66043</text>
+<text x="474" y="739" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">0.66167</text>
+<line x1="769.3819633566271" y1="733" x2="827.1827990820797" y2="733" stroke="#384e9e" stroke-width="3" />
+<line x1="769.3819633566271" y1="727" x2="769.3819633566271" y2="739" stroke="#384e9e" stroke-width="1.9" />
+<line x1="827.1827990820797" y1="727" x2="827.1827990820797" y2="739" stroke="#384e9e" stroke-width="1.9" />
+<circle cx="801.5268884961565" cy="733" r="6" fill="#fff" stroke="#384e9e" stroke-width="2"/>
+<text x="1197" y="739" fill="#384e9e" font-size="17" font-weight="600" text-anchor="middle">+0.0012    [-0.0076,  +0.0083]</text>
+<text x="44" y="791" fill="#17324a" font-size="18" font-weight="500" text-anchor="start">词元组名次票</text>
+<text x="312" y="791" fill="#536b7f" font-size="18" font-weight="400" text-anchor="middle">0.62533</text>
+<text x="474" y="791" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">0.65286</text>
+<line x1="835.9382889678233" y1="785" x2="957.435143276623" y2="785" stroke="#384e9e" stroke-width="3" />
+<line x1="835.9382889678233" y1="779" x2="835.9382889678233" y2="791" stroke="#384e9e" stroke-width="1.9" />
+<line x1="957.435143276623" y1="779" x2="957.435143276623" y2="791" stroke="#384e9e" stroke-width="1.9" />
+<circle cx="897.0496541523944" cy="785" r="6" fill="#fff" stroke="#384e9e" stroke-width="2"/>
+<text x="1197" y="791" fill="#384e9e" font-size="17" font-weight="600" text-anchor="middle">+0.0275    [+0.0107,  +0.0442]</text>
+<line x1="42" y1="820" x2="1397" y2="820" stroke="#d1dde5" stroke-width="1" />
+<text x="44" y="863" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">空白分组借用 T5APR 的规范化规则。每个点均在同一批候选、同一风险分层和基础次序下比较。</text>
+<text x="1396" y="863" fill="#536b7f" font-size="16" font-weight="400" text-anchor="end">G287</text>
+</g></svg>
