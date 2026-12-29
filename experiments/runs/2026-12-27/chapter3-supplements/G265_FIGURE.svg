@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1470" height="800" viewBox="0 0 1470 800" role="img" aria-labelledby="title desc"><title id="title">不同生成来源中分轮验证的作用</title><desc id="desc">Defects4J。相同风险层和发布顺序下，比较分轮前后首个正确项的平均倒数排名，并统计能被调整的缺陷数。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="38" y="53" fill="#17324a" font-size="34" font-weight="700" text-anchor="start">分轮能改变多少缺陷的首次命中位置</text>
+<text x="40" y="99" fill="#536b7f" font-size="22" font-weight="400" text-anchor="start">Defects4J   /   每行对应 488 个分配   /   同一候选池内比较   /   误差线为 95% 缺陷配对区间</text>
+<line x1="40" y1="128" x2="1430" y2="128" stroke="#17324a" stroke-width="1.5" />
+<text x="42" y="173" fill="#17324a" font-size="21" font-weight="700" text-anchor="start">生成配置</text>
+<text x="302" y="173" fill="#17324a" font-size="21" font-weight="700" text-anchor="start">A    顺序有变化的缺陷</text>
+<text x="698" y="173" fill="#17324a" font-size="21" font-weight="700" text-anchor="start">B    首中 MRR 差值</text>
+<text x="1288" y="173" fill="#17324a" font-size="20" font-weight="700" text-anchor="middle">提前 / 不变 / 退后</text>
+<rect x="40" y="201" width="1390" height="58" fill="#f2f6f8"/>
+<rect x="40" y="331" width="1390" height="58" fill="#f2f6f8"/>
+<rect x="40" y="479" width="1390" height="58" fill="#f2f6f8"/>
+<line x1="304" y1="199" x2="304" y2="602" stroke="#d1dde5" stroke-width="1" />
+<text x="304" y="633" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<line x1="365" y1="199" x2="365" y2="602" stroke="#d1dde5" stroke-width="1" />
+<text x="365" y="633" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">122</text>
+<line x1="426" y1="199" x2="426" y2="602" stroke="#d1dde5" stroke-width="1" />
+<text x="426" y="633" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">244</text>
+<line x1="487" y1="199" x2="487" y2="602" stroke="#d1dde5" stroke-width="1" />
+<text x="487" y="633" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">366</text>
+<line x1="548" y1="199" x2="548" y2="602" stroke="#d1dde5" stroke-width="1" />
+<text x="548" y="633" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">488</text>
+<line x1="706" y1="199" x2="706" y2="602" stroke="#d1dde5" stroke-width="1" />
+<text x="706" y="633" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">-0.010</text>
+<line x1="773.6" y1="199" x2="773.6" y2="602" stroke="#d1dde5" stroke-width="1" />
+<text x="773.6" y="633" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">-0.005</text>
+<line x1="841.2" y1="199" x2="841.2" y2="602" stroke="#536b7f" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="841.2" y="633" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0.000</text>
+<line x1="908.8" y1="199" x2="908.8" y2="602" stroke="#d1dde5" stroke-width="1" />
+<text x="908.8" y="633" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.005</text>
+<line x1="976.4" y1="199" x2="976.4" y2="602" stroke="#d1dde5" stroke-width="1" />
+<text x="976.4" y="633" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.010</text>
+<line x1="1044" y1="199" x2="1044" y2="602" stroke="#d1dde5" stroke-width="1" />
+<text x="1044" y="633" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.015</text>
+<line x1="40" y1="467" x2="1430" y2="467" stroke="#d1dde5" stroke-width="2" />
+<text x="46" y="236" fill="#17324a" font-size="20" font-weight="500" text-anchor="start">RepairLLaMA</text>
+<rect x="304" y="222" width="244" height="16" fill="#e2eaf0"/>
+<rect x="304" y="222" width="67" height="16" fill="#384e9e"/>
+<text x="615" y="236" fill="#17324a" font-size="21" font-weight="650" text-anchor="end">134</text>
+<line x1="839.9705026455026" y1="230" x2="900.5511904761904" y2="230" stroke="#384e9e" stroke-width="2.4" />
+<line x1="839.9705026455026" y1="224" x2="839.9705026455026" y2="236" stroke="#384e9e" stroke-width="2" />
+<line x1="900.5511904761904" y1="224" x2="900.5511904761904" y2="236" stroke="#384e9e" stroke-width="2" />
+<circle cx="867.9136243386243" cy="230" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="1160" y="236" fill="#384e9e" font-size="20" font-weight="700" text-anchor="end">+0.0020</text>
+<text x="1290" y="236" fill="#17324a" font-size="20" font-weight="550" text-anchor="middle">6   /   137   /   1</text>
+<text x="46" y="301" fill="#17324a" font-size="20" font-weight="500" text-anchor="start">DeepSeek 全量微调</text>
+<rect x="304" y="287" width="244" height="16" fill="#e2eaf0"/>
+<rect x="304" y="287" width="87.5" height="16" fill="#384e9e"/>
+<text x="615" y="301" fill="#17324a" font-size="21" font-weight="650" text-anchor="end">175</text>
+<line x1="754.6929903835013" y1="295" x2="906.9515930946588" y2="295" stroke="#384e9e" stroke-width="2.4" />
+<line x1="754.6929903835013" y1="289" x2="754.6929903835013" y2="301" stroke="#384e9e" stroke-width="2" />
+<line x1="906.9515930946588" y1="289" x2="906.9515930946588" y2="301" stroke="#384e9e" stroke-width="2" />
+<circle cx="846.9175298343182" cy="295" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="1160" y="301" fill="#384e9e" font-size="20" font-weight="700" text-anchor="end">+0.0004</text>
+<text x="1290" y="301" fill="#17324a" font-size="20" font-weight="550" text-anchor="middle">12   /   124   /   1</text>
+<text x="46" y="366" fill="#17324a" font-size="20" font-weight="500" text-anchor="start">DeepSeek LoRA</text>
+<rect x="304" y="352" width="244" height="16" fill="#e2eaf0"/>
+<rect x="304" y="352" width="86.5" height="16" fill="#384e9e"/>
+<text x="615" y="366" fill="#17324a" font-size="21" font-weight="650" text-anchor="end">173</text>
+<line x1="847.2832395950506" y1="360" x2="903.8066741657293" y2="360" stroke="#006e67" stroke-width="2.4" />
+<line x1="847.2832395950506" y1="354" x2="847.2832395950506" y2="366" stroke="#006e67" stroke-width="2" />
+<line x1="903.8066741657293" y1="354" x2="903.8066741657293" y2="366" stroke="#006e67" stroke-width="2" />
+<circle cx="871.5317085364329" cy="360" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1160" y="366" fill="#006e67" font-size="20" font-weight="700" text-anchor="end">+0.0022</text>
+<text x="1290" y="366" fill="#17324a" font-size="20" font-weight="550" text-anchor="middle">5   /   122   /   0</text>
+<text x="46" y="431" fill="#17324a" font-size="20" font-weight="500" text-anchor="start">DeepSeek 基座</text>
+<rect x="304" y="417" width="244" height="16" fill="#e2eaf0"/>
+<rect x="304" y="417" width="85" height="16" fill="#384e9e"/>
+<text x="615" y="431" fill="#17324a" font-size="21" font-weight="650" text-anchor="end">170</text>
+<line x1="860.9063492063492" y1="425" x2="1011.1285714285714" y2="425" stroke="#006e67" stroke-width="2.4" />
+<line x1="860.9063492063492" y1="419" x2="860.9063492063492" y2="431" stroke="#006e67" stroke-width="2" />
+<line x1="1011.1285714285714" y1="419" x2="1011.1285714285714" y2="431" stroke="#006e67" stroke-width="2" />
+<circle cx="928.7952380952381" cy="425" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1160" y="431" fill="#006e67" font-size="20" font-weight="700" text-anchor="end">+0.0065</text>
+<text x="1290" y="431" fill="#17324a" font-size="20" font-weight="550" text-anchor="middle">11   /   92   /   1</text>
+<text x="46" y="514" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">三配置合并</text>
+<rect x="304" y="500" width="244" height="16" fill="#e2eaf0"/>
+<rect x="304" y="500" width="209" height="16" fill="#006e67"/>
+<text x="615" y="514" fill="#17324a" font-size="21" font-weight="650" text-anchor="end">418</text>
+<line x1="789.1939600123512" y1="508" x2="955.500855259141" y2="508" stroke="#384e9e" stroke-width="2.4" />
+<line x1="789.1939600123512" y1="502" x2="789.1939600123512" y2="514" stroke="#384e9e" stroke-width="2" />
+<line x1="955.500855259141" y1="502" x2="955.500855259141" y2="514" stroke="#384e9e" stroke-width="2" />
+<circle cx="880.5289984716197" cy="508" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="1160" y="514" fill="#384e9e" font-size="20" font-weight="700" text-anchor="end">+0.0029</text>
+<text x="1290" y="514" fill="#17324a" font-size="20" font-weight="550" text-anchor="middle">39   /   129   /   3</text>
+<text x="46" y="579" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">四配置合并</text>
+<rect x="304" y="565" width="244" height="16" fill="#e2eaf0"/>
+<rect x="304" y="565" width="234.5" height="16" fill="#006e67"/>
+<text x="615" y="579" fill="#17324a" font-size="21" font-weight="650" text-anchor="end">469</text>
+<line x1="802.9027200619548" y1="573" x2="1026.8303474831314" y2="573" stroke="#384e9e" stroke-width="2.4" />
+<line x1="802.9027200619548" y1="567" x2="802.9027200619548" y2="579" stroke="#384e9e" stroke-width="2" />
+<line x1="1026.8303474831314" y1="567" x2="1026.8303474831314" y2="579" stroke="#384e9e" stroke-width="2" />
+<circle cx="921.831638257836" cy="573" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="1160" y="579" fill="#384e9e" font-size="20" font-weight="700" text-anchor="end">+0.0060</text>
+<text x="1290" y="579" fill="#17324a" font-size="20" font-weight="550" text-anchor="middle">66   /   123   /   8</text>
+<line x1="40" y1="682" x2="1430" y2="682" stroke="#17324a" stroke-width="1.6" />
+<text x="42" y="724" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">A  比较完整排列。B  只统计含已知正确项的缺陷，正值表示先为不同词元组各分配一次机会后，首次命中更靠前。</text>
+<text x="42" y="766" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">三个 DeepSeek 配置按发布位置交错形成三配置池。四配置池按输入兼容性加入 RepairLLaMA，六行的缺陷有重合。</text>
+</g></svg>
