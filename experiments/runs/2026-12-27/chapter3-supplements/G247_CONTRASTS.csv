@@ -1,0 +1,14 @@
+study,setting,target,metric,left,right,defects,delta,ci_low,ci_high,wins,ties,losses,holm_tests,adjusted_p
+206,RepairLLaMA,known,MRR,J10,G,144,0.05395,0.03118,0.07865,45,89,10,216,0.000444
+206,RepairLLaMA,known,MRR,J10,G0B,144,0.01221,-0.00157,0.02659,25,107,12,216,1
+206,RepairLLaMA,known,MRR,J10,J1,144,0.00694,-0.0091,0.0235,13,123,8,216,1
+206,RepairLLaMA,known,MRR,J10,J5,144,0.0063,-0.00021,0.01535,9,129,6,216,1
+160,RepairLLaMA,known_vs_negative,AUC,J10,G0B,143,0.035,0.01738,0.05288,45,85,13,11,0.000331
+160,RepairLLaMA,known_vs_negative,AUC,J10,RC,143,0.00464,-0.00278,0.01213,15,118,10,11,1
+160,RepairLLaMA,known_vs_negative,AUC,J10,J1,143,0.00236,-0.00599,0.01107,14,115,14,11,1
+153,RepairLLaMA_14projects,known,MRR,J10,HB,116,0.00384,-0.01389,0.0218,12,94,10,4,1
+171,RepairLLaMA_14projects,known,MRR,K10,HB,116,0.00705,-0.00911,0.02378,15,91,10,11,1
+179,Qwen 32B,automatic_match,MRR,F10,F1,64,0.00273,-0.05677,0.06224,10,46,8,12,1
+179,DeepSeek-V3,automatic_match,MRR,F10,F1,90,0.0123,-0.01574,0.0422,6,81,3,12,1
+241,four_sources,known,MRR,H,R2,197,0.00323,-0.00169,0.00807,35,143,19,42,1
+245,four_sources,known,MRR,Cz,R2,197,0.01433,-0.00223,0.03171,52,110,35,126,1
