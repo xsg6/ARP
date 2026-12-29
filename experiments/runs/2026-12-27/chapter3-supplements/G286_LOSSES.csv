@@ -1,0 +1,13 @@
+benchmark,vote,definition,all_negative,any_negative,assigned,correct,eligible,eligible_all_negative,eligible_any_negative,eligible_kept,extra_possible,high,kept_mixed,kept_only_positive,lost,lost_groups,lost_positives,low,nonempty,retained,unresolved,basis_both,basis_reference,basis_review,kind_f,kind_missing_conflict,kind_mixed,kind_n,kind_u,need_fixed,need_other,need_same
+defects4j,R2,known,5,5,488,685,197,5,8,191,4,10,4,187,6,6,10,4,483,279,580,0,1,5,3,0,0,2,1,4,1,1
+defects4j,R2,strict,5,5,488,684,197,5,8,191,4,10,4,187,6,6,10,4,483,278,584,0,1,5,3,0,0,2,1,4,1,1
+defects4j,FD,known,5,5,488,685,197,5,10,191,4,10,6,185,6,6,24,2,483,277,580,0,3,3,4,0,0,1,1,2,3,1
+defects4j,FD,strict,5,5,488,684,197,5,10,191,4,10,6,185,6,6,24,2,483,276,584,0,3,3,4,0,0,1,1,2,3,1
+gitbugjava,R2,known,1,1,90,76,23,1,1,22,0,1,2,20,1,1,1,1,90,34,55,0,0,1,0,0,0,1,0,1,0,0
+gitbugjava,R2,strict,1,1,90,75,23,1,1,22,0,1,2,20,1,1,1,1,90,33,60,0,0,1,0,0,0,1,0,1,0,0
+gitbugjava,FD,known,1,1,90,76,23,1,1,22,0,1,2,20,1,1,1,1,90,34,55,0,0,1,0,0,0,1,0,1,0,0
+gitbugjava,FD,strict,1,1,90,75,23,1,1,22,0,1,2,20,1,1,1,1,90,34,60,0,0,1,0,0,0,1,0,1,0,0
+humanevaljava,R2,known,1,1,162,1085,139,1,1,138,0,1,16,122,1,1,7,0,162,299,755,0,1,0,1,0,0,0,0,0,1,0
+humanevaljava,R2,strict,1,1,162,1078,139,1,1,138,0,1,17,121,1,1,7,0,162,293,763,0,1,0,1,0,0,0,0,0,1,0
+humanevaljava,FD,known,5,6,162,1085,139,5,15,133,0,6,21,112,6,8,48,1,162,291,755,1,5,0,5,0,1,0,0,1,4,1
+humanevaljava,FD,strict,5,6,162,1078,139,5,15,133,0,6,21,112,6,8,48,1,162,287,763,1,5,0,5,0,1,0,0,1,4,1
