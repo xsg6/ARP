@@ -1,0 +1,4 @@
+benchmark,additional,all_pairs,assigned,base_groups,covered_groups,different,different10,groups,increased,nonempty,once_changed,once_swaps,positions,round_swaps,slots10,strings
+defects4j,4760,275084,488,2870,4815,316,2,11605,445,483,472,53305,18370,58065,4830,16366
+gitbugjava,767,53452,90,585,889,48,1,2329,71,90,78,8733,3430,9500,900,3089
+humanevaljava,6200,89582,162,576,1568,146,13,3154,162,162,162,26819,6460,33019,1620,5454
