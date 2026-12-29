@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1350 774" width="1350" height="774" role="img" aria-labelledby="title desc">
+<title id="title">95% 保留目标下的验证上限与实际覆盖</title>
+<desc id="desc">横轴为每个候选池验证的前 k 项。每行同一方法，实心圆是上限选择组的决定，空方框是评价曲线事后查到的最小上限。</desc>
+<rect width="1350" height="774" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">95% 保留目标下的验证上限与实际覆盖</text>
+<text x="1320" y="42" text-anchor="end" class="s">Defects4J   /   RepairLLaMA   ·   217 个评价池</text>
+<line x1="30" y1="61" x2="1320" y2="61" stroke="#8193a0" stroke-width="1" />
+<circle cx="48" cy="92" r="5.6" fill="#006B6B" stroke="#006B6B" stroke-width="2"/>
+<text x="65" y="98" text-anchor="start" class="s">选择组确定，评价达标</text>
+<circle cx="305" cy="92" r="5.6" fill="#B54C23" stroke="#B54C23" stroke-width="2"/>
+<text x="322" y="98" text-anchor="start" class="s">选择组确定，评价未达标</text>
+<rect x="588" y="82" width="20" height="20" fill="none" stroke="#4b6083" stroke-width="2"/>
+<text x="620" y="98" text-anchor="start" class="s">按评价曲线反查的最小上限</text>
+<text x="1318" y="98" text-anchor="end" class="s">每增加一项，合计增加 217 次验证</text>
+<rect x="30" y="453" width="1289" height="39" fill="#e7f4f3"/>
+<text x="34" y="186" text-anchor="start" class="s">方法</text>
+<text x="112" y="186" text-anchor="start" class="s">特征或规则</text>
+<line x1="30" y1="205.5" x2="1320" y2="205.5" stroke="#9cadb9" stroke-width="1.15" />
+<line x1="30" y1="328.5" x2="1320" y2="328.5" stroke="#9cadb9" stroke-width="1.15" />
+<line x1="30" y1="492.5" x2="1320" y2="492.5" stroke="#9cadb9" stroke-width="1.15" />
+<line x1="30" y1="656.5" x2="1320" y2="656.5" stroke="#9cadb9" stroke-width="1.15" />
+<text x="34" y="232" text-anchor="start" class="n">G</text>
+<text x="112" y="232" text-anchor="start" class="s">生成原序</text>
+<text x="34" y="273" text-anchor="start" class="n">G0</text>
+<text x="112" y="273" text-anchor="start" class="s">未改后置</text>
+<text x="34" y="314" text-anchor="start" class="n">G0B</text>
+<text x="112" y="314" text-anchor="start" class="s">轻量分组</text>
+<text x="34" y="355" text-anchor="start" class="n">RC</text>
+<text x="112" y="355" text-anchor="start" class="s">静态校准</text>
+<text x="34" y="396" text-anchor="start" class="n">J1</text>
+<text x="112" y="396" text-anchor="start" class="s">末位校准</text>
+<text x="34" y="437" text-anchor="start" class="n">J5</text>
+<text x="112" y="437" text-anchor="start" class="s">五位置校准</text>
+<text x="34" y="478" text-anchor="start" class="main">J10</text>
+<text x="112" y="478" text-anchor="start" class="main">十位置校准</text>
+<text x="34" y="519" text-anchor="start" class="n">S1x</text>
+<text x="112" y="519" text-anchor="start" class="s">末位融合</text>
+<text x="34" y="560" text-anchor="start" class="n">SAx</text>
+<text x="112" y="560" text-anchor="start" class="s">平均融合</text>
+<text x="34" y="601" text-anchor="start" class="n">SWx</text>
+<text x="112" y="601" text-anchor="start" class="s">加权融合</text>
+<text x="34" y="642" text-anchor="start" class="n">SBx</text>
+<text x="112" y="642" text-anchor="start" class="s">ComPass 适配</text>
+<line x1="256" y1="126" x2="256" y2="658" stroke="#a6b6bf" stroke-width="1" />
+<text x="272" y="145" text-anchor="start" class="h">A   每个缺陷保留至少一个正确解</text>
+<text x="764" y="145" text-anchor="end" class="s">需 ≥ 67 个</text>
+<text x="290" y="186" text-anchor="middle" class="n">k=5</text>
+<line x1="290" y1="207" x2="290" y2="653" stroke="#d0dce2" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="341" y="186" text-anchor="middle" class="n">k=6</text>
+<line x1="341" y1="207" x2="341" y2="653" stroke="#d0dce2" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="392" y="186" text-anchor="middle" class="n">k=7</text>
+<line x1="392" y1="207" x2="392" y2="653" stroke="#d0dce2" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="443" y="186" text-anchor="middle" class="n">k=8</text>
+<line x1="443" y1="207" x2="443" y2="653" stroke="#d0dce2" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="494" y="186" text-anchor="middle" class="n">k=9</text>
+<line x1="494" y1="207" x2="494" y2="653" stroke="#d0dce2" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="545" y="186" text-anchor="middle" class="n">k=10</text>
+<line x1="545" y1="207" x2="545" y2="653" stroke="#d0dce2" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="646" y="186" text-anchor="end" class="s">验证次数</text>
+<text x="764" y="186" text-anchor="end" class="s">覆盖 / 70</text>
+<line x1="392" y1="226" x2="433" y2="226" stroke="#788fa4" stroke-width="2.3" />
+<rect x="433" y="216" width="20" height="20" fill="none" stroke="#4b6083" stroke-width="2"/>
+<circle cx="392" cy="226" r="5.7" fill="#B54C23" stroke="#B54C23" stroke-width="2"/>
+<text x="646" y="232" text-anchor="end" class="n">1,519</text>
+<text x="764" y="232" text-anchor="end" class="n">66 / 70</text>
+<line x1="341" y1="267" x2="382" y2="267" stroke="#788fa4" stroke-width="2.3" />
+<rect x="382" y="257" width="20" height="20" fill="none" stroke="#4b6083" stroke-width="2"/>
+<circle cx="341" cy="267" r="5.7" fill="#B54C23" stroke="#B54C23" stroke-width="2"/>
+<text x="646" y="273" text-anchor="end" class="n">1,302</text>
+<text x="764" y="273" text-anchor="end" class="n">65 / 70</text>
+<line x1="341" y1="308" x2="382" y2="308" stroke="#788fa4" stroke-width="2.3" />
+<rect x="382" y="298" width="20" height="20" fill="none" stroke="#4b6083" stroke-width="2"/>
+<circle cx="341" cy="308" r="5.7" fill="#B54C23" stroke="#B54C23" stroke-width="2"/>
+<text x="646" y="314" text-anchor="end" class="n">1,302</text>
+<text x="764" y="314" text-anchor="end" class="n">66 / 70</text>
+<line x1="290" y1="349" x2="382" y2="349" stroke="#788fa4" stroke-width="2.3" />
+<rect x="382" y="339" width="20" height="20" fill="none" stroke="#4b6083" stroke-width="2"/>
+<circle cx="290" cy="349" r="5.7" fill="#B54C23" stroke="#B54C23" stroke-width="2"/>
+<text x="646" y="355" text-anchor="end" class="n">1,085</text>
+<text x="764" y="355" text-anchor="end" class="n">61 / 70</text>
+<line x1="341" y1="390" x2="382" y2="390" stroke="#788fa4" stroke-width="2.3" />
+<rect x="382" y="380" width="20" height="20" fill="none" stroke="#4b6083" stroke-width="2"/>
+<circle cx="341" cy="390" r="5.7" fill="#B54C23" stroke="#B54C23" stroke-width="2"/>
+<text x="646" y="396" text-anchor="end" class="n">1,302</text>
+<text x="764" y="396" text-anchor="end" class="n">62 / 70</text>
+<line x1="290" y1="431" x2="382" y2="431" stroke="#788fa4" stroke-width="2.3" />
+<rect x="382" y="421" width="20" height="20" fill="none" stroke="#4b6083" stroke-width="2"/>
+<circle cx="290" cy="431" r="5.7" fill="#B54C23" stroke="#B54C23" stroke-width="2"/>
+<text x="646" y="437" text-anchor="end" class="n">1,085</text>
+<text x="764" y="437" text-anchor="end" class="n">62 / 70</text>
+<rect x="331" y="462" width="20" height="20" fill="none" stroke="#4b6083" stroke-width="2"/>
+<circle cx="341" cy="472" r="5.7" fill="#006B6B" stroke="#006B6B" stroke-width="2"/>
+<text x="646" y="478" text-anchor="end" class="main">1,302</text>
+<text x="764" y="478" text-anchor="end" class="main">67 / 70</text>
+<line x1="341" y1="513" x2="382" y2="513" stroke="#788fa4" stroke-width="2.3" />
+<rect x="382" y="503" width="20" height="20" fill="none" stroke="#4b6083" stroke-width="2"/>
+<circle cx="341" cy="513" r="5.7" fill="#B54C23" stroke="#B54C23" stroke-width="2"/>
+<text x="646" y="519" text-anchor="end" class="n">1,302</text>
+<text x="764" y="519" text-anchor="end" class="n">65 / 70</text>
+<rect x="382" y="544" width="20" height="20" fill="none" stroke="#4b6083" stroke-width="2"/>
+<circle cx="392" cy="554" r="5.7" fill="#006B6B" stroke="#006B6B" stroke-width="2"/>
+<text x="646" y="560" text-anchor="end" class="n">1,519</text>
+<text x="764" y="560" text-anchor="end" class="n">67 / 70</text>
+<rect x="331" y="585" width="20" height="20" fill="none" stroke="#4b6083" stroke-width="2"/>
+<circle cx="341" cy="595" r="5.7" fill="#006B6B" stroke="#006B6B" stroke-width="2"/>
+<text x="646" y="601" text-anchor="end" class="n">1,302</text>
+<text x="764" y="601" text-anchor="end" class="n">67 / 70</text>
+<rect x="382" y="626" width="20" height="20" fill="none" stroke="#4b6083" stroke-width="2"/>
+<circle cx="392" cy="636" r="5.7" fill="#006B6B" stroke="#006B6B" stroke-width="2"/>
+<text x="646" y="642" text-anchor="end" class="n">1,519</text>
+<text x="764" y="642" text-anchor="end" class="n">68 / 70</text>
+<line x1="790" y1="126" x2="790" y2="658" stroke="#a6b6bf" stroke-width="1" />
+<text x="806" y="145" text-anchor="start" class="h">B   逐条保留已知正确补丁</text>
+<text x="1298" y="145" text-anchor="end" class="s">需 ≥ 98 条</text>
+<text x="824" y="186" text-anchor="middle" class="n">k=5</text>
+<line x1="824" y1="207" x2="824" y2="653" stroke="#d0dce2" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="875" y="186" text-anchor="middle" class="n">k=6</text>
+<line x1="875" y1="207" x2="875" y2="653" stroke="#d0dce2" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="926" y="186" text-anchor="middle" class="n">k=7</text>
+<line x1="926" y1="207" x2="926" y2="653" stroke="#d0dce2" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="977" y="186" text-anchor="middle" class="n">k=8</text>
+<line x1="977" y1="207" x2="977" y2="653" stroke="#d0dce2" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="1028" y="186" text-anchor="middle" class="n">k=9</text>
+<line x1="1028" y1="207" x2="1028" y2="653" stroke="#d0dce2" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="1079" y="186" text-anchor="middle" class="n">k=10</text>
+<line x1="1079" y1="207" x2="1079" y2="653" stroke="#d0dce2" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="1180" y="186" text-anchor="end" class="s">验证次数</text>
+<text x="1298" y="186" text-anchor="end" class="s">保留 / 103</text>
+<line x1="1079" y1="226" x2="987" y2="226" stroke="#788fa4" stroke-width="2.3" />
+<rect x="967" y="216" width="20" height="20" fill="none" stroke="#4b6083" stroke-width="2"/>
+<circle cx="1079" cy="226" r="5.7" fill="#006B6B" stroke="#006B6B" stroke-width="2"/>
+<text x="1180" y="232" text-anchor="end" class="n">2,170</text>
+<text x="1298" y="232" text-anchor="end" class="n">103 / 103</text>
+<line x1="1079" y1="267" x2="987" y2="267" stroke="#788fa4" stroke-width="2.3" />
+<rect x="967" y="257" width="20" height="20" fill="none" stroke="#4b6083" stroke-width="2"/>
+<circle cx="1079" cy="267" r="5.7" fill="#006B6B" stroke="#006B6B" stroke-width="2"/>
+<text x="1180" y="273" text-anchor="end" class="n">2,170</text>
+<text x="1298" y="273" text-anchor="end" class="n">103 / 103</text>
+<line x1="1028" y1="308" x2="987" y2="308" stroke="#788fa4" stroke-width="2.3" />
+<rect x="967" y="298" width="20" height="20" fill="none" stroke="#4b6083" stroke-width="2"/>
+<circle cx="1028" cy="308" r="5.7" fill="#006B6B" stroke="#006B6B" stroke-width="2"/>
+<text x="1180" y="314" text-anchor="end" class="n">1,953</text>
+<text x="1298" y="314" text-anchor="end" class="n">102 / 103</text>
+<line x1="977" y1="349" x2="936" y2="349" stroke="#788fa4" stroke-width="2.3" />
+<rect x="916" y="339" width="20" height="20" fill="none" stroke="#4b6083" stroke-width="2"/>
+<circle cx="977" cy="349" r="5.7" fill="#006B6B" stroke="#006B6B" stroke-width="2"/>
+<text x="1180" y="355" text-anchor="end" class="n">1,736</text>
+<text x="1298" y="355" text-anchor="end" class="n">102 / 103</text>
+<rect x="967" y="380" width="20" height="20" fill="none" stroke="#4b6083" stroke-width="2"/>
+<circle cx="977" cy="390" r="5.7" fill="#006B6B" stroke="#006B6B" stroke-width="2"/>
+<text x="1180" y="396" text-anchor="end" class="n">1,736</text>
+<text x="1298" y="396" text-anchor="end" class="n">101 / 103</text>
+<rect x="967" y="421" width="20" height="20" fill="none" stroke="#4b6083" stroke-width="2"/>
+<circle cx="977" cy="431" r="5.7" fill="#006B6B" stroke="#006B6B" stroke-width="2"/>
+<text x="1180" y="437" text-anchor="end" class="n">1,736</text>
+<text x="1298" y="437" text-anchor="end" class="n">101 / 103</text>
+<line x1="977" y1="472" x2="936" y2="472" stroke="#788fa4" stroke-width="2.3" />
+<rect x="916" y="462" width="20" height="20" fill="none" stroke="#4b6083" stroke-width="2"/>
+<circle cx="977" cy="472" r="5.7" fill="#006B6B" stroke="#006B6B" stroke-width="2"/>
+<text x="1180" y="478" text-anchor="end" class="main">1,736</text>
+<text x="1298" y="478" text-anchor="end" class="main">101 / 103</text>
+<line x1="1028" y1="513" x2="987" y2="513" stroke="#788fa4" stroke-width="2.3" />
+<rect x="967" y="503" width="20" height="20" fill="none" stroke="#4b6083" stroke-width="2"/>
+<circle cx="1028" cy="513" r="5.7" fill="#006B6B" stroke="#006B6B" stroke-width="2"/>
+<text x="1180" y="519" text-anchor="end" class="n">1,953</text>
+<text x="1298" y="519" text-anchor="end" class="n">102 / 103</text>
+<line x1="1028" y1="554" x2="987" y2="554" stroke="#788fa4" stroke-width="2.3" />
+<rect x="967" y="544" width="20" height="20" fill="none" stroke="#4b6083" stroke-width="2"/>
+<circle cx="1028" cy="554" r="5.7" fill="#006B6B" stroke="#006B6B" stroke-width="2"/>
+<text x="1180" y="560" text-anchor="end" class="n">1,953</text>
+<text x="1298" y="560" text-anchor="end" class="n">102 / 103</text>
+<line x1="1028" y1="595" x2="936" y2="595" stroke="#788fa4" stroke-width="2.3" />
+<rect x="916" y="585" width="20" height="20" fill="none" stroke="#4b6083" stroke-width="2"/>
+<circle cx="1028" cy="595" r="5.7" fill="#006B6B" stroke="#006B6B" stroke-width="2"/>
+<text x="1180" y="601" text-anchor="end" class="n">1,953</text>
+<text x="1298" y="601" text-anchor="end" class="n">102 / 103</text>
+<line x1="1028" y1="636" x2="987" y2="636" stroke="#788fa4" stroke-width="2.3" />
+<rect x="967" y="626" width="20" height="20" fill="none" stroke="#4b6083" stroke-width="2"/>
+<circle cx="1028" cy="636" r="5.7" fill="#006B6B" stroke="#006B6B" stroke-width="2"/>
+<text x="1180" y="642" text-anchor="end" class="n">1,953</text>
+<text x="1298" y="642" text-anchor="end" class="n">102 / 103</text>
+<text x="33" y="696" text-anchor="start" class="s">上限来自 128 个选择池。右侧两列均按实心圆所示的上限计算，包含 147 个没有已知正确补丁的评价池。</text>
+<text x="33" y="727" text-anchor="start" class="s">空方框使用评价结果，只描述历史序列。两种目标使用相同的候选与正确性证据，次数按固定上限完整计入。</text>
+</svg>
