@@ -1,0 +1,29 @@
+{
+  "dimension": 1536,
+  "distinct_model_inputs": 23494,
+  "distinct_positions": {
+    "n_10": 23486,
+    "n_8": 2,
+    "n_9": 6
+  },
+  "old_inventory": 17430,
+  "positions": 10,
+  "split_inputs": 23494,
+  "vectors": 234940,
+  "verified": true,
+  "windows": 23494,
+  "encoding": {
+    "inference_ns": 1214834775974,
+    "runs": {
+      "attempts": 5,
+      "complete": 1,
+      "halted": 4,
+      "interrupted": 0,
+      "oom": 0,
+      "peak_bytes": 3193744896,
+      "pressure": 4,
+      "recorded_ns": 2191855196638
+    },
+    "devices_used": 1
+  }
+}
