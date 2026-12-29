@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="765" viewBox="0 0 1440 765" role="img" aria-labelledby="title desc"><title id="title">生成配置如何计票会影响首个正确补丁的名次</title><desc id="desc">完整 Defects4J 候选池。四项预定比较的 MRR 差值与首中前执行失败项减少量。R2 减 R4 的 MRR 差为 0.02132。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="38" y="50" fill="#17324a" font-size="31" font-weight="700" text-anchor="start">生成配置计票方式对首次命中的影响</text>
+<text x="40" y="93" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">Defects4J    /    197 个有已知正确补丁的缺陷    /    10,000 次按缺陷配对重抽样    /    24 项 Holm 校正</text>
+<line x1="37" y1="123" x2="1404" y2="123" stroke="#17324a" stroke-width="1.6" />
+<line x1="37" y1="183" x2="1404" y2="183" stroke="#d1dde5" stroke-width="1" />
+<text x="50" y="162" fill="#17324a" font-size="21" font-weight="650" text-anchor="start">方法与对照</text>
+<text x="357" y="162" fill="#17324a" font-size="21" font-weight="650" text-anchor="start">A    首中 MRR 差值</text>
+<text x="928" y="162" fill="#17324a" font-size="21" font-weight="650" text-anchor="start">B    每个缺陷少遇到的执行失败项</text>
+<rect x="37" y="184" width="1367" height="106" fill="#f2f6f8"/>
+<text x="51" y="227" fill="#17324a" font-size="22" font-weight="650" text-anchor="start">R4  −  TD</text>
+<text x="51" y="261" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">提高靠前名次权重</text>
+<text x="51" y="333" fill="#17324a" font-size="22" font-weight="650" text-anchor="start">R4  −  AD</text>
+<text x="51" y="367" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">对照规范化投票</text>
+<rect x="37" y="396" width="1367" height="106" fill="#f2f6f8"/>
+<text x="51" y="439" fill="#17324a" font-size="22" font-weight="650" text-anchor="start">R2  −  S2</text>
+<text x="51" y="473" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">合并后调整名次权重</text>
+<text x="51" y="545" fill="#17324a" font-size="22" font-weight="650" text-anchor="start">R2  −  R4</text>
+<text x="51" y="579" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">合并同模型投票</text>
+<line x1="329" y1="185" x2="329" y2="608" stroke="#d1dde5" stroke-width="1" />
+<text x="329" y="637" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">-0.050</text>
+<line x1="412.5" y1="185" x2="412.5" y2="608" stroke="#d1dde5" stroke-width="1" />
+<text x="412.5" y="637" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">-0.025</text>
+<line x1="496" y1="185" x2="496" y2="608" stroke="#536b7f" stroke-width="2" />
+<text x="496" y="637" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<line x1="579.5" y1="185" x2="579.5" y2="608" stroke="#d1dde5" stroke-width="1" />
+<text x="579.5" y="637" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.025</text>
+<line x1="663" y1="185" x2="663" y2="608" stroke="#d1dde5" stroke-width="1" />
+<text x="663" y="637" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.050</text>
+<line x1="421.87807528061336" y1="237" x2="596.7825234551123" y2="237" stroke="#006e67" stroke-width="2.6" />
+<line x1="421.87807528061336" y1="231" x2="421.87807528061336" y2="243" stroke="#006e67" stroke-width="1.9" />
+<line x1="596.7825234551123" y1="231" x2="596.7825234551123" y2="243" stroke="#006e67" stroke-width="1.9" />
+<circle cx="509.9265750324126" cy="237" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="745" y="230" fill="#006e67" font-size="20" font-weight="650" text-anchor="middle">+0.00417</text>
+<text x="745" y="259" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">p = 1.0000</text>
+<line x1="359.9527355986747" y1="343" x2="637.1873004885695" y2="343" stroke="#006e67" stroke-width="2.6" />
+<line x1="359.9527355986747" y1="337" x2="359.9527355986747" y2="349" stroke="#006e67" stroke-width="1.9" />
+<line x1="637.1873004885695" y1="337" x2="637.1873004885695" y2="349" stroke="#006e67" stroke-width="1.9" />
+<circle cx="500.103595624154" cy="343" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="745" y="336" fill="#006e67" font-size="20" font-weight="650" text-anchor="middle">+0.00123</text>
+<text x="745" y="365" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">p = 1.0000</text>
+<line x1="483.1452206376064" y1="449" x2="638.0641500819165" y2="449" stroke="#006e67" stroke-width="2.6" />
+<line x1="483.1452206376064" y1="443" x2="483.1452206376064" y2="455" stroke="#006e67" stroke-width="1.9" />
+<line x1="638.0641500819165" y1="443" x2="638.0641500819165" y2="455" stroke="#006e67" stroke-width="1.9" />
+<circle cx="560.0855155372922" cy="449" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="745" y="442" fill="#006e67" font-size="20" font-weight="650" text-anchor="middle">+0.01919</text>
+<text x="745" y="471" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">p = 1.0000</text>
+<line x1="517.3932747521878" y1="555" x2="621.6009975278532" y2="555" stroke="#006e67" stroke-width="2.6" />
+<line x1="517.3932747521878" y1="549" x2="517.3932747521878" y2="561" stroke="#006e67" stroke-width="1.9" />
+<line x1="621.6009975278532" y1="549" x2="621.6009975278532" y2="561" stroke="#006e67" stroke-width="1.9" />
+<circle cx="567.2050244829433" cy="555" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="745" y="548" fill="#006e67" font-size="20" font-weight="650" text-anchor="middle">+0.02132</text>
+<text x="745" y="577" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">p = 0.0125</text>
+<line x1="902" y1="185" x2="902" y2="608" stroke="#d1dde5" stroke-width="1" />
+<text x="902" y="637" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">-0.6</text>
+<line x1="985.5" y1="185" x2="985.5" y2="608" stroke="#d1dde5" stroke-width="1" />
+<text x="985.5" y="637" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">-0.3</text>
+<line x1="1069" y1="185" x2="1069" y2="608" stroke="#536b7f" stroke-width="2" />
+<text x="1069" y="637" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<line x1="1152.5" y1="185" x2="1152.5" y2="608" stroke="#d1dde5" stroke-width="1" />
+<text x="1152.5" y="637" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.3</text>
+<line x1="1236" y1="185" x2="1236" y2="608" stroke="#d1dde5" stroke-width="1" />
+<text x="1236" y="637" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">+0.6</text>
+<line x1="985.6412859560068" y1="237" x2="1128.3401015228426" y2="237" stroke="#384e9e" stroke-width="2.6" />
+<line x1="985.6412859560068" y1="231" x2="985.6412859560068" y2="243" stroke="#384e9e" stroke-width="1.9" />
+<line x1="1128.3401015228426" y1="231" x2="1128.3401015228426" y2="243" stroke="#384e9e" stroke-width="1.9" />
+<circle cx="1057.6971235194585" cy="237" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="1318" y="230" fill="#384e9e" font-size="20" font-weight="650" text-anchor="middle">-0.04061</text>
+<text x="1318" y="259" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">p = 1.0000</text>
+<line x1="913.585448392555" y1="343" x2="1198.9830795262267" y2="343" stroke="#384e9e" stroke-width="2.6" />
+<line x1="913.585448392555" y1="337" x2="913.585448392555" y2="349" stroke="#384e9e" stroke-width="1.9" />
+<line x1="1198.9830795262267" y1="337" x2="1198.9830795262267" y2="349" stroke="#384e9e" stroke-width="1.9" />
+<circle cx="1059.1099830795263" cy="343" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="1318" y="336" fill="#384e9e" font-size="20" font-weight="650" text-anchor="middle">-0.03553</text>
+<text x="1318" y="365" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">p = 1.0000</text>
+<line x1="995.5313028764806" y1="449" x2="1109.9729272419627" y2="449" stroke="#384e9e" stroke-width="2.6" />
+<line x1="995.5313028764806" y1="443" x2="995.5313028764806" y2="455" stroke="#384e9e" stroke-width="1.9" />
+<line x1="1109.9729272419627" y1="443" x2="1109.9729272419627" y2="455" stroke="#384e9e" stroke-width="1.9" />
+<circle cx="1054.8714043993232" cy="449" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="1318" y="442" fill="#384e9e" font-size="20" font-weight="650" text-anchor="middle">-0.05076</text>
+<text x="1318" y="471" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">p = 1.0000</text>
+<line x1="1057.6971235194585" y1="555" x2="1135.404399323181" y2="555" stroke="#384e9e" stroke-width="2.6" />
+<line x1="1057.6971235194585" y1="549" x2="1057.6971235194585" y2="561" stroke="#384e9e" stroke-width="1.9" />
+<line x1="1135.404399323181" y1="549" x2="1135.404399323181" y2="561" stroke="#384e9e" stroke-width="1.9" />
+<circle cx="1097.2571912013536" cy="555" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="1318" y="548" fill="#384e9e" font-size="20" font-weight="650" text-anchor="middle">+0.10152</text>
+<text x="1318" y="577" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">p = 0.0291</text>
+<line x1="37" y1="657" x2="1404" y2="657" stroke="#17324a" stroke-width="1.6" />
+<text x="41" y="697" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">点为均值差，线为 95% 配对区间。向右表示方法更早命中或首个已知正确项前的执行失败项更少。</text>
+<text x="41" y="731" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">R4 累加四种配置的名次倒数，R2 只取每个模型最早的位置。检验比较非平局缺陷的胜负方向，区间估计均值差。</text>
+</g></svg>
