@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="839" viewBox="0 0 1320 839" role="img" aria-labelledby="title desc"><title id="title">早期命中与整体正负对顺序的取舍</title><desc id="desc">Defects4J 三种排序下首中以前首次和重复经过的修改组数，及前十命中和正确原串保留。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="42" y="52" fill="#17324a" font-size="30" font-weight="700" text-anchor="start">首次命中前，重复出现的修改组占了多少位置</text>
+<text x="43" y="96" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">Defects4J   ·   同一批公开候选   ·   首中统计使用 197 个含已知正确补丁的缺陷。每次仅按原串自身的正确性判断命中。</text>
+<text x="44" y="149" fill="#17324a" font-size="21" font-weight="700" text-anchor="start">A    首次命中前的原串总数</text>
+<rect x="776" y="133" width="17" height="17" fill="#384e9e"/>
+<text x="805" y="148" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">首次遇到该组</text>
+<rect x="1020" y="133" width="17" height="17" fill="#a45932"/>
+<text x="1050" y="148" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">再次遇到该组</text>
+<line x1="256" y1="179" x2="256" y2="385" stroke="#d1dde5" stroke-width="1" />
+<text x="256" y="414" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<line x1="416" y1="179" x2="416" y2="385" stroke="#d1dde5" stroke-width="1" />
+<text x="416" y="414" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">200</text>
+<line x1="576" y1="179" x2="576" y2="385" stroke="#d1dde5" stroke-width="1" />
+<text x="576" y="414" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">400</text>
+<line x1="736" y1="179" x2="736" y2="385" stroke="#d1dde5" stroke-width="1" />
+<text x="736" y="414" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">600</text>
+<line x1="896" y1="179" x2="896" y2="385" stroke="#d1dde5" stroke-width="1" />
+<text x="896" y="414" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">800</text>
+<line x1="1056" y1="179" x2="1056" y2="385" stroke="#d1dde5" stroke-width="1" />
+<text x="1056" y="414" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">1000</text>
+<text x="52" y="216" fill="#17324a" font-size="19" font-weight="600" text-anchor="start">原串投票 V</text>
+<rect x="256" y="194" width="634.4000000000001" height="32" fill="#384e9e"/>
+<rect x="890.4000000000001" y="194" width="175.20000000000002" height="32" fill="#a45932"/>
+<text x="573.2" y="216" fill="white" font-size="17" font-weight="600" text-anchor="middle">793</text>
+<text x="978" y="216" fill="white" font-size="17" font-weight="600" text-anchor="middle">219</text>
+<text x="1234" y="216" fill="#17324a" font-size="18" font-weight="600" text-anchor="end">共 1012 条</text>
+<text x="52" y="286" fill="#17324a" font-size="19" font-weight="600" text-anchor="start">全程分轮 R2</text>
+<rect x="256" y="264" width="649.6" height="32" fill="#384e9e"/>
+<rect x="905.6" y="264" width="12" height="32" fill="#a45932"/>
+<text x="580.8" y="286" fill="white" font-size="17" font-weight="600" text-anchor="middle">812</text>
+<text x="931.6" y="286" fill="#a45932" font-size="18" font-weight="700" text-anchor="start">15</text>
+<text x="1234" y="286" fill="#17324a" font-size="18" font-weight="600" text-anchor="end">共 827 条</text>
+<text x="52" y="356" fill="#17324a" font-size="19" font-weight="600" text-anchor="start">前五分轮 P5</text>
+<rect x="256" y="334" width="613.6" height="32" fill="#384e9e"/>
+<rect x="869.6" y="334" width="157.60000000000002" height="32" fill="#a45932"/>
+<text x="562.8" y="356" fill="white" font-size="17" font-weight="600" text-anchor="middle">767</text>
+<text x="948.4000000000001" y="356" fill="white" font-size="17" font-weight="600" text-anchor="middle">197</text>
+<text x="1234" y="356" fill="#17324a" font-size="18" font-weight="600" text-anchor="end">共 964 条</text>
+<line x1="42" y1="450" x2="1278" y2="450" stroke="#d1dde5" stroke-width="1" />
+<text x="44" y="495" fill="#17324a" font-size="21" font-weight="700" text-anchor="start">B    前十覆盖、正确原串保留与完整排序质量</text>
+<rect x="43" y="520" width="1230" height="48" fill="#f2f6f8"/>
+<text x="134" y="550" fill="#17324a" font-size="17" font-weight="600" text-anchor="middle">排序方法</text>
+<text x="367" y="550" fill="#17324a" font-size="17" font-weight="600" text-anchor="middle">前十命中缺陷</text>
+<text x="609" y="550" fill="#17324a" font-size="17" font-weight="600" text-anchor="middle">前十正确原串</text>
+<text x="845" y="550" fill="#17324a" font-size="17" font-weight="600" text-anchor="middle">首中 MRR</text>
+<text x="1110" y="550" fill="#17324a" font-size="17" font-weight="600" text-anchor="middle">平均正负对一致率</text>
+<text x="52" y="605" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">原串投票 V</text>
+<text x="367" y="605" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">154 / 488</text>
+<text x="609" y="605" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">342 / 685</text>
+<text x="845" y="605" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">0.51669</text>
+<text x="1110" y="605" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">70.90%</text>
+<text x="52" y="659" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">全程分轮 R2</text>
+<text x="367" y="659" fill="#006e67" font-size="18" font-weight="600" text-anchor="middle">164 / 488</text>
+<text x="609" y="659" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">211 / 685</text>
+<text x="845" y="659" fill="#006e67" font-size="18" font-weight="600" text-anchor="middle">0.56414</text>
+<text x="1110" y="659" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">56.14%</text>
+<text x="52" y="713" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">前五分轮 P5</text>
+<text x="367" y="713" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">155 / 488</text>
+<text x="609" y="713" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">343 / 685</text>
+<text x="845" y="713" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">0.55968</text>
+<text x="1110" y="713" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">70.13%</text>
+<line x1="43" y1="744" x2="1278" y2="744" stroke="#d1dde5" stroke-width="1" />
+<text x="50" y="777" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">组别按缺陷、风险层和词元序列确定。R2 和 P5 的前五名完全一致，P5 之后按原串支持度排列。</text>
+<text x="50" y="809" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">正负对一致率在缺陷内计算，再按缺陷等权平均。这里的负例包括执行失败和已知过拟合。原串数量不能直接换算成耗时。</text>
+</g></svg>
