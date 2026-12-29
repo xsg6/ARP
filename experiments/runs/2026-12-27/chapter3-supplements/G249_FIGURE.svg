@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="738" viewBox="0 0 1320 738" role="img" aria-labelledby="title desc"><title id="title">生成名次限制十位置分数影响首中排序的范围</title><desc id="desc">在十七个项目折中，O10 的最大语义差均小于第一与第二名的原序分差。144 个可评价缺陷中，52 个的首中名次有变化空间，实测 2 个提前，6 个退后。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="42" y="52" fill="#17324a" font-size="31" font-weight="700" text-anchor="start">生成名次限制了十位置分数的作用范围</text>
+<text x="43" y="90" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">Defects4J   /   RepairLLaMA   /   O10 只使用组内原序与十位置分数</text>
+<line x1="42" y1="113" x2="1279" y2="113" stroke="#17324a" stroke-width="1.5" />
+<line x1="685" y1="142" x2="685" y2="633" stroke="#d1dde5" stroke-width="1" />
+<text x="43" y="160" fill="#17324a" font-size="23" font-weight="650" text-anchor="start">A    语义分差不足以改变每组第一名</text>
+<circle cx="51" cy="197" r="6" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="66" y="203" fill="#536b7f" font-size="16" font-weight="400" text-anchor="start">最大语义分差</text>
+<circle cx="257" cy="197" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="273" y="203" fill="#536b7f" font-size="16" font-weight="400" text-anchor="start">组内第一与第二的原序分差</text>
+<line x1="94" y1="555" x2="637" y2="555" stroke="#d1dde5" stroke-width="1" />
+<text x="81" y="561" fill="#536b7f" font-size="16" font-weight="400" text-anchor="end">0.0</text>
+<line x1="94" y1="478.4" x2="637" y2="478.4" stroke="#d1dde5" stroke-width="1" />
+<text x="81" y="484.4" fill="#536b7f" font-size="16" font-weight="400" text-anchor="end">0.2</text>
+<line x1="94" y1="401.79999999999995" x2="637" y2="401.79999999999995" stroke="#d1dde5" stroke-width="1" />
+<text x="81" y="407.79999999999995" fill="#536b7f" font-size="16" font-weight="400" text-anchor="end">0.4</text>
+<line x1="94" y1="325.19999999999993" x2="637" y2="325.19999999999993" stroke="#d1dde5" stroke-width="1" />
+<text x="81" y="331.19999999999993" fill="#536b7f" font-size="16" font-weight="400" text-anchor="end">0.6</text>
+<line x1="94" y1="248.59999999999997" x2="637" y2="248.59999999999997" stroke="#d1dde5" stroke-width="1" />
+<text x="81" y="254.59999999999997" fill="#536b7f" font-size="16" font-weight="400" text-anchor="end">0.8</text>
+<line x1="110" y1="536.2199602496405" x2="110" y2="296.4296978924578" stroke="#97afbb" stroke-width="1.8" />
+<circle cx="110" cy="296.4296978924578" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="110" cy="536.2199602496405" r="5" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="110" y="582" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">1</text>
+<line x1="142" y1="515.6752025824377" x2="142" y2="292.8599931289492" stroke="#97afbb" stroke-width="1.8" />
+<circle cx="142" cy="292.8599931289492" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="142" cy="515.6752025824377" r="5" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<line x1="174" y1="492.2566163763349" x2="174" y2="293.89537459530504" stroke="#97afbb" stroke-width="1.8" />
+<circle cx="174" cy="293.89537459530504" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="174" cy="492.2566163763349" r="5" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<line x1="206" y1="476.4789899556787" x2="206" y2="285.68886476121247" stroke="#97afbb" stroke-width="1.8" />
+<circle cx="206" cy="285.68886476121247" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="206" cy="476.4789899556787" r="5" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<line x1="238" y1="464.8409607692769" x2="238" y2="288.4483848074185" stroke="#97afbb" stroke-width="1.8" />
+<circle cx="238" cy="288.4483848074185" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="238" cy="464.8409607692769" r="5" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="238" y="582" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">5</text>
+<line x1="270" y1="442.6055585930877" x2="270" y2="295.71977986473405" stroke="#97afbb" stroke-width="1.8" />
+<circle cx="270" cy="295.71977986473405" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="270" cy="442.6055585930877" r="5" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<line x1="302" y1="438.6970466012101" x2="302" y2="294.9974229171582" stroke="#97afbb" stroke-width="1.8" />
+<circle cx="302" cy="294.9974229171582" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="302" cy="438.6970466012101" r="5" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<line x1="334" y1="437.3367395612904" x2="334" y2="299.7215505089559" stroke="#97afbb" stroke-width="1.8" />
+<circle cx="334" cy="299.7215505089559" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="334" cy="437.3367395612904" r="5" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<line x1="366" y1="429.63304032137984" x2="366" y2="283.2536746330131" stroke="#97afbb" stroke-width="1.8" />
+<circle cx="366" cy="283.2536746330131" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="366" cy="429.63304032137984" r="5" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="366" y="582" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">9</text>
+<line x1="398" y1="427.9083104187023" x2="398" y2="292.3851418097034" stroke="#97afbb" stroke-width="1.8" />
+<circle cx="398" cy="292.3851418097034" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="398" cy="427.9083104187023" r="5" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<line x1="430" y1="427.9083104187023" x2="430" y2="292.3851418097034" stroke="#97afbb" stroke-width="1.8" />
+<circle cx="430" cy="292.3851418097034" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="430" cy="427.9083104187023" r="5" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<line x1="462" y1="427.2732162737725" x2="462" y2="282.39980596120597" stroke="#97afbb" stroke-width="1.8" />
+<circle cx="462" cy="282.39980596120597" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="462" cy="427.2732162737725" r="5" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<line x1="494" y1="424.36430790967415" x2="494" y2="300.0834439622776" stroke="#97afbb" stroke-width="1.8" />
+<circle cx="494" cy="300.0834439622776" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="494" cy="424.36430790967415" r="5" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="494" y="582" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">13</text>
+<line x1="526" y1="422.33469028778177" x2="526" y2="292.42765689383396" stroke="#97afbb" stroke-width="1.8" />
+<circle cx="526" cy="292.42765689383396" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="526" cy="422.33469028778177" r="5" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<line x1="558" y1="383.6243391384415" x2="558" y2="291.79593884399463" stroke="#97afbb" stroke-width="1.8" />
+<circle cx="558" cy="291.79593884399463" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="558" cy="383.6243391384415" r="5" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<line x1="590" y1="374.5152646369634" x2="590" y2="316.1629423311326" stroke="#97afbb" stroke-width="1.8" />
+<circle cx="590" cy="316.1629423311326" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="590" cy="374.5152646369634" r="5" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<line x1="622" y1="369.77072616638986" x2="622" y2="276.83761956056316" stroke="#97afbb" stroke-width="1.8" />
+<circle cx="622" cy="276.83761956056316" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="622" cy="369.77072616638986" r="5" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="622" y="582" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">17</text>
+<text x="362" y="618" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">按最大语义分差升序排列的 17 个留出折</text>
+<text x="716" y="160" fill="#17324a" font-size="23" font-weight="650" text-anchor="start">B    首个正确项能否改变名次</text>
+<text x="717" y="201" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">每个有已知正确项的缺陷计一次</text>
+<text x="718" y="262" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">风险组内任意重排</text>
+<text x="1260" y="262" fill="#384e9e" font-size="20" font-weight="650" text-anchor="end">144 / 144</text>
+<rect x="718" y="277" width="542" height="25" fill="#f2f6f8"/>
+<rect x="718" y="277" width="542" height="25" fill="#384e9e"/>
+<text x="718" y="372" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">固定 O10 系数，允许任意语义次序</text>
+<text x="1260" y="372" fill="#006e67" font-size="20" font-weight="650" text-anchor="end">52 / 144</text>
+<rect x="718" y="387" width="542" height="25" fill="#f2f6f8"/>
+<rect x="718" y="387" width="195.72222222222223" height="25" fill="#006e67"/>
+<text x="718" y="482" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">实测 O10 相对轻量分组</text>
+<text x="1260" y="482" fill="#a45932" font-size="20" font-weight="650" text-anchor="end">8 / 144</text>
+<rect x="718" y="497" width="542" height="25" fill="#f2f6f8"/>
+<rect x="718" y="497" width="30.11111111111111" height="25" fill="#a45932"/>
+<text x="718" y="565" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">实测的 8 个变化中，2 个提前，6 个退后。</text>
+<text x="718" y="601" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">144 个缺陷的第一名均与轻量分组相同。</text>
+<line x1="43" y1="648" x2="1279" y2="648" stroke="#17324a" stroke-width="1" />
+<text x="43" y="682" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">A 采用组长十的语义分差上界。每折两个点的纵向间距最小约为 0.15236，远大于最终排序的舍入精度。</text>
+<text x="43" y="714" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">B 的前两行给出允许改变首中位置的范围。含静态特征的 J10 另行计算。</text>
+</g></svg>
