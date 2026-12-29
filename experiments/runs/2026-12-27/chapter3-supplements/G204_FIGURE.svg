@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1380 801" width="1380" height="801" role="img" aria-labelledby="title desc">
+<title id="title">先分轮、再按支持度补齐的预算对照</title>
+<desc id="desc">固定 H5 和完整前缀 0 到 10 的结果，各次序图示相同的前十份额。</desc>
+<rect width="1380" height="801" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">先分轮、再按支持度补齐的预算对照</text>
+<text x="1350" y="42" text-anchor="end" class="s">Defects4J    /    488 个缺陷   ·   4,780 个验证位置</text>
+<line x1="30" y1="61" x2="1350" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="34" y="104" text-anchor="start" class="h">A   前十命中的缺陷数</text>
+<text x="72" y="145" text-anchor="start" class="s">共 171 个含已知正确补丁的缺陷</text>
+<rect x="340" y="171" width="38" height="277" fill="#f4e8dd"/>
+<line x1="94" y1="445" x2="624" y2="445" stroke="#d9e2e8" stroke-width="1" />
+<text x="82" y="451" text-anchor="end" class="n">140</text>
+<line x1="94" y1="400.8333333333333" x2="624" y2="400.8333333333333" stroke="#d9e2e8" stroke-width="1" />
+<text x="82" y="406.8333333333333" text-anchor="end" class="n">142</text>
+<line x1="94" y1="356.6666666666667" x2="624" y2="356.6666666666667" stroke="#d9e2e8" stroke-width="1" />
+<text x="82" y="362.6666666666667" text-anchor="end" class="n">144</text>
+<line x1="94" y1="312.5" x2="624" y2="312.5" stroke="#d9e2e8" stroke-width="1" />
+<text x="82" y="318.5" text-anchor="end" class="n">146</text>
+<line x1="94" y1="268.33333333333337" x2="624" y2="268.33333333333337" stroke="#d9e2e8" stroke-width="1" />
+<text x="82" y="274.33333333333337" text-anchor="end" class="n">148</text>
+<line x1="94" y1="224.16666666666666" x2="624" y2="224.16666666666666" stroke="#d9e2e8" stroke-width="1" />
+<text x="82" y="230.16666666666666" text-anchor="end" class="n">150</text>
+<line x1="94" y1="180" x2="624" y2="180" stroke="#d9e2e8" stroke-width="1" />
+<text x="82" y="186" text-anchor="end" class="n">152</text>
+<text x="94" y="473" text-anchor="middle" class="n">0</text>
+<text x="147" y="473" text-anchor="middle" class="n">1</text>
+<text x="200" y="473" text-anchor="middle" class="n">2</text>
+<text x="253" y="473" text-anchor="middle" class="n">3</text>
+<text x="306" y="473" text-anchor="middle" class="n">4</text>
+<text x="359" y="473" text-anchor="middle" class="n">5</text>
+<text x="412" y="473" text-anchor="middle" class="n">6</text>
+<text x="465" y="473" text-anchor="middle" class="n">7</text>
+<text x="518" y="473" text-anchor="middle" class="n">8</text>
+<text x="571" y="473" text-anchor="middle" class="n">9</text>
+<text x="624" y="473" text-anchor="middle" class="n">10</text>
+<line x1="94" y1="356.6666666666667" x2="624" y2="356.6666666666667" stroke="#7b838e" stroke-width="1.6" stroke-dasharray="6 4"/>
+<circle cx="94" cy="356.6666666666667" r="4.5" fill="#fff" stroke="#006b69" stroke-width="2"/>
+<line x1="94" y1="356.6666666666667" x2="147" y2="356.6666666666667" stroke="#006b69" stroke-width="2.6" />
+<circle cx="147" cy="356.6666666666667" r="4.5" fill="#fff" stroke="#006b69" stroke-width="2"/>
+<line x1="147" y1="356.6666666666667" x2="200" y2="356.6666666666667" stroke="#006b69" stroke-width="2.6" />
+<circle cx="200" cy="356.6666666666667" r="4.5" fill="#fff" stroke="#006b69" stroke-width="2"/>
+<line x1="200" y1="356.6666666666667" x2="253" y2="356.6666666666667" stroke="#006b69" stroke-width="2.6" />
+<circle cx="253" cy="356.6666666666667" r="4.5" fill="#fff" stroke="#006b69" stroke-width="2"/>
+<line x1="253" y1="356.6666666666667" x2="306" y2="356.6666666666667" stroke="#006b69" stroke-width="2.6" />
+<circle cx="306" cy="356.6666666666667" r="4.5" fill="#fff" stroke="#006b69" stroke-width="2"/>
+<line x1="306" y1="356.6666666666667" x2="359" y2="378.75" stroke="#006b69" stroke-width="2.6" />
+<circle cx="359" cy="378.75" r="6" fill="#ab562b" stroke="#ab562b" stroke-width="2"/>
+<line x1="359" y1="378.75" x2="412" y2="334.5833333333333" stroke="#006b69" stroke-width="2.6" />
+<circle cx="412" cy="334.5833333333333" r="4.5" fill="#fff" stroke="#006b69" stroke-width="2"/>
+<line x1="412" y1="334.5833333333333" x2="465" y2="290.41666666666663" stroke="#006b69" stroke-width="2.6" />
+<circle cx="465" cy="290.41666666666663" r="4.5" fill="#fff" stroke="#006b69" stroke-width="2"/>
+<line x1="465" y1="290.41666666666663" x2="518" y2="246.25" stroke="#006b69" stroke-width="2.6" />
+<circle cx="518" cy="246.25" r="4.5" fill="#fff" stroke="#006b69" stroke-width="2"/>
+<line x1="518" y1="246.25" x2="571" y2="202.08333333333334" stroke="#006b69" stroke-width="2.6" />
+<circle cx="571" cy="202.08333333333334" r="4.5" fill="#fff" stroke="#006b69" stroke-width="2"/>
+<line x1="571" y1="202.08333333333334" x2="624" y2="224.16666666666666" stroke="#006b69" stroke-width="2.6" />
+<circle cx="624" cy="224.16666666666666" r="4.5" fill="#fff" stroke="#006b69" stroke-width="2"/>
+<text x="94" y="342.6666666666667" text-anchor="middle" class="n">144</text>
+<text x="359" y="407.75" text-anchor="middle" class="h">143</text>
+<text x="624" y="210.16666666666666" text-anchor="middle" class="n">150</text>
+<text x="624" y="377.6666666666667" text-anchor="end" class="s">R0 = 144</text>
+<text x="359" y="512" text-anchor="middle" class="s">分轮取出的前缀长度 b</text>
+<text x="716" y="104" text-anchor="start" class="h">B   前十保留的已知正确补丁数</text>
+<text x="754" y="145" text-anchor="start" class="s">共 491 条正确补丁</text>
+<rect x="1022" y="171" width="38" height="277" fill="#f4e8dd"/>
+<line x1="776" y1="445" x2="1306" y2="445" stroke="#d9e2e8" stroke-width="1" />
+<text x="764" y="451" text-anchor="end" class="n">180</text>
+<line x1="776" y1="396.8181818181818" x2="1306" y2="396.8181818181818" stroke="#d9e2e8" stroke-width="1" />
+<text x="764" y="402.8181818181818" text-anchor="end" class="n">220</text>
+<line x1="776" y1="348.6363636363636" x2="1306" y2="348.6363636363636" stroke="#d9e2e8" stroke-width="1" />
+<text x="764" y="354.6363636363636" text-anchor="end" class="n">260</text>
+<line x1="776" y1="300.4545454545455" x2="1306" y2="300.4545454545455" stroke="#d9e2e8" stroke-width="1" />
+<text x="764" y="306.4545454545455" text-anchor="end" class="n">300</text>
+<line x1="776" y1="252.27272727272728" x2="1306" y2="252.27272727272728" stroke="#d9e2e8" stroke-width="1" />
+<text x="764" y="258.27272727272725" text-anchor="end" class="n">340</text>
+<line x1="776" y1="204.0909090909091" x2="1306" y2="204.0909090909091" stroke="#d9e2e8" stroke-width="1" />
+<text x="764" y="210.0909090909091" text-anchor="end" class="n">380</text>
+<line x1="776" y1="180" x2="1306" y2="180" stroke="#d9e2e8" stroke-width="1" />
+<text x="764" y="186" text-anchor="end" class="n">400</text>
+<text x="776" y="473" text-anchor="middle" class="n">0</text>
+<text x="829" y="473" text-anchor="middle" class="n">1</text>
+<text x="882" y="473" text-anchor="middle" class="n">2</text>
+<text x="935" y="473" text-anchor="middle" class="n">3</text>
+<text x="988" y="473" text-anchor="middle" class="n">4</text>
+<text x="1041" y="473" text-anchor="middle" class="n">5</text>
+<text x="1094" y="473" text-anchor="middle" class="n">6</text>
+<text x="1147" y="473" text-anchor="middle" class="n">7</text>
+<text x="1200" y="473" text-anchor="middle" class="n">8</text>
+<text x="1253" y="473" text-anchor="middle" class="n">9</text>
+<text x="1306" y="473" text-anchor="middle" class="n">10</text>
+<line x1="776" y1="318.52272727272725" x2="1306" y2="318.52272727272725" stroke="#7b838e" stroke-width="1.6" stroke-dasharray="6 4"/>
+<circle cx="776" cy="204.0909090909091" r="4.5" fill="#fff" stroke="#40658d" stroke-width="2"/>
+<line x1="776" y1="204.0909090909091" x2="829" y2="204.0909090909091" stroke="#40658d" stroke-width="2.6" />
+<circle cx="829" cy="204.0909090909091" r="4.5" fill="#fff" stroke="#40658d" stroke-width="2"/>
+<line x1="829" y1="204.0909090909091" x2="882" y2="206.5" stroke="#40658d" stroke-width="2.6" />
+<circle cx="882" cy="206.5" r="4.5" fill="#fff" stroke="#40658d" stroke-width="2"/>
+<line x1="882" y1="206.5" x2="935" y2="211.3181818181818" stroke="#40658d" stroke-width="2.6" />
+<circle cx="935" cy="211.3181818181818" r="4.5" fill="#fff" stroke="#40658d" stroke-width="2"/>
+<line x1="935" y1="211.3181818181818" x2="988" y2="217.3409090909091" stroke="#40658d" stroke-width="2.6" />
+<circle cx="988" cy="217.3409090909091" r="4.5" fill="#fff" stroke="#40658d" stroke-width="2"/>
+<line x1="988" y1="217.3409090909091" x2="1041" y2="230.5909090909091" stroke="#40658d" stroke-width="2.6" />
+<circle cx="1041" cy="230.5909090909091" r="6" fill="#ab562b" stroke="#ab562b" stroke-width="2"/>
+<line x1="1041" y1="230.5909090909091" x2="1094" y2="242.63636363636363" stroke="#40658d" stroke-width="2.6" />
+<circle cx="1094" cy="242.63636363636363" r="4.5" fill="#fff" stroke="#40658d" stroke-width="2"/>
+<line x1="1094" y1="242.63636363636363" x2="1147" y2="264.3181818181818" stroke="#40658d" stroke-width="2.6" />
+<circle cx="1147" cy="264.3181818181818" r="4.5" fill="#fff" stroke="#40658d" stroke-width="2"/>
+<line x1="1147" y1="264.3181818181818" x2="1200" y2="306.47727272727275" stroke="#40658d" stroke-width="2.6" />
+<circle cx="1200" cy="306.47727272727275" r="4.5" fill="#fff" stroke="#40658d" stroke-width="2"/>
+<line x1="1200" y1="306.47727272727275" x2="1253" y2="352.25" stroke="#40658d" stroke-width="2.6" />
+<circle cx="1253" cy="352.25" r="4.5" fill="#fff" stroke="#40658d" stroke-width="2"/>
+<line x1="1253" y1="352.25" x2="1306" y2="418.5" stroke="#40658d" stroke-width="2.6" />
+<circle cx="1306" cy="418.5" r="4.5" fill="#fff" stroke="#40658d" stroke-width="2"/>
+<text x="798" y="190.0909090909091" text-anchor="middle" class="n">380</text>
+<text x="1041" y="257.5909090909091" text-anchor="middle" class="h">358</text>
+<text x="1269" y="429" text-anchor="middle" class="n">202</text>
+<text x="1306" y="309.52272727272725" text-anchor="end" class="s">R0 = 285</text>
+<text x="1041" y="512" text-anchor="middle" class="s">分轮取出的前缀长度 b</text>
+<line x1="688" y1="85" x2="688" y2="517" stroke="#b2c3cf" stroke-width="1" />
+<line x1="34" y1="543" x2="1346" y2="543" stroke="#8ea0ae" stroke-width="1" />
+<text x="34" y="584" text-anchor="start" class="h">C   固定方案的收益和代价</text>
+<text x="34" y="625" text-anchor="start" class="s">彩色实心点为预先指定的 H5。两图中的灰色虚线为相同原串融合排序 R0。全部 11 个前缀都使用相同的候选池。</text>
+<text x="34" y="668" text-anchor="start" class="s">前五按词元组分轮选择，剩余按跨配置支持度补齐。相对 R0，H5 的前五命中从 118 增至 127，前十命中从 144 降为 143。</text>
+<text x="34" y="711" text-anchor="start" class="s">H5 的前十正确补丁数从 285 增至 358，但它们所属的不同正确词元组从 182 降到 172。</text>
+<text x="34" y="754" text-anchor="start" class="s">b = 0 为全程按支持度排序，b = 10 时前十项与全程分轮完全相同。各点只描述这一批缺陷。</text>
+</svg>
