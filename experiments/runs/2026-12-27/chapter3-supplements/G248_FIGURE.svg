@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="720" viewBox="0 0 1340 720" role="img" aria-labelledby="title desc"><title id="title">Defects4J 缺陷覆盖交集与方法间的非平局数</title><desc id="desc">左侧表示同一批 488 个缺陷有无已知正确补丁，右侧表示两个排序对同一缺陷的改善、持平或下降。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="42" y="52" fill="#17324a" font-size="32" font-weight="700" text-anchor="start">正确补丁覆盖了多少缺陷，哪些缺陷改变了排序结果</text>
+<text x="43" y="90" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">Defects4J   /   488 个分配缺陷</text>
+<line x1="42" y1="112" x2="1298" y2="112" stroke="#17324a" stroke-width="1.5" />
+<line x1="564" y1="139" x2="564" y2="637" stroke="#d1dde5" stroke-width="1" />
+<text x="43" y="159" fill="#17324a" font-size="23" font-weight="700" text-anchor="start">A    两组候选均出现正确补丁的缺陷</text>
+<text x="44" y="195" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">每个缺陷按有无已知正确项计一次</text>
+<text x="322" y="244" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">四配置共同池</text>
+<line x1="168" y1="257" x2="473" y2="257" stroke="#d1dde5" stroke-width="1" />
+<text x="239" y="284" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">有</text>
+<text x="393" y="284" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">无</text>
+<text x="504" y="284" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">合计</text>
+<text x="46" y="396" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">单配置</text>
+<text x="46" y="422" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">候选池</text>
+<text x="139" y="357" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">有</text>
+<text x="139" y="465" fill="#17324a" font-size="18" font-weight="400" text-anchor="middle">无</text>
+<rect x="166" y="297" width="147" height="101" fill="#006e67"/>
+<text x="239.5" y="345" fill="#fff" font-size="34" font-weight="650" text-anchor="middle">142</text>
+<text x="239.5" y="376" fill="#ffffff" font-size="16" font-weight="400" text-anchor="middle">两组均有</text>
+<rect x="319" y="297" width="147" height="101" fill="#f6e7d7"/>
+<text x="392.5" y="345" fill="#a45932" font-size="34" font-weight="650" text-anchor="middle">2</text>
+<text x="392.5" y="376" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">仅单配置</text>
+<rect x="166" y="404" width="147" height="101" fill="#e2ebfa"/>
+<text x="239.5" y="452" fill="#384e9e" font-size="34" font-weight="650" text-anchor="middle">55</text>
+<text x="239.5" y="483" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">仅四配置</text>
+<rect x="319" y="404" width="147" height="101" fill="#f2f6f8"/>
+<text x="392.5" y="452" fill="#17324a" font-size="34" font-weight="650" text-anchor="middle">289</text>
+<text x="392.5" y="483" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">两组均无</text>
+<text x="504" y="356" fill="#17324a" font-size="20" font-weight="600" text-anchor="middle">144</text>
+<text x="504" y="464" fill="#536b7f" font-size="20" font-weight="400" text-anchor="middle">344</text>
+<text x="136" y="541" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">合计</text>
+<text x="239" y="542" fill="#17324a" font-size="20" font-weight="600" text-anchor="middle">197</text>
+<text x="393" y="542" fill="#536b7f" font-size="20" font-weight="400" text-anchor="middle">291</text>
+<text x="504" y="542" fill="#536b7f" font-size="20" font-weight="400" text-anchor="middle">488</text>
+<line x1="166" y1="516" x2="466" y2="516" stroke="#d1dde5" stroke-width="1" />
+<text x="43" y="594" fill="#17324a" font-size="17" font-weight="400" text-anchor="start">144 个有已知正确项的缺陷中，142 个在两组均有。</text>
+<text x="43" y="622" fill="#17324a" font-size="17" font-weight="400" text-anchor="start">四配置另外覆盖 55 个，输入对齐后少计 2 个。</text>
+<text x="597" y="159" fill="#17324a" font-size="23" font-weight="700" text-anchor="start">B    同一候选池内，两种方法的逐缺陷差异</text>
+<rect x="598" y="180" width="17" height="17" fill="#006e67"/>
+<text x="622" y="195" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">提高</text>
+<rect x="695" y="180" width="17" height="17" fill="#dce4eb"/>
+<text x="719" y="195" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">持平</text>
+<rect x="792" y="180" width="17" height="17" fill="#a45932"/>
+<text x="816" y="195" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">降低</text>
+<text x="1294" y="195" fill="#536b7f" font-size="17" font-weight="400" text-anchor="end">非平局 / 可评价</text>
+<line x1="598" y1="218" x2="1298" y2="218" stroke="#d1dde5" stroke-width="1" />
+<text x="598" y="240" fill="#536b7f" font-size="17" font-weight="600" text-anchor="start">单配置   ·   首个正确项名次倒数</text>
+<text x="598" y="277" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">J10 − G</text>
+<rect x="735" y="256" width="139.0625" height="30" fill="#006e67"/>
+<text x="804.53125" y="277" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">45</text>
+<rect x="874.0625" y="256" width="275.03472222222223" height="30" fill="#dce4eb"/>
+<text x="1011.5798611111111" y="277" fill="#17324a" font-size="17" font-weight="600" text-anchor="middle">89</text>
+<rect x="1149.0972222222222" y="256" width="30.90277777777778" height="30" fill="#a45932"/>
+<text x="1164.548611111111" y="277" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">10</text>
+<text x="1294" y="278" fill="#17324a" font-size="19" font-weight="600" text-anchor="end">55 / 144</text>
+<text x="598" y="317" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">J10 − J1</text>
+<rect x="735" y="296" width="40.173611111111114" height="30" fill="#006e67"/>
+<text x="755.0868055555555" y="317" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">13</text>
+<rect x="775.1736111111111" y="296" width="380.1041666666667" height="30" fill="#dce4eb"/>
+<text x="965.2256944444445" y="317" fill="#17324a" font-size="17" font-weight="600" text-anchor="middle">123</text>
+<rect x="1155.2777777777778" y="296" width="24.72222222222222" height="30" fill="#a45932"/>
+<text x="1167.638888888889" y="317" fill="#fff" font-size="14" font-weight="600" text-anchor="middle">8</text>
+<text x="1294" y="318" fill="#17324a" font-size="19" font-weight="600" text-anchor="end">21 / 144</text>
+<line x1="598" y1="354" x2="1298" y2="354" stroke="#d1dde5" stroke-width="1" />
+<text x="598" y="376" fill="#536b7f" font-size="17" font-weight="600" text-anchor="start">单配置   ·   缺陷内 AUC</text>
+<text x="598" y="413" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">J10 − G0B</text>
+<rect x="735" y="392" width="140.03496503496504" height="30" fill="#006e67"/>
+<text x="805.0174825174826" y="413" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">45</text>
+<rect x="875.034965034965" y="392" width="264.5104895104895" height="30" fill="#dce4eb"/>
+<text x="1007.2902097902097" y="413" fill="#17324a" font-size="17" font-weight="600" text-anchor="middle">85</text>
+<rect x="1139.5454545454545" y="392" width="40.45454545454545" height="30" fill="#a45932"/>
+<text x="1159.7727272727273" y="413" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">13</text>
+<text x="1294" y="414" fill="#17324a" font-size="19" font-weight="600" text-anchor="end">58 / 143</text>
+<text x="598" y="453" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">J10 − J1</text>
+<rect x="735" y="432" width="43.56643356643357" height="30" fill="#006e67"/>
+<text x="756.7832167832167" y="453" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">14</text>
+<rect x="778.5664335664336" y="432" width="357.86713286713285" height="30" fill="#dce4eb"/>
+<text x="957.5" y="453" fill="#17324a" font-size="17" font-weight="600" text-anchor="middle">115</text>
+<rect x="1136.4335664335665" y="432" width="43.56643356643357" height="30" fill="#a45932"/>
+<text x="1158.2167832167834" y="453" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">14</text>
+<text x="1294" y="454" fill="#17324a" font-size="19" font-weight="600" text-anchor="end">28 / 143</text>
+<line x1="598" y1="490" x2="1298" y2="490" stroke="#d1dde5" stroke-width="1" />
+<text x="598" y="512" fill="#536b7f" font-size="17" font-weight="600" text-anchor="start">四配置   ·   首个正确项名次倒数</text>
+<text x="598" y="549" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">H − R2</text>
+<rect x="735" y="528" width="79.06091370558376" height="30" fill="#006e67"/>
+<text x="774.5304568527919" y="549" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">35</text>
+<rect x="814.0609137055837" y="528" width="323.02030456852793" height="30" fill="#dce4eb"/>
+<text x="975.5710659898477" y="549" fill="#17324a" font-size="17" font-weight="600" text-anchor="middle">143</text>
+<rect x="1137.0812182741117" y="528" width="42.91878172588832" height="30" fill="#a45932"/>
+<text x="1158.540609137056" y="549" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">19</text>
+<text x="1294" y="550" fill="#17324a" font-size="19" font-weight="600" text-anchor="end">54 / 197</text>
+<text x="598" y="589" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">Cz − R2</text>
+<rect x="735" y="568" width="117.46192893401015" height="30" fill="#006e67"/>
+<text x="793.730964467005" y="589" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">52</text>
+<rect x="852.4619289340102" y="568" width="248.4771573604061" height="30" fill="#dce4eb"/>
+<text x="976.7005076142133" y="589" fill="#17324a" font-size="17" font-weight="600" text-anchor="middle">110</text>
+<rect x="1100.9390862944163" y="568" width="79.06091370558376" height="30" fill="#a45932"/>
+<text x="1140.4695431472082" y="589" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">35</text>
+<text x="1294" y="590" fill="#17324a" font-size="19" font-weight="600" text-anchor="end">87 / 197</text>
+<line x1="43" y1="655" x2="1298" y2="655" stroke="#17324a" stroke-width="1" />
+<text x="43" y="690" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">单配置采用 RepairLLaMA。四配置增加 DeepSeek-Coder 的全量微调、LoRA 和基座。非平局数用于方向检验，均值计入全部可评价缺陷。</text>
+</g></svg>
