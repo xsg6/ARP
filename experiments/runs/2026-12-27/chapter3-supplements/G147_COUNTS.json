@@ -1,0 +1,70 @@
+{
+  "file_pairs": 1166,
+  "feature_columns": 339,
+  "signals": {
+    "log_signal_tasks": {
+      "error": 1166,
+      "exception": 397,
+      "warning": 1166
+    },
+    "log_context": {
+      "analyzer_line": 1136,
+      "output_line": 1136,
+      "same_three": 1166
+    },
+    "other_signal_tasks": {
+      "exception": 397
+    },
+    "status": {
+      "no_features": 222,
+      "ok": 914,
+      "timeout": 30
+    },
+    "zero_overlap": 0
+  },
+  "distribution": [
+    {
+      "status": "ok",
+      "n": 914,
+      "no_exception_term": 543,
+      "java_keyword_only": 128,
+      "type_line": 243
+    },
+    {
+      "status": "no_features",
+      "n": 222,
+      "no_exception_term": 212,
+      "java_keyword_only": 0,
+      "type_line": 10
+    },
+    {
+      "status": "timeout",
+      "n": 30,
+      "no_exception_term": 14,
+      "java_keyword_only": 0,
+      "type_line": 16
+    }
+  ],
+  "projection_overlap": {
+    "100+": 909,
+    "10-99": 5
+  },
+  "empty_features": {
+    "no_files": 222
+  },
+  "matching_type_combinations": {
+    "ok:only_type_NullPointerException": 188,
+    "ok:java": 128,
+    "timeout:only_type_NullPointerException": 1,
+    "ok:java,only_type_NullPointerException": 45,
+    "no_features:java,qualified,with_message_RuntimeException": 10,
+    "ok:only_type_NullPointerException,with_message_ClassCastException": 9,
+    "timeout:only_type_NullPointerException,with_message_ClassCastException": 15,
+    "ok:java,only_type_IOException": 1
+  },
+  "overlap_with_type_line": {
+    "100+": 242,
+    "10-99": 1
+  },
+  "logs_with_stack_frame_among_term_matches": 268
+}
