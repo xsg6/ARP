@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 930" width="1320" height="930" role="img" aria-labelledby="title desc">
+<title id="title">同一批候选中，哪些步骤改变了首个正确补丁的名次</title>
+<desc id="desc">上图为五个次序的平均倒数排名和命中数。下图为完整流程与五个对照在同一缺陷中的差和配对重抽样区间。</desc>
+<rect width="1320" height="930" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">同一批候选中，哪些步骤改变了首个正确补丁的名次</text>
+<text x="1290" y="42" text-anchor="end" class="s">RepairLLaMA    /    Defects4J    /    144 个缺陷</text>
+<line x1="30" y1="61" x2="1290" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="30" y="102" text-anchor="start" class="h">A   依次加入静态规则、静态校准和十位置特征</text>
+<text x="964" y="101" text-anchor="middle" class="s">首位</text>
+<text x="1090" y="101" text-anchor="middle" class="s">前五</text>
+<text x="1232" y="101" text-anchor="middle" class="s">目标前项总数</text>
+<text x="289" y="137" text-anchor="middle" class="n">0.60</text>
+<line x1="289" y1="151" x2="289" y2="370" stroke="#d9e2e8" stroke-width="1" />
+<text x="364" y="137" text-anchor="middle" class="n">0.61</text>
+<line x1="364" y1="151" x2="364" y2="370" stroke="#d9e2e8" stroke-width="1" />
+<text x="439" y="137" text-anchor="middle" class="n">0.62</text>
+<line x1="439" y1="151" x2="439" y2="370" stroke="#d9e2e8" stroke-width="1" />
+<text x="514" y="137" text-anchor="middle" class="n">0.63</text>
+<line x1="514" y1="151" x2="514" y2="370" stroke="#d9e2e8" stroke-width="1" />
+<text x="589" y="137" text-anchor="middle" class="n">0.64</text>
+<line x1="589" y1="151" x2="589" y2="370" stroke="#d9e2e8" stroke-width="1" />
+<text x="664" y="137" text-anchor="middle" class="n">0.65</text>
+<line x1="664" y1="151" x2="664" y2="370" stroke="#d9e2e8" stroke-width="1" />
+<text x="739" y="137" text-anchor="middle" class="n">0.66</text>
+<line x1="739" y1="151" x2="739" y2="370" stroke="#d9e2e8" stroke-width="1" />
+<text x="814" y="137" text-anchor="middle" class="n">0.67</text>
+<line x1="814" y1="151" x2="814" y2="370" stroke="#d9e2e8" stroke-width="1" />
+<text x="32" y="174" text-anchor="start" class="n">G</text>
+<text x="99" y="174" text-anchor="start" class="">模型发布次序</text>
+<circle cx="370" cy="168" r="5" fill="#263f54" stroke="#263f54" stroke-width="2"/>
+<text x="384" y="174" text-anchor="start" class="n">0.61081</text>
+<text x="964" y="174" text-anchor="middle" class="n">64</text>
+<text x="1090" y="174" text-anchor="middle" class="n">124</text>
+<text x="1232" y="174" text-anchor="middle" class="n">258</text>
+<text x="32" y="219" text-anchor="start" class="n">G0</text>
+<text x="99" y="219" text-anchor="start" class="">未改候选后置</text>
+<line x1="370" y1="175" x2="370" y2="213" stroke="#95a6b3" stroke-width="1.5" />
+<line x1="370" y1="213" x2="608" y2="213" stroke="#263f54" stroke-width="4" />
+<circle cx="608" cy="213" r="5" fill="#263f54" stroke="#263f54" stroke-width="2"/>
+<text x="622" y="219" text-anchor="start" class="n">0.64248</text>
+<text x="964" y="219" text-anchor="middle" class="n">70</text>
+<text x="1090" y="219" text-anchor="middle" class="n">126</text>
+<text x="1232" y="219" text-anchor="middle" class="n">228</text>
+<text x="32" y="264" text-anchor="start" class="n">G0B</text>
+<text x="99" y="264" text-anchor="start" class="">再按语法风险分层</text>
+<line x1="608" y1="220" x2="608" y2="258" stroke="#95a6b3" stroke-width="1.5" />
+<line x1="608" y1="258" x2="683" y2="258" stroke="#263f54" stroke-width="4" />
+<circle cx="683" cy="258" r="5" fill="#263f54" stroke="#263f54" stroke-width="2"/>
+<text x="697" y="264" text-anchor="start" class="n">0.65255</text>
+<text x="964" y="264" text-anchor="middle" class="n">72</text>
+<text x="1090" y="264" text-anchor="middle" class="n">127</text>
+<text x="1232" y="264" text-anchor="middle" class="n">216</text>
+<text x="32" y="309" text-anchor="start" class="n">RC</text>
+<text x="99" y="309" text-anchor="start" class="">再做静态校准</text>
+<line x1="683" y1="265" x2="683" y2="303" stroke="#95a6b3" stroke-width="1.5" />
+<line x1="683" y1="303" x2="701" y2="303" stroke="#647889" stroke-width="4" />
+<circle cx="701" cy="303" r="5" fill="#647889" stroke="#647889" stroke-width="2"/>
+<text x="715" y="309" text-anchor="start" class="n">0.65491</text>
+<text x="964" y="309" text-anchor="middle" class="n">72</text>
+<text x="1090" y="309" text-anchor="middle" class="n">131</text>
+<text x="1232" y="309" text-anchor="middle" class="n">210</text>
+<text x="32" y="354" text-anchor="start" class="main">J10</text>
+<text x="99" y="354" text-anchor="start" class="main">再加十位置读出</text>
+<line x1="701" y1="310" x2="701" y2="348" stroke="#95a6b3" stroke-width="1.5" />
+<line x1="701" y1="348" x2="775" y2="348" stroke="#006b70" stroke-width="4" />
+<circle cx="775" cy="348" r="5" fill="#006b70" stroke="#006b70" stroke-width="2"/>
+<text x="789" y="354" text-anchor="start" class="n">0.66476</text>
+<text x="964" y="354" text-anchor="middle" class="main">73</text>
+<text x="1090" y="354" text-anchor="middle" class="main">133</text>
+<text x="1232" y="354" text-anchor="middle" class="main">201</text>
+<text x="284" y="401" text-anchor="start" class="s">平均倒数排名（MRR）</text>
+<line x1="30" y1="419" x2="1290" y2="419" stroke="#91a3b1" stroke-width="1" />
+<text x="30" y="456" text-anchor="start" class="h">B   完整流程 J10 相对各对照的增量</text>
+<text x="1015" y="456" text-anchor="middle" class="s">差及配对 95% 区间</text>
+<text x="1230" y="456" text-anchor="middle" class="s">提前 / 平 / 退后</text>
+<text x="284" y="495" text-anchor="middle" class="n">-0.02</text>
+<line x1="284" y1="506" x2="284" y2="796" stroke="#d9e2e8" stroke-width="1" />
+<text x="396" y="495" text-anchor="middle" class="n">0.00</text>
+<line x1="396" y1="506" x2="396" y2="796" stroke="#54687a" stroke-width="1.8" />
+<text x="508" y="495" text-anchor="middle" class="n">+0.02</text>
+<line x1="508" y1="506" x2="508" y2="796" stroke="#d9e2e8" stroke-width="1" />
+<text x="620" y="495" text-anchor="middle" class="n">+0.04</text>
+<line x1="620" y1="506" x2="620" y2="796" stroke="#d9e2e8" stroke-width="1" />
+<text x="732" y="495" text-anchor="middle" class="n">+0.06</text>
+<line x1="732" y1="506" x2="732" y2="796" stroke="#d9e2e8" stroke-width="1" />
+<text x="844" y="495" text-anchor="middle" class="n">+0.08</text>
+<line x1="844" y1="506" x2="844" y2="796" stroke="#d9e2e8" stroke-width="1" />
+<text x="32" y="535" text-anchor="start" class="n">G</text>
+<text x="99" y="535" text-anchor="start" class="">模型发布次序</text>
+<line x1="571" y1="529" x2="836" y2="529" stroke="#006b70" stroke-width="2.5" />
+<line x1="571" y1="523" x2="571" y2="535" stroke="#006b70" stroke-width="1.7" />
+<line x1="836" y1="523" x2="836" y2="535" stroke="#006b70" stroke-width="1.7" />
+<circle cx="698" cy="529" r="5" fill="#006b70" stroke="#006b70" stroke-width="2"/>
+<text x="1003" y="535" text-anchor="middle" class="n">+0.0540   [0.0312, 0.0787]</text>
+<text x="1230" y="535" text-anchor="middle" class="n">45 / 89 / 10</text>
+<text x="32" y="583" text-anchor="start" class="n">G0</text>
+<text x="99" y="583" text-anchor="start" class="">未改候选后置</text>
+<line x1="427" y1="577" x2="620" y2="577" stroke="#263f54" stroke-width="2.5" />
+<line x1="427" y1="571" x2="427" y2="583" stroke="#263f54" stroke-width="1.7" />
+<line x1="620" y1="571" x2="620" y2="583" stroke="#263f54" stroke-width="1.7" />
+<circle cx="521" cy="577" r="5" fill="#263f54" stroke="#263f54" stroke-width="2"/>
+<text x="1003" y="583" text-anchor="middle" class="n">+0.0223   [0.0055, 0.0401]</text>
+<text x="1230" y="583" text-anchor="middle" class="n">29 / 103 / 12</text>
+<text x="32" y="631" text-anchor="start" class="n">G0B</text>
+<text x="99" y="631" text-anchor="start" class="">轻量风险规则</text>
+<line x1="387" y1="625" x2="545" y2="625" stroke="#263f54" stroke-width="2.5" />
+<line x1="387" y1="619" x2="387" y2="631" stroke="#263f54" stroke-width="1.7" />
+<line x1="545" y1="619" x2="545" y2="631" stroke="#263f54" stroke-width="1.7" />
+<circle cx="464" cy="625" r="5" fill="#263f54" stroke="#263f54" stroke-width="2"/>
+<text x="1003" y="631" text-anchor="middle" class="n">+0.0122   [-0.0016, 0.0266]</text>
+<text x="1230" y="631" text-anchor="middle" class="n">25 / 107 / 12</text>
+<text x="32" y="679" text-anchor="start" class="n">RC</text>
+<text x="99" y="679" text-anchor="start" class="">静态校准</text>
+<line x1="409" y1="673" x2="505" y2="673" stroke="#263f54" stroke-width="2.5" />
+<line x1="409" y1="667" x2="409" y2="679" stroke="#263f54" stroke-width="1.7" />
+<line x1="505" y1="667" x2="505" y2="679" stroke="#263f54" stroke-width="1.7" />
+<circle cx="451" cy="673" r="5" fill="#263f54" stroke="#263f54" stroke-width="2"/>
+<text x="1003" y="679" text-anchor="middle" class="n">+0.0098   [0.0024, 0.0194]</text>
+<text x="1230" y="679" text-anchor="middle" class="n">13 / 127 / 4</text>
+<text x="32" y="727" text-anchor="start" class="n">J1</text>
+<text x="99" y="727" text-anchor="start" class="">同条件末位</text>
+<line x1="345" y1="721" x2="528" y2="721" stroke="#ad542a" stroke-width="2.5" />
+<line x1="345" y1="715" x2="345" y2="727" stroke="#ad542a" stroke-width="1.7" />
+<line x1="528" y1="715" x2="528" y2="727" stroke="#ad542a" stroke-width="1.7" />
+<circle cx="435" cy="721" r="5" fill="#ad542a" stroke="#ad542a" stroke-width="2"/>
+<text x="1003" y="727" text-anchor="middle" class="n">+0.0069   [-0.0091, 0.0235]</text>
+<text x="1230" y="727" text-anchor="middle" class="n">13 / 123 / 8</text>
+<text x="32" y="775" text-anchor="start" class="n">J5</text>
+<text x="99" y="775" text-anchor="start" class="">同条件五位置</text>
+<line x1="395" y1="769" x2="482" y2="769" stroke="#263f54" stroke-width="2.5" />
+<line x1="395" y1="763" x2="395" y2="775" stroke="#263f54" stroke-width="1.7" />
+<line x1="482" y1="763" x2="482" y2="775" stroke="#263f54" stroke-width="1.7" />
+<circle cx="431" cy="769" r="5" fill="#263f54" stroke="#263f54" stroke-width="2"/>
+<text x="1003" y="775" text-anchor="middle" class="n">+0.0063   [-0.0002, 0.0153]</text>
+<text x="1230" y="775" text-anchor="middle" class="n">9 / 129 / 6</text>
+<line x1="30" y1="813" x2="1290" y2="813" stroke="#91a3b1" stroke-width="1" />
+<text x="30" y="850" text-anchor="start" class="s">上图的相邻变化取决于组件加入顺序。横轴从 0.60 开始。下图按同一缺陷对两种次序配对，零线表示平均无变化。</text>
+<text x="30" y="888" text-anchor="start" class="s">区间沿用原实验 10,000 次配对重抽样。方向检验仅计非平局缺陷，两者回答的问题不同。全部 18 组比较见配套表。</text>
+</svg>
