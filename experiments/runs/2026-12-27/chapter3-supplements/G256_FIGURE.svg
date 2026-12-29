@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="680" viewBox="0 0 1240 680" role="img" aria-labelledby="title desc"><title id="title">GitBug-Java 修复提交与开发名单的重叠</title><desc id="desc">排除 Defects4J 同源项目后，对 170 个修复提交分别按已分配的 90 项和增加 5 项的保守范围核对。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="45" y="54" fill="#17324a" font-size="30" font-weight="700" text-anchor="start">GitBug-Java 独立测试名册核查</text>
+<text x="46" y="94" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">以修复提交和仓库识别缺陷。199 个修复中 29 个与 Defects4J 共享项目，以下比较固定其余 170 个。</text>
+<line x1="45" y1="117" x2="1195" y2="117" stroke="#17324a" stroke-width="1.4" />
+<rect x="48" y="145" width="22" height="17" fill="#384e9e"/>
+<text x="83" y="160" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">出现在排除清单</text>
+<rect x="365" y="145" width="22" height="17" fill="#a45932"/>
+<text x="400" y="160" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">同项目中的其他修复</text>
+<rect x="757" y="145" width="22" height="17" fill="#006e67"/>
+<text x="792" y="160" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">未出现在清单中的项目</text>
+<text x="1038" y="208" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">仅隔离修复</text>
+<text x="1158" y="208" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">再隔离项目</text>
+<text x="46" y="253" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">单方法清单</text>
+<text x="46" y="282" fill="#536b7f" font-size="16" font-weight="400" text-anchor="start">核对 90 个标识</text>
+<rect x="225" y="228" width="321.88235294117646" height="67" fill="#384e9e"/>
+<text x="385.94117647058823" y="270" fill="#fff" font-size="24" font-weight="700" text-anchor="middle">76</text>
+<rect x="546.8823529411765" y="228" width="203.29411764705878" height="67" fill="#a45932"/>
+<text x="648.5294117647059" y="270" fill="#fff" font-size="24" font-weight="700" text-anchor="middle">48</text>
+<rect x="750.1764705882352" y="228" width="194.82352941176475" height="67" fill="#006e67"/>
+<text x="847.5882352941176" y="270" fill="#fff" font-size="24" font-weight="700" text-anchor="middle">46</text>
+<text x="1038" y="255" fill="#17324a" font-size="20" font-weight="700" text-anchor="middle">94 条</text>
+<text x="1038" y="281" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">44 个项目</text>
+<text x="1158" y="255" fill="#006e67" font-size="20" font-weight="700" text-anchor="middle">46 条</text>
+<text x="1158" y="281" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">32 个项目</text>
+<text x="46" y="370" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">另排除 5 项</text>
+<text x="46" y="399" fill="#536b7f" font-size="16" font-weight="400" text-anchor="start">核对 95 个标识</text>
+<rect x="225" y="345" width="343.0588235294117" height="67" fill="#384e9e"/>
+<text x="396.52941176470586" y="387" fill="#fff" font-size="24" font-weight="700" text-anchor="middle">81</text>
+<rect x="568.0588235294117" y="345" width="207.52941176470597" height="67" fill="#a45932"/>
+<text x="671.8235294117646" y="387" fill="#fff" font-size="24" font-weight="700" text-anchor="middle">49</text>
+<rect x="775.5882352941177" y="345" width="169.41176470588232" height="67" fill="#006e67"/>
+<text x="860.2941176470588" y="387" fill="#fff" font-size="24" font-weight="700" text-anchor="middle">40</text>
+<text x="1038" y="372" fill="#17324a" font-size="20" font-weight="700" text-anchor="middle">89 条</text>
+<text x="1038" y="398" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">43 个项目</text>
+<text x="1158" y="372" fill="#006e67" font-size="20" font-weight="700" text-anchor="middle">40 条</text>
+<text x="1158" y="398" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">29 个项目</text>
+<line x1="45" y1="461" x2="1195" y2="461" stroke="#d1dde5" stroke-width="1.5" />
+<text x="46" y="506" fill="#17324a" font-size="22" font-weight="700" text-anchor="start">保守范围内仍可筛查的 89 条修复</text>
+<text x="47" y="544" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">其中 49 条来自排除清单已涉及的 14 个项目，40 条来自其余 29 个项目。</text>
+<text x="47" y="580" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">40 条修复中，22 个项目各有 1 条，最大项目有 4 条。</text>
+<line x1="45" y1="609" x2="1195" y2="609" stroke="#d1dde5" stroke-width="1" />
+<text x="47" y="645" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">计数表示尚可筛查的名额。复现、候选生成、验证和正确性判定完成后，才能统计排名样本量。</text>
+</g></svg>
