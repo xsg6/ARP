@@ -1,0 +1,674 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 2274" width="1320" height="2274" role="img"><title>首个目标的平均倒数排名差与缺陷配对区间</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:16px;fill:#153041;font-variant-numeric:tabular-nums}.h{font-size:23px;font-weight:600}.s{font-size:15px;fill:#3d586c}.b{font-weight:600;fill:#00666d}</style>
+<text x="27" y="39" class="h" text-anchor="start">首个目标的平均倒数排名差与缺陷配对区间</text>
+<text x="1294" y="39" class="s" text-anchor="end">G191   /   一行一项配对比较</text>
+<line x1="27" y1="57" x2="1293" y2="57" stroke="#627c8d" stroke-width="1"/>
+<text x="27" y="93" class="s" text-anchor="start">数据来源</text>
+<text x="254" y="93" class="s" text-anchor="start">方法减对照</text>
+<text x="424" y="93" class="s" text-anchor="start">缺陷数</text>
+<text x="522" y="93" class="s" text-anchor="start">差值</text>
+<text x="617" y="93" class="s" text-anchor="start">95% 配对重抽样区间</text>
+<text x="1007" y="93" class="s" text-anchor="start">胜 / 平 / 负</text>
+<text x="1160" y="93" class="s" text-anchor="start">holm62 校正</text>
+<rect x="24" y="276" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="309" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="342" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="375" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="408" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="606" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="639" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="837" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="870" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="903" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="936" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="969" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="1167" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="1200" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="1233" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="1266" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="1299" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="1497" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="1530" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="1563" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="1596" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="1629" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="1827" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="1860" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="1893" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="1926" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="1959" width="1272" height="33" fill="#f2f6f7"/>
+<line x1="634.0" y1="111" x2="634.0" y2="2157" stroke="#d1dde1" stroke-width="1"/>
+<text x="634.0" y="2181" class="s" text-anchor="middle">-0.360</text>
+<line x1="717.0" y1="111" x2="717.0" y2="2157" stroke="#d1dde1" stroke-width="1"/>
+<text x="717.0" y="2181" class="s" text-anchor="middle">-0.180</text>
+<line x1="800.0" y1="111" x2="800.0" y2="2157" stroke="#718795" stroke-width="1"/>
+<text x="800.0" y="2181" class="s" text-anchor="middle">0.000</text>
+<line x1="883.0" y1="111" x2="883.0" y2="2157" stroke="#d1dde1" stroke-width="1"/>
+<text x="883.0" y="2181" class="s" text-anchor="middle">0.180</text>
+<line x1="966.0" y1="111" x2="966.0" y2="2157" stroke="#d1dde1" stroke-width="1"/>
+<text x="966.0" y="2181" class="s" text-anchor="middle">0.360</text>
+<text x="27" y="133" class="t" text-anchor="start">D4J · 17 项目</text>
+<text x="254" y="133" class="b" text-anchor="start">M10 − M0</text>
+<text x="448" y="133" class="t" text-anchor="middle">144</text>
+<text x="550" y="133" class="t" text-anchor="middle">+0.01017</text>
+<text x="1055" y="133" class="t" text-anchor="middle">21 / 107 / 16</text>
+<text x="1211" y="133" class="t" text-anchor="middle">1.000000</text>
+<line x1="794.43" y1="128" x2="815.13" y2="128" stroke="#00676d" stroke-width="2"/>
+<line x1="794.43" y1="124" x2="794.43" y2="132" stroke="#00676d" stroke-width="1"/>
+<line x1="815.13" y1="124" x2="815.13" y2="132" stroke="#00676d" stroke-width="1"/>
+<circle cx="804.69" cy="128" r="4.3" fill="#00676d"/>
+<text x="27" y="166" class="t" text-anchor="start">D4J · 17 项目</text>
+<text x="254" y="166" class="b" text-anchor="start">M10 − M1</text>
+<text x="448" y="166" class="t" text-anchor="middle">144</text>
+<text x="550" y="166" class="t" text-anchor="middle">-0.00004</text>
+<text x="1055" y="166" class="t" text-anchor="middle">16 / 117 / 11</text>
+<text x="1211" y="166" class="t" text-anchor="middle">1.000000</text>
+<line x1="793.65" y1="161" x2="805.99" y2="161" stroke="#915427" stroke-width="2"/>
+<line x1="793.65" y1="157" x2="793.65" y2="165" stroke="#915427" stroke-width="1"/>
+<line x1="805.99" y1="157" x2="805.99" y2="165" stroke="#915427" stroke-width="1"/>
+<circle cx="799.98" cy="161" r="4.3" fill="#915427"/>
+<text x="27" y="199" class="t" text-anchor="start">D4J · 17 项目</text>
+<text x="254" y="199" class="b" text-anchor="start">M10 − J10</text>
+<text x="448" y="199" class="t" text-anchor="middle">144</text>
+<text x="550" y="199" class="t" text-anchor="middle">-0.01318</text>
+<text x="1055" y="199" class="t" text-anchor="middle">6 / 125 / 13</text>
+<text x="1211" y="199" class="t" text-anchor="middle">1.000000</text>
+<line x1="787.52" y1="194" x2="799.04" y2="194" stroke="#915427" stroke-width="2"/>
+<line x1="787.52" y1="190" x2="787.52" y2="198" stroke="#915427" stroke-width="1"/>
+<line x1="799.04" y1="190" x2="799.04" y2="198" stroke="#915427" stroke-width="1"/>
+<circle cx="793.92" cy="194" r="4.3" fill="#915427"/>
+<text x="27" y="232" class="t" text-anchor="start">D4J · 17 项目</text>
+<text x="254" y="232" class="b" text-anchor="start">M10 − RC</text>
+<text x="448" y="232" class="t" text-anchor="middle">144</text>
+<text x="550" y="232" class="t" text-anchor="middle">-0.00333</text>
+<text x="1055" y="232" class="t" text-anchor="middle">14 / 117 / 13</text>
+<text x="1211" y="232" class="t" text-anchor="middle">1.000000</text>
+<line x1="792.82" y1="227" x2="803.06" y2="227" stroke="#915427" stroke-width="2"/>
+<line x1="792.82" y1="223" x2="792.82" y2="231" stroke="#915427" stroke-width="1"/>
+<line x1="803.06" y1="223" x2="803.06" y2="231" stroke="#915427" stroke-width="1"/>
+<circle cx="798.46" cy="227" r="4.3" fill="#915427"/>
+<text x="27" y="265" class="t" text-anchor="start">D4J · 17 项目</text>
+<text x="254" y="265" class="b" text-anchor="start">M10 − G0B</text>
+<text x="448" y="265" class="t" text-anchor="middle">144</text>
+<text x="550" y="265" class="t" text-anchor="middle">-0.00097</text>
+<text x="1055" y="265" class="t" text-anchor="middle">21 / 108 / 15</text>
+<text x="1211" y="265" class="t" text-anchor="middle">1.000000</text>
+<line x1="793.64" y1="260" x2="804.61" y2="260" stroke="#915427" stroke-width="2"/>
+<line x1="793.64" y1="256" x2="793.64" y2="264" stroke="#915427" stroke-width="1"/>
+<line x1="804.61" y1="256" x2="804.61" y2="264" stroke="#915427" stroke-width="1"/>
+<circle cx="799.55" cy="260" r="4.3" fill="#915427"/>
+<text x="27" y="298" class="t" text-anchor="start">GitBug-Java</text>
+<text x="254" y="298" class="b" text-anchor="start">M10 − M0</text>
+<text x="448" y="298" class="t" text-anchor="middle">20</text>
+<text x="550" y="298" class="t" text-anchor="middle">+0.03333</text>
+<text x="1055" y="298" class="t" text-anchor="middle">3 / 16 / 1</text>
+<text x="1211" y="298" class="t" text-anchor="middle">1.000000</text>
+<line x1="798.08" y1="293" x2="842.27" y2="293" stroke="#00676d" stroke-width="2"/>
+<line x1="798.08" y1="289" x2="798.08" y2="297" stroke="#00676d" stroke-width="1"/>
+<line x1="842.27" y1="289" x2="842.27" y2="297" stroke="#00676d" stroke-width="1"/>
+<circle cx="815.37" cy="293" r="4.3" fill="#00676d"/>
+<text x="27" y="331" class="t" text-anchor="start">GitBug-Java</text>
+<text x="254" y="331" class="b" text-anchor="start">M10 − M1</text>
+<text x="448" y="331" class="t" text-anchor="middle">20</text>
+<text x="550" y="331" class="t" text-anchor="middle">-0.00196</text>
+<text x="1055" y="331" class="t" text-anchor="middle">3 / 15 / 2</text>
+<text x="1211" y="331" class="t" text-anchor="middle">1.000000</text>
+<line x1="787.15" y1="326" x2="810.81" y2="326" stroke="#915427" stroke-width="2"/>
+<line x1="787.15" y1="322" x2="787.15" y2="330" stroke="#915427" stroke-width="1"/>
+<line x1="810.81" y1="322" x2="810.81" y2="330" stroke="#915427" stroke-width="1"/>
+<circle cx="799.09" cy="326" r="4.3" fill="#915427"/>
+<text x="27" y="364" class="t" text-anchor="start">GitBug-Java</text>
+<text x="254" y="364" class="b" text-anchor="start">M10 − J10</text>
+<text x="448" y="364" class="t" text-anchor="middle">20</text>
+<text x="550" y="364" class="t" text-anchor="middle">+0.00833</text>
+<text x="1055" y="364" class="t" text-anchor="middle">1 / 19 / 0</text>
+<text x="1211" y="364" class="t" text-anchor="middle">1.000000</text>
+<line x1="800.0" y1="359" x2="811.53" y2="359" stroke="#00676d" stroke-width="2"/>
+<line x1="800.0" y1="355" x2="800.0" y2="363" stroke="#00676d" stroke-width="1"/>
+<line x1="811.53" y1="355" x2="811.53" y2="363" stroke="#00676d" stroke-width="1"/>
+<circle cx="803.84" cy="359" r="4.3" fill="#00676d"/>
+<text x="27" y="397" class="t" text-anchor="start">GitBug-Java</text>
+<text x="254" y="397" class="b" text-anchor="start">M10 − RC</text>
+<text x="448" y="397" class="t" text-anchor="middle">20</text>
+<text x="550" y="397" class="t" text-anchor="middle">-0.00119</text>
+<text x="1055" y="397" class="t" text-anchor="middle">0 / 19 / 1</text>
+<text x="1211" y="397" class="t" text-anchor="middle">1.000000</text>
+<line x1="798.35" y1="392" x2="800.0" y2="392" stroke="#915427" stroke-width="2"/>
+<line x1="798.35" y1="388" x2="798.35" y2="396" stroke="#915427" stroke-width="1"/>
+<line x1="800.0" y1="388" x2="800.0" y2="396" stroke="#915427" stroke-width="1"/>
+<circle cx="799.45" cy="392" r="4.3" fill="#915427"/>
+<text x="27" y="430" class="t" text-anchor="start">GitBug-Java</text>
+<text x="254" y="430" class="b" text-anchor="start">M10 − G0B</text>
+<text x="448" y="430" class="t" text-anchor="middle">20</text>
+<text x="550" y="430" class="t" text-anchor="middle">-0.03619</text>
+<text x="1055" y="430" class="t" text-anchor="middle">1 / 16 / 3</text>
+<text x="1211" y="430" class="t" text-anchor="middle">1.000000</text>
+<line x1="756.19" y1="425" x2="801.15" y2="425" stroke="#915427" stroke-width="2"/>
+<line x1="756.19" y1="421" x2="756.19" y2="429" stroke="#915427" stroke-width="1"/>
+<line x1="801.15" y1="421" x2="801.15" y2="429" stroke="#915427" stroke-width="1"/>
+<circle cx="783.31" cy="425" r="4.3" fill="#915427"/>
+<text x="27" y="463" class="t" text-anchor="start">HumanEval-Java</text>
+<text x="254" y="463" class="b" text-anchor="start">M10 − M0</text>
+<text x="448" y="463" class="t" text-anchor="middle">109</text>
+<text x="550" y="463" class="t" text-anchor="middle">-0.02801</text>
+<text x="1055" y="463" class="t" text-anchor="middle">12 / 80 / 17</text>
+<text x="1211" y="463" class="t" text-anchor="middle">1.000000</text>
+<line x1="773.48" y1="458" x2="799.27" y2="458" stroke="#915427" stroke-width="2"/>
+<line x1="773.48" y1="454" x2="773.48" y2="462" stroke="#915427" stroke-width="1"/>
+<line x1="799.27" y1="454" x2="799.27" y2="462" stroke="#915427" stroke-width="1"/>
+<circle cx="787.09" cy="458" r="4.3" fill="#915427"/>
+<text x="27" y="496" class="t" text-anchor="start">HumanEval-Java</text>
+<text x="254" y="496" class="b" text-anchor="start">M10 − M1</text>
+<text x="448" y="496" class="t" text-anchor="middle">109</text>
+<text x="550" y="496" class="t" text-anchor="middle">-0.00510</text>
+<text x="1055" y="496" class="t" text-anchor="middle">13 / 83 / 13</text>
+<text x="1211" y="496" class="t" text-anchor="middle">1.000000</text>
+<line x1="788.02" y1="491" x2="806.42" y2="491" stroke="#915427" stroke-width="2"/>
+<line x1="788.02" y1="487" x2="788.02" y2="495" stroke="#915427" stroke-width="1"/>
+<line x1="806.42" y1="487" x2="806.42" y2="495" stroke="#915427" stroke-width="1"/>
+<circle cx="797.65" cy="491" r="4.3" fill="#915427"/>
+<text x="27" y="529" class="t" text-anchor="start">HumanEval-Java</text>
+<text x="254" y="529" class="b" text-anchor="start">M10 − J10</text>
+<text x="448" y="529" class="t" text-anchor="middle">109</text>
+<text x="550" y="529" class="t" text-anchor="middle">-0.01222</text>
+<text x="1055" y="529" class="t" text-anchor="middle">10 / 85 / 14</text>
+<text x="1211" y="529" class="t" text-anchor="middle">1.000000</text>
+<line x1="783.79" y1="524" x2="804.25" y2="524" stroke="#915427" stroke-width="2"/>
+<line x1="783.79" y1="520" x2="783.79" y2="528" stroke="#915427" stroke-width="1"/>
+<line x1="804.25" y1="520" x2="804.25" y2="528" stroke="#915427" stroke-width="1"/>
+<circle cx="794.36" cy="524" r="4.3" fill="#915427"/>
+<text x="27" y="562" class="t" text-anchor="start">HumanEval-Java</text>
+<text x="254" y="562" class="b" text-anchor="start">M10 − RC</text>
+<text x="448" y="562" class="t" text-anchor="middle">109</text>
+<text x="550" y="562" class="t" text-anchor="middle">-0.02016</text>
+<text x="1055" y="562" class="t" text-anchor="middle">11 / 82 / 16</text>
+<text x="1211" y="562" class="t" text-anchor="middle">1.000000</text>
+<line x1="778.79" y1="557" x2="801.66" y2="557" stroke="#915427" stroke-width="2"/>
+<line x1="778.79" y1="553" x2="778.79" y2="561" stroke="#915427" stroke-width="1"/>
+<line x1="801.66" y1="553" x2="801.66" y2="561" stroke="#915427" stroke-width="1"/>
+<circle cx="790.7" cy="557" r="4.3" fill="#915427"/>
+<text x="27" y="595" class="t" text-anchor="start">HumanEval-Java</text>
+<text x="254" y="595" class="b" text-anchor="start">M10 − G0B</text>
+<text x="448" y="595" class="t" text-anchor="middle">109</text>
+<text x="550" y="595" class="t" text-anchor="middle">-0.00963</text>
+<text x="1055" y="595" class="t" text-anchor="middle">18 / 73 / 18</text>
+<text x="1211" y="595" class="t" text-anchor="middle">1.000000</text>
+<line x1="781.12" y1="590" x2="808.78" y2="590" stroke="#915427" stroke-width="2"/>
+<line x1="781.12" y1="586" x2="781.12" y2="594" stroke="#915427" stroke-width="1"/>
+<line x1="808.78" y1="586" x2="808.78" y2="594" stroke="#915427" stroke-width="1"/>
+<circle cx="795.56" cy="590" r="4.3" fill="#915427"/>
+<text x="27" y="628" class="t" text-anchor="start">D4J · 14 项目</text>
+<text x="254" y="628" class="b" text-anchor="start">M10 − HB</text>
+<text x="448" y="628" class="t" text-anchor="middle">116</text>
+<text x="550" y="628" class="t" text-anchor="middle">+0.00217</text>
+<text x="1055" y="628" class="t" text-anchor="middle">9 / 95 / 12</text>
+<text x="1211" y="628" class="t" text-anchor="middle">1.000000</text>
+<line x1="792.6" y1="623" x2="809.41" y2="623" stroke="#00676d" stroke-width="2"/>
+<line x1="792.6" y1="619" x2="792.6" y2="627" stroke="#00676d" stroke-width="1"/>
+<line x1="809.41" y1="619" x2="809.41" y2="627" stroke="#00676d" stroke-width="1"/>
+<circle cx="801.0" cy="623" r="4.3" fill="#00676d"/>
+<text x="27" y="661" class="t" text-anchor="start">D4J · 14 项目</text>
+<text x="254" y="661" class="b" text-anchor="start">M10 − HW</text>
+<text x="448" y="661" class="t" text-anchor="middle">116</text>
+<text x="550" y="661" class="t" text-anchor="middle">+0.01453</text>
+<text x="1055" y="661" class="t" text-anchor="middle">16 / 89 / 11</text>
+<text x="1211" y="661" class="t" text-anchor="middle">1.000000</text>
+<line x1="798.42" y1="656" x2="815.41" y2="656" stroke="#00676d" stroke-width="2"/>
+<line x1="798.42" y1="652" x2="798.42" y2="660" stroke="#00676d" stroke-width="1"/>
+<line x1="815.41" y1="652" x2="815.41" y2="660" stroke="#00676d" stroke-width="1"/>
+<circle cx="806.7" cy="656" r="4.3" fill="#00676d"/>
+<text x="27" y="694" class="t" text-anchor="start">D4J · Base</text>
+<text x="254" y="694" class="b" text-anchor="start">M10 − M0</text>
+<text x="448" y="694" class="t" text-anchor="middle">88</text>
+<text x="550" y="694" class="t" text-anchor="middle">-0.00451</text>
+<text x="1055" y="694" class="t" text-anchor="middle">8 / 69 / 11</text>
+<text x="1211" y="694" class="t" text-anchor="middle">1.000000</text>
+<line x1="785.82" y1="689" x2="810.52" y2="689" stroke="#915427" stroke-width="2"/>
+<line x1="785.82" y1="685" x2="785.82" y2="693" stroke="#915427" stroke-width="1"/>
+<line x1="810.52" y1="685" x2="810.52" y2="693" stroke="#915427" stroke-width="1"/>
+<circle cx="797.92" cy="689" r="4.3" fill="#915427"/>
+<text x="27" y="727" class="t" text-anchor="start">D4J · Base</text>
+<text x="254" y="727" class="b" text-anchor="start">M10 − M1</text>
+<text x="448" y="727" class="t" text-anchor="middle">88</text>
+<text x="550" y="727" class="t" text-anchor="middle">-0.01555</text>
+<text x="1055" y="727" class="t" text-anchor="middle">8 / 60 / 20</text>
+<text x="1211" y="727" class="t" text-anchor="middle">1.000000</text>
+<line x1="780.6" y1="722" x2="804.63" y2="722" stroke="#915427" stroke-width="2"/>
+<line x1="780.6" y1="718" x2="780.6" y2="726" stroke="#915427" stroke-width="1"/>
+<line x1="804.63" y1="718" x2="804.63" y2="726" stroke="#915427" stroke-width="1"/>
+<circle cx="792.83" cy="722" r="4.3" fill="#915427"/>
+<text x="27" y="760" class="t" text-anchor="start">D4J · Base</text>
+<text x="254" y="760" class="b" text-anchor="start">M10 − J10</text>
+<text x="448" y="760" class="t" text-anchor="middle">88</text>
+<text x="550" y="760" class="t" text-anchor="middle">-0.00371</text>
+<text x="1055" y="760" class="t" text-anchor="middle">6 / 72 / 10</text>
+<text x="1211" y="760" class="t" text-anchor="middle">1.000000</text>
+<line x1="786.28" y1="755" x2="810.83" y2="755" stroke="#915427" stroke-width="2"/>
+<line x1="786.28" y1="751" x2="786.28" y2="759" stroke="#915427" stroke-width="1"/>
+<line x1="810.83" y1="751" x2="810.83" y2="759" stroke="#915427" stroke-width="1"/>
+<circle cx="798.29" cy="755" r="4.3" fill="#915427"/>
+<text x="27" y="793" class="t" text-anchor="start">D4J · Base</text>
+<text x="254" y="793" class="b" text-anchor="start">M10 − RC</text>
+<text x="448" y="793" class="t" text-anchor="middle">88</text>
+<text x="550" y="793" class="t" text-anchor="middle">+0.00160</text>
+<text x="1055" y="793" class="t" text-anchor="middle">6 / 72 / 10</text>
+<text x="1211" y="793" class="t" text-anchor="middle">1.000000</text>
+<line x1="787.95" y1="788" x2="814.1" y2="788" stroke="#00676d" stroke-width="2"/>
+<line x1="787.95" y1="784" x2="787.95" y2="792" stroke="#00676d" stroke-width="1"/>
+<line x1="814.1" y1="784" x2="814.1" y2="792" stroke="#00676d" stroke-width="1"/>
+<circle cx="800.74" cy="788" r="4.3" fill="#00676d"/>
+<text x="27" y="826" class="t" text-anchor="start">D4J · Base</text>
+<text x="254" y="826" class="b" text-anchor="start">M10 − G0B</text>
+<text x="448" y="826" class="t" text-anchor="middle">88</text>
+<text x="550" y="826" class="t" text-anchor="middle">+0.06298</text>
+<text x="1055" y="826" class="t" text-anchor="middle">31 / 37 / 20</text>
+<text x="1211" y="826" class="t" text-anchor="middle">1.000000</text>
+<line x1="797.82" y1="821" x2="860.69" y2="821" stroke="#00676d" stroke-width="2"/>
+<line x1="797.82" y1="817" x2="797.82" y2="825" stroke="#00676d" stroke-width="1"/>
+<line x1="860.69" y1="817" x2="860.69" y2="825" stroke="#00676d" stroke-width="1"/>
+<circle cx="829.04" cy="821" r="4.3" fill="#00676d"/>
+<text x="27" y="859" class="t" text-anchor="start">D4J · LoRA</text>
+<text x="254" y="859" class="b" text-anchor="start">M10 − M0</text>
+<text x="448" y="859" class="t" text-anchor="middle">113</text>
+<text x="550" y="859" class="t" text-anchor="middle">+0.00989</text>
+<text x="1055" y="859" class="t" text-anchor="middle">13 / 87 / 13</text>
+<text x="1211" y="859" class="t" text-anchor="middle">1.000000</text>
+<line x1="793.99" y1="854" x2="816.16" y2="854" stroke="#00676d" stroke-width="2"/>
+<line x1="793.99" y1="850" x2="793.99" y2="858" stroke="#00676d" stroke-width="1"/>
+<line x1="816.16" y1="850" x2="816.16" y2="858" stroke="#00676d" stroke-width="1"/>
+<circle cx="804.56" cy="854" r="4.3" fill="#00676d"/>
+<text x="27" y="892" class="t" text-anchor="start">D4J · LoRA</text>
+<text x="254" y="892" class="b" text-anchor="start">M10 − M1</text>
+<text x="448" y="892" class="t" text-anchor="middle">113</text>
+<text x="550" y="892" class="t" text-anchor="middle">+0.00556</text>
+<text x="1055" y="892" class="t" text-anchor="middle">12 / 89 / 12</text>
+<text x="1211" y="892" class="t" text-anchor="middle">1.000000</text>
+<line x1="791.95" y1="887" x2="813.26" y2="887" stroke="#00676d" stroke-width="2"/>
+<line x1="791.95" y1="883" x2="791.95" y2="891" stroke="#00676d" stroke-width="1"/>
+<line x1="813.26" y1="883" x2="813.26" y2="891" stroke="#00676d" stroke-width="1"/>
+<circle cx="802.56" cy="887" r="4.3" fill="#00676d"/>
+<text x="27" y="925" class="t" text-anchor="start">D4J · LoRA</text>
+<text x="254" y="925" class="b" text-anchor="start">M10 − J10</text>
+<text x="448" y="925" class="t" text-anchor="middle">113</text>
+<text x="550" y="925" class="t" text-anchor="middle">+0.00756</text>
+<text x="1055" y="925" class="t" text-anchor="middle">13 / 93 / 7</text>
+<text x="1211" y="925" class="t" text-anchor="middle">1.000000</text>
+<line x1="794.55" y1="920" x2="812.74" y2="920" stroke="#00676d" stroke-width="2"/>
+<line x1="794.55" y1="916" x2="794.55" y2="924" stroke="#00676d" stroke-width="1"/>
+<line x1="812.74" y1="916" x2="812.74" y2="924" stroke="#00676d" stroke-width="1"/>
+<circle cx="803.49" cy="920" r="4.3" fill="#00676d"/>
+<text x="27" y="958" class="t" text-anchor="start">D4J · LoRA</text>
+<text x="254" y="958" class="b" text-anchor="start">M10 − RC</text>
+<text x="448" y="958" class="t" text-anchor="middle">113</text>
+<text x="550" y="958" class="t" text-anchor="middle">+0.00585</text>
+<text x="1055" y="958" class="t" text-anchor="middle">12 / 92 / 9</text>
+<text x="1211" y="958" class="t" text-anchor="middle">1.000000</text>
+<line x1="793.72" y1="953" x2="811.97" y2="953" stroke="#00676d" stroke-width="2"/>
+<line x1="793.72" y1="949" x2="793.72" y2="957" stroke="#00676d" stroke-width="1"/>
+<line x1="811.97" y1="949" x2="811.97" y2="957" stroke="#00676d" stroke-width="1"/>
+<circle cx="802.7" cy="953" r="4.3" fill="#00676d"/>
+<text x="27" y="991" class="t" text-anchor="start">D4J · LoRA</text>
+<text x="254" y="991" class="b" text-anchor="start">M10 − G0B</text>
+<text x="448" y="991" class="t" text-anchor="middle">113</text>
+<text x="550" y="991" class="t" text-anchor="middle">+0.02343</text>
+<text x="1055" y="991" class="t" text-anchor="middle">21 / 84 / 8</text>
+<text x="1211" y="991" class="t" text-anchor="middle">1.000000</text>
+<line x1="798.94" y1="986" x2="822.97" y2="986" stroke="#00676d" stroke-width="2"/>
+<line x1="798.94" y1="982" x2="798.94" y2="990" stroke="#00676d" stroke-width="1"/>
+<line x1="822.97" y1="982" x2="822.97" y2="990" stroke="#00676d" stroke-width="1"/>
+<circle cx="810.8" cy="986" r="4.3" fill="#00676d"/>
+<text x="27" y="1024" class="t" text-anchor="start">D4J · FFT</text>
+<text x="254" y="1024" class="b" text-anchor="start">M10 − M0</text>
+<text x="448" y="1024" class="t" text-anchor="middle">123</text>
+<text x="550" y="1024" class="t" text-anchor="middle">-0.00155</text>
+<text x="1055" y="1024" class="t" text-anchor="middle">11 / 99 / 13</text>
+<text x="1211" y="1024" class="t" text-anchor="middle">1.000000</text>
+<line x1="793.7" y1="1019" x2="804.22" y2="1019" stroke="#915427" stroke-width="2"/>
+<line x1="793.7" y1="1015" x2="793.7" y2="1023" stroke="#915427" stroke-width="1"/>
+<line x1="804.22" y1="1015" x2="804.22" y2="1023" stroke="#915427" stroke-width="1"/>
+<circle cx="799.29" cy="1019" r="4.3" fill="#915427"/>
+<text x="27" y="1057" class="t" text-anchor="start">D4J · FFT</text>
+<text x="254" y="1057" class="b" text-anchor="start">M10 − M1</text>
+<text x="448" y="1057" class="t" text-anchor="middle">123</text>
+<text x="550" y="1057" class="t" text-anchor="middle">+0.00815</text>
+<text x="1055" y="1057" class="t" text-anchor="middle">21 / 80 / 22</text>
+<text x="1211" y="1057" class="t" text-anchor="middle">1.000000</text>
+<line x1="795.14" y1="1052" x2="812.61" y2="1052" stroke="#00676d" stroke-width="2"/>
+<line x1="795.14" y1="1048" x2="795.14" y2="1056" stroke="#00676d" stroke-width="1"/>
+<line x1="812.61" y1="1048" x2="812.61" y2="1056" stroke="#00676d" stroke-width="1"/>
+<circle cx="803.76" cy="1052" r="4.3" fill="#00676d"/>
+<text x="27" y="1090" class="t" text-anchor="start">D4J · FFT</text>
+<text x="254" y="1090" class="b" text-anchor="start">M10 − J10</text>
+<text x="448" y="1090" class="t" text-anchor="middle">123</text>
+<text x="550" y="1090" class="t" text-anchor="middle">+0.00546</text>
+<text x="1055" y="1090" class="t" text-anchor="middle">11 / 104 / 8</text>
+<text x="1211" y="1090" class="t" text-anchor="middle">1.000000</text>
+<line x1="798.97" y1="1085" x2="807.37" y2="1085" stroke="#00676d" stroke-width="2"/>
+<line x1="798.97" y1="1081" x2="798.97" y2="1089" stroke="#00676d" stroke-width="1"/>
+<line x1="807.37" y1="1081" x2="807.37" y2="1089" stroke="#00676d" stroke-width="1"/>
+<circle cx="802.52" cy="1085" r="4.3" fill="#00676d"/>
+<text x="27" y="1123" class="t" text-anchor="start">D4J · FFT</text>
+<text x="254" y="1123" class="b" text-anchor="start">M10 − RC</text>
+<text x="448" y="1123" class="t" text-anchor="middle">123</text>
+<text x="550" y="1123" class="t" text-anchor="middle">+0.00011</text>
+<text x="1055" y="1123" class="t" text-anchor="middle">12 / 97 / 14</text>
+<text x="1211" y="1123" class="t" text-anchor="middle">1.000000</text>
+<line x1="794.05" y1="1118" x2="805.97" y2="1118" stroke="#00676d" stroke-width="2"/>
+<line x1="794.05" y1="1114" x2="794.05" y2="1122" stroke="#00676d" stroke-width="1"/>
+<line x1="805.97" y1="1114" x2="805.97" y2="1122" stroke="#00676d" stroke-width="1"/>
+<circle cx="800.05" cy="1118" r="4.3" fill="#00676d"/>
+<text x="27" y="1156" class="t" text-anchor="start">D4J · FFT</text>
+<text x="254" y="1156" class="b" text-anchor="start">M10 − G0B</text>
+<text x="448" y="1156" class="t" text-anchor="middle">123</text>
+<text x="550" y="1156" class="t" text-anchor="middle">+0.00950</text>
+<text x="1055" y="1156" class="t" text-anchor="middle">28 / 79 / 16</text>
+<text x="1211" y="1156" class="t" text-anchor="middle">1.000000</text>
+<line x1="797.3" y1="1151" x2="811.92" y2="1151" stroke="#00676d" stroke-width="2"/>
+<line x1="797.3" y1="1147" x2="797.3" y2="1155" stroke="#00676d" stroke-width="1"/>
+<line x1="811.92" y1="1147" x2="811.92" y2="1155" stroke="#00676d" stroke-width="1"/>
+<circle cx="804.38" cy="1151" r="4.3" fill="#00676d"/>
+<text x="27" y="1189" class="t" text-anchor="start">GitBug-Java · Base</text>
+<text x="254" y="1189" class="b" text-anchor="start">M10 − M0</text>
+<text x="448" y="1189" class="t" text-anchor="middle">11</text>
+<text x="550" y="1189" class="t" text-anchor="middle">-0.04545</text>
+<text x="1055" y="1189" class="t" text-anchor="middle">0 / 10 / 1</text>
+<text x="1211" y="1189" class="t" text-anchor="middle">1.000000</text>
+<line x1="737.12" y1="1184" x2="800.0" y2="1184" stroke="#915427" stroke-width="2"/>
+<line x1="737.12" y1="1180" x2="737.12" y2="1188" stroke="#915427" stroke-width="1"/>
+<line x1="800.0" y1="1180" x2="800.0" y2="1188" stroke="#915427" stroke-width="1"/>
+<circle cx="779.04" cy="1184" r="4.3" fill="#915427"/>
+<text x="27" y="1222" class="t" text-anchor="start">GitBug-Java · Base</text>
+<text x="254" y="1222" class="b" text-anchor="start">M10 − M1</text>
+<text x="448" y="1222" class="t" text-anchor="middle">11</text>
+<text x="550" y="1222" class="t" text-anchor="middle">-0.03030</text>
+<text x="1055" y="1222" class="t" text-anchor="middle">1 / 9 / 1</text>
+<text x="1211" y="1222" class="t" text-anchor="middle">1.000000</text>
+<line x1="737.12" y1="1217" x2="820.96" y2="1217" stroke="#915427" stroke-width="2"/>
+<line x1="737.12" y1="1213" x2="737.12" y2="1221" stroke="#915427" stroke-width="1"/>
+<line x1="820.96" y1="1213" x2="820.96" y2="1221" stroke="#915427" stroke-width="1"/>
+<circle cx="786.03" cy="1217" r="4.3" fill="#915427"/>
+<text x="27" y="1255" class="t" text-anchor="start">GitBug-Java · Base</text>
+<text x="254" y="1255" class="b" text-anchor="start">M10 − J10</text>
+<text x="448" y="1255" class="t" text-anchor="middle">11</text>
+<text x="550" y="1255" class="t" text-anchor="middle">-0.03030</text>
+<text x="1055" y="1255" class="t" text-anchor="middle">1 / 9 / 1</text>
+<text x="1211" y="1255" class="t" text-anchor="middle">1.000000</text>
+<line x1="737.12" y1="1250" x2="820.96" y2="1250" stroke="#915427" stroke-width="2"/>
+<line x1="737.12" y1="1246" x2="737.12" y2="1254" stroke="#915427" stroke-width="1"/>
+<line x1="820.96" y1="1246" x2="820.96" y2="1254" stroke="#915427" stroke-width="1"/>
+<circle cx="786.03" cy="1250" r="4.3" fill="#915427"/>
+<text x="27" y="1288" class="t" text-anchor="start">GitBug-Java · Base</text>
+<text x="254" y="1288" class="b" text-anchor="start">M10 − RC</text>
+<text x="448" y="1288" class="t" text-anchor="middle">11</text>
+<text x="550" y="1288" class="t" text-anchor="middle">-0.03030</text>
+<text x="1055" y="1288" class="t" text-anchor="middle">1 / 9 / 1</text>
+<text x="1211" y="1288" class="t" text-anchor="middle">1.000000</text>
+<line x1="737.12" y1="1283" x2="820.96" y2="1283" stroke="#915427" stroke-width="2"/>
+<line x1="737.12" y1="1279" x2="737.12" y2="1287" stroke="#915427" stroke-width="1"/>
+<line x1="820.96" y1="1279" x2="820.96" y2="1287" stroke="#915427" stroke-width="1"/>
+<circle cx="786.03" cy="1283" r="4.3" fill="#915427"/>
+<text x="27" y="1321" class="t" text-anchor="start">GitBug-Java · Base</text>
+<text x="254" y="1321" class="b" text-anchor="start">M10 − G0B</text>
+<text x="448" y="1321" class="t" text-anchor="middle">11</text>
+<text x="550" y="1321" class="t" text-anchor="middle">+0.17413</text>
+<text x="1055" y="1321" class="t" text-anchor="middle">5 / 6 / 0</text>
+<text x="1211" y="1321" class="t" text-anchor="middle">1.000000</text>
+<line x1="818.86" y1="1316" x2="961.89" y2="1316" stroke="#00676d" stroke-width="2"/>
+<line x1="818.86" y1="1312" x2="818.86" y2="1320" stroke="#00676d" stroke-width="1"/>
+<line x1="961.89" y1="1312" x2="961.89" y2="1320" stroke="#00676d" stroke-width="1"/>
+<circle cx="880.3" cy="1316" r="4.3" fill="#00676d"/>
+<text x="27" y="1354" class="t" text-anchor="start">GitBug-Java · LoRA</text>
+<text x="254" y="1354" class="b" text-anchor="start">M10 − M0</text>
+<text x="448" y="1354" class="t" text-anchor="middle">12</text>
+<text x="550" y="1354" class="t" text-anchor="middle">+0.05833</text>
+<text x="1055" y="1354" class="t" text-anchor="middle">3 / 8 / 1</text>
+<text x="1211" y="1354" class="t" text-anchor="middle">1.000000</text>
+<line x1="798.08" y1="1349" x2="870.45" y2="1349" stroke="#00676d" stroke-width="2"/>
+<line x1="798.08" y1="1345" x2="798.08" y2="1353" stroke="#00676d" stroke-width="1"/>
+<line x1="870.45" y1="1345" x2="870.45" y2="1353" stroke="#00676d" stroke-width="1"/>
+<circle cx="826.9" cy="1349" r="4.3" fill="#00676d"/>
+<text x="27" y="1387" class="t" text-anchor="start">GitBug-Java · LoRA</text>
+<text x="254" y="1387" class="b" text-anchor="start">M10 − M1</text>
+<text x="448" y="1387" class="t" text-anchor="middle">12</text>
+<text x="550" y="1387" class="t" text-anchor="middle">0.00000</text>
+<text x="1055" y="1387" class="t" text-anchor="middle">0 / 12 / 0</text>
+<text x="1211" y="1387" class="t" text-anchor="middle">1.000000</text>
+<line x1="800.0" y1="1382" x2="800.0" y2="1382" stroke="#00676d" stroke-width="2"/>
+<line x1="800.0" y1="1378" x2="800.0" y2="1386" stroke="#00676d" stroke-width="1"/>
+<line x1="800.0" y1="1378" x2="800.0" y2="1386" stroke="#00676d" stroke-width="1"/>
+<circle cx="800.0" cy="1382" r="4.3" fill="#00676d"/>
+<text x="27" y="1420" class="t" text-anchor="start">GitBug-Java · LoRA</text>
+<text x="254" y="1420" class="b" text-anchor="start">M10 − J10</text>
+<text x="448" y="1420" class="t" text-anchor="middle">12</text>
+<text x="550" y="1420" class="t" text-anchor="middle">+0.04167</text>
+<text x="1055" y="1420" class="t" text-anchor="middle">1 / 11 / 0</text>
+<text x="1211" y="1420" class="t" text-anchor="middle">1.000000</text>
+<line x1="800.0" y1="1415" x2="857.64" y2="1415" stroke="#00676d" stroke-width="2"/>
+<line x1="800.0" y1="1411" x2="800.0" y2="1419" stroke="#00676d" stroke-width="1"/>
+<line x1="857.64" y1="1411" x2="857.64" y2="1419" stroke="#00676d" stroke-width="1"/>
+<circle cx="819.21" cy="1415" r="4.3" fill="#00676d"/>
+<text x="27" y="1453" class="t" text-anchor="start">GitBug-Java · LoRA</text>
+<text x="254" y="1453" class="b" text-anchor="start">M10 − RC</text>
+<text x="448" y="1453" class="t" text-anchor="middle">12</text>
+<text x="550" y="1453" class="t" text-anchor="middle">0.00000</text>
+<text x="1055" y="1453" class="t" text-anchor="middle">0 / 12 / 0</text>
+<text x="1211" y="1453" class="t" text-anchor="middle">1.000000</text>
+<line x1="800.0" y1="1448" x2="800.0" y2="1448" stroke="#00676d" stroke-width="2"/>
+<line x1="800.0" y1="1444" x2="800.0" y2="1452" stroke="#00676d" stroke-width="1"/>
+<line x1="800.0" y1="1444" x2="800.0" y2="1452" stroke="#00676d" stroke-width="1"/>
+<circle cx="800.0" cy="1448" r="4.3" fill="#00676d"/>
+<text x="27" y="1486" class="t" text-anchor="start">GitBug-Java · LoRA</text>
+<text x="254" y="1486" class="b" text-anchor="start">M10 − G0B</text>
+<text x="448" y="1486" class="t" text-anchor="middle">12</text>
+<text x="550" y="1486" class="t" text-anchor="middle">-0.01875</text>
+<text x="1055" y="1486" class="t" text-anchor="middle">3 / 8 / 1</text>
+<text x="1211" y="1486" class="t" text-anchor="middle">1.000000</text>
+<line x1="745.24" y1="1481" x2="821.77" y2="1481" stroke="#915427" stroke-width="2"/>
+<line x1="745.24" y1="1477" x2="745.24" y2="1485" stroke="#915427" stroke-width="1"/>
+<line x1="821.77" y1="1477" x2="821.77" y2="1485" stroke="#915427" stroke-width="1"/>
+<circle cx="791.35" cy="1481" r="4.3" fill="#915427"/>
+<text x="27" y="1519" class="t" text-anchor="start">GitBug-Java · FFT</text>
+<text x="254" y="1519" class="b" text-anchor="start">M10 − M0</text>
+<text x="448" y="1519" class="t" text-anchor="middle">15</text>
+<text x="550" y="1519" class="t" text-anchor="middle">-0.03082</text>
+<text x="1055" y="1519" class="t" text-anchor="middle">2 / 12 / 1</text>
+<text x="1211" y="1519" class="t" text-anchor="middle">1.000000</text>
+<line x1="754.32" y1="1514" x2="802.62" y2="1514" stroke="#915427" stroke-width="2"/>
+<line x1="754.32" y1="1510" x2="754.32" y2="1518" stroke="#915427" stroke-width="1"/>
+<line x1="802.62" y1="1510" x2="802.62" y2="1518" stroke="#915427" stroke-width="1"/>
+<circle cx="785.79" cy="1514" r="4.3" fill="#915427"/>
+<text x="27" y="1552" class="t" text-anchor="start">GitBug-Java · FFT</text>
+<text x="254" y="1552" class="b" text-anchor="start">M10 − M1</text>
+<text x="448" y="1552" class="t" text-anchor="middle">15</text>
+<text x="550" y="1552" class="t" text-anchor="middle">-0.05056</text>
+<text x="1055" y="1552" class="t" text-anchor="middle">3 / 8 / 4</text>
+<text x="1211" y="1552" class="t" text-anchor="middle">1.000000</text>
+<line x1="727.25" y1="1547" x2="818.7" y2="1547" stroke="#915427" stroke-width="2"/>
+<line x1="727.25" y1="1543" x2="727.25" y2="1551" stroke="#915427" stroke-width="1"/>
+<line x1="818.7" y1="1543" x2="818.7" y2="1551" stroke="#915427" stroke-width="1"/>
+<circle cx="776.69" cy="1547" r="4.3" fill="#915427"/>
+<text x="27" y="1585" class="t" text-anchor="start">GitBug-Java · FFT</text>
+<text x="254" y="1585" class="b" text-anchor="start">M10 − J10</text>
+<text x="448" y="1585" class="t" text-anchor="middle">15</text>
+<text x="550" y="1585" class="t" text-anchor="middle">-0.01574</text>
+<text x="1055" y="1585" class="t" text-anchor="middle">2 / 12 / 1</text>
+<text x="1211" y="1585" class="t" text-anchor="middle">1.000000</text>
+<line x1="754.32" y1="1580" x2="823.06" y2="1580" stroke="#915427" stroke-width="2"/>
+<line x1="754.32" y1="1576" x2="754.32" y2="1584" stroke="#915427" stroke-width="1"/>
+<line x1="823.06" y1="1576" x2="823.06" y2="1584" stroke="#915427" stroke-width="1"/>
+<circle cx="792.74" cy="1580" r="4.3" fill="#915427"/>
+<text x="27" y="1618" class="t" text-anchor="start">GitBug-Java · FFT</text>
+<text x="254" y="1618" class="b" text-anchor="start">M10 − RC</text>
+<text x="448" y="1618" class="t" text-anchor="middle">15</text>
+<text x="550" y="1618" class="t" text-anchor="middle">-0.03082</text>
+<text x="1055" y="1618" class="t" text-anchor="middle">2 / 12 / 1</text>
+<text x="1211" y="1618" class="t" text-anchor="middle">1.000000</text>
+<line x1="753.89" y1="1613" x2="802.62" y2="1613" stroke="#915427" stroke-width="2"/>
+<line x1="753.89" y1="1609" x2="753.89" y2="1617" stroke="#915427" stroke-width="1"/>
+<line x1="802.62" y1="1609" x2="802.62" y2="1617" stroke="#915427" stroke-width="1"/>
+<circle cx="785.79" cy="1613" r="4.3" fill="#915427"/>
+<text x="27" y="1651" class="t" text-anchor="start">GitBug-Java · FFT</text>
+<text x="254" y="1651" class="b" text-anchor="start">M10 − G0B</text>
+<text x="448" y="1651" class="t" text-anchor="middle">15</text>
+<text x="550" y="1651" class="t" text-anchor="middle">-0.05897</text>
+<text x="1055" y="1651" class="t" text-anchor="middle">2 / 8 / 5</text>
+<text x="1211" y="1651" class="t" text-anchor="middle">1.000000</text>
+<line x1="723.92" y1="1646" x2="814.2" y2="1646" stroke="#915427" stroke-width="2"/>
+<line x1="723.92" y1="1642" x2="723.92" y2="1650" stroke="#915427" stroke-width="1"/>
+<line x1="814.2" y1="1642" x2="814.2" y2="1650" stroke="#915427" stroke-width="1"/>
+<circle cx="772.81" cy="1646" r="4.3" fill="#915427"/>
+<text x="27" y="1684" class="t" text-anchor="start">HumanEval-Java · Base</text>
+<text x="254" y="1684" class="b" text-anchor="start">M10 − M0</text>
+<text x="448" y="1684" class="t" text-anchor="middle">83</text>
+<text x="550" y="1684" class="t" text-anchor="middle">-0.02010</text>
+<text x="1055" y="1684" class="t" text-anchor="middle">6 / 69 / 8</text>
+<text x="1211" y="1684" class="t" text-anchor="middle">1.000000</text>
+<line x1="779.61" y1="1679" x2="800.17" y2="1679" stroke="#915427" stroke-width="2"/>
+<line x1="779.61" y1="1675" x2="779.61" y2="1683" stroke="#915427" stroke-width="1"/>
+<line x1="800.17" y1="1675" x2="800.17" y2="1683" stroke="#915427" stroke-width="1"/>
+<circle cx="790.73" cy="1679" r="4.3" fill="#915427"/>
+<text x="27" y="1717" class="t" text-anchor="start">HumanEval-Java · Base</text>
+<text x="254" y="1717" class="b" text-anchor="start">M10 − M1</text>
+<text x="448" y="1717" class="t" text-anchor="middle">83</text>
+<text x="550" y="1717" class="t" text-anchor="middle">-0.01566</text>
+<text x="1055" y="1717" class="t" text-anchor="middle">7 / 67 / 9</text>
+<text x="1211" y="1717" class="t" text-anchor="middle">1.000000</text>
+<line x1="780.56" y1="1712" x2="804.17" y2="1712" stroke="#915427" stroke-width="2"/>
+<line x1="780.56" y1="1708" x2="780.56" y2="1716" stroke="#915427" stroke-width="1"/>
+<line x1="804.17" y1="1708" x2="804.17" y2="1716" stroke="#915427" stroke-width="1"/>
+<circle cx="792.78" cy="1712" r="4.3" fill="#915427"/>
+<text x="27" y="1750" class="t" text-anchor="start">HumanEval-Java · Base</text>
+<text x="254" y="1750" class="b" text-anchor="start">M10 − J10</text>
+<text x="448" y="1750" class="t" text-anchor="middle">83</text>
+<text x="550" y="1750" class="t" text-anchor="middle">-0.00611</text>
+<text x="1055" y="1750" class="t" text-anchor="middle">4 / 76 / 3</text>
+<text x="1211" y="1750" class="t" text-anchor="middle">1.000000</text>
+<line x1="790.28" y1="1745" x2="801.99" y2="1745" stroke="#915427" stroke-width="2"/>
+<line x1="790.28" y1="1741" x2="790.28" y2="1749" stroke="#915427" stroke-width="1"/>
+<line x1="801.99" y1="1741" x2="801.99" y2="1749" stroke="#915427" stroke-width="1"/>
+<circle cx="797.18" cy="1745" r="4.3" fill="#915427"/>
+<text x="27" y="1783" class="t" text-anchor="start">HumanEval-Java · Base</text>
+<text x="254" y="1783" class="b" text-anchor="start">M10 − RC</text>
+<text x="448" y="1783" class="t" text-anchor="middle">83</text>
+<text x="550" y="1783" class="t" text-anchor="middle">-0.01856</text>
+<text x="1055" y="1783" class="t" text-anchor="middle">3 / 75 / 5</text>
+<text x="1211" y="1783" class="t" text-anchor="middle">1.000000</text>
+<line x1="780.89" y1="1778" x2="799.81" y2="1778" stroke="#915427" stroke-width="2"/>
+<line x1="780.89" y1="1774" x2="780.89" y2="1782" stroke="#915427" stroke-width="1"/>
+<line x1="799.81" y1="1774" x2="799.81" y2="1782" stroke="#915427" stroke-width="1"/>
+<circle cx="791.44" cy="1778" r="4.3" fill="#915427"/>
+<text x="27" y="1816" class="t" text-anchor="start">HumanEval-Java · Base</text>
+<text x="254" y="1816" class="b" text-anchor="start">M10 − G0B</text>
+<text x="448" y="1816" class="t" text-anchor="middle">83</text>
+<text x="550" y="1816" class="t" text-anchor="middle">+0.01770</text>
+<text x="1055" y="1816" class="t" text-anchor="middle">18 / 52 / 13</text>
+<text x="1211" y="1816" class="t" text-anchor="middle">1.000000</text>
+<line x1="788.54" y1="1811" x2="827.96" y2="1811" stroke="#00676d" stroke-width="2"/>
+<line x1="788.54" y1="1807" x2="788.54" y2="1815" stroke="#00676d" stroke-width="1"/>
+<line x1="827.96" y1="1807" x2="827.96" y2="1815" stroke="#00676d" stroke-width="1"/>
+<circle cx="808.16" cy="1811" r="4.3" fill="#00676d"/>
+<text x="27" y="1849" class="t" text-anchor="start">HumanEval-Java · LoRA</text>
+<text x="254" y="1849" class="b" text-anchor="start">M10 − M0</text>
+<text x="448" y="1849" class="t" text-anchor="middle">107</text>
+<text x="550" y="1849" class="t" text-anchor="middle">+0.00080</text>
+<text x="1055" y="1849" class="t" text-anchor="middle">11 / 88 / 8</text>
+<text x="1211" y="1849" class="t" text-anchor="middle">1.000000</text>
+<line x1="792.76" y1="1844" x2="807.95" y2="1844" stroke="#00676d" stroke-width="2"/>
+<line x1="792.76" y1="1840" x2="792.76" y2="1848" stroke="#00676d" stroke-width="1"/>
+<line x1="807.95" y1="1840" x2="807.95" y2="1848" stroke="#00676d" stroke-width="1"/>
+<circle cx="800.37" cy="1844" r="4.3" fill="#00676d"/>
+<text x="27" y="1882" class="t" text-anchor="start">HumanEval-Java · LoRA</text>
+<text x="254" y="1882" class="b" text-anchor="start">M10 − M1</text>
+<text x="448" y="1882" class="t" text-anchor="middle">107</text>
+<text x="550" y="1882" class="t" text-anchor="middle">-0.00190</text>
+<text x="1055" y="1882" class="t" text-anchor="middle">5 / 93 / 9</text>
+<text x="1211" y="1882" class="t" text-anchor="middle">1.000000</text>
+<line x1="796.02" y1="1877" x2="801.85" y2="1877" stroke="#915427" stroke-width="2"/>
+<line x1="796.02" y1="1873" x2="796.02" y2="1881" stroke="#915427" stroke-width="1"/>
+<line x1="801.85" y1="1873" x2="801.85" y2="1881" stroke="#915427" stroke-width="1"/>
+<circle cx="799.12" cy="1877" r="4.3" fill="#915427"/>
+<text x="27" y="1915" class="t" text-anchor="start">HumanEval-Java · LoRA</text>
+<text x="254" y="1915" class="b" text-anchor="start">M10 − J10</text>
+<text x="448" y="1915" class="t" text-anchor="middle">107</text>
+<text x="550" y="1915" class="t" text-anchor="middle">+0.00755</text>
+<text x="1055" y="1915" class="t" text-anchor="middle">12 / 89 / 6</text>
+<text x="1211" y="1915" class="t" text-anchor="middle">1.000000</text>
+<line x1="798.75" y1="1910" x2="809.35" y2="1910" stroke="#00676d" stroke-width="2"/>
+<line x1="798.75" y1="1906" x2="798.75" y2="1914" stroke="#00676d" stroke-width="1"/>
+<line x1="809.35" y1="1906" x2="809.35" y2="1914" stroke="#00676d" stroke-width="1"/>
+<circle cx="803.48" cy="1910" r="4.3" fill="#00676d"/>
+<text x="27" y="1948" class="t" text-anchor="start">HumanEval-Java · LoRA</text>
+<text x="254" y="1948" class="b" text-anchor="start">M10 − RC</text>
+<text x="448" y="1948" class="t" text-anchor="middle">107</text>
+<text x="550" y="1948" class="t" text-anchor="middle">+0.00724</text>
+<text x="1055" y="1948" class="t" text-anchor="middle">12 / 89 / 6</text>
+<text x="1211" y="1948" class="t" text-anchor="middle">1.000000</text>
+<line x1="798.62" y1="1943" x2="809.19" y2="1943" stroke="#00676d" stroke-width="2"/>
+<line x1="798.62" y1="1939" x2="798.62" y2="1947" stroke="#00676d" stroke-width="1"/>
+<line x1="809.19" y1="1939" x2="809.19" y2="1947" stroke="#00676d" stroke-width="1"/>
+<circle cx="803.34" cy="1943" r="4.3" fill="#00676d"/>
+<text x="27" y="1981" class="t" text-anchor="start">HumanEval-Java · LoRA</text>
+<text x="254" y="1981" class="b" text-anchor="start">M10 − G0B</text>
+<text x="448" y="1981" class="t" text-anchor="middle">107</text>
+<text x="550" y="1981" class="t" text-anchor="middle">-0.01113</text>
+<text x="1055" y="1981" class="t" text-anchor="middle">9 / 79 / 19</text>
+<text x="1211" y="1981" class="t" text-anchor="middle">1.000000</text>
+<line x1="783.79" y1="1976" x2="804.86" y2="1976" stroke="#915427" stroke-width="2"/>
+<line x1="783.79" y1="1972" x2="783.79" y2="1980" stroke="#915427" stroke-width="1"/>
+<line x1="804.86" y1="1972" x2="804.86" y2="1980" stroke="#915427" stroke-width="1"/>
+<circle cx="794.87" cy="1976" r="4.3" fill="#915427"/>
+<text x="27" y="2014" class="t" text-anchor="start">HumanEval-Java · FFT</text>
+<text x="254" y="2014" class="b" text-anchor="start">M10 − M0</text>
+<text x="448" y="2014" class="t" text-anchor="middle">101</text>
+<text x="550" y="2014" class="t" text-anchor="middle">+0.00008</text>
+<text x="1055" y="2014" class="t" text-anchor="middle">6 / 89 / 6</text>
+<text x="1211" y="2014" class="t" text-anchor="middle">1.000000</text>
+<line x1="797.17" y1="2009" x2="802.98" y2="2009" stroke="#00676d" stroke-width="2"/>
+<line x1="797.17" y1="2005" x2="797.17" y2="2013" stroke="#00676d" stroke-width="1"/>
+<line x1="802.98" y1="2005" x2="802.98" y2="2013" stroke="#00676d" stroke-width="1"/>
+<circle cx="800.04" cy="2009" r="4.3" fill="#00676d"/>
+<text x="27" y="2047" class="t" text-anchor="start">HumanEval-Java · FFT</text>
+<text x="254" y="2047" class="b" text-anchor="start">M10 − M1</text>
+<text x="448" y="2047" class="t" text-anchor="middle">101</text>
+<text x="550" y="2047" class="t" text-anchor="middle">+0.00151</text>
+<text x="1055" y="2047" class="t" text-anchor="middle">11 / 78 / 12</text>
+<text x="1211" y="2047" class="t" text-anchor="middle">1.000000</text>
+<line x1="792.69" y1="2042" x2="808.74" y2="2042" stroke="#00676d" stroke-width="2"/>
+<line x1="792.69" y1="2038" x2="792.69" y2="2046" stroke="#00676d" stroke-width="1"/>
+<line x1="808.74" y1="2038" x2="808.74" y2="2046" stroke="#00676d" stroke-width="1"/>
+<circle cx="800.7" cy="2042" r="4.3" fill="#00676d"/>
+<text x="27" y="2080" class="t" text-anchor="start">HumanEval-Java · FFT</text>
+<text x="254" y="2080" class="b" text-anchor="start">M10 − J10</text>
+<text x="448" y="2080" class="t" text-anchor="middle">101</text>
+<text x="550" y="2080" class="t" text-anchor="middle">-0.00251</text>
+<text x="1055" y="2080" class="t" text-anchor="middle">2 / 90 / 9</text>
+<text x="1211" y="2080" class="t" text-anchor="middle">1.000000</text>
+<line x1="796.33" y1="2075" x2="801.29" y2="2075" stroke="#915427" stroke-width="2"/>
+<line x1="796.33" y1="2071" x2="796.33" y2="2079" stroke="#915427" stroke-width="1"/>
+<line x1="801.29" y1="2071" x2="801.29" y2="2079" stroke="#915427" stroke-width="1"/>
+<circle cx="798.84" cy="2075" r="4.3" fill="#915427"/>
+<text x="27" y="2113" class="t" text-anchor="start">HumanEval-Java · FFT</text>
+<text x="254" y="2113" class="b" text-anchor="start">M10 − RC</text>
+<text x="448" y="2113" class="t" text-anchor="middle">101</text>
+<text x="550" y="2113" class="t" text-anchor="middle">-0.00139</text>
+<text x="1055" y="2113" class="t" text-anchor="middle">5 / 92 / 4</text>
+<text x="1211" y="2113" class="t" text-anchor="middle">1.000000</text>
+<line x1="796.65" y1="2108" x2="801.89" y2="2108" stroke="#915427" stroke-width="2"/>
+<line x1="796.65" y1="2104" x2="796.65" y2="2112" stroke="#915427" stroke-width="1"/>
+<line x1="801.89" y1="2104" x2="801.89" y2="2112" stroke="#915427" stroke-width="1"/>
+<circle cx="799.36" cy="2108" r="4.3" fill="#915427"/>
+<text x="27" y="2146" class="t" text-anchor="start">HumanEval-Java · FFT</text>
+<text x="254" y="2146" class="b" text-anchor="start">M10 − G0B</text>
+<text x="448" y="2146" class="t" text-anchor="middle">101</text>
+<text x="550" y="2146" class="t" text-anchor="middle">-0.00186</text>
+<text x="1055" y="2146" class="t" text-anchor="middle">8 / 84 / 9</text>
+<text x="1211" y="2146" class="t" text-anchor="middle">1.000000</text>
+<line x1="792.26" y1="2141" x2="806.81" y2="2141" stroke="#915427" stroke-width="2"/>
+<line x1="792.26" y1="2137" x2="792.26" y2="2145" stroke="#915427" stroke-width="1"/>
+<line x1="806.81" y1="2137" x2="806.81" y2="2145" stroke="#915427" stroke-width="1"/>
+<circle cx="799.14" cy="2141" r="4.3" fill="#915427"/>
+<line x1="26" y1="2157" x2="1295" y2="2157" stroke="#8396a0" stroke-width="1"/>
+<text x="27" y="2216" class="s" text-anchor="start">正值表示左侧方法更早命中。点为缺陷均值差。横线为 10,000 次配对重抽样的区间，区间逐项计算。</text>
+<text x="27" y="2246" class="s" text-anchor="start">最右列给出双侧符号检验经图中所示范围校正的结果，检验胜负方向。缺少有效缺陷时不显示均值。</text>
+</svg>
