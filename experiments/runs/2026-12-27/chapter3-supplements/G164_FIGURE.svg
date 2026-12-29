@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1460 808" width="1460" height="808" role="img" aria-labelledby="title desc">
+<title id="title">缺陷内顺序一致率　十位置方法与三种对照的配对差值</title>
+<desc id="desc">横坐标为 J10 比对照高出的百分点。每个点是一组生成器与基准的缺陷等权平均，横线为配对区间。</desc>
+<rect width="1460" height="808" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#1a2935;font-variant-numeric:tabular-nums}.t{font-size:25px;font-weight:600}.h{font-size:19px;font-weight:600}.s{font-size:16px;fill:#455867}.n{font-size:17px;font-family:Arial,sans-serif;fill:#203747}.main{font-size:17px;font-weight:600;fill:#006467}.grid{stroke:#d9e2e8;stroke-width:1}</style>
+<text x="30" y="42" text-anchor="start" class="t">缺陷内顺序一致率　十位置方法与三种对照的配对差值</text>
+<text x="1430" y="42" text-anchor="end" class="s">G164   /   单位为百分点</text>
+<line x1="30" y1="61" x2="1430" y2="61" stroke="#8193a0" stroke-width="1" />
+<text x="32" y="102" text-anchor="start" class="h">基准 · 设置</text>
+<text x="231" y="102" text-anchor="middle" class="s">缺陷</text>
+<rect x="24" y="152.5" width="1412" height="53" fill="#f1f6f9"/>
+<rect x="24" y="258.5" width="1412" height="53" fill="#f1f6f9"/>
+<rect x="24" y="364.5" width="1412" height="53" fill="#f1f6f9"/>
+<rect x="24" y="470.5" width="1412" height="53" fill="#f1f6f9"/>
+<rect x="24" y="576.5" width="1412" height="53" fill="#f1f6f9"/>
+<text x="472" y="102" text-anchor="middle" class="h">轻量分组 G0B</text>
+<line x1="323" y1="152.5" x2="323" y2="629.5" stroke="#dbe4ec" stroke-width="1" />
+<text x="323" y="139" text-anchor="middle" class="n">-20</text>
+<line x1="384" y1="152.5" x2="384" y2="629.5" stroke="#dbe4ec" stroke-width="1" />
+<text x="384" y="139" text-anchor="middle" class="n">-10</text>
+<line x1="445" y1="152.5" x2="445" y2="629.5" stroke="#708490" stroke-width="1.6" />
+<text x="445" y="139" text-anchor="middle" class="n">0</text>
+<line x1="506" y1="152.5" x2="506" y2="629.5" stroke="#dbe4ec" stroke-width="1" />
+<text x="506" y="139" text-anchor="middle" class="n">+10</text>
+<line x1="567" y1="152.5" x2="567" y2="629.5" stroke="#dbe4ec" stroke-width="1" />
+<text x="567" y="139" text-anchor="middle" class="n">+20</text>
+<text x="632" y="139" text-anchor="middle" class="s">差值</text>
+<line x1="276" y1="75" x2="276" y2="629.5" stroke="#acc1cc" stroke-width="1" />
+<text x="862" y="102" text-anchor="middle" class="h">静态校准 RC</text>
+<line x1="713" y1="152.5" x2="713" y2="629.5" stroke="#dbe4ec" stroke-width="1" />
+<text x="713" y="139" text-anchor="middle" class="n">-20</text>
+<line x1="774" y1="152.5" x2="774" y2="629.5" stroke="#dbe4ec" stroke-width="1" />
+<text x="774" y="139" text-anchor="middle" class="n">-10</text>
+<line x1="835" y1="152.5" x2="835" y2="629.5" stroke="#708490" stroke-width="1.6" />
+<text x="835" y="139" text-anchor="middle" class="n">0</text>
+<line x1="896" y1="152.5" x2="896" y2="629.5" stroke="#dbe4ec" stroke-width="1" />
+<text x="896" y="139" text-anchor="middle" class="n">+10</text>
+<line x1="957" y1="152.5" x2="957" y2="629.5" stroke="#dbe4ec" stroke-width="1" />
+<text x="957" y="139" text-anchor="middle" class="n">+20</text>
+<text x="1022" y="139" text-anchor="middle" class="s">差值</text>
+<line x1="666" y1="75" x2="666" y2="629.5" stroke="#acc1cc" stroke-width="1" />
+<text x="1252" y="102" text-anchor="middle" class="h">末位校准 J1</text>
+<line x1="1103" y1="152.5" x2="1103" y2="629.5" stroke="#dbe4ec" stroke-width="1" />
+<text x="1103" y="139" text-anchor="middle" class="n">-20</text>
+<line x1="1164" y1="152.5" x2="1164" y2="629.5" stroke="#dbe4ec" stroke-width="1" />
+<text x="1164" y="139" text-anchor="middle" class="n">-10</text>
+<line x1="1225" y1="152.5" x2="1225" y2="629.5" stroke="#708490" stroke-width="1.6" />
+<text x="1225" y="139" text-anchor="middle" class="n">0</text>
+<line x1="1286" y1="152.5" x2="1286" y2="629.5" stroke="#dbe4ec" stroke-width="1" />
+<text x="1286" y="139" text-anchor="middle" class="n">+10</text>
+<line x1="1347" y1="152.5" x2="1347" y2="629.5" stroke="#dbe4ec" stroke-width="1" />
+<text x="1347" y="139" text-anchor="middle" class="n">+20</text>
+<text x="1412" y="139" text-anchor="middle" class="s">差值</text>
+<line x1="1056" y1="75" x2="1056" y2="629.5" stroke="#acc1cc" stroke-width="1" />
+<text x="34" y="185" text-anchor="start" class="s">Defects4J · Base</text>
+<text x="231" y="185" text-anchor="middle" class="n">87</text>
+<line x1="431.2560800948732" y1="179" x2="467.01943076081005" y2="179" stroke="#006b65" stroke-width="2.4" />
+<line x1="431.2560800948732" y1="174" x2="431.2560800948732" y2="184" stroke="#006b65" stroke-width="1.5" />
+<line x1="467.01943076081005" y1="174" x2="467.01943076081005" y2="184" stroke="#006b65" stroke-width="1.5" />
+<circle cx="449.22720762634555" cy="179" r="5" fill="#006b65" stroke="#006b65" stroke-width="2"/>
+<text x="653" y="185" text-anchor="end" class="n">+0.69</text>
+<line x1="829.8192848020434" y1="179" x2="845.7314814814815" y2="179" stroke="#006b65" stroke-width="2.4" />
+<line x1="829.8192848020434" y1="174" x2="829.8192848020434" y2="184" stroke="#006b65" stroke-width="1.5" />
+<line x1="845.7314814814815" y1="174" x2="845.7314814814815" y2="184" stroke="#006b65" stroke-width="1.5" />
+<circle cx="837.522190293742" cy="179" r="5" fill="#006b65" stroke="#006b65" stroke-width="2"/>
+<text x="1043" y="185" text-anchor="end" class="n">+0.41</text>
+<line x1="1215.6262999452654" y1="179" x2="1234.8258301404853" y2="179" stroke="#006b65" stroke-width="2.4" />
+<line x1="1215.6262999452654" y1="174" x2="1215.6262999452654" y2="184" stroke="#006b65" stroke-width="1.5" />
+<line x1="1234.8258301404853" y1="174" x2="1234.8258301404853" y2="184" stroke="#006b65" stroke-width="1.5" />
+<circle cx="1225.283798576902" cy="179" r="5" fill="#006b65" stroke="#006b65" stroke-width="2"/>
+<text x="1433" y="185" text-anchor="end" class="n">+0.05</text>
+<text x="34" y="238" text-anchor="start" class="s">Defects4J · LoRA</text>
+<text x="231" y="238" text-anchor="middle" class="n">112</text>
+<line x1="459.32713293650795" y1="232" x2="482.18052012471657" y2="232" stroke="#006b65" stroke-width="2.4" />
+<line x1="459.32713293650795" y1="227" x2="459.32713293650795" y2="237" stroke="#006b65" stroke-width="1.5" />
+<line x1="482.18052012471657" y1="227" x2="482.18052012471657" y2="237" stroke="#006b65" stroke-width="1.5" />
+<circle cx="470.0643778344671" cy="232" r="5" fill="#006b65" stroke="#006b65" stroke-width="2"/>
+<text x="653" y="238" text-anchor="end" class="n">+4.11</text>
+<line x1="827.1631944444445" y1="232" x2="837.7307787698413" y2="232" stroke="#a95326" stroke-width="2.4" />
+<line x1="827.1631944444445" y1="227" x2="827.1631944444445" y2="237" stroke="#a95326" stroke-width="1.5" />
+<line x1="837.7307787698413" y1="227" x2="837.7307787698413" y2="237" stroke="#a95326" stroke-width="1.5" />
+<circle cx="832.499397675737" cy="232" r="5" fill="#a95326" stroke="#a95326" stroke-width="2"/>
+<text x="1043" y="238" text-anchor="end" class="n">-0.41</text>
+<line x1="1218.3702699829932" y1="232" x2="1229.1745145975058" y2="232" stroke="#a95326" stroke-width="2.4" />
+<line x1="1218.3702699829932" y1="227" x2="1218.3702699829932" y2="237" stroke="#a95326" stroke-width="1.5" />
+<line x1="1229.1745145975058" y1="227" x2="1229.1745145975058" y2="237" stroke="#a95326" stroke-width="1.5" />
+<circle cx="1223.7994083049887" cy="232" r="5" fill="#a95326" stroke="#a95326" stroke-width="2"/>
+<text x="1433" y="238" text-anchor="end" class="n">-0.20</text>
+<text x="34" y="291" text-anchor="start" class="s">Defects4J · FFT</text>
+<text x="231" y="291" text-anchor="middle" class="n">122</text>
+<line x1="453.5327380952381" y1="285" x2="481.23015873015873" y2="285" stroke="#006b65" stroke-width="2.4" />
+<line x1="453.5327380952381" y1="280" x2="453.5327380952381" y2="290" stroke="#006b65" stroke-width="1.5" />
+<line x1="481.23015873015873" y1="280" x2="481.23015873015873" y2="290" stroke="#006b65" stroke-width="1.5" />
+<circle cx="466.984126984127" cy="285" r="5" fill="#006b65" stroke="#006b65" stroke-width="2"/>
+<text x="653" y="291" text-anchor="end" class="n">+3.60</text>
+<line x1="827.140873015873" y1="285" x2="840.202380952381" y2="285" stroke="#a95326" stroke-width="2.4" />
+<line x1="827.140873015873" y1="280" x2="827.140873015873" y2="290" stroke="#a95326" stroke-width="1.5" />
+<line x1="840.202380952381" y1="280" x2="840.202380952381" y2="290" stroke="#a95326" stroke-width="1.5" />
+<circle cx="833.7123015873016" cy="285" r="5" fill="#a95326" stroke="#a95326" stroke-width="2"/>
+<text x="1043" y="291" text-anchor="end" class="n">-0.21</text>
+<line x1="1215.2132936507937" y1="285" x2="1229.1954365079366" y2="285" stroke="#a95326" stroke-width="2.4" />
+<line x1="1215.2132936507937" y1="280" x2="1215.2132936507937" y2="290" stroke="#a95326" stroke-width="1.5" />
+<line x1="1229.1954365079366" y1="280" x2="1229.1954365079366" y2="290" stroke="#a95326" stroke-width="1.5" />
+<circle cx="1222.139880952381" cy="285" r="5" fill="#a95326" stroke="#a95326" stroke-width="2"/>
+<text x="1433" y="291" text-anchor="end" class="n">-0.47</text>
+<line x1="24" y1="311.5" x2="1436" y2="311.5" stroke="#95a9b5" stroke-width="1" />
+<text x="34" y="344" text-anchor="start" class="s">GitBug-Java · Base</text>
+<text x="231" y="344" text-anchor="middle" class="n">11</text>
+<line x1="445" y1="338" x2="455.39772727272725" y2="338" stroke="#006b65" stroke-width="2.4" />
+<line x1="445" y1="333" x2="445" y2="343" stroke="#006b65" stroke-width="1.5" />
+<line x1="455.39772727272725" y1="333" x2="455.39772727272725" y2="343" stroke="#006b65" stroke-width="1.5" />
+<circle cx="448.46590909090907" cy="338" r="5" fill="#006b65" stroke="#006b65" stroke-width="2"/>
+<text x="653" y="344" text-anchor="end" class="n">+0.57</text>
+<line x1="816.5151515151515" y1="338" x2="855.7954545454545" y2="338" stroke="#006b65" stroke-width="2.4" />
+<line x1="816.5151515151515" y1="333" x2="816.5151515151515" y2="343" stroke="#006b65" stroke-width="1.5" />
+<line x1="855.7954545454545" y1="333" x2="855.7954545454545" y2="343" stroke="#006b65" stroke-width="1.5" />
+<circle cx="835.770202020202" cy="338" r="5" fill="#006b65" stroke="#006b65" stroke-width="2"/>
+<text x="1043" y="344" text-anchor="end" class="n">+0.13</text>
+<line x1="1206.5151515151515" y1="338" x2="1225" y2="338" stroke="#a95326" stroke-width="2.4" />
+<line x1="1206.5151515151515" y1="333" x2="1206.5151515151515" y2="343" stroke="#a95326" stroke-width="1.5" />
+<line x1="1225" y1="333" x2="1225" y2="343" stroke="#a95326" stroke-width="1.5" />
+<circle cx="1218.8383838383838" cy="338" r="5" fill="#a95326" stroke="#a95326" stroke-width="2"/>
+<text x="1433" y="344" text-anchor="end" class="n">-1.01</text>
+<text x="34" y="397" text-anchor="start" class="s">GitBug-Java · LoRA</text>
+<text x="231" y="397" text-anchor="middle" class="n">12</text>
+<line x1="419.5833333333333" y1="391" x2="520.2414021164021" y2="391" stroke="#006b65" stroke-width="2.4" />
+<line x1="419.5833333333333" y1="386" x2="419.5833333333333" y2="396" stroke="#006b65" stroke-width="1.5" />
+<line x1="520.2414021164021" y1="386" x2="520.2414021164021" y2="396" stroke="#006b65" stroke-width="1.5" />
+<circle cx="467.79431216931215" cy="391" r="5" fill="#006b65" stroke="#006b65" stroke-width="2"/>
+<text x="653" y="397" text-anchor="end" class="n">+3.74</text>
+<line x1="818.0555555555555" y1="391" x2="835" y2="391" stroke="#a95326" stroke-width="2.4" />
+<line x1="818.0555555555555" y1="386" x2="818.0555555555555" y2="396" stroke="#a95326" stroke-width="1.5" />
+<line x1="835" y1="386" x2="835" y2="396" stroke="#a95326" stroke-width="1.5" />
+<circle cx="829.3518518518518" cy="391" r="5" fill="#a95326" stroke="#a95326" stroke-width="2"/>
+<text x="1043" y="397" text-anchor="end" class="n">-0.93</text>
+<line x1="1200.9953703703704" y1="391" x2="1258.888888888889" y2="391" stroke="#006b65" stroke-width="2.4" />
+<line x1="1200.9953703703704" y1="386" x2="1200.9953703703704" y2="396" stroke="#006b65" stroke-width="1.5" />
+<line x1="1258.888888888889" y1="386" x2="1258.888888888889" y2="396" stroke="#006b65" stroke-width="1.5" />
+<circle cx="1227.9249338624338" cy="391" r="5" fill="#006b65" stroke="#006b65" stroke-width="2"/>
+<text x="1433" y="397" text-anchor="end" class="n">+0.48</text>
+<text x="34" y="450" text-anchor="start" class="s">GitBug-Java · FFT</text>
+<text x="231" y="450" text-anchor="middle" class="n">15</text>
+<line x1="435.96296296296293" y1="444" x2="506.968253968254" y2="444" stroke="#006b65" stroke-width="2.4" />
+<line x1="435.96296296296293" y1="439" x2="435.96296296296293" y2="449" stroke="#006b65" stroke-width="1.5" />
+<line x1="506.968253968254" y1="439" x2="506.968253968254" y2="449" stroke="#006b65" stroke-width="1.5" />
+<circle cx="469.5291005291005" cy="444" r="5" fill="#006b65" stroke="#006b65" stroke-width="2"/>
+<text x="653" y="450" text-anchor="end" class="n">+4.02</text>
+<line x1="814.6666666666666" y1="444" x2="848.5555555555555" y2="444" stroke="#a95326" stroke-width="2.4" />
+<line x1="814.6666666666666" y1="439" x2="814.6666666666666" y2="449" stroke="#a95326" stroke-width="1.5" />
+<line x1="848.5555555555555" y1="439" x2="848.5555555555555" y2="449" stroke="#a95326" stroke-width="1.5" />
+<circle cx="832.7407407407408" cy="444" r="5" fill="#a95326" stroke="#a95326" stroke-width="2"/>
+<text x="1043" y="450" text-anchor="end" class="n">-0.37</text>
+<line x1="1214.3492063492063" y1="444" x2="1252.304761904762" y2="444" stroke="#006b65" stroke-width="2.4" />
+<line x1="1214.3492063492063" y1="439" x2="1214.3492063492063" y2="449" stroke="#006b65" stroke-width="1.5" />
+<line x1="1252.304761904762" y1="439" x2="1252.304761904762" y2="449" stroke="#006b65" stroke-width="1.5" />
+<circle cx="1231.5195767195767" cy="444" r="5" fill="#006b65" stroke="#006b65" stroke-width="2"/>
+<text x="1433" y="450" text-anchor="end" class="n">+1.07</text>
+<line x1="24" y1="470.5" x2="1436" y2="470.5" stroke="#95a9b5" stroke-width="1" />
+<text x="34" y="503" text-anchor="start" class="s">HumanEval-Java · Base</text>
+<text x="231" y="503" text-anchor="middle" class="n">70</text>
+<line x1="457.5682823129252" y1="497" x2="507.66850907029476" y2="497" stroke="#006b65" stroke-width="2.4" />
+<line x1="457.5682823129252" y1="492" x2="457.5682823129252" y2="502" stroke="#006b65" stroke-width="1.5" />
+<line x1="507.66850907029476" y1="492" x2="507.66850907029476" y2="502" stroke="#006b65" stroke-width="1.5" />
+<circle cx="482.38843537414965" cy="497" r="5" fill="#006b65" stroke="#006b65" stroke-width="2"/>
+<text x="653" y="503" text-anchor="end" class="n">+6.13</text>
+<line x1="836.4904195011338" y1="497" x2="852.8884920634921" y2="497" stroke="#006b65" stroke-width="2.4" />
+<line x1="836.4904195011338" y1="492" x2="836.4904195011338" y2="502" stroke="#006b65" stroke-width="1.5" />
+<line x1="852.8884920634921" y1="492" x2="852.8884920634921" y2="502" stroke="#006b65" stroke-width="1.5" />
+<circle cx="844.2606575963719" cy="497" r="5" fill="#006b65" stroke="#006b65" stroke-width="2"/>
+<text x="1043" y="503" text-anchor="end" class="n">+1.52</text>
+<line x1="1225.0933673469387" y1="497" x2="1244.0988095238095" y2="497" stroke="#006b65" stroke-width="2.4" />
+<line x1="1225.0933673469387" y1="492" x2="1225.0933673469387" y2="502" stroke="#006b65" stroke-width="1.5" />
+<line x1="1244.0988095238095" y1="492" x2="1244.0988095238095" y2="502" stroke="#006b65" stroke-width="1.5" />
+<circle cx="1233.6624149659865" cy="497" r="5" fill="#006b65" stroke="#006b65" stroke-width="2"/>
+<text x="1433" y="503" text-anchor="end" class="n">+1.42</text>
+<text x="34" y="556" text-anchor="start" class="s">HumanEval-Java · LoRA</text>
+<text x="231" y="556" text-anchor="middle" class="n">97</text>
+<line x1="480.69438307969233" y1="550" x2="515.8974022254951" y2="550" stroke="#006b65" stroke-width="2.4" />
+<line x1="480.69438307969233" y1="545" x2="480.69438307969233" y2="555" stroke="#006b65" stroke-width="1.5" />
+<line x1="515.8974022254951" y1="545" x2="515.8974022254951" y2="555" stroke="#006b65" stroke-width="1.5" />
+<circle cx="498.46009654720996" cy="550" r="5" fill="#006b65" stroke="#006b65" stroke-width="2"/>
+<text x="653" y="556" text-anchor="end" class="n">+8.76</text>
+<line x1="828.8236377025037" y1="550" x2="840.086577483227" y2="550" stroke="#a95326" stroke-width="2.4" />
+<line x1="828.8236377025037" y1="545" x2="828.8236377025037" y2="555" stroke="#a95326" stroke-width="1.5" />
+<line x1="840.086577483227" y1="545" x2="840.086577483227" y2="555" stroke="#a95326" stroke-width="1.5" />
+<circle cx="834.5902389134347" cy="550" r="5" fill="#a95326" stroke="#a95326" stroke-width="2"/>
+<text x="1043" y="556" text-anchor="end" class="n">-0.07</text>
+<line x1="1219.236143838979" y1="550" x2="1235.4958231058747" y2="550" stroke="#006b65" stroke-width="2.4" />
+<line x1="1219.236143838979" y1="545" x2="1219.236143838979" y2="555" stroke="#006b65" stroke-width="1.5" />
+<line x1="1235.4958231058747" y1="545" x2="1235.4958231058747" y2="555" stroke="#006b65" stroke-width="1.5" />
+<circle cx="1227.3153248240876" cy="550" r="5" fill="#006b65" stroke="#006b65" stroke-width="2"/>
+<text x="1433" y="556" text-anchor="end" class="n">+0.38</text>
+<text x="34" y="609" text-anchor="start" class="s">HumanEval-Java · FFT</text>
+<text x="231" y="609" text-anchor="middle" class="n">94</text>
+<line x1="499.686263086795" y1="603" x2="539.107590341101" y2="603" stroke="#006b65" stroke-width="2.4" />
+<line x1="499.686263086795" y1="598" x2="499.686263086795" y2="608" stroke="#006b65" stroke-width="1.5" />
+<line x1="539.107590341101" y1="598" x2="539.107590341101" y2="608" stroke="#006b65" stroke-width="1.5" />
+<circle cx="518.983358662614" cy="603" r="5" fill="#006b65" stroke="#006b65" stroke-width="2"/>
+<text x="653" y="609" text-anchor="end" class="n">+12.13</text>
+<line x1="832.9684692671394" y1="603" x2="849.9978934481594" y2="603" stroke="#006b65" stroke-width="2.4" />
+<line x1="832.9684692671394" y1="598" x2="832.9684692671394" y2="608" stroke="#006b65" stroke-width="1.5" />
+<line x1="849.9978934481594" y1="598" x2="849.9978934481594" y2="608" stroke="#006b65" stroke-width="1.5" />
+<circle cx="840.5136398176292" cy="603" r="5" fill="#006b65" stroke="#006b65" stroke-width="2"/>
+<text x="1043" y="609" text-anchor="end" class="n">+0.90</text>
+<line x1="1212.336731678487" y1="603" x2="1231.7365754812563" y2="603" stroke="#a95326" stroke-width="2.4" />
+<line x1="1212.336731678487" y1="598" x2="1212.336731678487" y2="608" stroke="#a95326" stroke-width="1.5" />
+<line x1="1231.7365754812563" y1="598" x2="1231.7365754812563" y2="608" stroke="#a95326" stroke-width="1.5" />
+<circle cx="1222.5033983451538" cy="603" r="5" fill="#a95326" stroke="#a95326" stroke-width="2"/>
+<text x="1433" y="609" text-anchor="end" class="n">-0.41</text>
+<line x1="24" y1="629.5" x2="1436" y2="629.5" stroke="#9aabb6" stroke-width="1" />
+<text x="34" y="675" text-anchor="start" class="s">横线为按缺陷配对重抽样 10,000 次的 95% 百分位区间。每个面板的零线表示两种方法的缺陷内顺序一致率相同，三个面板采用相同刻度。</text>
+<text x="34" y="712" text-anchor="start" class="s">正方为通过测试且文本或语法树匹配的候选，负方为执行未通过的候选。先在每个缺陷内计算排对比例，再对缺陷取平均。</text>
+<text x="34" y="749" text-anchor="start" class="s">Base、LoRA 和 FFT 分别指基座、低秩微调和全量微调。每一行独立列出，多个设置重复同一缺陷。多重比较校正详见正文。</text>
+</svg>
