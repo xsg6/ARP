@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 624" width="1320" height="624" role="img"><title>首个目标的平均倒数排名差与缺陷配对区间</title>
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:16px;fill:#153041;font-variant-numeric:tabular-nums}.h{font-size:23px;font-weight:600}.s{font-size:15px;fill:#3d586c}.b{font-weight:600;fill:#00666d}</style>
+<text x="27" y="39" class="h" text-anchor="start">首个目标的平均倒数排名差与缺陷配对区间</text>
+<text x="1294" y="39" class="s" text-anchor="end">G179   /   一行一项配对比较</text>
+<line x1="27" y1="57" x2="1293" y2="57" stroke="#627c8d" stroke-width="1"/>
+<text x="27" y="93" class="s" text-anchor="start">数据来源</text>
+<text x="254" y="93" class="s" text-anchor="start">方法减对照</text>
+<text x="424" y="93" class="s" text-anchor="start">缺陷数</text>
+<text x="522" y="93" class="s" text-anchor="start">差值</text>
+<text x="617" y="93" class="s" text-anchor="start">95% 配对重抽样区间</text>
+<text x="1007" y="93" class="s" text-anchor="start">胜 / 平 / 负</text>
+<text x="1160" y="93" class="s" text-anchor="start">holm12 校正</text>
+<rect x="24" y="111" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="144" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="177" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="309" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="342" width="1272" height="33" fill="#f2f6f7"/>
+<rect x="24" y="375" width="1272" height="33" fill="#f2f6f7"/>
+<line x1="634.0" y1="111" x2="634.0" y2="507" stroke="#d1dde1" stroke-width="1"/>
+<text x="634.0" y="531" class="s" text-anchor="middle">-0.290</text>
+<line x1="717.0" y1="111" x2="717.0" y2="507" stroke="#d1dde1" stroke-width="1"/>
+<text x="717.0" y="531" class="s" text-anchor="middle">-0.145</text>
+<line x1="800.0" y1="111" x2="800.0" y2="507" stroke="#718795" stroke-width="1"/>
+<text x="800.0" y="531" class="s" text-anchor="middle">0.000</text>
+<line x1="883.0" y1="111" x2="883.0" y2="507" stroke="#d1dde1" stroke-width="1"/>
+<text x="883.0" y="531" class="s" text-anchor="middle">0.145</text>
+<line x1="966.0" y1="111" x2="966.0" y2="507" stroke="#d1dde1" stroke-width="1"/>
+<text x="966.0" y="531" class="s" text-anchor="middle">0.290</text>
+<text x="27" y="133" class="t" text-anchor="start">D4J · Qwen 32B</text>
+<text x="254" y="133" class="b" text-anchor="start">F10 − F0B</text>
+<text x="448" y="133" class="t" text-anchor="middle">64</text>
+<text x="550" y="133" class="t" text-anchor="middle">+0.16207</text>
+<text x="1055" y="133" class="t" text-anchor="middle">23 / 32 / 9</text>
+<text x="1211" y="133" class="t" text-anchor="middle">0.240739</text>
+<line x1="844.57" y1="128" x2="942.16" y2="128" stroke="#00676d" stroke-width="2"/>
+<line x1="844.57" y1="124" x2="844.57" y2="132" stroke="#00676d" stroke-width="1"/>
+<line x1="942.16" y1="124" x2="942.16" y2="132" stroke="#00676d" stroke-width="1"/>
+<circle cx="892.77" cy="128" r="4.3" fill="#00676d"/>
+<text x="27" y="166" class="t" text-anchor="start">D4J · Qwen 32B</text>
+<text x="254" y="166" class="b" text-anchor="start">F10 − FR</text>
+<text x="448" y="166" class="t" text-anchor="middle">64</text>
+<text x="550" y="166" class="t" text-anchor="middle">+0.00664</text>
+<text x="1055" y="166" class="t" text-anchor="middle">8 / 50 / 6</text>
+<text x="1211" y="166" class="t" text-anchor="middle">1.000000</text>
+<line x1="772.8" y1="161" x2="834.58" y2="161" stroke="#00676d" stroke-width="2"/>
+<line x1="772.8" y1="157" x2="772.8" y2="165" stroke="#00676d" stroke-width="1"/>
+<line x1="834.58" y1="157" x2="834.58" y2="165" stroke="#00676d" stroke-width="1"/>
+<circle cx="803.8" cy="161" r="4.3" fill="#00676d"/>
+<text x="27" y="199" class="t" text-anchor="start">D4J · Qwen 32B</text>
+<text x="254" y="199" class="b" text-anchor="start">F10 − F1</text>
+<text x="448" y="199" class="t" text-anchor="middle">64</text>
+<text x="550" y="199" class="t" text-anchor="middle">+0.00273</text>
+<text x="1055" y="199" class="t" text-anchor="middle">10 / 46 / 8</text>
+<text x="1211" y="199" class="t" text-anchor="middle">1.000000</text>
+<line x1="767.5" y1="194" x2="835.63" y2="194" stroke="#00676d" stroke-width="2"/>
+<line x1="767.5" y1="190" x2="767.5" y2="198" stroke="#00676d" stroke-width="1"/>
+<line x1="835.63" y1="190" x2="835.63" y2="198" stroke="#00676d" stroke-width="1"/>
+<circle cx="801.57" cy="194" r="4.3" fill="#00676d"/>
+<text x="27" y="232" class="t" text-anchor="start">GitBug-Java · Qwen 32B</text>
+<text x="254" y="232" class="b" text-anchor="start">F10 − F0B</text>
+<text x="448" y="232" class="t" text-anchor="middle">11</text>
+<text x="550" y="232" class="t" text-anchor="middle">-0.06136</text>
+<text x="1055" y="232" class="t" text-anchor="middle">2 / 5 / 4</text>
+<text x="1211" y="232" class="t" text-anchor="middle">1.000000</text>
+<line x1="636.95" y1="227" x2="886.3" y2="227" stroke="#915427" stroke-width="2"/>
+<line x1="636.95" y1="223" x2="636.95" y2="231" stroke="#915427" stroke-width="1"/>
+<line x1="886.3" y1="223" x2="886.3" y2="231" stroke="#915427" stroke-width="1"/>
+<circle cx="764.87" cy="227" r="4.3" fill="#915427"/>
+<text x="27" y="265" class="t" text-anchor="start">GitBug-Java · Qwen 32B</text>
+<text x="254" y="265" class="b" text-anchor="start">F10 − FR</text>
+<text x="448" y="265" class="t" text-anchor="middle">11</text>
+<text x="550" y="265" class="t" text-anchor="middle">-0.00920</text>
+<text x="1055" y="265" class="t" text-anchor="middle">1 / 7 / 3</text>
+<text x="1211" y="265" class="t" text-anchor="middle">1.000000</text>
+<line x1="717.61" y1="260" x2="871.86" y2="260" stroke="#915427" stroke-width="2"/>
+<line x1="717.61" y1="256" x2="717.61" y2="264" stroke="#915427" stroke-width="1"/>
+<line x1="871.86" y1="256" x2="871.86" y2="264" stroke="#915427" stroke-width="1"/>
+<circle cx="794.73" cy="260" r="4.3" fill="#915427"/>
+<text x="27" y="298" class="t" text-anchor="start">GitBug-Java · Qwen 32B</text>
+<text x="254" y="298" class="b" text-anchor="start">F10 − F1</text>
+<text x="448" y="298" class="t" text-anchor="middle">11</text>
+<text x="550" y="298" class="t" text-anchor="middle">-0.01677</text>
+<text x="1055" y="298" class="t" text-anchor="middle">1 / 7 / 3</text>
+<text x="1211" y="298" class="t" text-anchor="middle">1.000000</text>
+<line x1="703.67" y1="293" x2="884.87" y2="293" stroke="#915427" stroke-width="2"/>
+<line x1="703.67" y1="289" x2="703.67" y2="297" stroke="#915427" stroke-width="1"/>
+<line x1="884.87" y1="289" x2="884.87" y2="297" stroke="#915427" stroke-width="1"/>
+<circle cx="790.4" cy="293" r="4.3" fill="#915427"/>
+<text x="27" y="331" class="t" text-anchor="start">D4J · DeepSeek-V3</text>
+<text x="254" y="331" class="b" text-anchor="start">F10 − F0B</text>
+<text x="448" y="331" class="t" text-anchor="middle">90</text>
+<text x="550" y="331" class="t" text-anchor="middle">+0.02194</text>
+<text x="1055" y="331" class="t" text-anchor="middle">9 / 70 / 11</text>
+<text x="1211" y="331" class="t" text-anchor="middle">1.000000</text>
+<line x1="785.58" y1="326" x2="840.55" y2="326" stroke="#00676d" stroke-width="2"/>
+<line x1="785.58" y1="322" x2="785.58" y2="330" stroke="#00676d" stroke-width="1"/>
+<line x1="840.55" y1="322" x2="840.55" y2="330" stroke="#00676d" stroke-width="1"/>
+<circle cx="812.56" cy="326" r="4.3" fill="#00676d"/>
+<text x="27" y="364" class="t" text-anchor="start">D4J · DeepSeek-V3</text>
+<text x="254" y="364" class="b" text-anchor="start">F10 − FR</text>
+<text x="448" y="364" class="t" text-anchor="middle">90</text>
+<text x="550" y="364" class="t" text-anchor="middle">-0.00833</text>
+<text x="1055" y="364" class="t" text-anchor="middle">2 / 85 / 3</text>
+<text x="1211" y="364" class="t" text-anchor="middle">1.000000</text>
+<line x1="781.45" y1="359" x2="807.42" y2="359" stroke="#915427" stroke-width="2"/>
+<line x1="781.45" y1="355" x2="781.45" y2="363" stroke="#915427" stroke-width="1"/>
+<line x1="807.42" y1="355" x2="807.42" y2="363" stroke="#915427" stroke-width="1"/>
+<circle cx="795.23" cy="359" r="4.3" fill="#915427"/>
+<text x="27" y="397" class="t" text-anchor="start">D4J · DeepSeek-V3</text>
+<text x="254" y="397" class="b" text-anchor="start">F10 − F1</text>
+<text x="448" y="397" class="t" text-anchor="middle">90</text>
+<text x="550" y="397" class="t" text-anchor="middle">+0.01230</text>
+<text x="1055" y="397" class="t" text-anchor="middle">6 / 81 / 3</text>
+<text x="1211" y="397" class="t" text-anchor="middle">1.000000</text>
+<line x1="790.99" y1="392" x2="824.15" y2="392" stroke="#00676d" stroke-width="2"/>
+<line x1="790.99" y1="388" x2="790.99" y2="396" stroke="#00676d" stroke-width="1"/>
+<line x1="824.15" y1="388" x2="824.15" y2="396" stroke="#00676d" stroke-width="1"/>
+<circle cx="807.04" cy="392" r="4.3" fill="#00676d"/>
+<text x="27" y="430" class="t" text-anchor="start">GitBug-Java · DeepSeek-V3</text>
+<text x="254" y="430" class="b" text-anchor="start">F10 − F0B</text>
+<text x="448" y="430" class="t" text-anchor="middle">11</text>
+<text x="550" y="430" class="t" text-anchor="middle">-0.12576</text>
+<text x="1055" y="430" class="t" text-anchor="middle">0 / 7 / 4</text>
+<text x="1211" y="430" class="t" text-anchor="middle">1.000000</text>
+<line x1="643.89" y1="425" x2="793.06" y2="425" stroke="#915427" stroke-width="2"/>
+<line x1="643.89" y1="421" x2="643.89" y2="429" stroke="#915427" stroke-width="1"/>
+<line x1="793.06" y1="421" x2="793.06" y2="429" stroke="#915427" stroke-width="1"/>
+<circle cx="728.01" cy="425" r="4.3" fill="#915427"/>
+<text x="27" y="463" class="t" text-anchor="start">GitBug-Java · DeepSeek-V3</text>
+<text x="254" y="463" class="b" text-anchor="start">F10 − FR</text>
+<text x="448" y="463" class="t" text-anchor="middle">11</text>
+<text x="550" y="463" class="t" text-anchor="middle">-0.00455</text>
+<text x="1055" y="463" class="t" text-anchor="middle">1 / 9 / 1</text>
+<text x="1211" y="463" class="t" text-anchor="middle">1.000000</text>
+<line x1="786.99" y1="458" x2="805.2" y2="458" stroke="#915427" stroke-width="2"/>
+<line x1="786.99" y1="454" x2="786.99" y2="462" stroke="#915427" stroke-width="1"/>
+<line x1="805.2" y1="454" x2="805.2" y2="462" stroke="#915427" stroke-width="1"/>
+<circle cx="797.4" cy="458" r="4.3" fill="#915427"/>
+<text x="27" y="496" class="t" text-anchor="start">GitBug-Java · DeepSeek-V3</text>
+<text x="254" y="496" class="b" text-anchor="start">F10 − F1</text>
+<text x="448" y="496" class="t" text-anchor="middle">11</text>
+<text x="550" y="496" class="t" text-anchor="middle">+0.00303</text>
+<text x="1055" y="496" class="t" text-anchor="middle">1 / 10 / 0</text>
+<text x="1211" y="496" class="t" text-anchor="middle">1.000000</text>
+<line x1="800.0" y1="491" x2="805.2" y2="491" stroke="#00676d" stroke-width="2"/>
+<line x1="800.0" y1="487" x2="800.0" y2="495" stroke="#00676d" stroke-width="1"/>
+<line x1="805.2" y1="487" x2="805.2" y2="495" stroke="#00676d" stroke-width="1"/>
+<circle cx="801.73" cy="491" r="4.3" fill="#00676d"/>
+<line x1="26" y1="507" x2="1295" y2="507" stroke="#8396a0" stroke-width="1"/>
+<text x="27" y="566" class="s" text-anchor="start">正值表示左侧方法更早命中。点为缺陷均值差。横线为 10,000 次配对重抽样的区间，区间逐项计算。</text>
+<text x="27" y="596" class="s" text-anchor="start">最右列给出双侧符号检验经图中所示范围校正的结果，检验胜负方向。缺少有效缺陷时不显示均值。</text>
+</svg>
