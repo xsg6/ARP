@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="765" viewBox="0 0 1344 765" role="img" aria-labelledby="title desc"><title id="title">同样的验证上限下，分轮重排如何改变正确补丁覆盖</title><desc id="desc">四组生成配置的 Defects4J 候选，给出完整排序和优先看不同词元组的缺陷、词元组、原串三种累计计数。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="46" y="53" fill="#17324a" font-size="31" font-weight="700" text-anchor="start">分轮重排对已知正确补丁覆盖的影响</text>
+<text x="47" y="91" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">Defects4J    /    488 个分配缺陷，483 个非空池    /    固定十位置排序器和风险层，仅改变组间次序</text>
+<line x1="48" y1="116" x2="1296" y2="116" stroke="#17324a" stroke-width="1.4" />
+<line x1="739" y1="150" x2="783" y2="150" stroke="#384e9e" stroke-width="3.4" stroke-dasharray="7 5"/>
+<rect x="757" y="146" width="8" height="8" fill="#384e9e"/>
+<text x="795" y="156" fill="#384e9e" font-size="18" font-weight="400" text-anchor="start">原次序 X10</text>
+<line x1="967" y1="150" x2="1011" y2="150" stroke="#006e67" stroke-width="3.4" />
+<circle cx="989" cy="150" r="4.2" fill="white" stroke="#006e67" stroke-width="2"/>
+<text x="1023" y="156" fill="#006e67" font-size="18" font-weight="400" text-anchor="start">分轮后 X10D</text>
+<text x="46" y="156" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">横轴为每个缺陷最多验证的候选数 k</text>
+<text x="49" y="208" fill="#17324a" font-size="22" font-weight="700" text-anchor="start">(a)  命中的缺陷数</text>
+<text x="424" y="207" fill="#536b7f" font-size="17" font-weight="400" text-anchor="end">共 197</text>
+<line x1="96" y1="515" x2="424" y2="515" stroke="#d1dde5" stroke-width="1" />
+<text x="84" y="520" fill="#536b7f" font-size="15" font-weight="400" text-anchor="end">0</text>
+<line x1="96" y1="448.25" x2="424" y2="448.25" stroke="#d1dde5" stroke-width="1" />
+<text x="84" y="453.25" fill="#536b7f" font-size="15" font-weight="400" text-anchor="end">50</text>
+<line x1="96" y1="381.5" x2="424" y2="381.5" stroke="#d1dde5" stroke-width="1" />
+<text x="84" y="386.5" fill="#536b7f" font-size="15" font-weight="400" text-anchor="end">100</text>
+<line x1="96" y1="314.75" x2="424" y2="314.75" stroke="#d1dde5" stroke-width="1" />
+<text x="84" y="319.75" fill="#536b7f" font-size="15" font-weight="400" text-anchor="end">150</text>
+<line x1="96" y1="248" x2="424" y2="248" stroke="#d1dde5" stroke-width="1" />
+<text x="84" y="253" fill="#536b7f" font-size="15" font-weight="400" text-anchor="end">200</text>
+<line x1="96" y1="248" x2="96" y2="515" stroke="#17324a" stroke-width="1.1" />
+<line x1="96" y1="515" x2="424" y2="515" stroke="#17324a" stroke-width="1.1" />
+<line x1="96" y1="515" x2="96" y2="521" stroke="#17324a" stroke-width="1" />
+<text x="96" y="541" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<line x1="178" y1="515" x2="178" y2="521" stroke="#17324a" stroke-width="1" />
+<text x="178" y="541" fill="#a45932" font-size="16" font-weight="700" text-anchor="middle">10</text>
+<line x1="260" y1="515" x2="260" y2="521" stroke="#17324a" stroke-width="1" />
+<text x="260" y="541" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">20</text>
+<line x1="342" y1="515" x2="342" y2="521" stroke="#17324a" stroke-width="1" />
+<text x="342" y="541" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">30</text>
+<line x1="424" y1="515" x2="424" y2="521" stroke="#17324a" stroke-width="1" />
+<text x="424" y="541" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">40</text>
+<line x1="178" y1="248" x2="178" y2="515" stroke="#a45932" stroke-width="1.25" stroke-dasharray="3 4"/>
+<polyline points="104.2,409.53499999999997 112.4,400.19 120.6,388.175 128.8,366.815 137,352.13 145.2,344.12 153.4,336.11 161.6,333.44 169.8,328.1 178,321.425 186.2,316.08500000000004 194.4,310.745 202.6,306.74 210.8,304.07 219,297.395 227.2,293.39 235.4,286.71500000000003 243.6,282.71000000000004 251.8,278.705 260,277.37 268.2,277.37 276.4,270.695 284.6,270.695 292.8,270.695 301,268.025 309.2,266.69 317.4,260.015 325.6,258.68 333.8,256.01 342,256.01 350.2,254.675 358.4,254.675 366.6,253.34000000000003 374.8,253.34000000000003 383,253.34000000000003 391.2,252.005 399.4,252.005 407.6,252.005 415.8,252.005 424,252.005" fill="none" stroke="#384e9e" stroke-width="3.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<rect x="100.2" y="405.53499999999997" width="8" height="8" fill="#384e9e"/>
+<rect x="174" y="317.425" width="8" height="8" fill="#384e9e"/>
+<rect x="256" y="273.37" width="8" height="8" fill="#384e9e"/>
+<rect x="338" y="252.01" width="8" height="8" fill="#384e9e"/>
+<rect x="420" y="248.005" width="8" height="8" fill="#384e9e"/>
+<text x="190" y="344.425" fill="#384e9e" font-size="18" font-weight="700" text-anchor="start">145</text>
+<polyline points="104.2,409.53499999999997 112.4,369.485 120.6,348.125 128.8,338.78 137,332.105 145.2,325.43 153.4,309.40999999999997 161.6,301.4 169.8,297.395 178,293.39 186.2,289.385 194.4,288.05 202.6,286.71500000000003 210.8,285.38 219,280.03999999999996 227.2,276.03499999999997 235.4,274.7 243.6,270.695 251.8,269.36 260,266.69 268.2,265.355 276.4,261.35 284.6,260.015 292.8,258.68 301,256.01 309.2,254.675 317.4,253.34000000000003 325.6,252.005 333.8,252.005 342,252.005 350.2,252.005 358.4,252.005 366.6,252.005 374.8,252.005 383,252.005 391.2,252.005 399.4,252.005 407.6,252.005 415.8,252.005 424,252.005" fill="none" stroke="#006e67" stroke-width="3.2" stroke-linejoin="round" />
+<circle cx="104.2" cy="409.53499999999997" r="3.4" fill="white" stroke="#006e67" stroke-width="2"/>
+<circle cx="178" cy="293.39" r="5" fill="white" stroke="#006e67" stroke-width="2"/>
+<circle cx="260" cy="266.69" r="3.4" fill="white" stroke="#006e67" stroke-width="2"/>
+<circle cx="342" cy="252.005" r="3.4" fill="white" stroke="#006e67" stroke-width="2"/>
+<circle cx="424" cy="252.005" r="3.4" fill="white" stroke="#006e67" stroke-width="2"/>
+<text x="166" y="280.39" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">166</text>
+<rect x="60" y="571" width="398" height="63" fill="#f2f6f8"/>
+<text x="260" y="611" fill="#17324a" font-size="20" font-weight="600" text-anchor="middle">k = 10      145  →  166      (+21)</text>
+<text x="474" y="208" fill="#17324a" font-size="22" font-weight="700" text-anchor="start">(b)  命中的正确词元组数</text>
+<text x="849" y="207" fill="#536b7f" font-size="17" font-weight="400" text-anchor="end">共 289</text>
+<line x1="521" y1="515" x2="849" y2="515" stroke="#d1dde5" stroke-width="1" />
+<text x="509" y="520" fill="#536b7f" font-size="15" font-weight="400" text-anchor="end">0</text>
+<line x1="521" y1="448.25" x2="849" y2="448.25" stroke="#d1dde5" stroke-width="1" />
+<text x="509" y="453.25" fill="#536b7f" font-size="15" font-weight="400" text-anchor="end">75</text>
+<line x1="521" y1="381.5" x2="849" y2="381.5" stroke="#d1dde5" stroke-width="1" />
+<text x="509" y="386.5" fill="#536b7f" font-size="15" font-weight="400" text-anchor="end">150</text>
+<line x1="521" y1="314.75" x2="849" y2="314.75" stroke="#d1dde5" stroke-width="1" />
+<text x="509" y="319.75" fill="#536b7f" font-size="15" font-weight="400" text-anchor="end">225</text>
+<line x1="521" y1="248" x2="849" y2="248" stroke="#d1dde5" stroke-width="1" />
+<text x="509" y="253" fill="#536b7f" font-size="15" font-weight="400" text-anchor="end">300</text>
+<line x1="521" y1="248" x2="521" y2="515" stroke="#17324a" stroke-width="1.1" />
+<line x1="521" y1="515" x2="849" y2="515" stroke="#17324a" stroke-width="1.1" />
+<line x1="521" y1="515" x2="521" y2="521" stroke="#17324a" stroke-width="1" />
+<text x="521" y="541" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<line x1="603" y1="515" x2="603" y2="521" stroke="#17324a" stroke-width="1" />
+<text x="603" y="541" fill="#a45932" font-size="16" font-weight="700" text-anchor="middle">10</text>
+<line x1="685" y1="515" x2="685" y2="521" stroke="#17324a" stroke-width="1" />
+<text x="685" y="541" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">20</text>
+<line x1="767" y1="515" x2="767" y2="521" stroke="#17324a" stroke-width="1" />
+<text x="767" y="541" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">30</text>
+<line x1="849" y1="515" x2="849" y2="521" stroke="#17324a" stroke-width="1" />
+<text x="849" y="541" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">40</text>
+<line x1="603" y1="248" x2="603" y2="515" stroke="#a45932" stroke-width="1.25" stroke-dasharray="3 4"/>
+<polyline points="529.2,444.69 537.4,437.57 545.6,426.89 553.8,411.76 562,400.19 570.2,390.4 578.4,380.61 586.6,377.94 594.8,374.38 603,366.37 611.2,359.25 619.4,354.8 627.6,345.9 635.8,343.23 644,337 652.2,329.88 660.4,320.98 668.6,312.97 676.8,308.52 685,304.96000000000004 693.2,301.4 701.4,291.61 709.6,288.94 717.8,288.94 726,283.6 734.2,280.92999999999995 742.4,272.92 750.6,267.58000000000004 758.8,264.02 767,264.02 775.2,263.13 783.4,261.35 791.6,258.68 799.8,258.68 808,258.68 816.2,257.78999999999996 824.4,257.78999999999996 832.6,257.78999999999996 840.8,257.78999999999996 849,257.78999999999996" fill="none" stroke="#384e9e" stroke-width="3.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<rect x="525.2" y="440.69" width="8" height="8" fill="#384e9e"/>
+<rect x="599" y="362.37" width="8" height="8" fill="#384e9e"/>
+<rect x="681" y="300.96000000000004" width="8" height="8" fill="#384e9e"/>
+<rect x="763" y="260.02" width="8" height="8" fill="#384e9e"/>
+<rect x="845" y="253.78999999999996" width="8" height="8" fill="#384e9e"/>
+<text x="615" y="389.37" fill="#384e9e" font-size="18" font-weight="700" text-anchor="start">167</text>
+<polyline points="529.2,444.69 537.4,414.43 545.6,394.85 553.8,385.06 562,374.38 570.2,364.59000000000003 578.4,352.13 586.6,342.34000000000003 594.8,336.11 603,330.77 611.2,324.53999999999996 619.4,320.09000000000003 627.6,314.75 635.8,312.08 644,304.07 652.2,299.62 660.4,296.95000000000005 668.6,292.5 676.8,288.05 685,282.71000000000004 693.2,279.15 701.4,276.48 709.6,272.92 717.8,269.36 726,264.02 734.2,263.13 742.4,261.35 750.6,259.57 758.8,257.78999999999996 767,257.78999999999996 775.2,257.78999999999996 783.4,257.78999999999996 791.6,257.78999999999996 799.8,257.78999999999996 808,257.78999999999996 816.2,257.78999999999996 824.4,257.78999999999996 832.6,257.78999999999996 840.8,257.78999999999996 849,257.78999999999996" fill="none" stroke="#006e67" stroke-width="3.2" stroke-linejoin="round" />
+<circle cx="529.2" cy="444.69" r="3.4" fill="white" stroke="#006e67" stroke-width="2"/>
+<circle cx="603" cy="330.77" r="5" fill="white" stroke="#006e67" stroke-width="2"/>
+<circle cx="685" cy="282.71000000000004" r="3.4" fill="white" stroke="#006e67" stroke-width="2"/>
+<circle cx="767" cy="257.78999999999996" r="3.4" fill="white" stroke="#006e67" stroke-width="2"/>
+<circle cx="849" cy="257.78999999999996" r="3.4" fill="white" stroke="#006e67" stroke-width="2"/>
+<text x="591" y="317.77" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">207</text>
+<rect x="485" y="571" width="398" height="63" fill="#f2f6f8"/>
+<text x="685" y="611" fill="#17324a" font-size="20" font-weight="600" text-anchor="middle">k = 10      167  →  207      (+40)</text>
+<text x="899" y="208" fill="#17324a" font-size="22" font-weight="700" text-anchor="start">(c)  保留的正确补丁原串数</text>
+<text x="1274" y="207" fill="#536b7f" font-size="17" font-weight="400" text-anchor="end">共 685</text>
+<line x1="946" y1="515" x2="1274" y2="515" stroke="#d1dde5" stroke-width="1" />
+<text x="934" y="520" fill="#536b7f" font-size="15" font-weight="400" text-anchor="end">0</text>
+<line x1="946" y1="448.25" x2="1274" y2="448.25" stroke="#d1dde5" stroke-width="1" />
+<text x="934" y="453.25" fill="#536b7f" font-size="15" font-weight="400" text-anchor="end">175</text>
+<line x1="946" y1="381.5" x2="1274" y2="381.5" stroke="#d1dde5" stroke-width="1" />
+<text x="934" y="386.5" fill="#536b7f" font-size="15" font-weight="400" text-anchor="end">350</text>
+<line x1="946" y1="314.75" x2="1274" y2="314.75" stroke="#d1dde5" stroke-width="1" />
+<text x="934" y="319.75" fill="#536b7f" font-size="15" font-weight="400" text-anchor="end">525</text>
+<line x1="946" y1="248" x2="1274" y2="248" stroke="#d1dde5" stroke-width="1" />
+<text x="934" y="253" fill="#536b7f" font-size="15" font-weight="400" text-anchor="end">700</text>
+<line x1="946" y1="248" x2="946" y2="515" stroke="#17324a" stroke-width="1.1" />
+<line x1="946" y1="515" x2="1274" y2="515" stroke="#17324a" stroke-width="1.1" />
+<line x1="946" y1="515" x2="946" y2="521" stroke="#17324a" stroke-width="1" />
+<text x="946" y="541" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<line x1="1028" y1="515" x2="1028" y2="521" stroke="#17324a" stroke-width="1" />
+<text x="1028" y="541" fill="#a45932" font-size="16" font-weight="700" text-anchor="middle">10</text>
+<line x1="1110" y1="515" x2="1110" y2="521" stroke="#17324a" stroke-width="1" />
+<text x="1110" y="541" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">20</text>
+<line x1="1192" y1="515" x2="1192" y2="521" stroke="#17324a" stroke-width="1" />
+<text x="1192" y="541" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">30</text>
+<line x1="1274" y1="515" x2="1274" y2="521" stroke="#17324a" stroke-width="1" />
+<text x="1274" y="541" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">40</text>
+<line x1="1028" y1="248" x2="1028" y2="515" stroke="#a45932" stroke-width="1.25" stroke-dasharray="3 4"/>
+<polyline points="954.2,484.8671428571429 962.4,455.4971428571429 970.6,431.8485714285714 978.8,408.2 987,384.93285714285713 995.2,370.0571428571429 1003.4,354.8 1011.6,342.9757142857143 1019.8,336.49142857142857 1028,328.4814285714285 1036.2,321.2342857142857 1044.4,315.89428571428573 1052.6,309.40999999999997 1060.8,305.9771428571429 1069,300.63714285714286 1077.2,294.5342857142857 1085.4,287.66857142857145 1093.6,283.47285714285715 1101.8,279.65857142857146 1110,277.37 1118.2,275.46285714285716 1126.4,270.50428571428574 1134.6,268.2157142857143 1142.8,267.8342857142857 1151,265.5457142857143 1159.2,264.02 1167.4,260.58714285714285 1175.6,258.29857142857145 1183.8,256.3914285714286 1192,256.3914285714286 1200.2,256.01 1208.4,255.24714285714288 1216.6,254.10285714285715 1224.8,254.10285714285715 1233,254.10285714285715 1241.2,253.7214285714286 1249.4,253.7214285714286 1257.6,253.7214285714286 1265.8,253.7214285714286 1274,253.7214285714286" fill="none" stroke="#384e9e" stroke-width="3.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<rect x="950.2" y="480.8671428571429" width="8" height="8" fill="#384e9e"/>
+<rect x="1024" y="324.4814285714285" width="8" height="8" fill="#384e9e"/>
+<rect x="1106" y="273.37" width="8" height="8" fill="#384e9e"/>
+<rect x="1188" y="252.3914285714286" width="8" height="8" fill="#384e9e"/>
+<rect x="1270" y="249.7214285714286" width="8" height="8" fill="#384e9e"/>
+<text x="1016" y="316.4814285714285" fill="#384e9e" font-size="18" font-weight="700" text-anchor="end">489</text>
+<polyline points="954.2,484.8671428571429 962.4,471.8985714285714 970.6,463.50714285714287 978.8,459.31142857142856 987,454.7342857142857 995.2,450.53857142857146 1003.4,445.1985714285714 1011.6,441.0028571428571 1019.8,437.57 1028,434.9 1036.2,431.46714285714285 1044.4,429.17857142857144 1052.6,425.74571428571426 1060.8,423.45714285714286 1069,417.3542857142857 1077.2,413.53999999999996 1085.4,407.0557142857143 1093.6,400.57142857142856 1101.8,391.41714285714284 1110,381.5 1118.2,371.20142857142855 1126.4,361.2842857142857 1134.6,350.98571428571427 1142.8,340.6871428571429 1151,330.77 1159.2,319.7085714285714 1167.4,309.7914285714286 1175.6,297.9671428571429 1183.8,283.8542857142857 1192,273.1742857142857 1200.2,265.5457142857143 1208.4,262.11285714285714 1216.6,257.5357142857143 1224.8,256.01 1233,255.24714285714288 1241.2,254.86571428571426 1249.4,254.10285714285715 1257.6,253.7214285714286 1265.8,253.7214285714286 1274,253.7214285714286" fill="none" stroke="#006e67" stroke-width="3.2" stroke-linejoin="round" />
+<circle cx="954.2" cy="484.8671428571429" r="3.4" fill="white" stroke="#006e67" stroke-width="2"/>
+<circle cx="1028" cy="434.9" r="5" fill="white" stroke="#006e67" stroke-width="2"/>
+<circle cx="1110" cy="381.5" r="3.4" fill="white" stroke="#006e67" stroke-width="2"/>
+<circle cx="1192" cy="273.1742857142857" r="3.4" fill="white" stroke="#006e67" stroke-width="2"/>
+<circle cx="1274" cy="253.7214285714286" r="3.4" fill="white" stroke="#006e67" stroke-width="2"/>
+<text x="1040" y="458.9" fill="#006e67" font-size="18" font-weight="700" text-anchor="start">210</text>
+<rect x="910" y="571" width="398" height="63" fill="#f2f6f8"/>
+<text x="1110" y="611" fill="#17324a" font-size="20" font-weight="600" text-anchor="middle">k = 10      489  →  210      (−279)</text>
+<line x1="48" y1="664" x2="1296" y2="664" stroke="#d1dde5" stroke-width="1.5" />
+<text x="48" y="701" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">每条去重后的补丁原串占一个位置。同一缺陷内，至少看到一条已知正确成员才计入该词元组。</text>
+<text x="48" y="731" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">分轮在每个风险层内先取各组的首条，再按原次序取各组的下一条。空池一直记为未命中。</text>
+</g></svg>
