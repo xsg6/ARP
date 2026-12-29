@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="892" viewBox="0 0 1500 892" role="img" aria-labelledby="title desc"><title id="title">同一保留目标下的实际覆盖与候选数量</title><desc id="desc">三种上限下的实际命中缺陷数和验证数量。R2 按组数分配时命中 181 个，目标是 188 个。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="36" y="57" fill="#17324a" font-size="34" font-weight="700" text-anchor="start">验证名额按修改组数分配，能达到 95% 的缺陷覆盖目标吗</text>
+<text x="36" y="102" fill="#536b7f" font-size="21" font-weight="400" text-anchor="start">Defects4J   /   488 个分配   /   197 个含已知正确补丁的缺陷   /   16,366 条不同原串</text>
+<line x1="36" y1="129" x2="1460" y2="129" stroke="#17324a" stroke-width="1.6" />
+<text x="39" y="167" fill="#17324a" font-size="21" font-weight="700" text-anchor="start">排序方法</text>
+<text x="382" y="167" fill="#17324a" font-size="21" font-weight="700" text-anchor="start">A    命中缺陷数</text>
+<text x="905" y="167" fill="#17324a" font-size="21" font-weight="700" text-anchor="start">B    安排验证的候选数</text>
+<text x="1460" y="167" fill="#536b7f" font-size="17" font-weight="600" text-anchor="end">G 达标折数</text>
+<rect x="35" y="223" width="1425" height="42" fill="#f2f6f8"/>
+<text x="41" y="251" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">B</text>
+<text x="115" y="251" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">原位交错</text>
+<text x="1410" y="251" fill="#536b7f" font-size="18" font-weight="400" text-anchor="middle">2 / 3</text>
+<text x="41" y="294" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">B0</text>
+<text x="115" y="294" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">风险分层</text>
+<text x="1410" y="294" fill="#536b7f" font-size="18" font-weight="400" text-anchor="middle">1 / 3</text>
+<rect x="35" y="309" width="1425" height="42" fill="#f2f6f8"/>
+<text x="41" y="337" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">I0</text>
+<text x="115" y="337" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">原串投票</text>
+<text x="1410" y="337" fill="#536b7f" font-size="18" font-weight="400" text-anchor="middle">1 / 3</text>
+<text x="41" y="380" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">T0</text>
+<text x="115" y="380" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">平滑词元投票</text>
+<text x="1410" y="380" fill="#536b7f" font-size="18" font-weight="400" text-anchor="middle">1 / 3</text>
+<rect x="35" y="395" width="1425" height="42" fill="#f2f6f8"/>
+<text x="41" y="423" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">TD</text>
+<text x="115" y="423" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">平滑投票分轮</text>
+<text x="1410" y="423" fill="#536b7f" font-size="18" font-weight="400" text-anchor="middle">2 / 3</text>
+<text x="41" y="466" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">AD</text>
+<text x="115" y="466" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">去注释投票分轮</text>
+<text x="1410" y="466" fill="#536b7f" font-size="18" font-weight="400" text-anchor="middle">1 / 3</text>
+<rect x="35" y="481" width="1425" height="42" fill="#f2f6f8"/>
+<text x="41" y="509" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">N2</text>
+<text x="115" y="509" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">两模型投票</text>
+<text x="1410" y="509" fill="#536b7f" font-size="18" font-weight="400" text-anchor="middle">2 / 3</text>
+<rect x="35" y="524" width="1425" height="42" fill="#e3f2ed"/>
+<text x="41" y="552" fill="#006e67" font-size="20" font-weight="700" text-anchor="start">R2</text>
+<text x="115" y="552" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">两模型投票分轮</text>
+<text x="1410" y="552" fill="#536b7f" font-size="18" font-weight="400" text-anchor="middle">1 / 3</text>
+<rect x="35" y="567" width="1425" height="42" fill="#f2f6f8"/>
+<text x="41" y="595" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">I0D</text>
+<text x="115" y="595" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">原串投票分轮</text>
+<text x="1410" y="595" fill="#536b7f" font-size="18" font-weight="400" text-anchor="middle">1 / 3</text>
+<text x="41" y="638" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">B0D</text>
+<text x="115" y="638" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">风险分层分轮</text>
+<text x="1410" y="638" fill="#536b7f" font-size="18" font-weight="400" text-anchor="middle">1 / 3</text>
+<rect x="35" y="653" width="1425" height="42" fill="#f2f6f8"/>
+<text x="41" y="681" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">CP</text>
+<text x="115" y="681" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">15 维判别</text>
+<text x="1410" y="681" fill="#536b7f" font-size="18" font-weight="400" text-anchor="middle">2 / 3</text>
+<text x="41" y="724" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">Cz</text>
+<text x="115" y="724" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">27 维判别</text>
+<text x="1410" y="724" fill="#536b7f" font-size="18" font-weight="400" text-anchor="middle">1 / 3</text>
+<line x1="404.8" y1="216" x2="404.8" y2="739" stroke="#d1dde5" stroke-width="1.2" />
+<text x="404.8" y="205" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">174</text>
+<line x1="484" y1="216" x2="484" y2="739" stroke="#d1dde5" stroke-width="1.2" />
+<text x="484" y="205" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">178</text>
+<line x1="563.2" y1="216" x2="563.2" y2="739" stroke="#d1dde5" stroke-width="1.2" />
+<text x="563.2" y="205" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">182</text>
+<line x1="642.4000000000001" y1="216" x2="642.4000000000001" y2="739" stroke="#d1dde5" stroke-width="1.2" />
+<text x="642.4000000000001" y="205" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">186</text>
+<line x1="682" y1="216" x2="682" y2="739" stroke="#a45932" stroke-width="2.2" stroke-dasharray="6 4"/>
+<text x="682" y="205" fill="#a45932" font-size="17" font-weight="700" text-anchor="middle">188</text>
+<line x1="761.2" y1="216" x2="761.2" y2="739" stroke="#d1dde5" stroke-width="1.2" />
+<text x="761.2" y="205" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">192</text>
+<line x1="896" y1="216" x2="896" y2="739" stroke="#d1dde5" stroke-width="1.2" />
+<text x="896" y="205" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">7,000</text>
+<line x1="990.5" y1="216" x2="990.5" y2="739" stroke="#d1dde5" stroke-width="1.2" />
+<text x="990.5" y="205" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">8,500</text>
+<line x1="1085" y1="216" x2="1085" y2="739" stroke="#d1dde5" stroke-width="1.2" />
+<text x="1085" y="205" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">10,000</text>
+<line x1="1179.5" y1="216" x2="1179.5" y2="739" stroke="#d1dde5" stroke-width="1.2" />
+<text x="1179.5" y="205" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">11,500</text>
+<line x1="1274" y1="216" x2="1274" y2="739" stroke="#d1dde5" stroke-width="1.2" />
+<text x="1274" y="205" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">13,000</text>
+<circle cx="662.2" cy="234" r="4.5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<circle cx="1190.903" cy="234" r="4.5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<rect x="598.5" y="239.7" width="8.6" height="8.6" fill="#a45932"/>
+<rect x="1158.505" y="239.7" width="8.6" height="8.6" fill="#a45932"/>
+<circle cx="701.8" cy="254" r="4.6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="1288.931" cy="254" r="4.6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="830" y="251" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">189</text>
+<text x="1370" y="251" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">13,237</text>
+<circle cx="602.8" cy="277" r="4.5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<circle cx="1078.196" cy="277" r="4.5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<rect x="519.3000000000001" y="282.7" width="8.6" height="8.6" fill="#a45932"/>
+<rect x="1034.0800000000002" y="282.7" width="8.6" height="8.6" fill="#a45932"/>
+<circle cx="662.2" cy="297" r="4.6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="1162.616" cy="297" r="4.6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="830" y="294" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">187</text>
+<text x="1370" y="294" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">11,232</text>
+<circle cx="543.4" cy="320" r="4.5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<circle cx="1070.069" cy="320" r="4.5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<rect x="459.9" y="325.7" width="8.6" height="8.6" fill="#a45932"/>
+<rect x="1007.1790000000001" y="325.7" width="8.6" height="8.6" fill="#a45932"/>
+<circle cx="642.4000000000001" cy="340" r="4.6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="1164.065" cy="340" r="4.6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="830" y="337" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">186</text>
+<text x="1370" y="337" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">11,255</text>
+<circle cx="583" cy="363" r="4.5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<circle cx="1134.896" cy="363" r="4.5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<rect x="539.1" y="368.7" width="8.6" height="8.6" fill="#a45932"/>
+<rect x="1114.72" y="368.7" width="8.6" height="8.6" fill="#a45932"/>
+<circle cx="484" cy="383" r="4.6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="1164.443" cy="383" r="4.6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="830" y="380" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">178</text>
+<text x="1370" y="380" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">11,261</text>
+<circle cx="444.4" cy="406" r="4.5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<circle cx="941.171" cy="406" r="4.5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<rect x="420.3" y="411.7" width="8.6" height="8.6" fill="#a45932"/>
+<rect x="919.9870000000001" y="411.7" width="8.6" height="8.6" fill="#a45932"/>
+<circle cx="424.6" cy="426" r="4.6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="925.862" cy="426" r="4.6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="830" y="423" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">175</text>
+<text x="1370" y="423" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">7,474</text>
+<circle cx="523.6" cy="449" r="4.5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<circle cx="968.009" cy="449" r="4.5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<rect x="440.09999999999997" y="454.7" width="8.6" height="8.6" fill="#a45932"/>
+<rect x="924.7750000000001" y="454.7" width="8.6" height="8.6" fill="#a45932"/>
+<circle cx="583" cy="469" r="4.6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="957.488" cy="469" r="4.6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="830" y="466" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">183</text>
+<text x="1370" y="466" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">7,976</text>
+<circle cx="642.4000000000001" cy="492" r="4.5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<circle cx="1150.52" cy="492" r="4.5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<rect x="657.9000000000001" y="497.7" width="8.6" height="8.6" fill="#a45932"/>
+<rect x="1138.219" y="497.7" width="8.6" height="8.6" fill="#a45932"/>
+<circle cx="741.4000000000001" cy="512" r="4.6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="1219.19" cy="512" r="4.6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="830" y="509" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">191</text>
+<text x="1370" y="509" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">12,130</text>
+<circle cx="484" cy="535" r="4.5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<circle cx="951.755" cy="535" r="4.5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<rect x="459.9" y="540.7" width="8.6" height="8.6" fill="#a45932"/>
+<rect x="918.034" y="540.7" width="8.6" height="8.6" fill="#a45932"/>
+<circle cx="543.4" cy="555" r="4.6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="976.199" cy="555" r="4.6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="830" y="552" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">181</text>
+<text x="1370" y="552" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">8,273</text>
+<circle cx="583" cy="578" r="4.5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<circle cx="996.674" cy="578" r="4.5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<rect x="618.3000000000001" y="583.7" width="8.6" height="8.6" fill="#a45932"/>
+<rect x="1006.4860000000001" y="583.7" width="8.6" height="8.6" fill="#a45932"/>
+<circle cx="662.2" cy="598" r="4.6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="1044.743" cy="598" r="4.6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="830" y="595" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">187</text>
+<text x="1370" y="595" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">9,361</text>
+<circle cx="622.6" cy="621" r="4.5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<circle cx="1012.928" cy="621" r="4.5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<rect x="618.3000000000001" y="626.7" width="8.6" height="8.6" fill="#a45932"/>
+<rect x="1030.4260000000002" y="626.7" width="8.6" height="8.6" fill="#a45932"/>
+<circle cx="642.4000000000001" cy="641" r="4.6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="1048.901" cy="641" r="4.6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="830" y="638" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">186</text>
+<text x="1370" y="638" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">9,427</text>
+<circle cx="424.6" cy="664" r="4.5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<circle cx="945.833" cy="664" r="4.5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<rect x="420.3" y="669.7" width="8.6" height="8.6" fill="#a45932"/>
+<rect x="912.994" y="669.7" width="8.6" height="8.6" fill="#a45932"/>
+<circle cx="444.4" cy="684" r="4.6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="962.15" cy="684" r="4.6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="830" y="681" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">176</text>
+<text x="1370" y="681" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">8,050</text>
+<circle cx="563.2" cy="707" r="4.5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<circle cx="995.792" cy="707" r="4.5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<rect x="578.7" y="712.7" width="8.6" height="8.6" fill="#a45932"/>
+<rect x="966.0400000000001" y="712.7" width="8.6" height="8.6" fill="#a45932"/>
+<circle cx="583" cy="727" r="4.6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<circle cx="1005.809" cy="727" r="4.6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="830" y="724" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">183</text>
+<text x="1370" y="724" fill="#006e67" font-size="18" font-weight="700" text-anchor="end">8,743</text>
+<line x1="36" y1="743" x2="1460" y2="743" stroke="#17324a" stroke-width="1.5" />
+<circle cx="49" cy="776" r="5" fill="white" stroke="#384e9e" stroke-width="2"/>
+<text x="66" y="782" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">K  固定项数</text>
+<rect x="271" y="771" width="10" height="10" fill="#a45932"/>
+<text x="295" y="782" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">N  按候选数</text>
+<circle cx="507" cy="776" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="525" y="782" fill="#17324a" font-size="18" font-weight="400" text-anchor="start">G  按修改组数</text>
+<line x1="765" y1="764" x2="765" y2="787" stroke="#a45932" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="781" y="782" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">至少 188 个</text>
+<text x="1455" y="782" fill="#536b7f" font-size="18" font-weight="400" text-anchor="end">绿色数字和达标折数对应 G。</text>
+<text x="40" y="825" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">每折在不同项目上拟合、选上限和评价。两种设置合计达标，均有一折低于目标。右图计入全部入选原串，不折算为运行时间。</text>
+</g></svg>
