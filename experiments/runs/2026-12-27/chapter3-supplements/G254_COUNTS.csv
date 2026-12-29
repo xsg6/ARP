@@ -1,0 +1,13 @@
+benchmark,scope,allocated,included,nonempty,eligible,mixed,candidates,positive,negative,other,pairs
+defects4j,full,488,488,483,197,197,16366,685,15101,580,16609
+defects4j,judged,488,44,44,44,44,263,111,152,0,348
+defects4j,passed,488,44,44,44,44,379,111,152,116,348
+defects4j,shared,488,44,44,44,44,1517,111,1290,116,2929
+gitbugjava,full,90,90,90,23,23,3089,76,2921,92,1927
+gitbugjava,judged,90,9,9,9,9,49,18,31,0,62
+gitbugjava,passed,90,9,9,9,9,72,18,31,23,62
+gitbugjava,shared,90,9,9,9,9,330,18,289,23,555
+humanevaljava,full,162,162,162,139,139,5454,1085,3614,755,16841
+humanevaljava,judged,162,10,10,10,10,69,31,38,0,84
+humanevaljava,passed,162,10,10,10,10,97,31,38,28,84
+humanevaljava,shared,162,10,10,10,10,343,31,284,28,814
