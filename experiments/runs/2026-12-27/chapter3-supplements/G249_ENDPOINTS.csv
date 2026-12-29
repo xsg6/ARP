@@ -1,0 +1,7 @@
+setting,eligible,mrr,first,top5,preceding,kind
+group_best,144,1.0000000000,144,144,0,envelope
+best,144,0.6702132937,72,135,176,envelope
+G0B,144,0.6525518078,72,127,216,observed
+O10,144,0.6516093474,72,127,220,observed
+worst,144,0.6288359788,72,119,282,envelope
+group_worst,144,0.1252480159,0,9,1089,envelope
