@@ -1,0 +1,4 @@
+benchmark,assigned,nonempty,positions,strings,groups,full_scans_R2P,skipped_R2P,extra_single_R2P
+defects4j,488,483,18370,16366,11605,7484,8882,15817
+gitbugjava,90,90,3430,3089,2329,1229,1860,2759
+humanevaljava,162,162,6460,5454,3154,3387,2067,3834
