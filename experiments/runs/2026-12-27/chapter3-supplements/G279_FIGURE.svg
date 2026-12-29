@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="850" viewBox="0 0 1340 850" role="img" aria-labelledby="title desc"><title id="title">从原串投票到词元组投票分轮</title><desc id="desc">Defects4J 上固定两个生成模型的计票方式，分别开关词元组与分轮。展示整批首中 MRR、前十缺陷覆盖和保留的正确原串数。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="42" y="54" fill="#17324a" font-size="30" font-weight="700" text-anchor="start">词元分组与分轮怎样改变正确补丁的首次命中</text>
+<text x="43" y="94" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">Defects4J   ·   同一批 16,366 条原串   ·   条件 MRR 按 197 个含正确项的缺陷计算，前十命中按全部 488 个缺陷统计。</text>
+<text x="43" y="151" fill="#17324a" font-size="21" font-weight="700" text-anchor="start">A    固定两模型主票，分别改变分组与分轮</text>
+<text x="728" y="151" fill="#17324a" font-size="21" font-weight="700" text-anchor="start">B    每个缺陷最多验证十条候选</text>
+<text x="102" y="480" fill="#536b7f" font-size="16" font-weight="400" text-anchor="end">0.51</text>
+<line x1="114" y1="475" x2="631" y2="475" stroke="#d1dde5" stroke-width="1" />
+<text x="102" y="434.99999999999994" fill="#536b7f" font-size="16" font-weight="400" text-anchor="end">0.52</text>
+<line x1="114" y1="429.99999999999994" x2="631" y2="429.99999999999994" stroke="#d1dde5" stroke-width="1" />
+<text x="102" y="389.9999999999999" fill="#536b7f" font-size="16" font-weight="400" text-anchor="end">0.53</text>
+<line x1="114" y1="384.9999999999999" x2="631" y2="384.9999999999999" stroke="#d1dde5" stroke-width="1" />
+<text x="102" y="344.9999999999999" fill="#536b7f" font-size="16" font-weight="400" text-anchor="end">0.54</text>
+<line x1="114" y1="339.9999999999999" x2="631" y2="339.9999999999999" stroke="#d1dde5" stroke-width="1" />
+<text x="102" y="299.99999999999983" fill="#536b7f" font-size="16" font-weight="400" text-anchor="end">0.55</text>
+<line x1="114" y1="294.99999999999983" x2="631" y2="294.99999999999983" stroke="#d1dde5" stroke-width="1" />
+<text x="102" y="254.9999999999998" fill="#536b7f" font-size="16" font-weight="400" text-anchor="end">0.56</text>
+<line x1="114" y1="249.9999999999998" x2="631" y2="249.9999999999998" stroke="#d1dde5" stroke-width="1" />
+<text x="102" y="210.00000000000028" fill="#536b7f" font-size="16" font-weight="400" text-anchor="end">0.57</text>
+<line x1="114" y1="205.00000000000028" x2="631" y2="205.00000000000028" stroke="#d1dde5" stroke-width="1" />
+<line x1="236" y1="444.8782780836595" x2="522" y2="407.56463030350744" stroke="#a45932" stroke-width="3" />
+<circle cx="236" cy="444.8782780836595" r="6" fill="white" stroke="#a45932" stroke-width="2"/>
+<text x="236" y="473.8782780836595" fill="#a45932" font-size="17" font-weight="700" text-anchor="middle">E2   0.51669</text>
+<circle cx="522" cy="407.56463030350744" r="6" fill="white" stroke="#a45932" stroke-width="2"/>
+<text x="522" y="436.56463030350744" fill="#a45932" font-size="17" font-weight="700" text-anchor="middle">E2D   0.52499</text>
+<line x1="236" y1="412.6291239343995" x2="522" y2="231.3637338012053" stroke="#006e67" stroke-width="3" />
+<circle cx="236" cy="412.6291239343995" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="242" y="395.6291239343995" fill="#006e67" font-size="17" font-weight="700" text-anchor="end">N2   0.52386</text>
+<circle cx="522" cy="231.3637338012053" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="522" y="214.3637338012053" fill="#006e67" font-size="17" font-weight="700" text-anchor="middle">R2   0.56414</text>
+<text x="236" y="522" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">不分轮</text>
+<text x="522" y="522" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">分轮</text>
+<circle cx="168" cy="565" r="6" fill="white" stroke="#a45932" stroke-width="2"/>
+<text x="187" y="572" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">按原串计票</text>
+<circle cx="384" cy="565" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="402" y="572" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">按词元组计票</text>
+<line x1="679" y1="171" x2="679" y2="580" stroke="#d1dde5" stroke-width="1" />
+<text x="842" y="211" fill="#384e9e" font-size="18" font-weight="700" text-anchor="start">命中缺陷数</text>
+<text x="1090" y="211" fill="#006e67" font-size="18" font-weight="700" text-anchor="start">正确原串数</text>
+<text x="733" y="272" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">E2</text>
+<rect x="842" y="257" width="141" height="18" fill="#f2f6f8"/>
+<rect x="842" y="257" width="120.63333333333333" height="18" fill="#384e9e"/>
+<text x="1022" y="272" fill="#17324a" font-size="17" font-weight="600" text-anchor="end">154</text>
+<rect x="1090" y="257" width="141" height="18" fill="#f2f6f8"/>
+<rect x="1090" y="257" width="96.444" height="18" fill="#006e67"/>
+<text x="1270" y="272" fill="#17324a" font-size="17" font-weight="600" text-anchor="end">342</text>
+<text x="733" y="348" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">E2D</text>
+<rect x="842" y="333" width="141" height="18" fill="#f2f6f8"/>
+<rect x="842" y="333" width="126.11666666666667" height="18" fill="#384e9e"/>
+<text x="1022" y="348" fill="#17324a" font-size="17" font-weight="600" text-anchor="end">161</text>
+<rect x="1090" y="333" width="141" height="18" fill="#f2f6f8"/>
+<rect x="1090" y="333" width="57.528" height="18" fill="#006e67"/>
+<text x="1270" y="348" fill="#17324a" font-size="17" font-weight="600" text-anchor="end">204</text>
+<text x="733" y="424" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">N2</text>
+<rect x="842" y="409" width="141" height="18" fill="#f2f6f8"/>
+<rect x="842" y="409" width="115.93333333333332" height="18" fill="#384e9e"/>
+<text x="1022" y="424" fill="#17324a" font-size="17" font-weight="600" text-anchor="end">148</text>
+<rect x="1090" y="409" width="141" height="18" fill="#f2f6f8"/>
+<rect x="1090" y="409" width="137.052" height="18" fill="#006e67"/>
+<text x="1270" y="424" fill="#17324a" font-size="17" font-weight="600" text-anchor="end">486</text>
+<text x="733" y="500" fill="#17324a" font-size="20" font-weight="700" text-anchor="start">R2</text>
+<rect x="842" y="485" width="141" height="18" fill="#f2f6f8"/>
+<rect x="842" y="485" width="128.46666666666667" height="18" fill="#384e9e"/>
+<text x="1022" y="500" fill="#17324a" font-size="17" font-weight="600" text-anchor="end">164</text>
+<rect x="1090" y="485" width="141" height="18" fill="#f2f6f8"/>
+<rect x="1090" y="485" width="59.501999999999995" height="18" fill="#006e67"/>
+<text x="1270" y="500" fill="#17324a" font-size="17" font-weight="600" text-anchor="end">211</text>
+<line x1="842" y1="543" x2="983" y2="543" stroke="#d1dde5" stroke-width="1" />
+<text x="842" y="565" fill="#536b7f" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<text x="983" y="565" fill="#536b7f" font-size="15" font-weight="400" text-anchor="middle">180</text>
+<line x1="1090" y1="543" x2="1231" y2="543" stroke="#d1dde5" stroke-width="1" />
+<text x="1090" y="565" fill="#536b7f" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<text x="1231" y="565" fill="#536b7f" font-size="15" font-weight="400" text-anchor="middle">500</text>
+<line x1="42" y1="601" x2="1298" y2="601" stroke="#d1dde5" stroke-width="1" />
+<text x="43" y="646" fill="#17324a" font-size="21" font-weight="700" text-anchor="start">C    R2 相对 E2，首个已知正确补丁的名次</text>
+<rect x="44" y="680" width="308.2233502538071" height="42" fill="#006e67"/>
+<text x="198.11167512690355" y="708" fill="white" font-size="18" font-weight="700" text-anchor="middle">提前 80</text>
+<rect x="352.2233502538071" y="680" width="408.3959390862944" height="42" fill="#d1dde5"/>
+<text x="556.4213197969543" y="708" fill="#17324a" font-size="18" font-weight="700" text-anchor="middle">持平 106</text>
+<rect x="760.6192893401014" y="680" width="42.380710659898476" height="42" fill="#a45932"/>
+<text x="781.8096446700507" y="708" fill="white" font-size="18" font-weight="700" text-anchor="middle">11</text>
+<text x="826" y="707" fill="#a45932" font-size="17" font-weight="600" text-anchor="start">退后 11</text>
+<text x="952" y="690" fill="#006e67" font-size="20" font-weight="700" text-anchor="start">MRR 差  +0.04745</text>
+<text x="952" y="721" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">95% 区间   [0.02333, 0.07171]</text>
+<text x="44" y="779" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">改变计票对象会同时改变主票与同分决胜。分轮保留每组第一项，之后再安排同组其他写法。</text>
+<text x="44" y="814" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">首中配对区间按缺陷重抽样 10,000 次。前十命中缺陷数和保留的正确原串数采用不同计数单位。</text>
+</g></svg>
