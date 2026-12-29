@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1490" height="850" viewBox="0 0 1490 850" role="img" aria-labelledby="title desc"><title id="title">训练对照与首次命中排名</title><desc id="desc">Defects4J 逐一留项目预测。左边为完整候选池中首个正确项的条件平均倒数名次，右边为首中 MRR 的配对均值差和区间。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="42" y="54" fill="#17324a" font-size="32" font-weight="700" text-anchor="start">同时配平训练缺陷、正例权重和负例数量后的排名变化</text>
+<text x="43" y="97" fill="#536b7f" font-size="21" font-weight="400" text-anchor="start">Defects4J   /   开发实验   /   197 个含已知正确补丁的缺陷   /   同一批 16,366 个候选   /   按缺陷配对</text>
+<line x1="43" y1="125" x2="1445" y2="125" stroke="#17324a" stroke-width="1.6" />
+<text x="43" y="168" fill="#17324a" font-size="22" font-weight="700" text-anchor="start">A    首中 MRR（越高越好）</text>
+<text x="782" y="168" fill="#17324a" font-size="22" font-weight="700" text-anchor="start">B    首中 MRR 差值与 95% 配对区间</text>
+<line x1="747" y1="150" x2="747" y2="708" stroke="#d1dde5" stroke-width="1.5" />
+<rect x="42" y="192" width="1400" height="52" fill="#f2f6f8"/>
+<rect x="42" y="306" width="1400" height="52" fill="#f2f6f8"/>
+<rect x="42" y="420" width="1400" height="52" fill="#f2f6f8"/>
+<rect x="42" y="534" width="1400" height="52" fill="#f2f6f8"/>
+<line x1="320" y1="193" x2="320" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="320" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.35</text>
+<line x1="379.4" y1="193" x2="379.4" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="379.4" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.40</text>
+<line x1="438.79999999999995" y1="193" x2="438.79999999999995" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="438.79999999999995" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.45</text>
+<line x1="498.20000000000005" y1="193" x2="498.20000000000005" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="498.20000000000005" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.50</text>
+<line x1="557.6000000000001" y1="193" x2="557.6000000000001" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="557.6000000000001" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.55</text>
+<line x1="617" y1="193" x2="617" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="617" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.60</text>
+<line x1="938" y1="193" x2="938" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="938" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">-0.1</text>
+<line x1="1031.75" y1="193" x2="1031.75" y2="641" stroke="#536b7f" stroke-width="1.7" stroke-dasharray="5 5"/>
+<text x="1031.75" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">0.0</text>
+<line x1="1125.5" y1="193" x2="1125.5" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="1125.5" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">+0.1</text>
+<line x1="1219.25" y1="193" x2="1219.25" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="1219.25" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">+0.2</text>
+<line x1="1313" y1="193" x2="1313" y2="641" stroke="#d1dde5" stroke-width="1" />
+<text x="1313" y="674" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">+0.3</text>
+<text x="49" y="225" fill="#a45932" font-size="20" font-weight="700" text-anchor="start">QN</text>
+<text x="115" y="225" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">分位 · 过拟合</text>
+<circle cx="344.55770037198545" cy="218" r="6" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="710" y="225" fill="#a45932" font-size="20" font-weight="700" text-anchor="end">0.3707</text>
+<text x="785" y="225" fill="#384e9e" font-size="19" font-weight="700" text-anchor="start">QF − QN</text>
+<line x1="1163.359526351034" y1="218" x2="1273.82090595155" y2="218" stroke="#384e9e" stroke-width="2.5" />
+<line x1="1163.359526351034" y1="212" x2="1163.359526351034" y2="224" stroke="#384e9e" stroke-width="1.8" />
+<line x1="1273.82090595155" y1="212" x2="1273.82090595155" y2="224" stroke="#384e9e" stroke-width="1.8" />
+<circle cx="1218.7997483136787" cy="218" r="5" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="1436" y="225" fill="#384e9e" font-size="20" font-weight="600" text-anchor="end">+0.1995</text>
+<text x="49" y="282" fill="#006e67" font-size="20" font-weight="700" text-anchor="start">QF</text>
+<text x="115" y="282" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">分位 · 执行失败</text>
+<circle cx="581.5871414350792" cy="275" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="710" y="282" fill="#006e67" font-size="20" font-weight="700" text-anchor="end">0.5702</text>
+<text x="785" y="282" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">LF − LN</text>
+<line x1="1116.4511537124627" y1="275" x2="1222.9058335558734" y2="275" stroke="#006e67" stroke-width="2.5" />
+<line x1="1116.4511537124627" y1="269" x2="1116.4511537124627" y2="281" stroke="#006e67" stroke-width="1.8" />
+<line x1="1222.9058335558734" y1="269" x2="1222.9058335558734" y2="281" stroke="#006e67" stroke-width="1.8" />
+<circle cx="1169.2929524496737" cy="275" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1436" y="282" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">+0.1467</text>
+<text x="49" y="339" fill="#a45932" font-size="20" font-weight="700" text-anchor="start">LN</text>
+<text x="115" y="339" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">邻近 · 过拟合</text>
+<circle cx="344.55770037198545" cy="332" r="6" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="710" y="339" fill="#a45932" font-size="20" font-weight="700" text-anchor="end">0.3707</text>
+<text x="785" y="339" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">LF − QF</text>
+<line x1="953.0258971731373" y1="332" x2="1010.6914410324023" y2="332" stroke="#a45932" stroke-width="2.5" />
+<line x1="953.0258971731373" y1="326" x2="953.0258971731373" y2="338" stroke="#a45932" stroke-width="1.8" />
+<line x1="1010.6914410324023" y1="326" x2="1010.6914410324023" y2="338" stroke="#a45932" stroke-width="1.8" />
+<circle cx="982.243204135995" cy="332" r="5" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="1436" y="339" fill="#a45932" font-size="20" font-weight="600" text-anchor="end">-0.0528</text>
+<text x="49" y="396" fill="#384e9e" font-size="20" font-weight="700" text-anchor="start">LF</text>
+<text x="115" y="396" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">邻近 · 执行失败</text>
+<circle cx="518.8521297162122" cy="389" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="710" y="396" fill="#384e9e" font-size="20" font-weight="700" text-anchor="end">0.5174</text>
+<text x="785" y="396" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">QF − DF</text>
+<line x1="1016.654214228682" y1="389" x2="1047.0401791928834" y2="389" stroke="#006e67" stroke-width="2.5" />
+<line x1="1016.654214228682" y1="383" x2="1016.654214228682" y2="395" stroke="#006e67" stroke-width="1.8" />
+<line x1="1047.0401791928834" y1="383" x2="1047.0401791928834" y2="395" stroke="#006e67" stroke-width="1.8" />
+<circle cx="1031.9972212214818" cy="389" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1436" y="396" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">+0.0003</text>
+<text x="49" y="453" fill="#006e67" font-size="20" font-weight="700" text-anchor="start">DF</text>
+<text x="115" y="453" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">全部匹配失败项</text>
+<circle cx="581.2738627032172" cy="446" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="710" y="453" fill="#006e67" font-size="20" font-weight="700" text-anchor="end">0.5699</text>
+<text x="785" y="453" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">DF − TD</text>
+<line x1="1032.5101872882333" y1="446" x2="1090.5049561240035" y2="446" stroke="#006e67" stroke-width="2.5" />
+<line x1="1032.5101872882333" y1="440" x2="1032.5101872882333" y2="452" stroke="#006e67" stroke-width="1.8" />
+<line x1="1090.5049561240035" y1="440" x2="1090.5049561240035" y2="452" stroke="#006e67" stroke-width="1.8" />
+<circle cx="1061.0699414545766" cy="446" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1436" y="453" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">+0.0313</text>
+<text x="49" y="510" fill="#536b7f" font-size="20" font-weight="700" text-anchor="start">TD</text>
+<text x="115" y="510" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">词元分轮</text>
+<circle cx="544.1196328919781" cy="503" r="6" fill="#536b7f" stroke="#536b7f" stroke-width="2"/>
+<text x="710" y="510" fill="#536b7f" font-size="20" font-weight="700" text-anchor="end">0.5387</text>
+<text x="785" y="510" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">DF − AD</text>
+<line x1="1024.0236774293733" y1="503" x2="1092.8302890382338" y2="503" stroke="#006e67" stroke-width="2.5" />
+<line x1="1024.0236774293733" y1="497" x2="1024.0236774293733" y2="509" stroke="#006e67" stroke-width="1.8" />
+<line x1="1092.8302890382338" y1="497" x2="1092.8302890382338" y2="509" stroke="#006e67" stroke-width="1.8" />
+<circle cx="1058.3127428931266" cy="503" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1436" y="510" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">+0.0283</text>
+<text x="49" y="567" fill="#536b7f" font-size="20" font-weight="700" text-anchor="start">AD</text>
+<text x="115" y="567" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">去注释投票分轮</text>
+<circle cx="547.6135549090471" cy="560" r="6" fill="#536b7f" stroke="#536b7f" stroke-width="2"/>
+<text x="710" y="567" fill="#536b7f" font-size="20" font-weight="700" text-anchor="end">0.5416</text>
+<text x="785" y="567" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">DF − R2</text>
+<line x1="1015.2063901670647" y1="560" x2="1059.7435188589138" y2="560" stroke="#006e67" stroke-width="2.5" />
+<line x1="1015.2063901670647" y1="554" x2="1015.2063901670647" y2="566" stroke="#006e67" stroke-width="1.8" />
+<line x1="1059.7435188589138" y1="554" x2="1059.7435188589138" y2="566" stroke="#006e67" stroke-width="1.8" />
+<circle cx="1037.1744700337244" cy="560" r="5" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1436" y="567" fill="#006e67" font-size="20" font-weight="600" text-anchor="end">+0.0058</text>
+<text x="49" y="624" fill="#536b7f" font-size="20" font-weight="700" text-anchor="start">CE</text>
+<text x="115" y="624" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">固定首项再排</text>
+<circle cx="592.2606251337901" cy="617" r="6" fill="#536b7f" stroke="#536b7f" stroke-width="2"/>
+<text x="710" y="624" fill="#536b7f" font-size="20" font-weight="700" text-anchor="end">0.5792</text>
+<text x="785" y="624" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">DF − CE</text>
+<line x1="1005.315270342651" y1="617" x2="1040.9513774669315" y2="617" stroke="#a45932" stroke-width="2.5" />
+<line x1="1005.315270342651" y1="611" x2="1005.315270342651" y2="623" stroke="#a45932" stroke-width="1.8" />
+<line x1="1040.9513774669315" y1="611" x2="1040.9513774669315" y2="623" stroke="#a45932" stroke-width="1.8" />
+<circle cx="1023.079890758702" cy="617" r="5" fill="#a45932" stroke="#a45932" stroke-width="2"/>
+<text x="1436" y="624" fill="#a45932" font-size="20" font-weight="600" text-anchor="end">-0.0092</text>
+<line x1="42" y1="716" x2="1448" y2="716" stroke="#17324a" stroke-width="1.6" />
+<text x="45" y="756" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">右图第一行为预定主对照。差值按左侧方法减右侧方法计算。区间来自 10,000 次缺陷配对重抽样。</text>
+<text x="45" y="798" fill="#536b7f" font-size="19" font-weight="400" text-anchor="start">分位匹配分别取每段中点，邻近匹配最小化两种负例的初始名次差。DF 的训练使用共同正例可配对的全部执行失败项。</text>
+</g></svg>
