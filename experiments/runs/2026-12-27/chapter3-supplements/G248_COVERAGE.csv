@@ -1,0 +1,7 @@
+benchmark,target,assigned,single_R,all_D,raw_union,R_positions_suppressed_defects,R_target_lost_at_source,also_hit_by_D,R_retained,four_pool,in_both_pools,four_only,single_only,neither_pool,aligned_all_four_targets,exact_all_four_targets
+defects4j,auto,488,125,151,171,77,16,15,109,170,124,46,1,317,152,32
+defects4j,known,488,144,171,199,77,18,16,126,197,142,55,2,289,177,41
+gitbugjava,auto,90,16,17,20,0,0,0,16,20,16,4,0,70,20,20
+gitbugjava,known,90,20,19,23,0,0,0,20,23,20,3,0,67,23,23
+humanevaljava,auto,162,82,114,116,2,0,0,82,116,82,34,0,46,115,115
+humanevaljava,known,162,109,135,139,2,1,1,108,139,109,30,0,23,138,138
