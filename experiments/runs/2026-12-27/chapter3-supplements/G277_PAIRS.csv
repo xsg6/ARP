@@ -1,0 +1,13 @@
+benchmark,comparison,pairs,median_batch_difference_ms,median_per_assignment_difference_us
+defects4j,R2__TD,72,2.7540000,5.643443
+defects4j,CP__R2,72,37.9929500,77.854406
+defects4j,C__R2,72,60.7474000,124.482377
+defects4j,C__CP,72,22.9217500,46.970799
+gitbugjava,R2__TD,72,0.5125000,5.694444
+gitbugjava,CP__R2,72,7.5004000,83.337778
+gitbugjava,C__R2,72,12.0059500,133.399444
+gitbugjava,C__CP,72,4.4255000,49.172222
+humanevaljava,R2__TD,72,0.7904000,4.879012
+humanevaljava,CP__R2,72,10.5252000,64.970370
+humanevaljava,C__R2,72,17.3665000,107.200617
+humanevaljava,C__CP,72,6.4598500,39.875617
