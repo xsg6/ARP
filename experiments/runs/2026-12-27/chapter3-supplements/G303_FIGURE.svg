@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="920" viewBox="0 0 1640 920" role="img" aria-labelledby="title desc">
+<title id="title">模型结束生成时的剩余空间与区域配对需求</title>
+<desc id="desc">对原同文件括号净值不符的候选，报告实际首次生成的剩余词元。按区域判断能否仅靠追加括号恢复原配对关系。</desc>
+<g font-family="Microsoft YaHei UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif">
+<rect x="0" y="0" width="1640" height="920" fill="#FFFFFF"/>
+<text x="48" y="63" font-size="36" font-weight="700" fill="#142E40" text-anchor="start">模型结束生成时还有多少空间，能否通过续写恢复括号配对？</text>
+<text x="48" y="110" font-size="21" font-weight="400" fill="#455C70" text-anchor="start">G303    生成记录回放    /    四项目 70 个开发缺陷    /    同文件净值不符的 992 个候选，每个候选取首次生成</text>
+<rect x="48" y="142" width="1544" height="2" fill="#142E40"/>
+<text x="48" y="196" font-size="26" font-weight="700" fill="#142E40" text-anchor="start">A    最终停止时剩余的新增词元数</text>
+<text x="48" y="232" font-size="19" font-weight="400" fill="#455C70" text-anchor="start">原始上限为 384 个新增词元</text>
+<rect x="249" y="294" width="1" height="426" fill="#D6E0E5"/>
+<text x="249" y="277" font-size="17" font-weight="400" fill="#455C70" text-anchor="middle">0%</text>
+<rect x="338" y="294" width="1" height="426" fill="#D6E0E5"/>
+<text x="338" y="277" font-size="17" font-weight="400" fill="#455C70" text-anchor="middle">25%</text>
+<rect x="428" y="294" width="1" height="426" fill="#D6E0E5"/>
+<text x="428" y="277" font-size="17" font-weight="400" fill="#455C70" text-anchor="middle">50%</text>
+<rect x="517" y="294" width="1" height="426" fill="#D6E0E5"/>
+<text x="517" y="277" font-size="17" font-weight="400" fill="#455C70" text-anchor="middle">75%</text>
+<rect x="606" y="294" width="1" height="426" fill="#D6E0E5"/>
+<text x="606" y="277" font-size="17" font-weight="400" fill="#455C70" text-anchor="middle">100%</text>
+<text x="48" y="321" font-size="20" font-weight="700" fill="#142E40" text-anchor="start">Qwen   n = 571</text>
+<text x="48" y="359" font-size="18" font-weight="400" fill="#142E40" text-anchor="start">至少 64 个</text>
+<rect x="249" y="342" width="333.867" height="19" fill="#006F6B" id="qwen-remain-0"/>
+<text x="782" y="359" font-size="19" font-weight="600" fill="#142E40" text-anchor="end">534   93.52%</text>
+<text x="48" y="397" font-size="18" font-weight="400" fill="#142E40" text-anchor="start">16 至 63 个</text>
+<rect x="249" y="380" width="17.506" height="19" fill="#62738D" id="qwen-remain-1"/>
+<text x="782" y="397" font-size="19" font-weight="600" fill="#142E40" text-anchor="end">28   4.90%</text>
+<text x="48" y="435" font-size="18" font-weight="400" fill="#142E40" text-anchor="start">1 至 15 个</text>
+<rect x="249" y="418" width="3.126" height="19" fill="#62738D" id="qwen-remain-2"/>
+<text x="782" y="435" font-size="19" font-weight="600" fill="#142E40" text-anchor="end">5   0.88%</text>
+<text x="48" y="473" font-size="18" font-weight="400" fill="#142E40" text-anchor="start">0 个</text>
+<rect x="249" y="456" width="2.501" height="19" fill="#62738D" id="qwen-remain-3"/>
+<text x="782" y="473" font-size="19" font-weight="600" fill="#142E40" text-anchor="end">4   0.70%</text>
+<text x="48" y="546" font-size="20" font-weight="700" fill="#142E40" text-anchor="start">DeepSeek   n = 421</text>
+<text x="48" y="584" font-size="18" font-weight="400" fill="#142E40" text-anchor="start">至少 64 个</text>
+<rect x="249" y="567" width="317.145" height="19" fill="#006F6B" id="deepseek-remain-0"/>
+<text x="782" y="584" font-size="19" font-weight="600" fill="#142E40" text-anchor="end">374   88.84%</text>
+<text x="48" y="622" font-size="18" font-weight="400" fill="#142E40" text-anchor="start">16 至 63 个</text>
+<rect x="249" y="605" width="30.527" height="19" fill="#62738D" id="deepseek-remain-1"/>
+<text x="782" y="622" font-size="19" font-weight="600" fill="#142E40" text-anchor="end">36   8.55%</text>
+<text x="48" y="660" font-size="18" font-weight="400" fill="#142E40" text-anchor="start">1 至 15 个</text>
+<rect x="249" y="643" width="6.784" height="19" fill="#62738D" id="deepseek-remain-2"/>
+<text x="782" y="660" font-size="19" font-weight="600" fill="#142E40" text-anchor="end">8   1.90%</text>
+<text x="48" y="698" font-size="18" font-weight="400" fill="#142E40" text-anchor="start">0 个</text>
+<rect x="249" y="681" width="2.544" height="19" fill="#62738D" id="deepseek-remain-3"/>
+<text x="782" y="698" font-size="19" font-weight="600" fill="#142E40" text-anchor="end">3   0.71%</text>
+<text x="847" y="196" font-size="26" font-weight="700" fill="#142E40" text-anchor="start">B    保持原有区域配对所需的动作</text>
+<text x="847" y="232" font-size="19" font-weight="400" fill="#455C70" text-anchor="start">按原代码中每个修改区域分别判断</text>
+<rect x="1048" y="294" width="1" height="426" fill="#D6E0E5"/>
+<text x="1048" y="277" font-size="17" font-weight="400" fill="#455C70" text-anchor="middle">0%</text>
+<rect x="1137" y="294" width="1" height="426" fill="#D6E0E5"/>
+<text x="1137" y="277" font-size="17" font-weight="400" fill="#455C70" text-anchor="middle">25%</text>
+<rect x="1227" y="294" width="1" height="426" fill="#D6E0E5"/>
+<text x="1227" y="277" font-size="17" font-weight="400" fill="#455C70" text-anchor="middle">50%</text>
+<rect x="1316" y="294" width="1" height="426" fill="#D6E0E5"/>
+<text x="1316" y="277" font-size="17" font-weight="400" fill="#455C70" text-anchor="middle">75%</text>
+<rect x="1405" y="294" width="1" height="426" fill="#D6E0E5"/>
+<text x="1405" y="277" font-size="17" font-weight="400" fill="#455C70" text-anchor="middle">100%</text>
+<text x="847" y="321" font-size="20" font-weight="700" fill="#142E40" text-anchor="start">Qwen   n = 571</text>
+<text x="847" y="359" font-size="18" font-weight="400" fill="#142E40" text-anchor="start">仅需右括号</text>
+<rect x="1048" y="342" width="36.263" height="19" fill="#006F6B" id="qwen-action-0"/>
+<text x="1581" y="359" font-size="19" font-weight="600" fill="#142E40" text-anchor="end">58   10.16%</text>
+<text x="847" y="409" font-size="18" font-weight="400" fill="#142E40" text-anchor="start">还需左括号</text>
+<rect x="1048" y="392" width="163.182" height="19" fill="#40769B" id="qwen-action-1"/>
+<text x="1581" y="409" font-size="19" font-weight="600" fill="#142E40" text-anchor="end">261   45.71%</text>
+<text x="847" y="459" font-size="18" font-weight="400" fill="#142E40" text-anchor="start">需改变更早的符号</text>
+<rect x="1048" y="442" width="157.555" height="19" fill="#A64328" id="qwen-action-2"/>
+<text x="1581" y="459" font-size="19" font-weight="600" fill="#142E40" text-anchor="end">252   44.13%</text>
+<text x="847" y="546" font-size="20" font-weight="700" fill="#142E40" text-anchor="start">DeepSeek   n = 421</text>
+<text x="847" y="584" font-size="18" font-weight="400" fill="#142E40" text-anchor="start">仅需右括号</text>
+<rect x="1048" y="567" width="44.943" height="19" fill="#006F6B" id="deepseek-action-0"/>
+<text x="1581" y="584" font-size="19" font-weight="600" fill="#142E40" text-anchor="end">53   12.59%</text>
+<text x="847" y="634" font-size="18" font-weight="400" fill="#142E40" text-anchor="start">还需左括号</text>
+<rect x="1048" y="617" width="216.235" height="19" fill="#40769B" id="deepseek-action-1"/>
+<text x="1581" y="634" font-size="19" font-weight="600" fill="#142E40" text-anchor="end">255   60.57%</text>
+<text x="847" y="684" font-size="18" font-weight="400" fill="#142E40" text-anchor="start">需改变更早的符号</text>
+<rect x="1048" y="667" width="95.822" height="19" fill="#A64328" id="deepseek-action-2"/>
+<text x="1581" y="684" font-size="19" font-weight="600" fill="#142E40" text-anchor="end">113   26.84%</text>
+<rect x="48" y="751" width="1544" height="2" fill="#142E40"/>
+<text x="48" y="801" font-size="24" font-weight="700" fill="#142E40" text-anchor="start">两种来源合计 908 个候选退出时至少还剩 64 个词元。只有 111 个候选可仅追加右括号恢复各区配对。</text>
+<text x="48" y="850" font-size="20" font-weight="400" fill="#455C70" text-anchor="start">两图采用各来源内相同的候选分母。右图仅分析括号序列，要求新片段保留原片段与区域外的配对关系。</text>
+<text x="48" y="885" font-size="20" font-weight="400" fill="#455C70" text-anchor="start">“需改变更早的符号”表示无法在区域末尾追加任意括号来恢复这一关系。仅凭这些记录无法推断实际生成收益。</text>
+</g>
+</svg>
