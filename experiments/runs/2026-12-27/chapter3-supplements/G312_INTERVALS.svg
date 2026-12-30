@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="994" viewBox="0 0 1680 994" role="img" aria-labelledby="title desc">
+<title id="title">结构冲突与区域结束之间的最小选词间隔</title>
+<desc id="desc">左图为同一区域的不同最小间隔阈值，右图为完整输出的首个冲突与首个结束信号的先后及各候选中至少一处或全部目标区满足条件的计数。</desc>
+<g font-family="Microsoft YaHei UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif">
+<rect x="0" y="0" width="1680" height="994" fill="#FFFFFF"/>
+<text x="48" y="65" font-size="37" font-weight="700" fill="#192F42" text-anchor="start">结构冲突最少能比区域结束早几步出现？</text>
+<text x="49" y="109" font-size="22" font-weight="400" fill="#475D70" text-anchor="start">Defects4J 开发组   /   同一候选的首次解析输出   /   根据词表、解码后的文本和原生成长度求下界</text>
+<text x="1630" y="61" font-size="23" font-weight="700" fill="#475D70" text-anchor="end">G312</text>
+<rect x="48" y="136" width="1584" height="2" fill="#CBD6DE"/>
+<rect x="900" y="166" width="1" height="662" fill="#CBD6DE"/>
+<text x="48" y="194" font-size="28" font-weight="700" fill="#192F42" text-anchor="start">A   同一目标区域内的选词间隔</text>
+<text x="48" y="235" font-size="20" font-weight="400" fill="#475D70" text-anchor="start">按目标区域统计，横轴为达到所列间隔的区域占比。</text>
+<rect x="49" y="263" width="24" height="14" fill="#205586"/>
+<text x="84" y="279" font-size="21" font-weight="600" fill="#205586" text-anchor="start">Qwen（356 个区域）</text>
+<rect x="349" y="263" width="24" height="14" fill="#007465"/>
+<text x="384" y="279" font-size="21" font-weight="600" fill="#007465" text-anchor="start">DeepSeek（148 个区域）</text>
+<text x="48" y="333" font-size="19" font-weight="600" fill="#475D70" text-anchor="start">至少</text>
+<text x="855" y="333" font-size="19" font-weight="600" fill="#475D70" text-anchor="end">区域数及占比</text>
+<rect x="164" y="352" width="2" height="463" fill="#9AAEBC"/>
+<text x="164" y="333" font-size="18" font-weight="400" fill="#475D70" text-anchor="middle">0%</text>
+<rect x="279.5" y="352" width="1" height="463" fill="#E0E7EB"/>
+<text x="280" y="333" font-size="18" font-weight="400" fill="#475D70" text-anchor="middle">25%</text>
+<rect x="395" y="352" width="1" height="463" fill="#E0E7EB"/>
+<text x="395" y="333" font-size="18" font-weight="400" fill="#475D70" text-anchor="middle">50%</text>
+<rect x="510.5" y="352" width="1" height="463" fill="#E0E7EB"/>
+<text x="511" y="333" font-size="18" font-weight="400" fill="#475D70" text-anchor="middle">75%</text>
+<rect x="626" y="352" width="1" height="463" fill="#E0E7EB"/>
+<text x="626" y="333" font-size="18" font-weight="400" fill="#475D70" text-anchor="middle">100%</text>
+<text x="48" y="388" font-size="22" font-weight="600" fill="#192F42" text-anchor="start">1 步</text>
+<rect x="164" y="360" width="215.42696629213484" height="17" fill="#205586" id="local-0-0"/>
+<text x="855" y="374" font-size="19" font-weight="600" fill="#205586" text-anchor="end">166  (46.6%)</text>
+<rect x="164" y="383" width="337.13513513513516" height="17" fill="#007465" id="local-1-0"/>
+<text x="855" y="399" font-size="19" font-weight="600" fill="#007465" text-anchor="end">108  (73.0%)</text>
+<text x="48" y="455" font-size="22" font-weight="600" fill="#192F42" text-anchor="start">2 步</text>
+<rect x="164" y="427" width="184.2808988764045" height="17" fill="#205586" id="local-0-1"/>
+<text x="855" y="441" font-size="19" font-weight="600" fill="#205586" text-anchor="end">142  (39.9%)</text>
+<rect x="164" y="450" width="334.0135135135135" height="17" fill="#007465" id="local-1-1"/>
+<text x="855" y="466" font-size="19" font-weight="600" fill="#007465" text-anchor="end">107  (72.3%)</text>
+<text x="48" y="522" font-size="22" font-weight="600" fill="#192F42" text-anchor="start">4 步</text>
+<rect x="164" y="494" width="163.51685393258427" height="17" fill="#205586" id="local-0-2"/>
+<text x="855" y="508" font-size="19" font-weight="600" fill="#205586" text-anchor="end">126  (35.4%)</text>
+<rect x="164" y="517" width="302.7972972972973" height="17" fill="#007465" id="local-1-2"/>
+<text x="855" y="533" font-size="19" font-weight="600" fill="#007465" text-anchor="end">97  (65.5%)</text>
+<text x="48" y="589" font-size="22" font-weight="600" fill="#192F42" text-anchor="start">8 步</text>
+<rect x="164" y="561" width="157.02808988764045" height="17" fill="#205586" id="local-0-3"/>
+<text x="855" y="575" font-size="19" font-weight="600" fill="#205586" text-anchor="end">121  (34.0%)</text>
+<rect x="164" y="584" width="284.06756756756755" height="17" fill="#007465" id="local-1-3"/>
+<text x="855" y="600" font-size="19" font-weight="600" fill="#007465" text-anchor="end">91  (61.5%)</text>
+<text x="48" y="656" font-size="22" font-weight="600" fill="#192F42" text-anchor="start">16 步</text>
+<rect x="164" y="628" width="125.88202247191012" height="17" fill="#205586" id="local-0-4"/>
+<text x="855" y="642" font-size="19" font-weight="600" fill="#205586" text-anchor="end">97  (27.2%)</text>
+<rect x="164" y="651" width="240.36486486486487" height="17" fill="#007465" id="local-1-4"/>
+<text x="855" y="667" font-size="19" font-weight="600" fill="#007465" text-anchor="end">77  (52.0%)</text>
+<text x="48" y="723" font-size="22" font-weight="600" fill="#192F42" text-anchor="start">32 步</text>
+<rect x="164" y="695" width="112.90449438202248" height="17" fill="#205586" id="local-0-5"/>
+<text x="855" y="709" font-size="19" font-weight="600" fill="#205586" text-anchor="end">87  (24.4%)</text>
+<rect x="164" y="718" width="209.14864864864865" height="17" fill="#007465" id="local-1-5"/>
+<text x="855" y="734" font-size="19" font-weight="600" fill="#007465" text-anchor="end">67  (45.3%)</text>
+<text x="48" y="790" font-size="22" font-weight="600" fill="#192F42" text-anchor="start">64 步</text>
+<rect x="164" y="762" width="89.54494382022472" height="17" fill="#205586" id="local-0-6"/>
+<text x="855" y="776" font-size="19" font-weight="600" fill="#205586" text-anchor="end">69  (19.4%)</text>
+<rect x="164" y="785" width="184.17567567567568" height="17" fill="#007465" id="local-1-6"/>
+<text x="855" y="801" font-size="19" font-weight="600" fill="#007465" text-anchor="end">59  (39.9%)</text>
+<text x="943" y="194" font-size="28" font-weight="700" fill="#192F42" text-anchor="start">B   整份输出中两种信号的首次出现</text>
+<text x="943" y="235" font-size="20" font-weight="400" fill="#475D70" text-anchor="start">按候选统计。分段长度表示各类在本模型主范围内的占比。</text>
+<rect x="944" y="263" width="23" height="15" fill="#594A88"/>
+<text x="977" y="279" font-size="19" font-weight="600" fill="#475D70" text-anchor="start">冲突必然在先</text>
+<rect x="1177" y="263" width="23" height="15" fill="#D9E0E7"/>
+<text x="1210" y="279" font-size="19" font-weight="600" fill="#475D70" text-anchor="start">无法排除同步</text>
+<rect x="1410" y="263" width="23" height="15" fill="#A24527"/>
+<text x="1443" y="279" font-size="19" font-weight="600" fill="#475D70" text-anchor="start">结束必然在先</text>
+<text x="943" y="337" font-size="22" font-weight="600" fill="#192F42" text-anchor="start">Qwen   /   252 个候选</text>
+<rect x="944" y="353" width="342.6984126984127" height="26" fill="#594A88" id="first-0-0"/>
+<text x="944" y="412" font-size="21" font-weight="600" fill="#594A88" text-anchor="start">127  (50.4%)</text>
+<rect x="1286.6984126984128" y="353" width="259.04761904761904" height="26" fill="#D9E0E7" id="first-0-1"/>
+<text x="1177" y="412" font-size="21" font-weight="600" fill="#475D70" text-anchor="start">96  (38.1%)</text>
+<rect x="1545.7460317460318" y="353" width="78.25396825396825" height="26" fill="#A24527" id="first-0-2"/>
+<text x="1410" y="412" font-size="21" font-weight="600" fill="#A24527" text-anchor="start">29  (11.5%)</text>
+<text x="943" y="467" font-size="22" font-weight="600" fill="#192F42" text-anchor="start">DeepSeek   /   113 个候选</text>
+<rect x="944" y="483" width="583.7168141592921" height="26" fill="#594A88" id="first-1-0"/>
+<text x="944" y="542" font-size="21" font-weight="600" fill="#594A88" text-anchor="start">97  (85.8%)</text>
+<rect x="1527.716814159292" y="483" width="90.26548672566372" height="26" fill="#D9E0E7" id="first-1-1"/>
+<text x="1177" y="542" font-size="21" font-weight="600" fill="#475D70" text-anchor="start">15  (13.3%)</text>
+<rect x="1617.9823008849557" y="483" width="6.017699115044247" height="26" fill="#A24527" id="first-1-2"/>
+<text x="1410" y="542" font-size="21" font-weight="600" fill="#A24527" text-anchor="start">1  (0.9%)</text>
+<rect x="944" y="579" width="681" height="1" fill="#CBD6DE"/>
+<text x="943" y="632" font-size="27" font-weight="700" fill="#192F42" text-anchor="start">C   同一候选有几处能确定冲突在先？</text>
+<text x="943" y="672" font-size="20" font-weight="400" fill="#475D70" text-anchor="start">按候选统计，要求本区冲突至少比本区结束早一步。</text>
+<text x="944" y="725" font-size="20" font-weight="600" fill="#475D70" text-anchor="start">生成器</text>
+<text x="1370" y="725" font-size="20" font-weight="600" fill="#475D70" text-anchor="end">至少一处</text>
+<text x="1623" y="725" font-size="20" font-weight="600" fill="#475D70" text-anchor="end">全部目标区域</text>
+<rect x="944" y="741" width="679" height="1" fill="#CBD6DE"/>
+<text x="944" y="779" font-size="22" font-weight="600" fill="#205586" text-anchor="start">Qwen</text>
+<text x="1370" y="779" font-size="22" font-weight="600" fill="#192F42" text-anchor="end">143 / 252</text>
+<text x="1623" y="779" font-size="22" font-weight="600" fill="#192F42" text-anchor="end">133 / 252</text>
+<text x="944" y="821" font-size="22" font-weight="600" fill="#007465" text-anchor="start">DeepSeek</text>
+<text x="1370" y="821" font-size="22" font-weight="600" fill="#192F42" text-anchor="end">100 / 113</text>
+<text x="1623" y="821" font-size="22" font-weight="600" fill="#192F42" text-anchor="end">92 / 113</text>
+<rect x="48" y="860" width="1584" height="2" fill="#CBD6DE"/>
+<text x="49" y="903" font-size="20" font-weight="400" fill="#475D70" text-anchor="start">范围   主范围要求 G303 整份可判、同文件括号净值改变且至少有一个目标区。各阈值为累计计数，两个生成器分列。</text>
+<text x="49" y="946" font-size="20" font-weight="400" fill="#475D70" text-anchor="start">解读   下界为零表示不能排除一次选词触发两个信号。图中没有还原真实采样轨迹，也没有度量编译或修复效果。</text>
+</g>
+</svg>
