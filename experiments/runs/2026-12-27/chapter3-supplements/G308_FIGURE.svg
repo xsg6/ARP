@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="920" viewBox="0 0 1640 920" role="img" aria-labelledby="title desc">
+<title id="title">停止项与跨字节分词核查</title>
+<desc id="desc">在四种构造文本中，实际分词包装器均能省略配置停止项。将三个未完成字节前缀各追加一个 ID 时，将整个前缀与新增 ID 两段解码再拼接，在每种条件下有 180 个 Qwen 位置和 71 个 DeepSeek 位置与联解不符。</desc>
+<g font-family="Microsoft YaHei UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif">
+<rect x="0" y="0" width="1640" height="920" fill="#FFFFFF"/>
+<text x="48" y="65" font-size="36" font-weight="700" fill="#142E40" text-anchor="start">结束标记能否被省略，取决于实际使用的分词器</text>
+<text x="48" y="111" font-size="21" font-weight="400" fill="#455C70" text-anchor="start">G308    生成接口核查    /    原采样器的分词包装器与直接载入分词文件的后端对照    /    固定构造前缀</text>
+<rect x="48" y="142" width="1544" height="2" fill="#142E40"/>
+<text x="48" y="193" font-size="26" font-weight="700" fill="#142E40" text-anchor="start">A    追加一个停止项并截断后，输出仍与原前缀一致的组合</text>
+<rect x="48" y="223" width="17" height="17" fill="#62738D"/>
+<text x="78" y="239" font-size="20" font-weight="400" fill="#455C70" text-anchor="start">直接加载的后端</text>
+<rect x="335" y="223" width="17" height="17" fill="#006F6B"/>
+<text x="365" y="239" font-size="20" font-weight="400" fill="#455C70" text-anchor="start">原采样器的分词包装器</text>
+<text x="795" y="239" font-size="20" font-weight="400" fill="#455C70" text-anchor="start">分母为四个文本前缀与全部配置停止项的组合数</text>
+<text x="48" y="317" font-size="23" font-weight="700" fill="#142E40" text-anchor="start">Qwen</text>
+<rect x="246" y="278" width="984" height="21" fill="#F4F8F9"/>
+<rect x="246" y="278" width="984" height="21" fill="#62738D" id="qwen-bare_same"/>
+<text x="1271" y="297" font-size="20" font-weight="600" fill="#142E40" text-anchor="start">8 / 8  （100.00%）</text>
+<rect x="246" y="314" width="984" height="21" fill="#F4F8F9"/>
+<rect x="246" y="314" width="984" height="21" fill="#006F6B" id="qwen-wrapper_same"/>
+<text x="1271" y="333" font-size="20" font-weight="600" fill="#142E40" text-anchor="start">8 / 8  （100.00%）</text>
+<text x="48" y="418" font-size="23" font-weight="700" fill="#142E40" text-anchor="start">DeepSeek</text>
+<rect x="246" y="379" width="984" height="21" fill="#F4F8F9"/>
+<rect x="246" y="379" width="0" height="21" fill="#62738D" id="deepseek-bare_same"/>
+<text x="1271" y="398" font-size="20" font-weight="600" fill="#142E40" text-anchor="start">0 / 4  （0.00%）</text>
+<rect x="246" y="415" width="984" height="21" fill="#F4F8F9"/>
+<rect x="246" y="415" width="984" height="21" fill="#006F6B" id="deepseek-wrapper_same"/>
+<text x="1271" y="434" font-size="20" font-weight="600" fill="#142E40" text-anchor="start">4 / 4  （100.00%）</text>
+<rect x="48" y="472" width="1544" height="1" fill="#D6E0E5"/>
+<text x="48" y="519" font-size="26" font-weight="700" fill="#142E40" text-anchor="start">B    把前缀与新增 ID 分两段解码再拼接，与完整序列解码不同的 ID 数量</text>
+<text x="48" y="561" font-size="20" font-weight="400" fill="#455C70" text-anchor="start">每个前缀只差一个字节即可组成完整字符。每一列独立遍历配置内全部 ID，使用同一分词包装器。</text>
+<rect x="48" y="594" width="1544" height="51" fill="#F4F8F9"/>
+<text x="192" y="628" font-size="21" font-weight="600" fill="#142E40" text-anchor="middle">分词器</text>
+<text x="540" y="628" font-size="21" font-weight="600" fill="#142E40" text-anchor="middle">目标字符为双字节</text>
+<text x="940" y="628" font-size="21" font-weight="600" fill="#142E40" text-anchor="middle">目标字符为三字节</text>
+<text x="1340" y="628" font-size="21" font-weight="600" fill="#142E40" text-anchor="middle">目标字符为四字节</text>
+<text x="192" y="687" font-size="21" font-weight="700" fill="#142E40" text-anchor="middle">Qwen</text>
+<text x="540" y="687" font-size="22" font-weight="600" fill="#A64328" text-anchor="middle">180 / 152,064</text>
+<text x="940" y="687" font-size="22" font-weight="600" fill="#A64328" text-anchor="middle">180 / 152,064</text>
+<text x="1340" y="687" font-size="22" font-weight="600" fill="#A64328" text-anchor="middle">180 / 152,064</text>
+<rect x="48" y="706" width="1544" height="1" fill="#D6E0E5"/>
+<text x="192" y="750" font-size="21" font-weight="700" fill="#142E40" text-anchor="middle">DeepSeek</text>
+<text x="540" y="750" font-size="22" font-weight="600" fill="#A64328" text-anchor="middle">71 / 32,256</text>
+<text x="940" y="750" font-size="22" font-weight="600" fill="#A64328" text-anchor="middle">71 / 32,256</text>
+<text x="1340" y="750" font-size="22" font-weight="600" fill="#A64328" text-anchor="middle">71 / 32,256</text>
+<rect x="48" y="769" width="1544" height="1" fill="#D6E0E5"/>
+<text x="48" y="822" font-size="22" font-weight="600" fill="#142E40" text-anchor="start">DeepSeek 的停止项在包装器内被列为特殊项。直接加载的后端保留了该项对应的文本。</text>
+<text x="48" y="869" font-size="20" font-weight="400" fill="#455C70" text-anchor="start">各列重复使用同一词表。数量反映接口行为，无法据此推断历史补丁、采样概率或修复增益。</text>
+</g>
+</svg>
