@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 872" width="1560" height="872" role="img" aria-labelledby="title desc">
+<title id="title">两个 Java 仓库级修复基准的项目分布</title>
+<desc id="desc">左侧 128 条中 52 条没有命中旧项目名，右侧 43 条中有 34 条。条长对应任务数。分母保留所有登记项。</desc>
+<g font-family="Microsoft YaHei UI, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif">
+<rect x="0" y="0" width="1560" height="872" fill="#ffffff"/>
+<text x="46" y="59" font-size="36" font-weight="700" fill="#172f45" text-anchor="start">Java 仓库级修复基准的项目分布</text>
+<text x="46" y="100" font-size="22" font-weight="400" fill="#435c70" text-anchor="start">按仓库名核对 Defects4J、GitBug-Java 与 Bears 的两版名册</text>
+<rect x="945" y="45" width="23" height="19" fill="#196d70"/>
+<text x="980" y="63" font-size="22" font-weight="600" fill="#172f45" text-anchor="start">未命中旧项目名</text>
+<rect x="1229" y="45" width="23" height="19" fill="#8192ad"/>
+<text x="1264" y="63" font-size="22" font-weight="600" fill="#172f45" text-anchor="start">与旧项目同名</text>
+<rect x="46" y="127" width="1468" height="2" fill="#172f45"/>
+<text x="46" y="176" font-size="27" font-weight="700" fill="#172f45" text-anchor="start">A    Multi-SWE-bench</text>
+<text x="46" y="216" font-size="22" font-weight="400" fill="#435c70" text-anchor="start">9 个项目，128 条任务</text>
+<text x="46" y="254" font-size="22" font-weight="600" fill="#196d70" text-anchor="start">未命中旧项目名的 4 个项目共 52 条，占 40.6%</text>
+<text x="46" y="304" font-size="20" font-weight="400" fill="#435c70" text-anchor="start">仓库简称</text>
+<text x="736" y="304" font-size="19" font-weight="400" fill="#435c70" text-anchor="end">任务数</text>
+<rect x="328" y="319" width="2" height="408" fill="#435c70"/>
+<text x="328" y="304" font-size="18" font-weight="400" fill="#435c70" text-anchor="middle">0</text>
+<rect x="408" y="319" width="1" height="408" fill="#d7e1e6"/>
+<text x="408" y="304" font-size="18" font-weight="400" fill="#435c70" text-anchor="middle">10</text>
+<rect x="488" y="319" width="1" height="408" fill="#d7e1e6"/>
+<text x="488" y="304" font-size="18" font-weight="400" fill="#435c70" text-anchor="middle">20</text>
+<rect x="568" y="319" width="1" height="408" fill="#d7e1e6"/>
+<text x="568" y="304" font-size="18" font-weight="400" fill="#435c70" text-anchor="middle">30</text>
+<rect x="648" y="319" width="1" height="408" fill="#d7e1e6"/>
+<text x="648" y="304" font-size="18" font-weight="400" fill="#435c70" text-anchor="middle">40</text>
+<text x="46" y="350" font-size="21" font-weight="400" fill="#172f45" text-anchor="start">jackson-databind</text>
+<rect x="329" y="332" width="336" height="22" fill="#8192ad" id="M-jackson-databind"/>
+<text x="676" y="350" font-size="20" font-weight="600" fill="#172f45" text-anchor="start">42</text>
+<text x="46" y="395" font-size="21" font-weight="400" fill="#172f45" text-anchor="start">logstash</text>
+<rect x="329" y="377" width="304" height="22" fill="#196d70" id="M-logstash"/>
+<text x="644" y="395" font-size="20" font-weight="600" fill="#172f45" text-anchor="start">38</text>
+<text x="46" y="440" font-size="21" font-weight="400" fill="#172f45" text-anchor="start">jackson-core</text>
+<rect x="329" y="422" width="144" height="22" fill="#8192ad" id="M-jackson-core"/>
+<text x="484" y="440" font-size="20" font-weight="600" fill="#172f45" text-anchor="start">18</text>
+<text x="46" y="485" font-size="21" font-weight="400" fill="#172f45" text-anchor="start">fastjson2</text>
+<rect x="329" y="467" width="48" height="22" fill="#196d70" id="M-fastjson2"/>
+<text x="388" y="485" font-size="20" font-weight="600" fill="#172f45" text-anchor="start">6</text>
+<text x="46" y="530" font-size="21" font-weight="400" fill="#172f45" text-anchor="start">mockito</text>
+<rect x="329" y="512" width="48" height="22" fill="#8192ad" id="M-mockito"/>
+<text x="388" y="530" font-size="20" font-weight="600" fill="#172f45" text-anchor="start">6</text>
+<text x="46" y="575" font-size="20" font-weight="400" fill="#172f45" text-anchor="start">jackson-dataformat-xml</text>
+<rect x="329" y="557" width="40" height="22" fill="#8192ad" id="M-jackson-dataformat-xml"/>
+<text x="380" y="575" font-size="20" font-weight="600" fill="#172f45" text-anchor="start">5</text>
+<text x="46" y="620" font-size="21" font-weight="400" fill="#172f45" text-anchor="start">gson</text>
+<rect x="329" y="602" width="40" height="22" fill="#8192ad" id="M-gson"/>
+<text x="380" y="620" font-size="20" font-weight="600" fill="#172f45" text-anchor="start">5</text>
+<text x="46" y="665" font-size="21" font-weight="400" fill="#172f45" text-anchor="start">jib</text>
+<rect x="329" y="647" width="40" height="22" fill="#196d70" id="M-jib"/>
+<text x="380" y="665" font-size="20" font-weight="600" fill="#172f45" text-anchor="start">5</text>
+<text x="46" y="710" font-size="21" font-weight="400" fill="#172f45" text-anchor="start">dubbo</text>
+<rect x="329" y="692" width="24" height="22" fill="#196d70" id="M-dubbo"/>
+<text x="364" y="710" font-size="20" font-weight="600" fill="#172f45" text-anchor="start">3</text>
+<text x="804" y="176" font-size="27" font-weight="700" fill="#172f45" text-anchor="start">B    SWE-bench Multilingual</text>
+<text x="804" y="216" font-size="22" font-weight="400" fill="#435c70" text-anchor="start">6 个项目，43 条任务</text>
+<text x="804" y="254" font-size="22" font-weight="600" fill="#196d70" text-anchor="start">未命中旧项目名的 5 个项目共 34 条，占 79.1%</text>
+<text x="804" y="304" font-size="20" font-weight="400" fill="#435c70" text-anchor="start">仓库简称</text>
+<text x="1494" y="304" font-size="19" font-weight="400" fill="#435c70" text-anchor="end">任务数</text>
+<rect x="1086" y="319" width="2" height="273" fill="#435c70"/>
+<text x="1086" y="304" font-size="18" font-weight="400" fill="#435c70" text-anchor="middle">0</text>
+<rect x="1166" y="319" width="1" height="273" fill="#d7e1e6"/>
+<text x="1166" y="304" font-size="18" font-weight="400" fill="#435c70" text-anchor="middle">10</text>
+<rect x="1246" y="319" width="1" height="273" fill="#d7e1e6"/>
+<text x="1246" y="304" font-size="18" font-weight="400" fill="#435c70" text-anchor="middle">20</text>
+<rect x="1326" y="319" width="1" height="273" fill="#d7e1e6"/>
+<text x="1326" y="304" font-size="18" font-weight="400" fill="#435c70" text-anchor="middle">30</text>
+<rect x="1406" y="319" width="1" height="273" fill="#d7e1e6"/>
+<text x="1406" y="304" font-size="18" font-weight="400" fill="#435c70" text-anchor="middle">40</text>
+<text x="804" y="350" font-size="21" font-weight="400" fill="#172f45" text-anchor="start">lombok</text>
+<rect x="1087" y="332" width="136" height="22" fill="#196d70" id="S-lombok"/>
+<text x="1234" y="350" font-size="20" font-weight="600" fill="#172f45" text-anchor="start">17</text>
+<text x="804" y="395" font-size="21" font-weight="400" fill="#172f45" text-anchor="start">lucene</text>
+<rect x="1087" y="377" width="72" height="22" fill="#196d70" id="S-lucene"/>
+<text x="1170" y="395" font-size="20" font-weight="600" fill="#172f45" text-anchor="start">9</text>
+<text x="804" y="440" font-size="21" font-weight="400" fill="#172f45" text-anchor="start">gson</text>
+<rect x="1087" y="422" width="72" height="22" fill="#8192ad" id="S-gson"/>
+<text x="1170" y="440" font-size="20" font-weight="600" fill="#172f45" text-anchor="start">9</text>
+<text x="804" y="485" font-size="21" font-weight="400" fill="#172f45" text-anchor="start">druid</text>
+<rect x="1087" y="467" width="40" height="22" fill="#196d70" id="S-druid"/>
+<text x="1138" y="485" font-size="20" font-weight="600" fill="#172f45" text-anchor="start">5</text>
+<text x="804" y="530" font-size="21" font-weight="400" fill="#172f45" text-anchor="start">javaparser</text>
+<rect x="1087" y="512" width="16" height="22" fill="#196d70" id="S-javaparser"/>
+<text x="1114" y="530" font-size="20" font-weight="600" fill="#172f45" text-anchor="start">2</text>
+<text x="804" y="575" font-size="21" font-weight="400" fill="#172f45" text-anchor="start">rxjava</text>
+<rect x="1087" y="557" width="8" height="22" fill="#196d70" id="S-rxjava"/>
+<text x="1106" y="575" font-size="20" font-weight="600" fill="#172f45" text-anchor="start">1</text>
+<rect x="804" y="615" width="704" height="111" fill="#f1f6f8"/>
+<text x="823" y="656" font-size="21" font-weight="600" fill="#172f45" text-anchor="start">两套来源共用 gson，左侧 5 条、右侧 9 条。</text>
+<text x="823" y="699" font-size="21" font-weight="400" fill="#435c70" text-anchor="start">同名项目保留在各自分母中。</text>
+<rect x="46" y="760" width="1468" height="2" fill="#172f45"/>
+<text x="46" y="803" font-size="21" font-weight="400" fill="#435c70" text-anchor="start">两图使用相同横轴。图中只列仓库简称，核对时使用组织及仓库全名。Bears 按分支名前缀匹配。</text>
+<text x="46" y="842" font-size="21" font-weight="400" fill="#435c70" text-anchor="start">本图统计任务记录。项目名未命中仍需核查仓库身份、代码重合和实际复现条件。</text>
+</g>
+</svg>
