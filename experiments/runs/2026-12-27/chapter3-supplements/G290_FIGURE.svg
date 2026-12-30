@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1410" height="1010" viewBox="0 0 1410 1010" role="img" aria-labelledby="title desc"><title id="title">固定十项上限和首过停止时的排序结果</title><desc id="desc">Defects4J 十一种顺序在已知正确返回、过拟合与未决返回、查看候选总量上的差异。以相同计票加首轮覆盖为主比较，分开报告共同未决标签的可达范围。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="46" y="52" fill="#17324a" font-size="31" font-weight="700" text-anchor="start">相同候选、相同停止规则下的排序表现</text>
+<text x="1361" y="50" fill="#536b7f" font-size="18" font-weight="400" text-anchor="end">G290   /   Defects4J    ·    488 个缺陷</text>
+<line x1="47" y1="74" x2="1362" y2="74" stroke="#17324a" stroke-width="1.6" />
+<text x="47" y="115" fill="#17324a" font-size="23" font-weight="700" text-anchor="start">A   最多验证十条候选，遇到首个通过测试的补丁就返回</text>
+<text x="47" y="161" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">顺序</text>
+<text x="344" y="161" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">已知正确返回的缺陷数</text>
+<text x="889" y="161" fill="#536b7f" font-size="17" font-weight="400" text-anchor="end">过拟合</text>
+<text x="1002" y="161" fill="#536b7f" font-size="17" font-weight="400" text-anchor="end">未决</text>
+<text x="1080" y="161" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">累计查看的候选数</text>
+<line x1="344" y1="177" x2="344" y2="666" stroke="#d1dde5" stroke-width="1" />
+<text x="344" y="695" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<line x1="479" y1="177" x2="479" y2="666" stroke="#d1dde5" stroke-width="1" />
+<text x="479" y="695" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">50</text>
+<line x1="614" y1="177" x2="614" y2="666" stroke="#d1dde5" stroke-width="1" />
+<text x="614" y="695" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">100</text>
+<line x1="749" y1="177" x2="749" y2="666" stroke="#d1dde5" stroke-width="1" />
+<text x="749" y="695" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">150</text>
+<line x1="1060" y1="177" x2="1060" y2="666" stroke="#d1dde5" stroke-width="1" />
+<text x="1060" y="695" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<line x1="1127" y1="177" x2="1127" y2="666" stroke="#d1dde5" stroke-width="1" />
+<text x="1127" y="695" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">1,000</text>
+<line x1="1194" y1="177" x2="1194" y2="666" stroke="#d1dde5" stroke-width="1" />
+<text x="1194" y="695" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">2,000</text>
+<line x1="1261" y1="177" x2="1261" y2="666" stroke="#d1dde5" stroke-width="1" />
+<text x="1261" y="695" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">3,000</text>
+<text x="47" y="207" fill="#657c90" font-size="16" font-weight="650" text-anchor="start">N2</text>
+<text x="153" y="207" fill="#17324a" font-size="17" font-weight="400" text-anchor="start">词元组计票</text>
+<rect x="344" y="191" width="342.9000000000001" height="20" fill="#657c90"/>
+<text x="696.9000000000001" y="207" fill="#657c90" font-size="18" font-weight="650" text-anchor="start">127</text>
+<text x="889" y="207" fill="#17324a" font-size="18" font-weight="400" text-anchor="end">57</text>
+<text x="1002" y="207" fill="#17324a" font-size="18" font-weight="400" text-anchor="end">17</text>
+<line x1="1060" y1="201" x2="1285.187" y2="201" stroke="#657c90" stroke-width="2.6" />
+<circle cx="1285.187" cy="201" r="4.3" fill="#657c90" stroke="#657c90" stroke-width="2"/>
+<text x="1362" y="207" fill="#657c90" font-size="18" font-weight="600" text-anchor="end">3,361</text>
+<text x="47" y="251" fill="#006e67" font-size="16" font-weight="650" text-anchor="start">N2_ONCE</text>
+<text x="153" y="251" fill="#006e67" font-size="17" font-weight="700" text-anchor="start">首轮覆盖</text>
+<rect x="344" y="235" width="383.4000000000001" height="20" fill="#006e67"/>
+<text x="737.4000000000001" y="251" fill="#006e67" font-size="18" font-weight="650" text-anchor="start">142</text>
+<text x="889" y="251" fill="#17324a" font-size="18" font-weight="700" text-anchor="end">66</text>
+<text x="1002" y="251" fill="#17324a" font-size="18" font-weight="700" text-anchor="end">18</text>
+<line x1="1060" y1="245" x2="1272.926" y2="245" stroke="#006e67" stroke-width="2.6" />
+<circle cx="1272.926" cy="245" r="4.3" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1362" y="251" fill="#006e67" font-size="18" font-weight="600" text-anchor="end">3,178</text>
+<text x="47" y="295" fill="#657c90" font-size="16" font-weight="650" text-anchor="start">R2</text>
+<text x="153" y="295" fill="#17324a" font-size="17" font-weight="400" text-anchor="start">持续分轮</text>
+<rect x="344" y="279" width="383.4000000000001" height="20" fill="#657c90"/>
+<text x="737.4000000000001" y="295" fill="#657c90" font-size="18" font-weight="650" text-anchor="start">142</text>
+<text x="889" y="295" fill="#17324a" font-size="18" font-weight="400" text-anchor="end">66</text>
+<text x="1002" y="295" fill="#17324a" font-size="18" font-weight="400" text-anchor="end">18</text>
+<line x1="1060" y1="289" x2="1272.926" y2="289" stroke="#657c90" stroke-width="2.6" />
+<circle cx="1272.926" cy="289" r="4.3" fill="#657c90" stroke="#657c90" stroke-width="2"/>
+<text x="1362" y="295" fill="#657c90" font-size="18" font-weight="600" text-anchor="end">3,178</text>
+<text x="47" y="339" fill="#384e9e" font-size="16" font-weight="650" text-anchor="start">X10D</text>
+<text x="153" y="339" fill="#384e9e" font-size="17" font-weight="700" text-anchor="start">十位置重读分轮</text>
+<rect x="344" y="323" width="369.9000000000001" height="20" fill="#384e9e"/>
+<text x="723.9000000000001" y="339" fill="#384e9e" font-size="18" font-weight="650" text-anchor="start">137</text>
+<text x="889" y="339" fill="#17324a" font-size="18" font-weight="700" text-anchor="end">70</text>
+<text x="1002" y="339" fill="#17324a" font-size="18" font-weight="700" text-anchor="end">26</text>
+<line x1="1060" y1="333" x2="1270.849" y2="333" stroke="#384e9e" stroke-width="2.6" />
+<circle cx="1270.849" cy="333" r="4.3" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="1362" y="339" fill="#384e9e" font-size="18" font-weight="600" text-anchor="end">3,147</text>
+<text x="47" y="383" fill="#657c90" font-size="16" font-weight="650" text-anchor="start">X1D</text>
+<text x="153" y="383" fill="#17324a" font-size="17" font-weight="400" text-anchor="start">末位重读分轮</text>
+<rect x="344" y="367" width="375.29999999999995" height="20" fill="#657c90"/>
+<text x="729.3" y="383" fill="#657c90" font-size="18" font-weight="650" text-anchor="start">139</text>
+<text x="889" y="383" fill="#17324a" font-size="18" font-weight="400" text-anchor="end">70</text>
+<text x="1002" y="383" fill="#17324a" font-size="18" font-weight="400" text-anchor="end">25</text>
+<line x1="1060" y1="377" x2="1270.849" y2="377" stroke="#657c90" stroke-width="2.6" />
+<circle cx="1270.849" cy="377" r="4.3" fill="#657c90" stroke="#657c90" stroke-width="2"/>
+<text x="1362" y="383" fill="#657c90" font-size="18" font-weight="600" text-anchor="end">3,147</text>
+<text x="47" y="427" fill="#657c90" font-size="16" font-weight="650" text-anchor="start">CP</text>
+<text x="153" y="427" fill="#17324a" font-size="17" font-weight="400" text-anchor="start">15 维轻量</text>
+<rect x="344" y="411" width="388.79999999999995" height="20" fill="#657c90"/>
+<text x="742.8" y="427" fill="#657c90" font-size="18" font-weight="650" text-anchor="start">144</text>
+<text x="889" y="427" fill="#17324a" font-size="18" font-weight="400" text-anchor="end">75</text>
+<text x="1002" y="427" fill="#17324a" font-size="18" font-weight="400" text-anchor="end">16</text>
+<line x1="1060" y1="421" x2="1272.39" y2="421" stroke="#657c90" stroke-width="2.6" />
+<circle cx="1272.39" cy="421" r="4.3" fill="#657c90" stroke="#657c90" stroke-width="2"/>
+<text x="1362" y="427" fill="#657c90" font-size="18" font-weight="600" text-anchor="end">3,170</text>
+<text x="47" y="471" fill="#657c90" font-size="16" font-weight="650" text-anchor="start">C</text>
+<text x="153" y="471" fill="#17324a" font-size="17" font-weight="400" text-anchor="start">27 维</text>
+<rect x="344" y="455" width="388.79999999999995" height="20" fill="#657c90"/>
+<text x="742.8" y="471" fill="#657c90" font-size="18" font-weight="650" text-anchor="start">144</text>
+<text x="889" y="471" fill="#17324a" font-size="18" font-weight="400" text-anchor="end">70</text>
+<text x="1002" y="471" fill="#17324a" font-size="18" font-weight="400" text-anchor="end">16</text>
+<line x1="1060" y1="465" x2="1272.725" y2="465" stroke="#657c90" stroke-width="2.6" />
+<circle cx="1272.725" cy="465" r="4.3" fill="#657c90" stroke="#657c90" stroke-width="2"/>
+<text x="1362" y="471" fill="#657c90" font-size="18" font-weight="600" text-anchor="end">3,175</text>
+<text x="47" y="515" fill="#657c90" font-size="16" font-weight="650" text-anchor="start">C10</text>
+<text x="153" y="515" fill="#17324a" font-size="17" font-weight="400" text-anchor="start">27 维加十位置</text>
+<rect x="344" y="499" width="388.79999999999995" height="20" fill="#657c90"/>
+<text x="742.8" y="515" fill="#657c90" font-size="18" font-weight="650" text-anchor="start">144</text>
+<text x="889" y="515" fill="#17324a" font-size="18" font-weight="400" text-anchor="end">68</text>
+<text x="1002" y="515" fill="#17324a" font-size="18" font-weight="400" text-anchor="end">14</text>
+<line x1="1060" y1="509" x2="1272.859" y2="509" stroke="#657c90" stroke-width="2.6" />
+<circle cx="1272.859" cy="509" r="4.3" fill="#657c90" stroke="#657c90" stroke-width="2"/>
+<text x="1362" y="515" fill="#657c90" font-size="18" font-weight="600" text-anchor="end">3,177</text>
+<text x="47" y="559" fill="#657c90" font-size="16" font-weight="650" text-anchor="start">H</text>
+<text x="153" y="559" fill="#17324a" font-size="17" font-weight="400" text-anchor="start">双目标</text>
+<rect x="344" y="543" width="391.5" height="20" fill="#657c90"/>
+<text x="745.5" y="559" fill="#657c90" font-size="18" font-weight="650" text-anchor="start">145</text>
+<text x="889" y="559" fill="#17324a" font-size="18" font-weight="400" text-anchor="end">68</text>
+<text x="1002" y="559" fill="#17324a" font-size="18" font-weight="400" text-anchor="end">16</text>
+<line x1="1060" y1="553" x2="1271.653" y2="553" stroke="#657c90" stroke-width="2.6" />
+<circle cx="1271.653" cy="553" r="4.3" fill="#657c90" stroke="#657c90" stroke-width="2"/>
+<text x="1362" y="559" fill="#657c90" font-size="18" font-weight="600" text-anchor="end">3,159</text>
+<text x="47" y="603" fill="#657c90" font-size="16" font-weight="650" text-anchor="start">H1</text>
+<text x="153" y="603" fill="#17324a" font-size="17" font-weight="400" text-anchor="start">双目标加末位</text>
+<rect x="344" y="587" width="386.1" height="20" fill="#657c90"/>
+<text x="740.1" y="603" fill="#657c90" font-size="18" font-weight="650" text-anchor="start">143</text>
+<text x="889" y="603" fill="#17324a" font-size="18" font-weight="400" text-anchor="end">67</text>
+<text x="1002" y="603" fill="#17324a" font-size="18" font-weight="400" text-anchor="end">16</text>
+<line x1="1060" y1="597" x2="1270.849" y2="597" stroke="#657c90" stroke-width="2.6" />
+<circle cx="1270.849" cy="597" r="4.3" fill="#657c90" stroke="#657c90" stroke-width="2"/>
+<text x="1362" y="603" fill="#657c90" font-size="18" font-weight="600" text-anchor="end">3,147</text>
+<text x="47" y="647" fill="#657c90" font-size="16" font-weight="650" text-anchor="start">H10</text>
+<text x="153" y="647" fill="#17324a" font-size="17" font-weight="400" text-anchor="start">双目标加十位置</text>
+<rect x="344" y="631" width="394.20000000000005" height="20" fill="#657c90"/>
+<text x="748.2" y="647" fill="#657c90" font-size="18" font-weight="650" text-anchor="start">146</text>
+<text x="889" y="647" fill="#17324a" font-size="18" font-weight="400" text-anchor="end">68</text>
+<text x="1002" y="647" fill="#17324a" font-size="18" font-weight="400" text-anchor="end">17</text>
+<line x1="1060" y1="641" x2="1271.586" y2="641" stroke="#657c90" stroke-width="2.6" />
+<circle cx="1271.586" cy="641" r="4.3" fill="#657c90" stroke="#657c90" stroke-width="2"/>
+<text x="1362" y="647" fill="#657c90" font-size="18" font-weight="600" text-anchor="end">3,158</text>
+<line x1="47" y1="720" x2="1362" y2="720" stroke="#d1dde5" stroke-width="1.2" />
+<text x="47" y="762" fill="#17324a" font-size="22" font-weight="700" text-anchor="start">B   首轮覆盖相对其他顺序的已知正确返回差</text>
+<text x="1361" y="762" fill="#536b7f" font-size="17" font-weight="400" text-anchor="end">正值表示首轮覆盖多返回，单位为缺陷数</text>
+<text x="48" y="812" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">对比 十位置重读分轮</text>
+<text x="48" y="858" fill="#006e67" font-size="33" font-weight="700" text-anchor="start">+5</text>
+<text x="123" y="856" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">[−12, +14]</text>
+<line x1="340" y1="795" x2="340" y2="870" stroke="#d1dde5" stroke-width="1" />
+<text x="382" y="812" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">对比 末位重读分轮</text>
+<text x="382" y="858" fill="#006e67" font-size="33" font-weight="700" text-anchor="start">+3</text>
+<text x="457" y="856" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">[−13, +12]</text>
+<line x1="674" y1="795" x2="674" y2="870" stroke="#d1dde5" stroke-width="1" />
+<text x="716" y="812" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">对比 15 维轻量</text>
+<text x="716" y="858" fill="#a45932" font-size="33" font-weight="700" text-anchor="start">−2</text>
+<text x="791" y="856" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">[−4, +2]</text>
+<line x1="1008" y1="795" x2="1008" y2="870" stroke="#d1dde5" stroke-width="1" />
+<text x="1050" y="812" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">对比 27 维正确性评分</text>
+<text x="1050" y="858" fill="#a45932" font-size="33" font-weight="700" text-anchor="start">−2</text>
+<text x="1125" y="856" fill="#17324a" font-size="19" font-weight="400" text-anchor="start">[−4, +2]</text>
+<line x1="47" y1="890" x2="1362" y2="890" stroke="#17324a" stroke-width="1.3" />
+<text x="47" y="930" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">方括号表示给同一未决候选共同赋值时，正确返回数差可能达到的范围。该范围只描述现有标注缺口。</text>
+<text x="47" y="968" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">各方法使用相同的 16,366 条公开原串。查看数量按位置计数，未包含模型打分或编译、测试的实际用时。</text>
+</g></svg>
