@@ -1,0 +1,7 @@
+generator,draws,assigned,empty,measured_E28,shared_10,from_E27,items,saved_s,residual_ns,stages_vs_rows,historical_report,projects_sum,profiles_sum,passed_and_known_sets
+qwen,10,70,2,66,0,2,422,489.058326676,0,pass,pass,pass,pass,pass
+qwen,20,70,2,63,2,3,719,1257.431273520,0,pass,pass,pass,pass,pass
+qwen,50,70,2,0,0,68,1509,3293.981098272,0,pass,pass,pass,pass,pass
+deepseek,10,70,9,60,0,1,336,611.233014074,0,pass,pass,pass,pass,pass
+deepseek,20,70,8,57,4,1,599,1333.129235275,0,pass,pass,pass,pass,pass
+deepseek,50,70,5,0,0,65,1264,3268.236069997,0,pass,pass,pass,pass,pass
