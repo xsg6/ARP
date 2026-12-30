@@ -1,0 +1,10 @@
+dataset,scope,assigned,empty,items,correct,overfit,unresolved,execution_failure,missing,conflict,eligible_known,eligible_pass,N2_ONCE_opportunity_10,first_pass_check,historical_counts
+defects4j,FULL,488,5,16366,685,443,580,14658,0,0,197,262,164,pass,pass
+gitbugjava,FULL,90,0,3089,76,52,55,2869,37,0,23,34,21,pass,pass
+humanevaljava,FULL,162,0,5454,1085,53,755,3561,0,0,139,145,127,pass,pass
+defects4j,ALIGNED,398,0,14229,621,403,548,12657,0,0,177,231,145,pass,pass
+gitbugjava,ALIGNED,83,0,2982,76,52,55,2799,0,0,23,34,21,pass,pass
+humanevaljava,ALIGNED,160,0,5410,1083,51,744,3532,0,0,138,143,126,pass,pass
+defects4j,EXACT,98,0,3463,93,88,87,3195,0,0,41,54,30,pass,pass
+gitbugjava,EXACT,83,0,2982,76,52,55,2799,0,0,23,34,21,pass,pass
+humanevaljava,EXACT,160,0,5410,1083,51,744,3532,0,0,138,143,126,pass,pass
