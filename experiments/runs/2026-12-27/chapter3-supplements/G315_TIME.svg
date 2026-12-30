@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1040" viewBox="0 0 1680 1040" role="img" aria-labelledby="title desc">
+<title id="title">两种验证流程中各类候选的验证时间</title>
+<desc id="desc">同一批 70 个开发缺陷，两种模型单独计算。带结构信号且标准验证编译失败的候选，其逐项耗时占完整路径的比例在 Qwen 为 20.46% 和 4.20%，在 DeepSeek 为 25.98% 和 5.79%。B3 的语法预检按池记录，首个触发测试按候选记录。下表分解 B3 的红色部分。</desc>
+<g font-family="Microsoft YaHei UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif">
+<rect x="0" y="0" width="1680" height="1040" fill="#FFFFFF"/>
+<text x="50" y="66" font-size="40" font-weight="700" fill="#152E42" text-anchor="start">结构信号与验证时间分布</text>
+<text x="1630" y="62" font-size="23" font-weight="600" fill="#476175" text-anchor="end">G315    /    Defects4J    ·    70 个开发缺陷</text>
+<text x="50" y="116" font-size="24" font-weight="400" fill="#476175" text-anchor="start">按标准验证的编译结果分组。结构信号包括区域内部配对冲突和区域结束时配对关系变化。</text>
+<path d="M50 144 L1630 144" stroke="#152E42" stroke-width="2" fill="none"/>
+<text x="50" y="190" font-size="28" font-weight="700" fill="#152E42" text-anchor="start">A   各组的累计耗时（秒）</text>
+<rect x="51" y="218" width="27" height="21" fill="#AD4726"/>
+<text x="91" y="238" font-size="22" font-weight="400" fill="#152E42" text-anchor="start">有信号，编译失败</text>
+<rect x="390" y="218" width="27" height="21" fill="#EBB457"/>
+<text x="430" y="238" font-size="22" font-weight="400" fill="#152E42" text-anchor="start">无信号，编译失败</text>
+<rect x="725" y="218" width="27" height="21" fill="#326788"/>
+<text x="765" y="238" font-size="22" font-weight="400" fill="#152E42" text-anchor="start">可编译，含全测超时</text>
+<rect x="1108" y="218" width="27" height="21" fill="#A9B9C7"/>
+<text x="1148" y="238" font-size="22" font-weight="400" fill="#152E42" text-anchor="start">批量语法预检及逐项之外的间隔</text>
+<path d="M260 298 L260 576" stroke="#476175" stroke-width="1.6" fill="none"/>
+<text x="260" y="606" font-size="20" font-weight="400" fill="#476175" text-anchor="middle">0</text>
+<path d="M416.3636363636364 298 L416.3636363636364 576" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="416" y="606" font-size="20" font-weight="400" fill="#476175" text-anchor="middle">2000</text>
+<path d="M572.7272727272727 298 L572.7272727272727 576" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="573" y="606" font-size="20" font-weight="400" fill="#476175" text-anchor="middle">4000</text>
+<path d="M729.0909090909091 298 L729.0909090909091 576" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="729" y="606" font-size="20" font-weight="400" fill="#476175" text-anchor="middle">6000</text>
+<path d="M885.4545454545455 298 L885.4545454545455 576" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="885" y="606" font-size="20" font-weight="400" fill="#476175" text-anchor="middle">8000</text>
+<path d="M1041.818181818182 298 L1041.818181818182 576" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="1042" y="606" font-size="20" font-weight="400" fill="#476175" text-anchor="middle">10000</text>
+<text x="50" y="282" font-size="20" font-weight="600" fill="#476175" text-anchor="start">生成模型</text>
+<text x="193" y="282" font-size="20" font-weight="600" fill="#476175" text-anchor="middle">条件</text>
+<text x="1250" y="282" font-size="21" font-weight="600" fill="#AD4726" text-anchor="end">红色部分</text>
+<text x="1445" y="282" font-size="21" font-weight="600" fill="#476175" text-anchor="end">整条路径</text>
+<text x="1628" y="282" font-size="21" font-weight="600" fill="#AD4726" text-anchor="end">红色占比</text>
+<text x="50" y="362" font-size="23" font-weight="700" fill="#152E42" text-anchor="start">Qwen</text>
+<rect id="cost-0-0-0" x="260" y="304" width="163.06314381696183" height="42" fill="#AD4726"/>
+<rect id="cost-0-0-1" x="423.0631438169618" y="304" width="166.27559856750912" height="42" fill="#EBB457"/>
+<rect id="cost-0-0-2" x="589.338742384471" y="304" width="467.7308975728673" height="42" fill="#326788"/>
+<rect id="cost-0-0-3" x="1057.0696399573383" y="304" width="0.0009844029090909092" height="42" fill="#A9B9C7"/>
+<text x="193" y="334" font-size="24" font-weight="700" fill="#152E42" text-anchor="middle">B0</text>
+<text x="1250" y="334" font-size="24" font-weight="600" fill="#AD4726" text-anchor="end">2085.69</text>
+<text x="1445" y="334" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">10195.09</text>
+<text x="1628" y="334" font-size="24" font-weight="700" fill="#AD4726" text-anchor="end">20.46%</text>
+<rect id="cost-0-1-0" x="260" y="366" width="22.68120171562" height="42" fill="#AD4726"/>
+<rect id="cost-0-1-1" x="282.68120171562" y="366" width="127.46821936545456" height="42" fill="#EBB457"/>
+<rect id="cost-0-1-2" x="410.14942108107454" y="366" width="378.8527657545673" height="42" fill="#326788"/>
+<rect id="cost-0-1-3" x="789.0021868356419" y="366" width="10.539006205158183" height="42" fill="#A9B9C7"/>
+<text x="193" y="396" font-size="24" font-weight="700" fill="#152E42" text-anchor="middle">B3</text>
+<text x="1250" y="396" font-size="24" font-weight="600" fill="#AD4726" text-anchor="end">290.11</text>
+<text x="1445" y="396" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">6901.11</text>
+<text x="1628" y="396" font-size="24" font-weight="700" fill="#AD4726" text-anchor="end">4.20%</text>
+<text x="50" y="515" font-size="23" font-weight="700" fill="#152E42" text-anchor="start">DeepSeek</text>
+<rect id="cost-1-0-0" x="260" y="457" width="138.64304136104184" height="42" fill="#AD4726"/>
+<rect id="cost-1-0-1" x="398.6430413610418" y="457" width="176.83576997896728" height="42" fill="#EBB457"/>
+<rect id="cost-1-0-2" x="575.4788113400091" y="457" width="218.12266504624546" height="42" fill="#326788"/>
+<rect id="cost-1-0-3" x="793.6014763862545" y="457" width="0.0008753610854545455" height="42" fill="#A9B9C7"/>
+<text x="193" y="487" font-size="24" font-weight="700" fill="#152E42" text-anchor="middle">B0</text>
+<text x="1250" y="487" font-size="24" font-weight="600" fill="#AD4726" text-anchor="end">1773.34</text>
+<text x="1445" y="487" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">6825.15</text>
+<text x="1628" y="487" font-size="24" font-weight="700" fill="#AD4726" text-anchor="end">25.98%</text>
+<rect id="cost-1-1-0" x="260" y="519" width="16.098646583276366" height="42" fill="#AD4726"/>
+<rect id="cost-1-1-1" x="276.0986465832764" y="519" width="99.78028630451638" height="42" fill="#EBB457"/>
+<rect id="cost-1-1-2" x="375.87893288779276" y="519" width="152.25786005793637" height="42" fill="#326788"/>
+<rect id="cost-1-1-3" x="528.1367929457291" y="519" width="9.948920601845455" height="42" fill="#A9B9C7"/>
+<text x="193" y="549" font-size="24" font-weight="700" fill="#152E42" text-anchor="middle">B3</text>
+<text x="1250" y="549" font-size="24" font-weight="600" fill="#AD4726" text-anchor="end">205.91</text>
+<text x="1445" y="549" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">3556.91</text>
+<text x="1628" y="549" font-size="24" font-weight="700" fill="#AD4726" text-anchor="end">5.79%</text>
+<path d="M50 431 L1630 431" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<path d="M50 635 L1630 635" stroke="#152E42" stroke-width="2" fill="none"/>
+<text x="50" y="684" font-size="28" font-weight="700" fill="#152E42" text-anchor="start">B   双预检下，带信号的编译失败项分别耗时多少？</text>
+<rect x="50" y="711" width="1580" height="48" fill="#EDF3F6"/>
+<text x="64" y="744" font-size="22" font-weight="600" fill="#476175" text-anchor="start">生成模型</text>
+<text x="540" y="744" font-size="22" font-weight="600" fill="#476175" text-anchor="end">语法拒绝（项 / 毫秒）</text>
+<text x="902" y="744" font-size="22" font-weight="600" fill="#476175" text-anchor="end">语法保留（项 / 秒）</text>
+<text x="1264" y="744" font-size="22" font-weight="600" fill="#476175" text-anchor="end">配置回退（项 / 秒）</text>
+<text x="1611" y="744" font-size="22" font-weight="600" fill="#AD4726" text-anchor="end">合计（项 / 秒）</text>
+<text x="64" y="799" font-size="23" font-weight="600" fill="#152E42" text-anchor="start">Qwen</text>
+<text x="540" y="799" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">530 / 0.617</text>
+<text x="902" y="799" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">23 / 104.49</text>
+<text x="1264" y="799" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">86 / 185.62</text>
+<text x="1611" y="799" font-size="24" font-weight="700" fill="#AD4726" text-anchor="end">639 / 290.11</text>
+<path d="M50 821 L1630 821" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="64" y="859" font-size="23" font-weight="600" fill="#152E42" text-anchor="start">DeepSeek</text>
+<text x="540" y="859" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">437 / 0.499</text>
+<text x="902" y="859" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">15 / 84.80</text>
+<text x="1264" y="859" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">56 / 121.11</text>
+<text x="1611" y="859" font-size="24" font-weight="700" fill="#AD4726" text-anchor="end">508 / 205.91</text>
+<path d="M50 881 L1630 881" stroke="#152E42" stroke-width="2" fill="none"/>
+<text x="50" y="927" font-size="21" font-weight="400" fill="#476175" text-anchor="start">B0 为标准验证，B3 先批量检查语法，再优先运行首个触发测试。整条路径包含批量处理与清理，另计的冻结评分费未纳入。</text>
+<text x="50" y="970" font-size="21" font-weight="400" fill="#476175" text-anchor="start">下表仅列 B3 的逐项时间，语法拒绝项用毫秒表示。DeepSeek 在 B0 有 1 项全测超时。各项独立舍入。</text>
+<text x="50" y="1012" font-size="21" font-weight="400" fill="#476175" text-anchor="start">数据取自同一批历史候选的两套验证记录。生成阶段干预后的新候选与端到端耗时仍需实测。</text>
+</g>
+</svg>
