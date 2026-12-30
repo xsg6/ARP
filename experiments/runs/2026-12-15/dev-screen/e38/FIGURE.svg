@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1080" viewBox="0 0 1400 1080" role="img" aria-labelledby="title desc"><title id="title">统一首过停止规则下的九种验证流程成本</title><desc id="desc">上图给出最多验证十项时按缺陷配对的累计用时，下图比较失败测试优先、标准验证与双预检，以项目内按缺陷重抽的区间表示。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="48" y="51" fill="#17324a" font-size="31" font-weight="700" text-anchor="start">遇到首个通过测试的补丁就停，还能省多少时间</text>
+<text x="1354" y="50" fill="#536b7f" font-size="17" font-weight="400" text-anchor="end">E38   /   Defects4J    ·    70 个开发缺陷</text>
+<line x1="48" y1="75" x2="1354" y2="75" stroke="#17324a" stroke-width="1.6" />
+<text x="48" y="115" fill="#17324a" font-size="23" font-weight="700" text-anchor="start">A   每个缺陷最多验证十条候选时的累计用时</text>
+<text x="1354" y="115" fill="#536b7f" font-size="17" font-weight="400" text-anchor="end">实测前缀与原评分费用之和，单位为秒</text>
+<text x="300" y="158" fill="#17324a" font-size="20" font-weight="650" text-anchor="start">Qwen</text>
+<line x1="300" y1="171" x2="300" y2="554" stroke="#536b7f" stroke-width="1" />
+<text x="300" y="582" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<line x1="398.25" y1="171" x2="398.25" y2="554" stroke="#d1dde5" stroke-width="1" />
+<text x="398.25" y="582" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">1,000</text>
+<line x1="496.5" y1="171" x2="496.5" y2="554" stroke="#d1dde5" stroke-width="1" />
+<text x="496.5" y="582" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">2,000</text>
+<line x1="594.75" y1="171" x2="594.75" y2="554" stroke="#d1dde5" stroke-width="1" />
+<text x="594.75" y="582" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">3,000</text>
+<line x1="693" y1="171" x2="693" y2="554" stroke="#d1dde5" stroke-width="1" />
+<text x="693" y="582" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">4,000</text>
+<text x="50" y="203" fill="#657e92" font-size="17" font-weight="700" text-anchor="start">B0</text>
+<text x="115" y="203" fill="#657e92" font-size="18" font-weight="500" text-anchor="start">标准</text>
+<rect x="300" y="186" width="351.3171793356355" height="22" fill="#657e92"/>
+<text x="661.3171793356355" y="203" fill="#657e92" font-size="17" font-weight="600" text-anchor="start">3,575.7</text>
+<text x="50" y="245" fill="#657e92" font-size="17" font-weight="700" text-anchor="start">B1</text>
+<text x="115" y="245" fill="#657e92" font-size="18" font-weight="500" text-anchor="start">仅语法</text>
+<rect x="300" y="228" width="291.51042180655827" height="22" fill="#657e92"/>
+<text x="601.5104218065583" y="245" fill="#657e92" font-size="17" font-weight="600" text-anchor="start">2,967.0</text>
+<text x="50" y="287" fill="#657e92" font-size="17" font-weight="700" text-anchor="start">B2</text>
+<text x="115" y="287" fill="#657e92" font-size="18" font-weight="500" text-anchor="start">首个触发优先</text>
+<rect x="300" y="270" width="307.5445741115291" height="22" fill="#657e92"/>
+<text x="617.5445741115291" y="287" fill="#657e92" font-size="17" font-weight="600" text-anchor="start">3,130.2</text>
+<text x="50" y="329" fill="#006e67" font-size="17" font-weight="700" text-anchor="start">B3</text>
+<text x="115" y="329" fill="#006e67" font-size="18" font-weight="700" text-anchor="start">批量双预检</text>
+<rect x="300" y="312" width="239.3189126065023" height="22" fill="#006e67"/>
+<text x="549.3189126065023" y="329" fill="#006e67" font-size="17" font-weight="600" text-anchor="start">2,435.8</text>
+<text x="50" y="371" fill="#657e92" font-size="17" font-weight="700" text-anchor="start">P</text>
+<text x="115" y="371" fill="#657e92" font-size="18" font-weight="500" text-anchor="start">逐项双预检</text>
+<rect x="300" y="354" width="293.13004699476323" height="22" fill="#657e92"/>
+<text x="603.1300469947632" y="371" fill="#657e92" font-size="17" font-weight="600" text-anchor="start">2,983.5</text>
+<text x="50" y="413" fill="#384e9e" font-size="17" font-weight="700" text-anchor="start">A</text>
+<text x="115" y="413" fill="#384e9e" font-size="18" font-weight="700" text-anchor="start">失败测试优先</text>
+<rect x="300" y="396" width="320.2690987850831" height="22" fill="#384e9e"/>
+<text x="630.2690987850831" y="413" fill="#384e9e" font-size="17" font-weight="600" text-anchor="start">3,259.7</text>
+<text x="50" y="455" fill="#657e92" font-size="17" font-weight="700" text-anchor="start">R</text>
+<text x="115" y="455" fill="#657e92" font-size="18" font-weight="500" text-anchor="start">相关测试优先</text>
+<rect x="300" y="438" width="343.55726056010576" height="22" fill="#657e92"/>
+<text x="653.5572605601058" y="455" fill="#657e92" font-size="17" font-weight="600" text-anchor="start">3,496.8</text>
+<text x="50" y="497" fill="#657e92" font-size="17" font-weight="700" text-anchor="start">M0</text>
+<text x="115" y="497" fill="#657e92" font-size="18" font-weight="500" text-anchor="start">多位置与标准</text>
+<rect x="300" y="480" width="370.91295798396357" height="22" fill="#657e92"/>
+<text x="680.9129579839636" y="497" fill="#657e92" font-size="17" font-weight="600" text-anchor="start">3,775.2</text>
+<text x="50" y="539" fill="#657e92" font-size="17" font-weight="700" text-anchor="start">M3</text>
+<text x="115" y="539" fill="#657e92" font-size="18" font-weight="500" text-anchor="start">多位置与双预检</text>
+<rect x="300" y="522" width="247.49570283035678" height="22" fill="#657e92"/>
+<text x="557.4957028303568" y="539" fill="#657e92" font-size="17" font-weight="600" text-anchor="start">2,519.0</text>
+<text x="850" y="158" fill="#17324a" font-size="20" font-weight="650" text-anchor="start">DeepSeek</text>
+<line x1="850" y1="171" x2="850" y2="554" stroke="#536b7f" stroke-width="1" />
+<text x="850" y="582" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<line x1="948.25" y1="171" x2="948.25" y2="554" stroke="#d1dde5" stroke-width="1" />
+<text x="948.25" y="582" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">1,000</text>
+<line x1="1046.5" y1="171" x2="1046.5" y2="554" stroke="#d1dde5" stroke-width="1" />
+<text x="1046.5" y="582" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">2,000</text>
+<line x1="1144.75" y1="171" x2="1144.75" y2="554" stroke="#d1dde5" stroke-width="1" />
+<text x="1144.75" y="582" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">3,000</text>
+<line x1="1243" y1="171" x2="1243" y2="554" stroke="#d1dde5" stroke-width="1" />
+<text x="1243" y="582" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">4,000</text>
+<rect x="850" y="186" width="290.76151342702747" height="22" fill="#657e92"/>
+<text x="1150.7615134270275" y="203" fill="#657e92" font-size="17" font-weight="600" text-anchor="start">2,959.4</text>
+<rect x="850" y="228" width="188.3311799545495" height="22" fill="#657e92"/>
+<text x="1048.3311799545495" y="245" fill="#657e92" font-size="17" font-weight="600" text-anchor="start">1,916.9</text>
+<rect x="850" y="270" width="260.0342122881766" height="22" fill="#657e92"/>
+<text x="1120.0342122881766" y="287" fill="#657e92" font-size="17" font-weight="600" text-anchor="start">2,646.7</text>
+<rect x="850" y="312" width="153.42688650031675" height="22" fill="#006e67"/>
+<text x="1013.4268865003168" y="329" fill="#006e67" font-size="17" font-weight="600" text-anchor="start">1,561.6</text>
+<rect x="850" y="354" width="192.36411100319265" height="22" fill="#657e92"/>
+<text x="1052.3641110031926" y="371" fill="#657e92" font-size="17" font-weight="600" text-anchor="start">1,957.9</text>
+<rect x="850" y="396" width="237.1950336503387" height="22" fill="#384e9e"/>
+<text x="1097.1950336503387" y="413" fill="#384e9e" font-size="17" font-weight="600" text-anchor="start">2,414.2</text>
+<rect x="850" y="438" width="274.8845739574367" height="22" fill="#657e92"/>
+<text x="1134.8845739574367" y="455" fill="#657e92" font-size="17" font-weight="600" text-anchor="start">2,797.8</text>
+<rect x="850" y="480" width="284.6055693785431" height="22" fill="#657e92"/>
+<text x="1144.6055693785431" y="497" fill="#657e92" font-size="17" font-weight="600" text-anchor="start">2,896.7</text>
+<rect x="850" y="522" width="159.219141401044" height="22" fill="#657e92"/>
+<text x="1019.219141401044" y="539" fill="#657e92" font-size="17" font-weight="600" text-anchor="start">1,620.6</text>
+<line x1="48" y1="610" x2="1354" y2="610" stroke="#d1dde5" stroke-width="1.4" />
+<text x="48" y="651" fill="#17324a" font-size="23" font-weight="700" text-anchor="start">B   批量双预检相对失败测试优先的累计节约</text>
+<text x="1354" y="650" fill="#536b7f" font-size="17" font-weight="400" text-anchor="end">正值表示批量双预检节时</text>
+<text x="48" y="692" fill="#536b7f" font-size="16" font-weight="400" text-anchor="start">来源</text>
+<text x="185" y="692" fill="#536b7f" font-size="16" font-weight="400" text-anchor="start">上限</text>
+<text x="1067" y="692" fill="#536b7f" font-size="16" font-weight="400" text-anchor="end">节约秒数</text>
+<text x="1350" y="692" fill="#536b7f" font-size="16" font-weight="400" text-anchor="end">配对 95% 区间（秒）</text>
+<line x1="342" y1="703" x2="342" y2="900" stroke="#536b7f" stroke-width="1" />
+<text x="342" y="926" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<line x1="538.6666666666666" y1="703" x2="538.6666666666666" y2="900" stroke="#d1dde5" stroke-width="1" />
+<text x="538.6666666666666" y="926" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">1,000</text>
+<line x1="735.3333333333333" y1="703" x2="735.3333333333333" y2="900" stroke="#d1dde5" stroke-width="1" />
+<text x="735.3333333333333" y="926" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">2,000</text>
+<line x1="932" y1="703" x2="932" y2="900" stroke="#d1dde5" stroke-width="1" />
+<text x="932" y="926" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">3,000</text>
+<text x="48" y="736" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">Qwen</text>
+<text x="185" y="736" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">前十</text>
+<line x1="445.55544542549" y1="730" x2="573.61729878622" y2="730" stroke="#006e67" stroke-width="3" />
+<line x1="445.55544542549" y1="723" x2="445.55544542549" y2="737" stroke="#006e67" stroke-width="2.4" />
+<line x1="573.61729878622" y1="723" x2="573.61729878622" y2="737" stroke="#006e67" stroke-width="2.4" />
+<circle cx="504.03769243549664" cy="730" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1067" y="736" fill="#006e67" font-size="18" font-weight="650" text-anchor="end">823.9</text>
+<text x="1350" y="736" fill="#536b7f" font-size="17" font-weight="400" text-anchor="end">[526.6, 1,177.7]</text>
+<text x="48" y="784" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">Qwen</text>
+<text x="185" y="784" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">不限条数</text>
+<line x1="669.33769085503" y1="778" x2="930.6794414807832" y2="778" stroke="#384e9e" stroke-width="3" />
+<line x1="669.33769085503" y1="771" x2="669.33769085503" y2="785" stroke="#384e9e" stroke-width="2.4" />
+<line x1="930.6794414807832" y1="771" x2="930.6794414807832" y2="785" stroke="#384e9e" stroke-width="2.4" />
+<circle cx="793.9357879526333" cy="778" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="1067" y="784" fill="#384e9e" font-size="18" font-weight="650" text-anchor="end">2,298.0</text>
+<text x="1350" y="784" fill="#536b7f" font-size="17" font-weight="400" text-anchor="end">[1,664.4, 2,993.3]</text>
+<text x="48" y="832" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">DeepSeek</text>
+<text x="185" y="832" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">前十</text>
+<line x1="464.9619312379433" y1="826" x2="554.4591741091966" y2="826" stroke="#006e67" stroke-width="3" />
+<line x1="464.9619312379433" y1="819" x2="464.9619312379433" y2="833" stroke="#006e67" stroke-width="2.4" />
+<line x1="554.4591741091966" y1="819" x2="554.4591741091966" y2="833" stroke="#006e67" stroke-width="2.4" />
+<circle cx="509.67839463448" cy="826" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1067" y="832" fill="#006e67" font-size="18" font-weight="650" text-anchor="end">852.6</text>
+<text x="1350" y="832" fill="#536b7f" font-size="17" font-weight="400" text-anchor="end">[625.2, 1,080.3]</text>
+<text x="48" y="880" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">DeepSeek</text>
+<text x="185" y="880" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">不限条数</text>
+<line x1="671.2420914876066" y1="874" x2="880.7337001805233" y2="874" stroke="#384e9e" stroke-width="3" />
+<line x1="671.2420914876066" y1="867" x2="671.2420914876066" y2="881" stroke="#384e9e" stroke-width="2.4" />
+<line x1="880.7337001805233" y1="867" x2="880.7337001805233" y2="881" stroke="#384e9e" stroke-width="2.4" />
+<circle cx="775.03819024467" cy="874" r="6" fill="#384e9e" stroke="#384e9e" stroke-width="2"/>
+<text x="1067" y="880" fill="#384e9e" font-size="18" font-weight="650" text-anchor="end">2,201.9</text>
+<text x="1350" y="880" fill="#536b7f" font-size="17" font-weight="400" text-anchor="end">[1,674.1, 2,739.3]</text>
+<line x1="48" y1="957" x2="1354" y2="957" stroke="#17324a" stroke-width="1.4" />
+<text x="48" y="996" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">第一个通过项返回后停止派发，保留已执行候选的清理、整批语法准备、原评分费用和超时记录。失败测试优先为 ASTOR 验证策略的适配。</text>
+<text x="48" y="1032" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">区间按项目分层，成对重抽缺陷 5,000 次。不限条数仍遇到首个通过项就停止。实际启停开销可能随运行环境变化。</text>
+</g></svg>
