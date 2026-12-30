@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="934" viewBox="0 0 1500 934" role="img" aria-labelledby="title desc"><title id="title">E35 开发候选的双预检与首轮覆盖</title><desc id="desc">E27 实测比较标准验证和双预检的整批时间。E35 回放比较既有轻量顺序与各组首项优先的等待，已知正确缺陷数保持不变。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="46" y="56" fill="#17324a" font-size="30" font-weight="700" text-anchor="start">双预检减少整批验证时间，首轮覆盖扩大早期修改范围</text>
+<text x="47" y="98" fill="#536b7f" font-size="18" font-weight="400" text-anchor="start">Defects4J   ·   四个开发项目   ·   同一批 70 个缺陷   ·   Qwen 1,509 条候选，DeepSeek 1,264 条</text>
+<line x1="46" y1="128" x2="1454" y2="128" stroke="#d1dde5" stroke-width="1" />
+<text x="47" y="177" fill="#17324a" font-size="22" font-weight="650" text-anchor="start">A    整批验证时间（秒）</text>
+<text x="47" y="213" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">E27  实测验证路径加原有评分费，固定轻量顺序</text>
+<text x="815" y="177" fill="#17324a" font-size="22" font-weight="650" text-anchor="start">B    各缺陷前十名包含的修改组数之和</text>
+<text x="815" y="213" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">E35  固定候选，按来源分别计算，所有候选保留</text>
+<line x1="199" y1="280" x2="199" y2="508" stroke="#d1dde5" stroke-width="1" />
+<text x="199" y="537" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<line x1="303.76190476190476" y1="280" x2="303.76190476190476" y2="508" stroke="#d1dde5" stroke-width="1" />
+<text x="303.76190476190476" y="537" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">2500</text>
+<line x1="408.5238095238095" y1="280" x2="408.5238095238095" y2="508" stroke="#d1dde5" stroke-width="1" />
+<text x="408.5238095238095" y="537" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">5000</text>
+<line x1="513.2857142857142" y1="280" x2="513.2857142857142" y2="508" stroke="#d1dde5" stroke-width="1" />
+<text x="513.2857142857142" y="537" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">7500</text>
+<line x1="618.047619047619" y1="280" x2="618.047619047619" y2="508" stroke="#d1dde5" stroke-width="1" />
+<text x="618.047619047619" y="537" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">10000</text>
+<line x1="965" y1="280" x2="965" y2="508" stroke="#d1dde5" stroke-width="1" />
+<text x="965" y="537" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">480</text>
+<line x1="1061.6666666666667" y1="280" x2="1061.6666666666667" y2="508" stroke="#d1dde5" stroke-width="1" />
+<text x="1061.6666666666667" y="537" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">520</text>
+<line x1="1158.3333333333333" y1="280" x2="1158.3333333333333" y2="508" stroke="#d1dde5" stroke-width="1" />
+<text x="1158.3333333333333" y="537" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">560</text>
+<line x1="1255" y1="280" x2="1255" y2="508" stroke="#d1dde5" stroke-width="1" />
+<text x="1255" y="537" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">600</text>
+<line x1="1351.6666666666667" y1="280" x2="1351.6666666666667" y2="508" stroke="#d1dde5" stroke-width="1" />
+<text x="1351.6666666666667" y="537" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">640</text>
+<rect x="200" y="242" width="24" height="13" fill="#384e9e"/>
+<text x="237" y="254" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">标准验证</text>
+<rect x="367" y="242" width="24" height="13" fill="#006e67"/>
+<text x="404" y="254" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">双预检</text>
+<circle cx="984" cy="248" r="6" fill="white" stroke="#384e9e" stroke-width="2"/>
+<text x="1000" y="254" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">轻量顺序</text>
+<circle cx="1162" cy="248" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1177" y="254" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">首轮覆盖</text>
+<text x="49" y="343" fill="#17324a" font-size="20" font-weight="600" text-anchor="start">Qwen</text>
+<rect x="199" y="306" width="427.2474988637588" height="24" fill="#384e9e"/>
+<text x="636.2474988637588" y="324" fill="#17324a" font-size="17" font-weight="600" text-anchor="start">10196</text>
+<rect x="199" y="344" width="289.2140052218845" height="24" fill="#006e67"/>
+<text x="498.2140052218845" y="362" fill="#17324a" font-size="17" font-weight="600" text-anchor="start">6902</text>
+<text x="815" y="343" fill="#17324a" font-size="20" font-weight="600" text-anchor="start">Qwen</text>
+<line x1="1160.75" y1="337" x2="1327.5" y2="337" stroke="#006e67" stroke-width="3" />
+<circle cx="1160.75" cy="337" r="6" fill="white" stroke="#384e9e" stroke-width="2"/>
+<circle cx="1327.5" cy="337" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1143.75" y="343" fill="#384e9e" font-size="18" font-weight="600" text-anchor="end">561</text>
+<text x="1344.5" y="343" fill="#006e67" font-size="18" font-weight="600" text-anchor="start">630</text>
+<text x="1244.125" y="317" fill="#006e67" font-size="17" font-weight="650" text-anchor="middle">+69 组</text>
+<text x="49" y="458" fill="#17324a" font-size="20" font-weight="600" text-anchor="start">DeepSeek</text>
+<rect x="199" y="421" width="286.0297136409022" height="24" fill="#384e9e"/>
+<text x="495.0297136409022" y="439" fill="#17324a" font-size="17" font-weight="600" text-anchor="start">6826</text>
+<rect x="199" y="459" width="149.07505927912314" height="24" fill="#006e67"/>
+<text x="358.07505927912314" y="477" fill="#17324a" font-size="17" font-weight="600" text-anchor="start">3557</text>
+<text x="815" y="458" fill="#17324a" font-size="20" font-weight="600" text-anchor="start">DeepSeek</text>
+<line x1="1105.1666666666667" y1="452" x2="1204.25" y2="452" stroke="#006e67" stroke-width="3" />
+<circle cx="1105.1666666666667" cy="452" r="6" fill="white" stroke="#384e9e" stroke-width="2"/>
+<circle cx="1204.25" cy="452" r="6" fill="#006e67" stroke="#006e67" stroke-width="2"/>
+<text x="1088.1666666666667" y="458" fill="#384e9e" font-size="18" font-weight="600" text-anchor="end">538</text>
+<text x="1221.25" y="458" fill="#006e67" font-size="18" font-weight="600" text-anchor="start">579</text>
+<text x="1154.7083333333335" y="432" fill="#006e67" font-size="17" font-weight="650" text-anchor="middle">+41 组</text>
+<line x1="760" y1="170" x2="760" y2="546" stroke="#d1dde5" stroke-width="1" />
+<line x1="46" y1="566" x2="1454" y2="566" stroke="#d1dde5" stroke-width="1" />
+<text x="47" y="609" fill="#17324a" font-size="22" font-weight="650" text-anchor="start">C    固定双预检路径，首次命中等待和覆盖如何变化</text>
+<text x="1446" y="609" fill="#536b7f" font-size="17" font-weight="400" text-anchor="end">等待按有目标的缺陷平均，预算为 600 秒</text>
+<text x="52" y="655" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">来源</text>
+<text x="319" y="655" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">首次命中目标</text>
+<text x="633" y="655" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">轻量实测（秒）</text>
+<text x="915" y="655" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">覆盖回放（秒）</text>
+<text x="1171" y="655" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">命中缺陷数</text>
+<text x="1361" y="655" fill="#536b7f" font-size="17" font-weight="400" text-anchor="middle">平均节约（秒）</text>
+<line x1="47" y1="671" x2="1452" y2="671" stroke="#d1dde5" stroke-width="1" />
+<rect x="47" y="675" width="1405" height="42" fill="#f2f6f8"/>
+<text x="52" y="702" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">Qwen</text>
+<text x="319" y="702" fill="#17324a" font-size="18" font-weight="450" text-anchor="middle">已知正确</text>
+<text x="633" y="702" fill="#17324a" font-size="18" font-weight="450" text-anchor="middle">29.3502</text>
+<text x="915" y="702" fill="#17324a" font-size="18" font-weight="450" text-anchor="middle">29.3503</text>
+<text x="1171" y="702" fill="#17324a" font-size="18" font-weight="450" text-anchor="middle">7 → 7</text>
+<text x="1361" y="702" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">−0.0001</text>
+<text x="52" y="745" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">DeepSeek</text>
+<text x="319" y="745" fill="#17324a" font-size="18" font-weight="450" text-anchor="middle">已知正确</text>
+<text x="633" y="745" fill="#17324a" font-size="18" font-weight="450" text-anchor="middle">30.5706</text>
+<text x="915" y="745" fill="#17324a" font-size="18" font-weight="450" text-anchor="middle">30.5708</text>
+<text x="1171" y="745" fill="#17324a" font-size="18" font-weight="450" text-anchor="middle">5 → 5</text>
+<text x="1361" y="745" fill="#17324a" font-size="18" font-weight="600" text-anchor="middle">−0.0002</text>
+<rect x="47" y="761" width="1405" height="42" fill="#f2f6f8"/>
+<text x="52" y="788" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">Qwen</text>
+<text x="319" y="788" fill="#17324a" font-size="18" font-weight="450" text-anchor="middle">全测通过</text>
+<text x="633" y="788" fill="#17324a" font-size="18" font-weight="450" text-anchor="middle">41.8424</text>
+<text x="915" y="788" fill="#17324a" font-size="18" font-weight="450" text-anchor="middle">41.6012</text>
+<text x="1171" y="788" fill="#17324a" font-size="18" font-weight="450" text-anchor="middle">16 → 16</text>
+<text x="1361" y="788" fill="#006e67" font-size="18" font-weight="600" text-anchor="middle">+0.2413</text>
+<text x="52" y="831" fill="#17324a" font-size="18" font-weight="600" text-anchor="start">DeepSeek</text>
+<text x="319" y="831" fill="#17324a" font-size="18" font-weight="450" text-anchor="middle">全测通过</text>
+<text x="633" y="831" fill="#17324a" font-size="18" font-weight="450" text-anchor="middle">39.0556</text>
+<text x="915" y="831" fill="#17324a" font-size="18" font-weight="450" text-anchor="middle">37.3827</text>
+<text x="1171" y="831" fill="#17324a" font-size="18" font-weight="450" text-anchor="middle">9 → 9</text>
+<text x="1361" y="831" fill="#006e67" font-size="18" font-weight="600" text-anchor="middle">+1.6730</text>
+<line x1="47" y1="852" x2="1453" y2="852" stroke="#d1dde5" stroke-width="1" />
+<text x="48" y="887" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">首轮覆盖沿用原候选的服务时间、清理时间及超时记录，另计分组和重排开销。两种来源各只有一个缺陷提前拿到通过测试的候选。</text>
+</g></svg>
