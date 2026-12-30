@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="920" viewBox="0 0 1640 920" role="img" aria-labelledby="title desc">
+<title id="title">同一个词元的两种结构信号</title>
+<desc id="desc">在合成 JSON 状态下，Qwen 有 38 个词元、DeepSeek 有 3 个词元通过严格核查，同一步就可能发生内部冲突与结束。只检查末字符分别漏标 540 和 131 个双方都可判定的有信号词元。</desc>
+<g font-family="Microsoft YaHei UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif">
+<rect x="0" y="0" width="1640" height="920" fill="#FFFFFF"/>
+<text x="48" y="65" font-size="36" font-weight="700" fill="#142E40" text-anchor="start">同一个词元能同时引发内部冲突和区域结束</text>
+<text x="48" y="112" font-size="21" font-weight="400" fill="#455C70" text-anchor="start">G307    分词器接口核查    /    J0 条件下 JSON 字符串刚开始，原区域无需与前后文配对    /    单位为词表条目</text>
+<rect x="48" y="142" width="1544" height="2" fill="#142E40"/>
+<text x="48" y="194" font-size="26" font-weight="700" fill="#142E40" text-anchor="start">A    同时出现两种信号的词元中，有多少通过了严格核查？</text>
+<text x="48" y="235" font-size="20" font-weight="400" fill="#455C70" text-anchor="start">要求冲突在结束引号前出现、外层对象可闭合、去除值首尾的回车和换行后内容一致，且离线检查确认冲突。</text>
+<text x="48" y="466" font-size="26" font-weight="700" fill="#142E40" text-anchor="start">B    完整词元已有信号，只读最后一个字符会漏掉多少？</text>
+<text x="48" y="506" font-size="20" font-weight="400" fill="#455C70" text-anchor="start">只计两种读法均能判断，且完整词元至少出现一种信号的条目。漏标指末字符没有发出任何信号。</text>
+<text x="48" y="292" font-size="22" font-weight="700" fill="#142E40" text-anchor="start">Qwen</text>
+<rect x="242" y="270" width="916" height="27" fill="#D6E0E5"/>
+<rect x="242" y="270" width="725.167" height="27" fill="#006F6B" id="qwen-strict"/>
+<text x="1205" y="293" font-size="22" font-weight="600" fill="#142E40" text-anchor="start">38 / 48  （79.17%）</text>
+<text x="48" y="563" font-size="22" font-weight="700" fill="#142E40" text-anchor="start">Qwen</text>
+<rect x="242" y="541" width="916" height="27" fill="#D6E0E5"/>
+<rect x="242" y="541" width="742.703" height="27" fill="#A64328" id="qwen-miss"/>
+<text x="1205" y="564" font-size="22" font-weight="600" fill="#142E40" text-anchor="start">540 / 666  （81.08%）</text>
+<text x="48" y="360" font-size="22" font-weight="700" fill="#142E40" text-anchor="start">DeepSeek</text>
+<rect x="242" y="338" width="916" height="27" fill="#D6E0E5"/>
+<rect x="242" y="338" width="687" height="27" fill="#006F6B" id="deepseek-strict"/>
+<text x="1205" y="361" font-size="22" font-weight="600" fill="#142E40" text-anchor="start">3 / 4  （75.00%）</text>
+<text x="48" y="631" font-size="22" font-weight="700" fill="#142E40" text-anchor="start">DeepSeek</text>
+<rect x="242" y="609" width="916" height="27" fill="#D6E0E5"/>
+<rect x="242" y="609" width="655.716" height="27" fill="#A64328" id="deepseek-miss"/>
+<text x="1205" y="632" font-size="22" font-weight="600" fill="#142E40" text-anchor="start">131 / 183  （71.58%）</text>
+<rect x="48" y="703" width="1544" height="2" fill="#142E40"/>
+<text x="48" y="756" font-size="25" font-weight="700" fill="#142E40" text-anchor="start">一次采样可能产生多个字符，两个事件也可能落在同一步。</text>
+<text x="48" y="810" font-size="20" font-weight="400" fill="#455C70" text-anchor="start">两幅图分别以同时触发两种信号的词元、双方都能判断的有信号词元为分母。回退数见配套数据表。</text>
+<text x="48" y="860" font-size="20" font-weight="400" fill="#455C70" text-anchor="start">检查两份实际词表，但前缀由人工构造。比例按词表条目计，不代表模型采样频率或修复成功率。</text>
+</g>
+</svg>
