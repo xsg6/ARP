@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1040" viewBox="0 0 1680 1040" role="img" aria-labelledby="title desc">
+<title id="title">提示外名称与编译失败、全测通过的关系</title><desc id="desc">没有括号配对信号且在两条路径均实际编译失败的候选中，出现提示外名称的比例为 Qwen 36.83%、DeepSeek 25.71%。如果筛掉整池中所有此类名称的候选，会失去 9 和 4 个全测通过项，两模型各少覆盖一个通过全测的缺陷。</desc>
+<g font-family="Microsoft YaHei UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif">
+<rect x="0" y="0" width="1680" height="1040" fill="#FFFFFF"/>
+<text x="50" y="66" font-size="40" font-weight="700" fill="#152E42" text-anchor="start">提示外名称与候选补丁的验证结果</text>
+<text x="1630" y="62" font-size="23" font-weight="600" fill="#476175" text-anchor="end">G316    /    Defects4J    ·    70 个开发缺陷</text>
+<text x="50" y="116" font-size="24" font-weight="400" fill="#476175" text-anchor="start">当替换片段中至少有一个 Java 标识符未出现在原提示或助手预填中，将候选记入 N 组。</text>
+<path d="M50 144 L1630 144" stroke="#152E42" stroke-width="2" fill="none"/>
+<text x="50" y="190" font-size="28" font-weight="700" fill="#152E42" text-anchor="start">A   没有括号配对信号且两条路径都实际编译失败的候选</text>
+<rect x="52" y="218" width="27" height="21" fill="#AD4726"/>
+<text x="92" y="238" font-size="22" font-weight="400" fill="#152E42" text-anchor="start">N   含提示外名称</text>
+<rect x="419" y="218" width="27" height="21" fill="#326788"/>
+<text x="459" y="238" font-size="22" font-weight="400" fill="#152E42" text-anchor="start">S0   名称均可在提示中找到</text>
+<rect x="944" y="218" width="27" height="21" fill="#F1C46A"/>
+<text x="984" y="238" font-size="22" font-weight="400" fill="#152E42" text-anchor="start">Z   不含名称</text>
+<rect x="1300" y="218" width="27" height="21" fill="#A9B9C7"/>
+<text x="1340" y="238" font-size="22" font-weight="400" fill="#152E42" text-anchor="start">U   无法判定</text>
+<path d="M324 298 L324 576" stroke="#476175" stroke-width="1.6" fill="none"/>
+<text x="324" y="606" font-size="20" font-weight="400" fill="#476175" text-anchor="middle">0%</text>
+<path d="M514 298 L514 576" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="514" y="606" font-size="20" font-weight="400" fill="#476175" text-anchor="middle">25%</text>
+<path d="M704 298 L704 576" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="704" y="606" font-size="20" font-weight="400" fill="#476175" text-anchor="middle">50%</text>
+<path d="M894 298 L894 576" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="894" y="606" font-size="20" font-weight="400" fill="#476175" text-anchor="middle">75%</text>
+<path d="M1084 298 L1084 576" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="1084" y="606" font-size="20" font-weight="400" fill="#476175" text-anchor="middle">100%</text>
+<text x="50" y="282" font-size="20" font-weight="600" fill="#476175" text-anchor="start">生成模型</text>
+<text x="230" y="282" font-size="20" font-weight="600" fill="#476175" text-anchor="middle">指标</text>
+<text x="1386" y="282" font-size="21" font-weight="600" fill="#476175" text-anchor="end">N 组 / 全部四组</text>
+<text x="1628" y="282" font-size="21" font-weight="600" fill="#AD4726" text-anchor="end">N 组占比</text>
+<text x="50" y="362" font-size="23" font-weight="700" fill="#152E42" text-anchor="start">Qwen</text>
+<rect id="share-0-0-0" x="324" y="304" width="279.89247311827955" height="42" fill="#AD4726"/>
+<rect id="share-0-0-1" x="603.8924731182796" y="304" width="439.24731182795705" height="42" fill="#326788"/>
+<rect id="share-0-0-2" x="1043.1397849462367" y="304" width="34.73118279569893" height="42" fill="#F1C46A"/>
+<rect id="share-0-0-3" x="1077.8709677419356" y="304" width="6.129032258064516" height="42" fill="#A9B9C7"/>
+<text x="230" y="334" font-size="22" font-weight="600" fill="#152E42" text-anchor="middle">数量（项）</text>
+<text x="1386" y="334" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">137 / 372</text>
+<text x="1628" y="334" font-size="24" font-weight="700" fill="#AD4726" text-anchor="end">36.83%</text>
+<rect id="share-0-1-0" x="324" y="366" width="280.74504174078373" height="42" fill="#AD4726"/>
+<rect id="share-0-1-1" x="604.7450417407838" y="366" width="438.2461097960528" height="42" fill="#326788"/>
+<rect id="share-0-1-2" x="1042.9911515368367" y="366" width="35.88316706695525" height="42" fill="#F1C46A"/>
+<rect id="share-0-1-3" x="1078.8743186037918" y="366" width="5.125681396208201" height="42" fill="#A9B9C7"/>
+<text x="230" y="396" font-size="22" font-weight="600" fill="#152E42" text-anchor="middle">耗时（秒）</text>
+<text x="1386" y="396" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">602.27 / 1630.41</text>
+<text x="1628" y="396" font-size="24" font-weight="700" fill="#AD4726" text-anchor="end">36.94%</text>
+<text x="50" y="515" font-size="23" font-weight="700" fill="#152E42" text-anchor="start">DeepSeek</text>
+<rect id="share-1-0-0" x="324" y="457" width="195.36050156739813" height="42" fill="#AD4726"/>
+<rect id="share-1-0-1" x="519.3605015673982" y="457" width="428.8401253918495" height="42" fill="#326788"/>
+<rect id="share-1-0-2" x="948.2006269592476" y="457" width="45.26645768025078" height="42" fill="#F1C46A"/>
+<rect id="share-1-0-3" x="993.4670846394985" y="457" width="90.53291536050156" height="42" fill="#A9B9C7"/>
+<text x="230" y="487" font-size="22" font-weight="600" fill="#152E42" text-anchor="middle">数量（项）</text>
+<text x="1386" y="487" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">82 / 319</text>
+<text x="1628" y="487" font-size="24" font-weight="700" fill="#AD4726" text-anchor="end">25.71%</text>
+<rect id="share-1-1-0" x="324" y="519" width="222.31127183257047" height="42" fill="#AD4726"/>
+<rect id="share-1-1-1" x="546.3112718325705" y="519" width="451.36834041963493" height="42" fill="#326788"/>
+<rect id="share-1-1-2" x="997.6796122522054" y="519" width="34.67560933991107" height="42" fill="#F1C46A"/>
+<rect id="share-1-1-3" x="1032.3552215921165" y="519" width="51.644778407883535" height="42" fill="#A9B9C7"/>
+<text x="230" y="549" font-size="22" font-weight="600" fill="#152E42" text-anchor="middle">耗时（秒）</text>
+<text x="1386" y="549" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">373.32 / 1276.26</text>
+<text x="1628" y="549" font-size="24" font-weight="700" fill="#AD4726" text-anchor="end">29.25%</text>
+<path d="M50 431 L1630 431" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<path d="M50 635 L1630 635" stroke="#152E42" stroke-width="2" fill="none"/>
+<text x="50" y="684" font-size="28" font-weight="700" fill="#152E42" text-anchor="start">B   若从全部历史候选中丢弃 N 组，哪些结果会受影响？</text>
+<rect x="50" y="711" width="1580" height="48" fill="#EDF3F6"/>
+<text x="64" y="744" font-size="22" font-weight="600" fill="#476175" text-anchor="start">生成模型</text>
+<text x="442" y="744" font-size="22" font-weight="600" fill="#476175" text-anchor="end">可编译（项）</text>
+<text x="703" y="744" font-size="22" font-weight="600" fill="#476175" text-anchor="end">全测通过（项）</text>
+<text x="967" y="744" font-size="22" font-weight="600" fill="#476175" text-anchor="end">参考匹配（项）</text>
+<text x="1278" y="744" font-size="22" font-weight="600" fill="#AD4726" text-anchor="end">有全测通过的缺陷</text>
+<text x="1611" y="744" font-size="22" font-weight="600" fill="#476175" text-anchor="end">有参考匹配的缺陷</text>
+<text x="64" y="799" font-size="23" font-weight="600" fill="#152E42" text-anchor="start">Qwen</text>
+<text x="442" y="799" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">359 → 330</text>
+<text x="703" y="799" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">83 → 74</text>
+<text x="967" y="799" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">12 → 12</text>
+<text x="1278" y="799" font-size="24" font-weight="700" fill="#AD4726" text-anchor="end">16 → 15</text>
+<text x="1611" y="799" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">7 → 7</text>
+<path d="M50 821 L1630 821" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="64" y="859" font-size="23" font-weight="600" fill="#152E42" text-anchor="start">DeepSeek</text>
+<text x="442" y="859" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">157 → 136</text>
+<text x="703" y="859" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">21 → 17</text>
+<text x="967" y="859" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">7 → 7</text>
+<text x="1278" y="859" font-size="24" font-weight="700" fill="#AD4726" text-anchor="end">9 → 8</text>
+<text x="1611" y="859" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">5 → 5</text>
+<path d="M50 881 L1630 881" stroke="#152E42" stroke-width="2" fill="none"/>
+<text x="50" y="927" font-size="21" font-weight="400" fill="#476175" text-anchor="start">A 图按模型分别计算。耗时为双预检流程中编译失败候选的逐项时间，含清理。整批语法预检和逐项间隔单独记录。</text>
+<text x="50" y="970" font-size="21" font-weight="400" fill="#476175" text-anchor="start">B 表中的箭头表示从原始池到保留 S0、Z、U 的结果。两组被移除的全测通过项均待判定正确性。</text>
+<text x="50" y="1012" font-size="21" font-weight="400" fill="#476175" text-anchor="start">提示未展示的名称也可以合法使用。图中比例描述既有候选与耗时分布，改变模型生成方式后的效果仍须实测。</text>
+</g>
+</svg>
