@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="920" viewBox="0 0 1640 920" role="img" aria-labelledby="title desc">
+<title id="title">两种增量解码的结果一致性</title>
+<desc id="desc">用相同前缀和新增 ID 比较两段解码再拼接、保留待续字节两种方法与分词器完整序列解码的差异。不同状态的结果分模型列示。</desc>
+<g font-family="Microsoft YaHei UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif">
+<rect x="0" y="0" width="1640" height="920" fill="#FFFFFF"/>
+<text x="48" y="64" font-size="36" font-weight="700" fill="#142E40" text-anchor="start">保留待续字节，能否还原分词器的完整输出？</text>
+<text x="48" y="111" font-size="21" font-weight="400" fill="#455C70" text-anchor="start">G309    分词接口对照    /    参照为实际包装器对完整序列的解码    /    数值为输出不一致的追加 ID 数</text>
+<rect x="48" y="139" width="1544" height="2" fill="#142E40"/>
+<rect x="49" y="170" width="16" height="16" fill="#A64328"/>
+<text x="79" y="185" font-size="20" font-weight="400" fill="#142E40" text-anchor="start">前缀和新增 ID 分两段解码再拼接</text>
+<rect x="547" y="170" width="16" height="16" fill="#006F6B"/>
+<text x="579" y="185" font-size="20" font-weight="400" fill="#142E40" text-anchor="start">保留待续字节后增量解码</text>
+<text x="1042" y="185" font-size="20" font-weight="400" fill="#455C70" text-anchor="start">同一行使用相同的前缀与追加 ID</text>
+<text x="50" y="250" font-size="26" font-weight="700" fill="#142E40" text-anchor="start">Qwen</text>
+<text x="235" y="248" font-size="20" font-weight="400" fill="#455C70" text-anchor="start">每个前缀检查 152,064 个 ID</text>
+<text x="788" y="248" font-size="19" font-weight="500" fill="#455C70" text-anchor="end">拼接 / 增量</text>
+<rect x="50" y="267" width="738" height="1" fill="#D6E0E5"/>
+<text x="50" y="308" font-size="20" font-weight="500" fill="#142E40" text-anchor="start">完整</text>
+<rect x="140" y="290" width="480" height="8" fill="#F4F8F9"/>
+<rect x="140" y="304" width="480" height="8" fill="#F4F8F9"/>
+<rect x="140" y="290" width="0" height="8" fill="#A64328" id="qwen-clean-direct"/>
+<rect x="140" y="304" width="0" height="8" fill="#006F6B" id="qwen-clean-stream"/>
+<text x="788" y="308" font-size="21" font-weight="600" fill="#142E40" text-anchor="end">0 / 0</text>
+<text x="50" y="358" font-size="20" font-weight="500" fill="#142E40" text-anchor="start">C3</text>
+<rect x="140" y="340" width="480" height="8" fill="#F4F8F9"/>
+<rect x="140" y="354" width="480" height="8" fill="#F4F8F9"/>
+<rect x="140" y="340" width="480" height="8" fill="#A64328" id="qwen-C3-direct"/>
+<rect x="140" y="354" width="0" height="8" fill="#006F6B" id="qwen-C3-stream"/>
+<text x="788" y="358" font-size="21" font-weight="600" fill="#142E40" text-anchor="end">180 / 0</text>
+<text x="50" y="408" font-size="20" font-weight="500" fill="#142E40" text-anchor="start">E0</text>
+<rect x="140" y="390" width="480" height="8" fill="#F4F8F9"/>
+<rect x="140" y="404" width="480" height="8" fill="#F4F8F9"/>
+<rect x="140" y="390" width="208" height="8" fill="#A64328" id="qwen-E0-direct"/>
+<rect x="140" y="404" width="0" height="8" fill="#006F6B" id="qwen-E0-stream"/>
+<text x="788" y="408" font-size="21" font-weight="600" fill="#142E40" text-anchor="end">78 / 0</text>
+<text x="50" y="458" font-size="20" font-weight="500" fill="#142E40" text-anchor="start">E1</text>
+<rect x="140" y="440" width="480" height="8" fill="#F4F8F9"/>
+<rect x="140" y="454" width="480" height="8" fill="#F4F8F9"/>
+<rect x="140" y="440" width="480" height="8" fill="#A64328" id="qwen-E1-direct"/>
+<rect x="140" y="454" width="0" height="8" fill="#006F6B" id="qwen-E1-stream"/>
+<text x="788" y="458" font-size="21" font-weight="600" fill="#142E40" text-anchor="end">180 / 0</text>
+<text x="50" y="508" font-size="20" font-weight="500" fill="#142E40" text-anchor="start">ED</text>
+<rect x="140" y="490" width="480" height="8" fill="#F4F8F9"/>
+<rect x="140" y="504" width="480" height="8" fill="#F4F8F9"/>
+<rect x="140" y="490" width="272" height="8" fill="#A64328" id="qwen-ED-direct"/>
+<rect x="140" y="504" width="0" height="8" fill="#006F6B" id="qwen-ED-stream"/>
+<text x="788" y="508" font-size="21" font-weight="600" fill="#142E40" text-anchor="end">102 / 0</text>
+<text x="50" y="558" font-size="20" font-weight="500" fill="#142E40" text-anchor="start">F0</text>
+<rect x="140" y="540" width="480" height="8" fill="#F4F8F9"/>
+<rect x="140" y="554" width="480" height="8" fill="#F4F8F9"/>
+<rect x="140" y="540" width="346.667" height="8" fill="#A64328" id="qwen-F0-direct"/>
+<rect x="140" y="554" width="0" height="8" fill="#006F6B" id="qwen-F0-stream"/>
+<text x="788" y="558" font-size="21" font-weight="600" fill="#142E40" text-anchor="end">130 / 0</text>
+<text x="50" y="608" font-size="20" font-weight="500" fill="#142E40" text-anchor="start">F1</text>
+<rect x="140" y="590" width="480" height="8" fill="#F4F8F9"/>
+<rect x="140" y="604" width="480" height="8" fill="#F4F8F9"/>
+<rect x="140" y="590" width="480" height="8" fill="#A64328" id="qwen-F1-direct"/>
+<rect x="140" y="604" width="0" height="8" fill="#006F6B" id="qwen-F1-stream"/>
+<text x="788" y="608" font-size="21" font-weight="600" fill="#142E40" text-anchor="end">180 / 0</text>
+<text x="50" y="658" font-size="20" font-weight="500" fill="#142E40" text-anchor="start">F4</text>
+<rect x="140" y="640" width="480" height="8" fill="#F4F8F9"/>
+<rect x="140" y="654" width="480" height="8" fill="#F4F8F9"/>
+<rect x="140" y="640" width="133.333" height="8" fill="#A64328" id="qwen-F4-direct"/>
+<rect x="140" y="654" width="0" height="8" fill="#006F6B" id="qwen-F4-stream"/>
+<text x="788" y="658" font-size="21" font-weight="600" fill="#142E40" text-anchor="end">50 / 0</text>
+<rect x="140" y="684" width="480" height="1" fill="#455C70"/>
+<text x="140" y="711" font-size="16" font-weight="400" fill="#455C70" text-anchor="middle">0</text>
+<text x="380" y="711" font-size="16" font-weight="400" fill="#455C70" text-anchor="middle">90</text>
+<text x="620" y="711" font-size="16" font-weight="400" fill="#455C70" text-anchor="middle">180</text>
+<text x="843" y="250" font-size="26" font-weight="700" fill="#142E40" text-anchor="start">DeepSeek</text>
+<text x="1028" y="248" font-size="20" font-weight="400" fill="#455C70" text-anchor="start">每个前缀检查 32,256 个 ID</text>
+<text x="1581" y="248" font-size="19" font-weight="500" fill="#455C70" text-anchor="end">拼接 / 增量</text>
+<rect x="843" y="267" width="738" height="1" fill="#D6E0E5"/>
+<text x="843" y="308" font-size="20" font-weight="500" fill="#142E40" text-anchor="start">完整</text>
+<rect x="933" y="290" width="480" height="8" fill="#F4F8F9"/>
+<rect x="933" y="304" width="480" height="8" fill="#F4F8F9"/>
+<rect x="933" y="290" width="0" height="8" fill="#A64328" id="deepseek-clean-direct"/>
+<rect x="933" y="304" width="0" height="8" fill="#006F6B" id="deepseek-clean-stream"/>
+<text x="1581" y="308" font-size="21" font-weight="600" fill="#142E40" text-anchor="end">0 / 0</text>
+<text x="843" y="358" font-size="20" font-weight="500" fill="#142E40" text-anchor="start">C3</text>
+<rect x="933" y="340" width="480" height="8" fill="#F4F8F9"/>
+<rect x="933" y="354" width="480" height="8" fill="#F4F8F9"/>
+<rect x="933" y="340" width="189.333" height="8" fill="#A64328" id="deepseek-C3-direct"/>
+<rect x="933" y="354" width="0" height="8" fill="#006F6B" id="deepseek-C3-stream"/>
+<text x="1581" y="358" font-size="21" font-weight="600" fill="#142E40" text-anchor="end">71 / 0</text>
+<text x="843" y="408" font-size="20" font-weight="500" fill="#142E40" text-anchor="start">E0</text>
+<rect x="933" y="390" width="480" height="8" fill="#F4F8F9"/>
+<rect x="933" y="404" width="480" height="8" fill="#F4F8F9"/>
+<rect x="933" y="390" width="98.667" height="8" fill="#A64328" id="deepseek-E0-direct"/>
+<rect x="933" y="404" width="0" height="8" fill="#006F6B" id="deepseek-E0-stream"/>
+<text x="1581" y="408" font-size="21" font-weight="600" fill="#142E40" text-anchor="end">37 / 0</text>
+<text x="843" y="458" font-size="20" font-weight="500" fill="#142E40" text-anchor="start">E1</text>
+<rect x="933" y="440" width="480" height="8" fill="#F4F8F9"/>
+<rect x="933" y="454" width="480" height="8" fill="#F4F8F9"/>
+<rect x="933" y="440" width="189.333" height="8" fill="#A64328" id="deepseek-E1-direct"/>
+<rect x="933" y="454" width="0" height="8" fill="#006F6B" id="deepseek-E1-stream"/>
+<text x="1581" y="458" font-size="21" font-weight="600" fill="#142E40" text-anchor="end">71 / 0</text>
+<text x="843" y="508" font-size="20" font-weight="500" fill="#142E40" text-anchor="start">ED</text>
+<rect x="933" y="490" width="480" height="8" fill="#F4F8F9"/>
+<rect x="933" y="504" width="480" height="8" fill="#F4F8F9"/>
+<rect x="933" y="490" width="90.667" height="8" fill="#A64328" id="deepseek-ED-direct"/>
+<rect x="933" y="504" width="0" height="8" fill="#006F6B" id="deepseek-ED-stream"/>
+<text x="1581" y="508" font-size="21" font-weight="600" fill="#142E40" text-anchor="end">34 / 0</text>
+<text x="843" y="558" font-size="20" font-weight="500" fill="#142E40" text-anchor="start">F0</text>
+<rect x="933" y="540" width="480" height="8" fill="#F4F8F9"/>
+<rect x="933" y="554" width="480" height="8" fill="#F4F8F9"/>
+<rect x="933" y="540" width="141.333" height="8" fill="#A64328" id="deepseek-F0-direct"/>
+<rect x="933" y="554" width="0" height="8" fill="#006F6B" id="deepseek-F0-stream"/>
+<text x="1581" y="558" font-size="21" font-weight="600" fill="#142E40" text-anchor="end">53 / 0</text>
+<text x="843" y="608" font-size="20" font-weight="500" fill="#142E40" text-anchor="start">F1</text>
+<rect x="933" y="590" width="480" height="8" fill="#F4F8F9"/>
+<rect x="933" y="604" width="480" height="8" fill="#F4F8F9"/>
+<rect x="933" y="590" width="189.333" height="8" fill="#A64328" id="deepseek-F1-direct"/>
+<rect x="933" y="604" width="0" height="8" fill="#006F6B" id="deepseek-F1-stream"/>
+<text x="1581" y="608" font-size="21" font-weight="600" fill="#142E40" text-anchor="end">71 / 0</text>
+<text x="843" y="658" font-size="20" font-weight="500" fill="#142E40" text-anchor="start">F4</text>
+<rect x="933" y="640" width="480" height="8" fill="#F4F8F9"/>
+<rect x="933" y="654" width="480" height="8" fill="#F4F8F9"/>
+<rect x="933" y="640" width="48" height="8" fill="#A64328" id="deepseek-F4-direct"/>
+<rect x="933" y="654" width="0" height="8" fill="#006F6B" id="deepseek-F4-stream"/>
+<text x="1581" y="658" font-size="21" font-weight="600" fill="#142E40" text-anchor="end">18 / 0</text>
+<rect x="933" y="684" width="480" height="1" fill="#455C70"/>
+<text x="933" y="711" font-size="16" font-weight="400" fill="#455C70" text-anchor="middle">0</text>
+<text x="1173" y="711" font-size="16" font-weight="400" fill="#455C70" text-anchor="middle">90</text>
+<text x="1413" y="711" font-size="16" font-weight="400" fill="#455C70" text-anchor="middle">180</text>
+<rect x="48" y="749" width="1544" height="1" fill="#142E40"/>
+<text x="48" y="798" font-size="21" font-weight="500" fill="#142E40" text-anchor="start">“完整”含一个汉字和一个实际的替换字符。其余七行分别以所列十六进制字节开头，等待后续字节。</text>
+<text x="48" y="850" font-size="20" font-weight="400" fill="#455C70" text-anchor="start">每行遍历相应配置中的全部位置。各行复用同一词表。图中次数没有按模型概率加权，不能反映生成补丁的成功率。</text>
+</g>
+</svg>
