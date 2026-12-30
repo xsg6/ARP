@@ -1,0 +1,491 @@
+{
+  "scope": "C3-09 G297. Repository and base identities only. All Java source records retained. No task outcome, implementation or independent sample.",
+  "sources": {
+    "M": "ByteDance-Seed/Multi-SWE-bench",
+    "S": "SWE-bench/SWE-bench_Multilingual"
+  },
+  "key": {
+    "unit": "[repositories, source records]",
+    "D": "Defects4J original slugs",
+    "G": "GitBug-Java original slugs",
+    "N": "Bears current branch prefixes",
+    "O": "Bears 2019 branch prefixes",
+    "B": "Bears either version",
+    "prior": "union of D, G and B",
+    "except": "no name match in D, G, B",
+    "d_first": "D",
+    "g_next": "G minus D",
+    "b_last": "B minus D and G",
+    "shared_source": "same repository name in M and S",
+    "repo": "[records, usable identifiers, D, G, N, O, shared_source]",
+    "ordinal": "repository and number component",
+    "revision": "repository and full base commit",
+    "cross_key": "[shared keys, M rows, S rows, row pairs] per ordinal or revision, separately",
+    "projects": "[shared repository names, union of repository names]",
+    "nonsame_prior_repos": "distinct names with no match against the old rosters",
+    "pin": "Git blob SHA-1 for ordinary files or SHA-256 for LFS",
+    "wall_s": "single-file transfer, digest check and projection in seconds. Not validation time."
+  },
+  "M": {
+    "counts": {
+      "B": [
+        1,
+        42
+      ],
+      "D": [
+        5,
+        76
+      ],
+      "G": [
+        0,
+        0
+      ],
+      "N": [
+        1,
+        42
+      ],
+      "O": [
+        1,
+        42
+      ],
+      "b_last": [
+        0,
+        0
+      ],
+      "d_first": [
+        5,
+        76
+      ],
+      "except": [
+        4,
+        52
+      ],
+      "g_next": [
+        0,
+        0
+      ],
+      "prior": [
+        5,
+        76
+      ],
+      "shared_source": [
+        1,
+        5
+      ]
+    },
+    "ordinal": {
+      "excess": 0,
+      "repeated_keys": 0,
+      "repeated_rows": 0,
+      "rows": 128,
+      "unique": 128
+    },
+    "repo": {
+      "alibaba/fastjson2": [
+        6,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "apache/dubbo": [
+        3,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "elastic/logstash": [
+        38,
+        38,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fasterxml/jackson-core": [
+        18,
+        18,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fasterxml/jackson-databind": [
+        42,
+        42,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "fasterxml/jackson-dataformat-xml": [
+        5,
+        5,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "google/gson": [
+        5,
+        5,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "googlecontainertools/jib": [
+        5,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mockito/mockito": [
+        6,
+        6,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "revision": {
+      "excess": 1,
+      "repeated_keys": 1,
+      "repeated_rows": 2,
+      "rows": 128,
+      "unique": 127
+    },
+    "total": {
+      "flagged": 0,
+      "largest": 42,
+      "no_number": 0,
+      "no_repo": 0,
+      "no_revision": 0,
+      "repos": 9,
+      "rows": 128,
+      "usable": 128
+    }
+  },
+  "S": {
+    "counts": {
+      "B": [
+        0,
+        0
+      ],
+      "D": [
+        1,
+        9
+      ],
+      "G": [
+        0,
+        0
+      ],
+      "N": [
+        0,
+        0
+      ],
+      "O": [
+        0,
+        0
+      ],
+      "b_last": [
+        0,
+        0
+      ],
+      "d_first": [
+        1,
+        9
+      ],
+      "except": [
+        5,
+        34
+      ],
+      "g_next": [
+        0,
+        0
+      ],
+      "prior": [
+        1,
+        9
+      ],
+      "shared_source": [
+        1,
+        9
+      ]
+    },
+    "ordinal": {
+      "excess": 0,
+      "repeated_keys": 0,
+      "repeated_rows": 0,
+      "rows": 43,
+      "unique": 43
+    },
+    "repo": {
+      "apache/druid": [
+        5,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "apache/lucene": [
+        9,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "google/gson": [
+        9,
+        9,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "javaparser/javaparser": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "projectlombok/lombok": [
+        17,
+        17,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reactivex/rxjava": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "revision": {
+      "excess": 0,
+      "repeated_keys": 0,
+      "repeated_rows": 0,
+      "rows": 43,
+      "unique": 43
+    },
+    "total": {
+      "flagged": 0,
+      "largest": 17,
+      "no_number": 0,
+      "no_repo": 0,
+      "no_revision": 0,
+      "repos": 6,
+      "rows": 43,
+      "usable": 43
+    }
+  },
+  "cross": {
+    "nonsame_prior_repos": 9,
+    "ordinal": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "projects": [
+      1,
+      14
+    ],
+    "revision": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "verified": {
+    "acquisition": [
+      "56ff018c04a38e27ada1e9d0a6d5839a51f88f0d",
+      "846e647b9f33c0b51b739d005d13d85493c9af09"
+    ],
+    "declared": {
+      "apache/druid": 5,
+      "apache/lucene": 9,
+      "google/gson": 9,
+      "javaparser/javaparser": 2,
+      "projectlombok/lombok": 17,
+      "reactivex/rxjava": 1
+    },
+    "direct_equals_sql": true,
+    "files": [
+      {
+        "blank": 0,
+        "count": 6,
+        "issues": {},
+        "java": 6,
+        "other": 0,
+        "path": "java/alibaba__fastjson2_dataset.jsonl",
+        "pin": "3e78ea23da0229cd37878334ba28d91915e3f0e0",
+        "sha256": "7e02214eba338dcfb41c961f15cec28d299dda5c74836794463ae70a3c0832a4",
+        "size": 3658853,
+        "unknown": 0,
+        "wall_s": 2.1
+      },
+      {
+        "blank": 0,
+        "count": 3,
+        "issues": {},
+        "java": 3,
+        "other": 0,
+        "path": "java/apache__dubbo_dataset.jsonl",
+        "pin": "ea813f36abeaf1e8fc99490ef0986c3cbee7a974",
+        "sha256": "a12c85a7232a449cfd4f9ef93bb475a3b2193c2c0d53cd0802942259d0d3ccd6",
+        "size": 376821,
+        "unknown": 0,
+        "wall_s": 1.474
+      },
+      {
+        "blank": 0,
+        "count": 38,
+        "issues": {},
+        "java": 38,
+        "other": 0,
+        "path": "java/elastic__logstash_dataset.jsonl",
+        "pin": "e3bd997cdedacc450f9c079bcdd81f287c7260f27f211fd8de7bf63af3d09e98",
+        "sha256": "e3bd997cdedacc450f9c079bcdd81f287c7260f27f211fd8de7bf63af3d09e98",
+        "size": 12174447,
+        "unknown": 0,
+        "wall_s": 3.045
+      },
+      {
+        "blank": 0,
+        "count": 18,
+        "issues": {},
+        "java": 18,
+        "other": 0,
+        "path": "java/fasterxml__jackson-core_dataset.jsonl",
+        "pin": "7a37489c45c90c7450afb7f1effc80ec111ce5c6",
+        "sha256": "21f1f1350dcaf687840f6cf0dce4198c7958cc66cd6ab6722a0dd3a18860147e",
+        "size": 967999,
+        "unknown": 0,
+        "wall_s": 1.62
+      },
+      {
+        "blank": 0,
+        "count": 42,
+        "issues": {},
+        "java": 42,
+        "other": 0,
+        "path": "java/fasterxml__jackson-databind_dataset.jsonl",
+        "pin": "b4061772e8d6dc8eda9e76d7976af88f02f5cf7e",
+        "sha256": "60911e77fe7d581d09edde04cb329f894984e4bfefa2101360cc4ff11ebb6f55",
+        "size": 8412746,
+        "unknown": 0,
+        "wall_s": 3.15
+      },
+      {
+        "blank": 0,
+        "count": 5,
+        "issues": {},
+        "java": 5,
+        "other": 0,
+        "path": "java/fasterxml__jackson-dataformat-xml_dataset.jsonl",
+        "pin": "68f4528317296eee59a5d0d75a859bcc54a0a48b",
+        "sha256": "a5690cb59b2c8d244139bae8a6f99937df9aebc320bbaf9cbf8505f02c025ea9",
+        "size": 279932,
+        "unknown": 0,
+        "wall_s": 1.542
+      },
+      {
+        "blank": 0,
+        "count": 5,
+        "issues": {},
+        "java": 5,
+        "other": 0,
+        "path": "java/google__gson_dataset.jsonl",
+        "pin": "8683ce6d91b7d916f799bfe1d9a4a40d19f31970",
+        "sha256": "fc4e6547d8ccd761719c68dc09053b9e10ba9aca8db97b4b565dbf88c83473f6",
+        "size": 122857,
+        "unknown": 0,
+        "wall_s": 1.279
+      },
+      {
+        "blank": 0,
+        "count": 5,
+        "issues": {},
+        "java": 5,
+        "other": 0,
+        "path": "java/googlecontainertools__jib_dataset.jsonl",
+        "pin": "cc01812133fad16d7bf6a137cd493a6bebc43681",
+        "sha256": "ca2b733714ff2886cc3a47df8ff50cadf74bc7afcf9bfce16ec96c666e9362f3",
+        "size": 135084,
+        "unknown": 0,
+        "wall_s": 1.199
+      },
+      {
+        "blank": 0,
+        "count": 6,
+        "issues": {},
+        "java": 6,
+        "other": 0,
+        "path": "java/mockito__mockito_dataset.jsonl",
+        "pin": "3e7c689c8192b194a264cc3bb554d9716623a88a",
+        "sha256": "ba9658d470f9365c764342cb41af899db0ab616c18887498e8db038bea7669bf",
+        "size": 255347,
+        "unknown": 0,
+        "wall_s": 1.308
+      },
+      {
+        "blank": 0,
+        "count": 300,
+        "issues": {},
+        "java": 43,
+        "other": 257,
+        "path": "data/test-00000-of-00001.parquet",
+        "pin": "92abca7cb527b41a9f66d03a26ce441ff7319e3a49f985998fd56be4bb9b08b2",
+        "sha256": "92abca7cb527b41a9f66d03a26ce441ff7319e3a49f985998fd56be4bb9b08b2",
+        "size": 1875846,
+        "unknown": 0,
+        "wall_s": 2.034
+      }
+    ],
+    "independent_added": 0,
+    "java_source_matches": true,
+    "multi_source_matches": true,
+    "plan": "be984bee35e45941121936f927bf7403a3ed84beab888ce68e3bfda3c0ffcfa6",
+    "prior": [
+      17,
+      55,
+      39,
+      72
+    ],
+    "projection": true,
+    "spec": "ecf535d8d10e434812a6e7ab75315ac0930ad9d8",
+    "study": "G297"
+  }
+}
