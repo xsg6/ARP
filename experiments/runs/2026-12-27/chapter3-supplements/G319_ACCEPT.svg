@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1130" viewBox="0 0 1680 1130" role="img" aria-labelledby="title desc">
+<title id="title">原解析得到的修改与严格 JSON 外层要求</title><desc id="desc">上图按生成尝试比较两个条件，下表按缺陷和修改内容去重，统计严格筛选后依然可由其他尝试提供的候选。两模型分列。</desc>
+<g font-family="Microsoft YaHei UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif">
+<rect x="0" y="0" width="1680" height="1130" fill="#FFFFFF"/>
+<text x="50" y="65" font-size="38" font-weight="700" fill="#152E42" text-anchor="start">如果对原解析结果再加一道严格的 JSON 格式检查</text>
+<text x="1630" y="64" font-size="22" font-weight="600" fill="#476175" text-anchor="end">G319    /    Defects4J    ·    开发组</text>
+<text x="50" y="113" font-size="23" font-weight="400" fill="#476175" text-anchor="start">原开发组共有 70 个缺陷。只看 JSON 输出，先逐次核对格式与修改，再按同一模型、同一缺陷的实际替换内容去重。</text>
+<path d="M50 143 L1630 143" stroke="#152E42" stroke-width="2" fill="none"/>
+<text x="50" y="191" font-size="28" font-weight="700" fill="#152E42" text-anchor="start">A    两种要求会接受哪些输出？</text>
+<text x="1628" y="190" font-size="22" font-weight="400" fill="#476175" text-anchor="end">单位为生成次数</text>
+<text x="50" y="248" font-size="27" font-weight="700" fill="#152E42" text-anchor="start">Qwen</text>
+<text x="803" y="248" font-size="22" font-weight="500" fill="#476175" text-anchor="end">1650 次  /  33 个缺陷</text>
+<path d="M50 265 L804 265" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="416" y="305" font-size="22" font-weight="600" fill="#476175" text-anchor="middle">外层完成</text>
+<text x="676" y="305" font-size="22" font-weight="600" fill="#476175" text-anchor="middle">未完成或判错</text>
+<rect id="cell-0-0" x="289" y="322" width="254" height="70" fill="#D9E8F2"/>
+<text x="416" y="369" font-size="33" font-weight="700" fill="#152E42" text-anchor="middle">1126</text>
+<rect id="cell-0-1" x="549" y="322" width="254" height="70" fill="#F8E1D5"/>
+<text x="676" y="369" font-size="33" font-weight="700" fill="#98452B" text-anchor="middle">0</text>
+<rect id="cell-0-2" x="289" y="398" width="254" height="70" fill="#F8E1D5"/>
+<text x="416" y="445" font-size="33" font-weight="700" fill="#98452B" text-anchor="middle">64</text>
+<rect id="cell-0-3" x="549" y="398" width="254" height="70" fill="#EDF1F4"/>
+<text x="676" y="445" font-size="33" font-weight="700" fill="#152E42" text-anchor="middle">460</text>
+<text x="57" y="366" font-size="23" font-weight="600" fill="#152E42" text-anchor="start">原解析得到修改</text>
+<text x="57" y="442" font-size="23" font-weight="600" fill="#152E42" text-anchor="start">原解析未得到修改</text>
+<text x="870" y="248" font-size="27" font-weight="700" fill="#152E42" text-anchor="start">DeepSeek</text>
+<text x="1623" y="248" font-size="22" font-weight="500" fill="#476175" text-anchor="end">1500 次  /  30 个缺陷</text>
+<path d="M870 265 L1624 265" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="1236" y="305" font-size="22" font-weight="600" fill="#476175" text-anchor="middle">外层完成</text>
+<text x="1496" y="305" font-size="22" font-weight="600" fill="#476175" text-anchor="middle">未完成或判错</text>
+<rect id="cell-1-0" x="1109" y="322" width="254" height="70" fill="#D9E8F2"/>
+<text x="1236" y="369" font-size="33" font-weight="700" fill="#152E42" text-anchor="middle">700</text>
+<rect id="cell-1-1" x="1369" y="322" width="254" height="70" fill="#F8E1D5"/>
+<text x="1496" y="369" font-size="33" font-weight="700" fill="#98452B" text-anchor="middle">20</text>
+<rect id="cell-1-2" x="1109" y="398" width="254" height="70" fill="#F8E1D5"/>
+<text x="1236" y="445" font-size="33" font-weight="700" fill="#98452B" text-anchor="middle">35</text>
+<rect id="cell-1-3" x="1369" y="398" width="254" height="70" fill="#EDF1F4"/>
+<text x="1496" y="445" font-size="33" font-weight="700" fill="#152E42" text-anchor="middle">745</text>
+<text x="877" y="366" font-size="23" font-weight="600" fill="#152E42" text-anchor="start">原解析得到修改</text>
+<text x="877" y="442" font-size="23" font-weight="600" fill="#152E42" text-anchor="start">原解析未得到修改</text>
+<path d="M839 222 L839 478" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="50" y="514" font-size="22" font-weight="400" fill="#476175" text-anchor="start">橙色格表示两种判断不同。右上格是原解析已有修改、外层却未完成或判错的记录。</text>
+<path d="M50 545 L1630 545" stroke="#D2DBE3" stroke-width="2" fill="none"/>
+<text x="50" y="594" font-size="28" font-weight="700" fill="#152E42" text-anchor="start">B    不同尝试能否保留同一个候选？</text>
+<text x="1630" y="592" font-size="22" font-weight="400" fill="#476175" text-anchor="end">同一候选只计一次</text>
+<text x="62" y="653" font-size="22" font-weight="600" fill="#476175" text-anchor="start">模型</text>
+<text x="246" y="653" font-size="22" font-weight="600" fill="#476175" text-anchor="start">候选来源</text>
+<text x="646" y="653" font-size="22" font-weight="600" fill="#476175" text-anchor="end">去重候选</text>
+<text x="820" y="653" font-size="22" font-weight="600" fill="#476175" text-anchor="end">可编译</text>
+<text x="999" y="653" font-size="22" font-weight="600" fill="#476175" text-anchor="end">通过全测</text>
+<text x="1177" y="653" font-size="22" font-weight="600" fill="#476175" text-anchor="end">参考匹配</text>
+<text x="1403" y="653" font-size="22" font-weight="600" fill="#476175" text-anchor="end">可编译缺陷</text>
+<text x="1611" y="653" font-size="22" font-weight="600" fill="#476175" text-anchor="end">匹配缺陷</text>
+<path d="M50 672 L1630 672" stroke="#152E42" stroke-width="1" fill="none"/>
+<text x="62" y="711" font-size="23" font-weight="700" fill="#152E42" text-anchor="start">Qwen</text>
+<text x="246" y="711" font-size="22" font-weight="600" fill="#152E42" text-anchor="start">原解析得到的全部候选</text>
+<text x="646" y="711" font-size="24" font-weight="600" fill="#152E42" text-anchor="end">862</text>
+<text x="820" y="711" font-size="24" font-weight="600" fill="#152E42" text-anchor="end">111</text>
+<text x="999" y="711" font-size="24" font-weight="600" fill="#152E42" text-anchor="end">17</text>
+<text x="1177" y="711" font-size="24" font-weight="600" fill="#152E42" text-anchor="end">0</text>
+<text x="1403" y="711" font-size="24" font-weight="600" fill="#152E42" text-anchor="end">17</text>
+<text x="1611" y="711" font-size="24" font-weight="600" fill="#152E42" text-anchor="end">0</text>
+<rect x="50" y="728" width="1580" height="46" fill="#F1F6F9"/>
+<text x="246" y="760" font-size="22" font-weight="400" fill="#152E42" text-anchor="start">两类输出都能提供</text>
+<text x="646" y="760" font-size="24" font-weight="600" fill="#152E42" text-anchor="end">0</text>
+<text x="820" y="760" font-size="24" font-weight="600" fill="#152E42" text-anchor="end">0</text>
+<text x="999" y="760" font-size="24" font-weight="600" fill="#152E42" text-anchor="end">0</text>
+<text x="1177" y="760" font-size="24" font-weight="600" fill="#152E42" text-anchor="end">0</text>
+<text x="1403" y="760" font-size="24" font-weight="600" fill="#152E42" text-anchor="end">0</text>
+<text x="1611" y="760" font-size="24" font-weight="600" fill="#152E42" text-anchor="end">0</text>
+<rect x="50" y="777" width="1580" height="46" fill="#FCF0EA"/>
+<text x="246" y="809" font-size="22" font-weight="400" fill="#98452B" text-anchor="start">仅不合格输出能提供</text>
+<text x="646" y="809" font-size="24" font-weight="600" fill="#98452B" text-anchor="end">0</text>
+<text x="820" y="809" font-size="24" font-weight="600" fill="#98452B" text-anchor="end">0</text>
+<text x="999" y="809" font-size="24" font-weight="600" fill="#98452B" text-anchor="end">0</text>
+<text x="1177" y="809" font-size="24" font-weight="600" fill="#98452B" text-anchor="end">0</text>
+<text x="1403" y="809" font-size="24" font-weight="600" fill="#98452B" text-anchor="end">0</text>
+<text x="1611" y="809" font-size="24" font-weight="600" fill="#98452B" text-anchor="end">0</text>
+<path d="M50 832 L1630 832" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="62" y="868" font-size="23" font-weight="700" fill="#152E42" text-anchor="start">DeepSeek</text>
+<text x="246" y="868" font-size="22" font-weight="600" fill="#152E42" text-anchor="start">原解析得到的全部候选</text>
+<text x="646" y="868" font-size="24" font-weight="600" fill="#152E42" text-anchor="end">602</text>
+<text x="820" y="868" font-size="24" font-weight="600" fill="#152E42" text-anchor="end">22</text>
+<text x="999" y="868" font-size="24" font-weight="600" fill="#152E42" text-anchor="end">0</text>
+<text x="1177" y="868" font-size="24" font-weight="600" fill="#152E42" text-anchor="end">0</text>
+<text x="1403" y="868" font-size="24" font-weight="600" fill="#152E42" text-anchor="end">7</text>
+<text x="1611" y="868" font-size="24" font-weight="600" fill="#152E42" text-anchor="end">0</text>
+<rect x="50" y="885" width="1580" height="46" fill="#F1F6F9"/>
+<text x="246" y="917" font-size="22" font-weight="400" fill="#152E42" text-anchor="start">两类输出都能提供</text>
+<text x="646" y="917" font-size="24" font-weight="600" fill="#152E42" text-anchor="end">2</text>
+<text x="820" y="917" font-size="24" font-weight="600" fill="#152E42" text-anchor="end">0</text>
+<text x="999" y="917" font-size="24" font-weight="600" fill="#152E42" text-anchor="end">0</text>
+<text x="1177" y="917" font-size="24" font-weight="600" fill="#152E42" text-anchor="end">0</text>
+<text x="1403" y="917" font-size="24" font-weight="600" fill="#152E42" text-anchor="end">0</text>
+<text x="1611" y="917" font-size="24" font-weight="600" fill="#152E42" text-anchor="end">0</text>
+<rect x="50" y="934" width="1580" height="46" fill="#FCF0EA"/>
+<text x="246" y="966" font-size="22" font-weight="400" fill="#98452B" text-anchor="start">仅不合格输出能提供</text>
+<text x="646" y="966" font-size="24" font-weight="600" fill="#98452B" text-anchor="end">17</text>
+<text x="820" y="966" font-size="24" font-weight="600" fill="#98452B" text-anchor="end">0</text>
+<text x="999" y="966" font-size="24" font-weight="600" fill="#98452B" text-anchor="end">0</text>
+<text x="1177" y="966" font-size="24" font-weight="600" fill="#98452B" text-anchor="end">0</text>
+<text x="1403" y="966" font-size="24" font-weight="600" fill="#98452B" text-anchor="end">0</text>
+<text x="1611" y="966" font-size="24" font-weight="600" fill="#98452B" text-anchor="end">0</text>
+<path d="M50 996 L1630 996" stroke="#152E42" stroke-width="1" fill="none"/>
+<text x="50" y="1038" font-size="21" font-weight="400" fill="#476175" text-anchor="start">两类指外层合格与不合格。每个模型的后两行都是第一行的子集。严格检查只会移除第三行的候选。</text>
+<text x="50" y="1082" font-size="21" font-weight="400" fill="#476175" text-anchor="start">末两列统计对应行涉及的缺陷数。候选被移除时，同一缺陷还可能保留其他候选。通过全测与参考匹配分列。</text>
+</g></svg>
