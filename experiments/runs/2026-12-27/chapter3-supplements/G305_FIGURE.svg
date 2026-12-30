@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="920" viewBox="0 0 1640 920" role="img" aria-labelledby="title desc">
+<title id="title">内部冲突与区域结束事件的顺序</title>
+<desc id="desc">365 个候选的 504 个目标区域都先出现内部冲突，后出现本区结束信号。若比较整份输出的首次信号，335 个候选的内部冲突较早，30 个候选的结束信号较早。</desc>
+<g font-family="Microsoft YaHei UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif">
+<rect x="0" y="0" width="1640" height="920" fill="#FFFFFF"/>
+<text x="48" y="65" font-size="36" font-weight="700" fill="#142E40" text-anchor="start">内部冲突在区域结束前出现吗？</text>
+<text x="48" y="111" font-size="20" font-weight="400" fill="#455C70" text-anchor="start">G305    事后核对   /   两模型各分配 70 个开发缺陷，按去重候选取首次解析成功记录   /   选择同文件净值异常且需要更早修改的候选</text>
+<rect x="48" y="142" width="1544" height="2" fill="#142E40"/>
+<text x="48" y="192" font-size="26" font-weight="700" fill="#142E40" text-anchor="start">A    逐个目标区域比较</text>
+<text x="48" y="235" font-size="20" font-weight="400" fill="#455C70" text-anchor="start">把冲突信号 E 与同一区域的结束信号 S 配对，统计 E 先出现的目标区域。</text>
+<text x="48" y="304" font-size="23" font-weight="700" fill="#142E40" text-anchor="start">Qwen</text>
+<rect x="245" y="282" width="922" height="26" fill="#D6E0E5"/>
+<rect x="245" y="282" width="922" height="26" fill="#006F6B" id="qwen-local"/>
+<text x="1210" y="304" font-size="21" font-weight="600" fill="#142E40" text-anchor="start">356 / 356 个区域  （100%）</text>
+<text x="48" y="372" font-size="23" font-weight="700" fill="#142E40" text-anchor="start">DeepSeek</text>
+<rect x="245" y="350" width="922" height="26" fill="#D6E0E5"/>
+<rect x="245" y="350" width="922" height="26" fill="#006F6B" id="deepseek-local"/>
+<text x="1210" y="372" font-size="21" font-weight="600" fill="#142E40" text-anchor="start">148 / 148 个区域  （100%）</text>
+<text x="48" y="446" font-size="26" font-weight="700" fill="#142E40" text-anchor="start">B    比较整份输出中第一次 E 和第一次 S</text>
+<rect x="48" y="478" width="16" height="16" fill="#006F6B"/>
+<text x="78" y="495" font-size="20" font-weight="400" fill="#142E40" text-anchor="start">E 先出现</text>
+<rect x="254" y="478" width="16" height="16" fill="#A64328"/>
+<text x="284" y="495" font-size="20" font-weight="400" fill="#142E40" text-anchor="start">S 先出现在另一处修改</text>
+<text x="48" y="564" font-size="23" font-weight="700" fill="#142E40" text-anchor="start">Qwen</text>
+<rect x="245" y="542" width="815.897" height="26" fill="#006F6B" id="qwen-before"/>
+<rect x="1060.897" y="542" width="106.103" height="26" fill="#A64328" id="qwen-after"/>
+<text x="1206" y="563" font-size="20" font-weight="600" fill="#142E40" text-anchor="start">E 先 223，S 先 29，共 252 项</text>
+<text x="48" y="652" font-size="23" font-weight="700" fill="#142E40" text-anchor="start">DeepSeek</text>
+<rect x="245" y="630" width="913.841" height="26" fill="#006F6B" id="deepseek-before"/>
+<rect x="1158.841" y="630" width="8.159" height="26" fill="#A64328" id="deepseek-after"/>
+<text x="1206" y="651" font-size="20" font-weight="600" fill="#142E40" text-anchor="start">E 先 112，S 先 1，共 113 项</text>
+<rect x="48" y="710" width="1544" height="2" fill="#142E40"/>
+<text x="48" y="763" font-size="24" font-weight="700" fill="#142E40" text-anchor="start">504 个目标区域都先出现内部冲突。按整份输出比较，335 个候选先出现 E，30 个候选先出现 S。</text>
+<text x="48" y="820" font-size="20" font-weight="400" fill="#455C70" text-anchor="start">目标区域指无法通过追加括号恢复原配对关系的修改区域。上图的分母是区域数，下图的分母是候选数。</text>
+<text x="48" y="863" font-size="20" font-weight="400" fill="#455C70" text-anchor="start">先后按原解码文本的字符位置判断。多个字符可以在同一个模型词元中生成。</text>
+</g>
+</svg>
