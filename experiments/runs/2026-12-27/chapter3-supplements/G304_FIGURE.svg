@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="920" viewBox="0 0 1640 920" role="img" aria-labelledby="title desc">
+<title id="title">逐字符回放的信号与历史编译结果</title>
+<desc id="desc">内部冲突与区域结束信号共涉及 1,147 个编译失败项和 15 个可编译项。</desc>
+<g font-family="Microsoft YaHei UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif">
+<rect x="0" y="0" width="1640" height="920" fill="#FFFFFF"/>
+<text x="48" y="64" font-size="38" font-weight="700" fill="#142E40" text-anchor="start">逐步读取生成内容，何时能识别代码结构问题？</text>
+<text x="48" y="108" font-size="23" font-weight="400" fill="#455C70" text-anchor="start">G304    生成文本回放   /   Defects4J 四项目、70 个开发缺陷   /   每个来源按缺陷内去重候选统计</text>
+<rect x="48" y="135" width="1544" height="2" fill="#142E40"/>
+<text x="48" y="185" font-size="27" font-weight="700" fill="#142E40" text-anchor="start">A    编译失败候选中的触发比例</text>
+<text x="887" y="185" font-size="27" font-weight="700" fill="#142E40" text-anchor="start">B    可编译候选中的误触发比例</text>
+<rect x="252" y="257" width="1" height="375" fill="#D6E0E5"/>
+<text x="252" y="241" font-size="19" font-weight="400" fill="#455C70" text-anchor="middle">0%</text>
+<rect x="394" y="257" width="1" height="375" fill="#D6E0E5"/>
+<text x="394" y="241" font-size="19" font-weight="400" fill="#455C70" text-anchor="middle">20%</text>
+<rect x="535" y="257" width="1" height="375" fill="#D6E0E5"/>
+<text x="535" y="241" font-size="19" font-weight="400" fill="#455C70" text-anchor="middle">40%</text>
+<rect x="677" y="257" width="1" height="375" fill="#D6E0E5"/>
+<text x="677" y="241" font-size="19" font-weight="400" fill="#455C70" text-anchor="middle">60%</text>
+<rect x="1061" y="257" width="1" height="375" fill="#D6E0E5"/>
+<text x="1061" y="241" font-size="19" font-weight="400" fill="#455C70" text-anchor="middle">0%</text>
+<rect x="1173" y="257" width="1" height="375" fill="#D6E0E5"/>
+<text x="1173" y="241" font-size="19" font-weight="400" fill="#455C70" text-anchor="middle">2%</text>
+<rect x="1286" y="257" width="1" height="375" fill="#D6E0E5"/>
+<text x="1286" y="241" font-size="19" font-weight="400" fill="#455C70" text-anchor="middle">4%</text>
+<rect x="1398" y="257" width="1" height="375" fill="#D6E0E5"/>
+<text x="1398" y="241" font-size="19" font-weight="400" fill="#455C70" text-anchor="middle">6%</text>
+<text x="48" y="283" font-size="23" font-weight="700" fill="#142E40" text-anchor="start">Qwen</text>
+<text x="48" y="319" font-size="21" font-weight="400" fill="#142E40" text-anchor="start">内部冲突 E</text>
+<rect x="252" y="300" width="181.087" height="21" fill="#62738D" id="qwen-E-fail"/>
+<text x="854" y="319" font-size="19" font-weight="400" fill="#142E40" text-anchor="end">294/1150  25.57%</text>
+<text x="889" y="319" font-size="20" font-weight="400" fill="#142E40" text-anchor="start">内部冲突 E</text>
+<rect x="1061" y="300" width="62.581" height="21" fill="#A64328" id="qwen-E-pass"/>
+<text x="1592" y="319" font-size="19" font-weight="400" fill="#A64328" text-anchor="end">4/359  1.11%</text>
+<text x="48" y="360" font-size="21" font-weight="400" fill="#142E40" text-anchor="start">区域结束 S</text>
+<rect x="252" y="341" width="388.043" height="21" fill="#40769B" id="qwen-S-fail"/>
+<text x="854" y="360" font-size="19" font-weight="400" fill="#142E40" text-anchor="end">630/1150  54.78%</text>
+<text x="889" y="360" font-size="20" font-weight="400" fill="#142E40" text-anchor="start">区域结束 S</text>
+<rect x="1061" y="341" width="93.872" height="21" fill="#A64328" id="qwen-S-pass"/>
+<text x="1592" y="360" font-size="19" font-weight="400" fill="#A64328" text-anchor="end">6/359  1.67%</text>
+<text x="48" y="401" font-size="21" font-weight="700" fill="#006F6B" text-anchor="start">任一信号</text>
+<rect x="252" y="382" width="393.587" height="21" fill="#006F6B" id="qwen-either-fail"/>
+<text x="854" y="401" font-size="19" font-weight="700" fill="#006F6B" text-anchor="end">639/1150  55.57%</text>
+<text x="889" y="401" font-size="20" font-weight="700" fill="#006F6B" text-anchor="start">任一信号</text>
+<rect x="1061" y="382" width="125.162" height="21" fill="#A64328" id="qwen-either-pass"/>
+<text x="1592" y="401" font-size="19" font-weight="700" fill="#A64328" text-anchor="end">8/359  2.23%</text>
+<rect x="48" y="437" width="1544" height="1" fill="#D6E0E5"/>
+<text x="48" y="481" font-size="23" font-weight="700" fill="#142E40" text-anchor="start">DeepSeek</text>
+<text x="48" y="517" font-size="21" font-weight="400" fill="#142E40" text-anchor="start">内部冲突 E</text>
+<rect x="252" y="498" width="92.781" height="21" fill="#62738D" id="deepseek-E-fail"/>
+<text x="854" y="517" font-size="19" font-weight="400" fill="#142E40" text-anchor="end">145/1107  13.10%</text>
+<text x="889" y="517" font-size="20" font-weight="400" fill="#142E40" text-anchor="start">内部冲突 E</text>
+<rect x="1061" y="498" width="0" height="21" fill="#A64328" id="deepseek-E-pass"/>
+<text x="1592" y="517" font-size="19" font-weight="400" fill="#006F6B" text-anchor="end">0/157  0.00%</text>
+<text x="48" y="558" font-size="21" font-weight="400" fill="#142E40" text-anchor="start">区域结束 S</text>
+<rect x="252" y="539" width="318.654" height="21" fill="#40769B" id="deepseek-S-fail"/>
+<text x="854" y="558" font-size="19" font-weight="400" fill="#142E40" text-anchor="end">498/1107  44.99%</text>
+<text x="889" y="558" font-size="20" font-weight="400" fill="#142E40" text-anchor="start">区域结束 S</text>
+<rect x="1061" y="539" width="250.425" height="21" fill="#A64328" id="deepseek-S-pass"/>
+<text x="1592" y="558" font-size="19" font-weight="400" fill="#A64328" text-anchor="end">7/157  4.46%</text>
+<text x="48" y="599" font-size="21" font-weight="700" fill="#006F6B" text-anchor="start">任一信号</text>
+<rect x="252" y="580" width="325.053" height="21" fill="#006F6B" id="deepseek-either-fail"/>
+<text x="854" y="599" font-size="19" font-weight="700" fill="#006F6B" text-anchor="end">508/1107  45.89%</text>
+<text x="889" y="599" font-size="20" font-weight="700" fill="#006F6B" text-anchor="start">任一信号</text>
+<rect x="1061" y="580" width="250.425" height="21" fill="#A64328" id="deepseek-either-pass"/>
+<text x="1592" y="599" font-size="19" font-weight="700" fill="#A64328" text-anchor="end">7/157  4.46%</text>
+<rect x="48" y="650" width="1544" height="2" fill="#142E40"/>
+<text x="48" y="695" font-size="26" font-weight="700" fill="#142E40" text-anchor="start">C    两类信号在 1,147 个编译失败候选上的重合</text>
+<rect x="48" y="720" width="25.576" height="33" fill="#62738D" id="combined-onlyE"/>
+<rect x="48" y="777" width="17" height="17" fill="#62738D"/>
+<text x="78" y="795" font-size="21" font-weight="500" fill="#142E40" text-anchor="start">仅内部 E    19 个（1.66%）</text>
+<rect x="73.576" y="720" width="565.371" height="33" fill="#006F6B" id="combined-both"/>
+<rect x="492" y="777" width="17" height="17" fill="#006F6B"/>
+<text x="522" y="795" font-size="21" font-weight="500" fill="#142E40" text-anchor="start">两类均出现    420 个（36.62%）</text>
+<rect x="638.947" y="720" width="953.053" height="33" fill="#40769B" id="combined-onlyS"/>
+<rect x="1081" y="777" width="17" height="17" fill="#40769B"/>
+<text x="1111" y="795" font-size="21" font-weight="500" fill="#142E40" text-anchor="start">仅结束 S    708 个（61.73%）</text>
+<text x="48" y="852" font-size="20" font-weight="400" fill="#455C70" text-anchor="start">上两图横轴范围不同。每个模型、每个缺陷内按候选去重，以首次生成记录为准。回退不撤销此前的信号。</text>
+<text x="48" y="887" font-size="20" font-weight="400" fill="#455C70" text-anchor="start">内部冲突和区域结束可能落在同一模型词元内。这里观察到的是生成文本的结构，无法据此推算重新生成的效果。</text>
+</g>
+</svg>
