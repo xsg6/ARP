@@ -1,0 +1,1032 @@
+{
+  "scope": "Java task name-reference coverage only. No image was fetched, resolved against a registry or run. Counts use project-name strata, not refreshed IDs.",
+  "legend": {
+    "M": "Multi-SWE-bench",
+    "S": "SWE-bench Multilingual",
+    "rows": [
+      "tasks",
+      "with_parseable_ref",
+      "without_parseable_ref",
+      "more_than_one_ref",
+      "distinct_references",
+      "with_digest",
+      "tag_only",
+      "implicit_tag"
+    ],
+    "patterns": "zero-based bitsets in order, least significant first; in source sections these count linked tasks, in full_files these count distinct entries",
+    "common_references": "exact intersections among Java references matched to the roster, axes in order",
+    "full_files": "raw includes every line without line terminators. pr is an accepted PR reference, key is a full repository and decimal PR pair. base is an accepted base tag. undecided retains case-sensitive names omitted by the lowercase path rule."
+  },
+  "parse_note": "Mini lines 51–54 and 236–237 have uppercase letters in their paths. Retained unchanged and unresolved. None match Java project names even ignoring case. No altered image path was used.",
+  "M": {
+    "common_references": [
+      [
+        50,
+        50,
+        0
+      ],
+      [
+        50,
+        128,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "order": [
+      "mini",
+      "verified",
+      "rl"
+    ],
+    "partitions": {
+      "alibaba/fastjson2": {
+        "mini": [
+          6,
+          1,
+          5,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "rl": [
+          6,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "union": [
+          6,
+          6,
+          0,
+          0,
+          6,
+          0,
+          6,
+          0
+        ],
+        "verified": [
+          6,
+          6,
+          0,
+          0,
+          6,
+          0,
+          6,
+          0
+        ]
+      },
+      "all": {
+        "mini": [
+          128,
+          50,
+          78,
+          0,
+          50,
+          0,
+          50,
+          0
+        ],
+        "rl": [
+          128,
+          0,
+          128,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "union": [
+          128,
+          128,
+          0,
+          0,
+          128,
+          0,
+          128,
+          0
+        ],
+        "verified": [
+          128,
+          128,
+          0,
+          0,
+          128,
+          0,
+          128,
+          0
+        ]
+      },
+      "apache/dubbo": {
+        "mini": [
+          3,
+          1,
+          2,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "rl": [
+          3,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "union": [
+          3,
+          3,
+          0,
+          0,
+          3,
+          0,
+          3,
+          0
+        ],
+        "verified": [
+          3,
+          3,
+          0,
+          0,
+          3,
+          0,
+          3,
+          0
+        ]
+      },
+      "elastic/logstash": {
+        "mini": [
+          38,
+          16,
+          22,
+          0,
+          16,
+          0,
+          16,
+          0
+        ],
+        "rl": [
+          38,
+          0,
+          38,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "union": [
+          38,
+          38,
+          0,
+          0,
+          38,
+          0,
+          38,
+          0
+        ],
+        "verified": [
+          38,
+          38,
+          0,
+          0,
+          38,
+          0,
+          38,
+          0
+        ]
+      },
+      "fasterxml/jackson-core": {
+        "mini": [
+          18,
+          8,
+          10,
+          0,
+          8,
+          0,
+          8,
+          0
+        ],
+        "rl": [
+          18,
+          0,
+          18,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "union": [
+          18,
+          18,
+          0,
+          0,
+          18,
+          0,
+          18,
+          0
+        ],
+        "verified": [
+          18,
+          18,
+          0,
+          0,
+          18,
+          0,
+          18,
+          0
+        ]
+      },
+      "fasterxml/jackson-databind": {
+        "mini": [
+          42,
+          16,
+          26,
+          0,
+          16,
+          0,
+          16,
+          0
+        ],
+        "rl": [
+          42,
+          0,
+          42,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "union": [
+          42,
+          42,
+          0,
+          0,
+          42,
+          0,
+          42,
+          0
+        ],
+        "verified": [
+          42,
+          42,
+          0,
+          0,
+          42,
+          0,
+          42,
+          0
+        ]
+      },
+      "fasterxml/jackson-dataformat-xml": {
+        "mini": [
+          5,
+          2,
+          3,
+          0,
+          2,
+          0,
+          2,
+          0
+        ],
+        "rl": [
+          5,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "union": [
+          5,
+          5,
+          0,
+          0,
+          5,
+          0,
+          5,
+          0
+        ],
+        "verified": [
+          5,
+          5,
+          0,
+          0,
+          5,
+          0,
+          5,
+          0
+        ]
+      },
+      "google/gson": {
+        "mini": [
+          5,
+          2,
+          3,
+          0,
+          2,
+          0,
+          2,
+          0
+        ],
+        "rl": [
+          5,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "union": [
+          5,
+          5,
+          0,
+          0,
+          5,
+          0,
+          5,
+          0
+        ],
+        "verified": [
+          5,
+          5,
+          0,
+          0,
+          5,
+          0,
+          5,
+          0
+        ]
+      },
+      "googlecontainertools/jib": {
+        "mini": [
+          5,
+          2,
+          3,
+          0,
+          2,
+          0,
+          2,
+          0
+        ],
+        "rl": [
+          5,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "union": [
+          5,
+          5,
+          0,
+          0,
+          5,
+          0,
+          5,
+          0
+        ],
+        "verified": [
+          5,
+          5,
+          0,
+          0,
+          5,
+          0,
+          5,
+          0
+        ]
+      },
+      "mockito/mockito": {
+        "mini": [
+          6,
+          2,
+          4,
+          0,
+          2,
+          0,
+          2,
+          0
+        ],
+        "rl": [
+          6,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "union": [
+          6,
+          6,
+          0,
+          0,
+          6,
+          0,
+          6,
+          0
+        ],
+        "verified": [
+          6,
+          6,
+          0,
+          0,
+          6,
+          0,
+          6,
+          0
+        ]
+      },
+      "name_hit": {
+        "mini": [
+          76,
+          30,
+          46,
+          0,
+          30,
+          0,
+          30,
+          0
+        ],
+        "rl": [
+          76,
+          0,
+          76,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "union": [
+          76,
+          76,
+          0,
+          0,
+          76,
+          0,
+          76,
+          0
+        ],
+        "verified": [
+          76,
+          76,
+          0,
+          0,
+          76,
+          0,
+          76,
+          0
+        ]
+      },
+      "not_named": {
+        "mini": [
+          52,
+          20,
+          32,
+          0,
+          20,
+          0,
+          20,
+          0
+        ],
+        "rl": [
+          52,
+          0,
+          52,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "union": [
+          52,
+          52,
+          0,
+          0,
+          52,
+          0,
+          52,
+          0
+        ],
+        "verified": [
+          52,
+          52,
+          0,
+          0,
+          52,
+          0,
+          52,
+          0
+        ]
+      }
+    },
+    "patterns": [
+      0,
+      0,
+      78,
+      50,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "S": {
+    "common_references": [
+      [
+        43
+      ]
+    ],
+    "order": [
+      "image"
+    ],
+    "partitions": {
+      "all": {
+        "image": [
+          43,
+          43,
+          0,
+          0,
+          43,
+          0,
+          43,
+          0
+        ],
+        "union": [
+          43,
+          43,
+          0,
+          0,
+          43,
+          0,
+          43,
+          0
+        ]
+      },
+      "apache/druid": {
+        "image": [
+          5,
+          5,
+          0,
+          0,
+          5,
+          0,
+          5,
+          0
+        ],
+        "union": [
+          5,
+          5,
+          0,
+          0,
+          5,
+          0,
+          5,
+          0
+        ]
+      },
+      "apache/lucene": {
+        "image": [
+          9,
+          9,
+          0,
+          0,
+          9,
+          0,
+          9,
+          0
+        ],
+        "union": [
+          9,
+          9,
+          0,
+          0,
+          9,
+          0,
+          9,
+          0
+        ]
+      },
+      "google/gson": {
+        "image": [
+          9,
+          9,
+          0,
+          0,
+          9,
+          0,
+          9,
+          0
+        ],
+        "union": [
+          9,
+          9,
+          0,
+          0,
+          9,
+          0,
+          9,
+          0
+        ]
+      },
+      "javaparser/javaparser": {
+        "image": [
+          2,
+          2,
+          0,
+          0,
+          2,
+          0,
+          2,
+          0
+        ],
+        "union": [
+          2,
+          2,
+          0,
+          0,
+          2,
+          0,
+          2,
+          0
+        ]
+      },
+      "name_hit": {
+        "image": [
+          9,
+          9,
+          0,
+          0,
+          9,
+          0,
+          9,
+          0
+        ],
+        "union": [
+          9,
+          9,
+          0,
+          0,
+          9,
+          0,
+          9,
+          0
+        ]
+      },
+      "not_named": {
+        "image": [
+          34,
+          34,
+          0,
+          0,
+          34,
+          0,
+          34,
+          0
+        ],
+        "union": [
+          34,
+          34,
+          0,
+          0,
+          34,
+          0,
+          34,
+          0
+        ]
+      },
+      "projectlombok/lombok": {
+        "image": [
+          17,
+          17,
+          0,
+          0,
+          17,
+          0,
+          17,
+          0
+        ],
+        "union": [
+          17,
+          17,
+          0,
+          0,
+          17,
+          0,
+          17,
+          0
+        ]
+      },
+      "reactivex/rxjava": {
+        "image": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "union": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    "patterns": [
+      0,
+      43
+    ]
+  },
+  "audit": {
+    "bytes_s": 1875846,
+    "comparison": "G297 project name flags, exactly as registered; not numeric identity strata",
+    "execution": 0,
+    "images_downloaded": 0,
+    "manifest_extracted_utc": "2026-12-30T10:42:37Z",
+    "new_eligible": 0,
+    "plan": "098133191d73050e754a1747a3c35265ec83f31b53dcd579a5b96b521173bd93",
+    "prior": "abd98bd913f7d68ba81642043f46af4521c539baece6b71c61d33cfe6e3f1fc0",
+    "registry_queries": 0,
+    "sets_equal_sql": true,
+    "sha256_s": "92abca7cb527b41a9f66d03a26ce441ff7319e3a49f985998fd56be4bb9b08b2",
+    "source": "24f493f8a103e72312ded4f6b9c89f081d69cb09",
+    "version_files": {
+      "mini": [
+        "86137531b99cc76d0ae2fd3b84747d8b65614286",
+        "2ea5f7a7936a8b64613cac2d8da5f5db1afa749341511e9ac18fa22d7b3d2cb8",
+        14075
+      ],
+      "rl": [
+        "9958bf51de25c95cbf37321cc59347f364f55da2",
+        "c051fc8851e3aa4dd878ed661db15be13c36d4b2dd32fb9bbd89514ddeee9bcd",
+        179214
+      ],
+      "verified": [
+        "8bfc7c5c383fd009d34e3abd77959e538395dd9f",
+        "4fb39524cbeaadb103ed459c234c47f1ea3d85d5361bd958293a7357fa9c1d69",
+        57235
+      ]
+    },
+    "wall_s": 1.85
+  },
+  "index_files": {
+    "mini": {
+      "base": 0,
+      "digest": 0,
+      "distinct": 400,
+      "distinct_request_keys": 394,
+      "distinct_request_names": 394,
+      "duplicates": 0,
+      "lines": 400,
+      "request": 394,
+      "unresolved": 6
+    },
+    "rl": {
+      "base": 95,
+      "digest": 0,
+      "distinct": 4818,
+      "distinct_request_keys": 4723,
+      "distinct_request_names": 4723,
+      "duplicates": 0,
+      "lines": 4818,
+      "request": 4723,
+      "unresolved": 0
+    },
+    "verified": {
+      "base": 48,
+      "digest": 0,
+      "distinct": 1680,
+      "distinct_request_keys": 1632,
+      "distinct_request_names": 1632,
+      "duplicates": 0,
+      "lines": 1680,
+      "request": 1632,
+      "unresolved": 0
+    }
+  },
+  "published_field": {
+    "digest": 0,
+    "empty": 0,
+    "implicit": 0,
+    "not_string": 0,
+    "null": 0,
+    "tag": 43,
+    "unparsed": 0
+  },
+  "full_files": {
+    "order": [
+      "mini",
+      "verified",
+      "rl"
+    ],
+    "rows_distinct": {
+      "mini": [
+        400,
+        400
+      ],
+      "verified": [
+        1680,
+        1680
+      ],
+      "rl": [
+        4818,
+        4818
+      ]
+    },
+    "upper_path_count": 6,
+    "upper_path_on_java": 0,
+    "sets_equal_sql": true,
+    "counts": {
+      "raw": {
+        "union": 6515,
+        "three": 0,
+        "intersections": [
+          [
+            400,
+            344,
+            0
+          ],
+          [
+            344,
+            1680,
+            39
+          ],
+          [
+            0,
+            39,
+            4818
+          ]
+        ],
+        "patterns": [
+          0,
+          56,
+          1297,
+          344,
+          4779,
+          0,
+          39,
+          0
+        ]
+      },
+      "pr": {
+        "union": 6405,
+        "three": 0,
+        "intersections": [
+          [
+            394,
+            344,
+            0
+          ],
+          [
+            344,
+            1632,
+            0
+          ],
+          [
+            0,
+            0,
+            4723
+          ]
+        ],
+        "patterns": [
+          0,
+          50,
+          1288,
+          344,
+          4723,
+          0,
+          0,
+          0
+        ]
+      },
+      "key": {
+        "union": 6405,
+        "three": 0,
+        "intersections": [
+          [
+            394,
+            344,
+            0
+          ],
+          [
+            344,
+            1632,
+            0
+          ],
+          [
+            0,
+            0,
+            4723
+          ]
+        ],
+        "patterns": [
+          0,
+          50,
+          1288,
+          344,
+          4723,
+          0,
+          0,
+          0
+        ]
+      },
+      "base": {
+        "union": 104,
+        "three": 0,
+        "intersections": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            48,
+            39
+          ],
+          [
+            0,
+            39,
+            95
+          ]
+        ],
+        "patterns": [
+          0,
+          0,
+          9,
+          0,
+          56,
+          0,
+          39,
+          0
+        ]
+      },
+      "undecided": {
+        "union": 6,
+        "three": 0,
+        "intersections": [
+          [
+            6,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "patterns": [
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}
