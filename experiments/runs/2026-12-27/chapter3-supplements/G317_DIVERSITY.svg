@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1130" viewBox="0 0 1680 1130" role="img" aria-labelledby="title desc">
+<title id="title">增加生成次数对可编译修改与缺陷覆盖的影响</title><desc id="desc">两模型各覆盖相同的七十个开发缺陷。前二十次到前五十次，Qwen 的可编译修改由 122 种增加到 218 种，DeepSeek 由 52 种增加到 109 种。参考匹配覆盖分别从 7 到 7、从 4 到 5。</desc>
+<g font-family="Microsoft YaHei UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif">
+<rect x="0" y="0" width="1680" height="1130" fill="#FFFFFF"/>
+<text x="50" y="66" font-size="39" font-weight="700" fill="#152E42" text-anchor="start">增加生成次数后，模型提供了多少种可编译的修改？</text>
+<text x="1630" y="62" font-size="23" font-weight="600" fill="#476175" text-anchor="end">G317    /    Defects4J    ·    开发组</text>
+<text x="50" y="116" font-size="24" font-weight="400" fill="#476175" text-anchor="start">两模型各分配相同的 70 个缺陷。每次生成上限 384 个新词元，按原始抽取顺序保留解析失败和重复位置。</text>
+<path d="M50 144 L1630 144" stroke="#152E42" stroke-width="2" fill="none"/>
+<text x="50" y="193" font-size="28" font-weight="700" fill="#152E42" text-anchor="start">A   各生成上限内的累计数量</text>
+<rect x="50" y="221" width="30" height="22" fill="#326788"/>
+<text x="94" y="240" font-size="21" font-weight="500" fill="#152E42" text-anchor="start">与原文词元不同的可编译修改（种）</text>
+<rect x="550" y="221" width="30" height="22" fill="#CBDAE4"/>
+<text x="594" y="240" font-size="21" font-weight="500" fill="#152E42" text-anchor="start">按替换文本去重的可编译候选（项）</text>
+<text x="1060" y="193" font-size="28" font-weight="700" fill="#152E42" text-anchor="start">B   每百次生成新增的可编译修改</text>
+<text x="1060" y="240" font-size="21" font-weight="400" fill="#476175" text-anchor="start">分段计算，分母为该段的实际抽取次数</text>
+<path d="M302 281 L302 640" stroke="#476175" stroke-width="1.5" fill="none"/>
+<text x="302" y="671" font-size="20" font-weight="400" fill="#476175" text-anchor="middle">0</text>
+<path d="M442 281 L442 640" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="442" y="671" font-size="20" font-weight="400" fill="#476175" text-anchor="middle">100</text>
+<path d="M582 281 L582 640" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="582" y="671" font-size="20" font-weight="400" fill="#476175" text-anchor="middle">200</text>
+<path d="M722 281 L722 640" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="722" y="671" font-size="20" font-weight="400" fill="#476175" text-anchor="middle">300</text>
+<path d="M862 281 L862 640" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="862" y="671" font-size="20" font-weight="400" fill="#476175" text-anchor="middle">400</text>
+<path d="M1200 281 L1200 640" stroke="#476175" stroke-width="1.5" fill="none"/>
+<text x="1200" y="671" font-size="20" font-weight="400" fill="#476175" text-anchor="middle">0</text>
+<path d="M1300 281 L1300 640" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="1300" y="671" font-size="20" font-weight="400" fill="#476175" text-anchor="middle">4</text>
+<path d="M1400 281 L1400 640" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="1400" y="671" font-size="20" font-weight="400" fill="#476175" text-anchor="middle">8</text>
+<path d="M1500 281 L1500 640" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="1500" y="671" font-size="20" font-weight="400" fill="#476175" text-anchor="middle">12</text>
+<path d="M1035 168 L1035 680" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="50" y="370" font-size="23" font-weight="700" fill="#152E42" text-anchor="start">Qwen</text>
+<text x="271" y="314" font-size="21" font-weight="500" fill="#152E42" text-anchor="end">10 次</text>
+<rect id="raw-0-0" x="302" y="290" width="155.39999999999998" height="32" fill="#CBDAE4"/>
+<rect id="compiled-0-0" x="302" y="290" width="114.8" height="32" fill="#326788"/>
+<text x="471" y="314" font-size="22" font-weight="600" fill="#152E42" text-anchor="start">82 / 111</text>
+<text x="1170" y="314" font-size="21" font-weight="500" fill="#152E42" text-anchor="end">1–10 次</text>
+<rect id="rate-0-0" x="1200" y="290" width="301.4705882352941" height="32" fill="#AD4726"/>
+<text x="1513" y="314" font-size="22" font-weight="600" fill="#AD4726" text-anchor="start">12.06</text>
+<text x="271" y="368" font-size="21" font-weight="500" fill="#152E42" text-anchor="end">20 次</text>
+<rect id="raw-0-1" x="302" y="344" width="244.99999999999997" height="32" fill="#CBDAE4"/>
+<rect id="compiled-0-1" x="302" y="344" width="170.79999999999998" height="32" fill="#326788"/>
+<text x="561" y="368" font-size="22" font-weight="600" fill="#152E42" text-anchor="start">122 / 175</text>
+<text x="1170" y="368" font-size="21" font-weight="500" fill="#152E42" text-anchor="end">11–20 次</text>
+<rect id="rate-0-1" x="1200" y="344" width="147.05882352941177" height="32" fill="#AD4726"/>
+<text x="1359" y="368" font-size="22" font-weight="600" fill="#AD4726" text-anchor="start">5.88</text>
+<text x="271" y="422" font-size="21" font-weight="500" fill="#152E42" text-anchor="end">50 次</text>
+<rect id="raw-0-2" x="302" y="398" width="502.59999999999997" height="32" fill="#CBDAE4"/>
+<rect id="compiled-0-2" x="302" y="398" width="305.2" height="32" fill="#326788"/>
+<text x="819" y="422" font-size="22" font-weight="600" fill="#152E42" text-anchor="start">218 / 359</text>
+<text x="1170" y="422" font-size="21" font-weight="500" fill="#152E42" text-anchor="end">21–50 次</text>
+<rect id="rate-0-2" x="1200" y="398" width="117.64705882352942" height="32" fill="#AD4726"/>
+<text x="1330" y="422" font-size="22" font-weight="600" fill="#AD4726" text-anchor="start">4.71</text>
+<text x="50" y="556" font-size="23" font-weight="700" fill="#152E42" text-anchor="start">DeepSeek</text>
+<text x="271" y="500" font-size="21" font-weight="500" fill="#152E42" text-anchor="end">10 次</text>
+<rect id="raw-1-0" x="302" y="476" width="61.599999999999994" height="32" fill="#CBDAE4"/>
+<rect id="compiled-1-0" x="302" y="476" width="49" height="32" fill="#326788"/>
+<text x="378" y="500" font-size="22" font-weight="600" fill="#152E42" text-anchor="start">35 / 44</text>
+<text x="1170" y="500" font-size="21" font-weight="500" fill="#152E42" text-anchor="end">1–10 次</text>
+<rect id="rate-1-0" x="1200" y="476" width="134.6153846153846" height="32" fill="#AD4726"/>
+<text x="1347" y="500" font-size="22" font-weight="600" fill="#AD4726" text-anchor="start">5.38</text>
+<text x="271" y="554" font-size="21" font-weight="500" fill="#152E42" text-anchor="end">20 次</text>
+<rect id="raw-1-1" x="302" y="530" width="105" height="32" fill="#CBDAE4"/>
+<rect id="compiled-1-1" x="302" y="530" width="72.8" height="32" fill="#326788"/>
+<text x="421" y="554" font-size="22" font-weight="600" fill="#152E42" text-anchor="start">52 / 75</text>
+<text x="1170" y="554" font-size="21" font-weight="500" fill="#152E42" text-anchor="end">11–20 次</text>
+<rect id="rate-1-1" x="1200" y="530" width="65.38461538461539" height="32" fill="#AD4726"/>
+<text x="1277" y="554" font-size="22" font-weight="600" fill="#AD4726" text-anchor="start">2.62</text>
+<text x="271" y="608" font-size="21" font-weight="500" fill="#152E42" text-anchor="end">50 次</text>
+<rect id="raw-1-2" x="302" y="584" width="219.79999999999998" height="32" fill="#CBDAE4"/>
+<rect id="compiled-1-2" x="302" y="584" width="152.6" height="32" fill="#326788"/>
+<text x="536" y="608" font-size="22" font-weight="600" fill="#152E42" text-anchor="start">109 / 157</text>
+<text x="1170" y="608" font-size="21" font-weight="500" fill="#152E42" text-anchor="end">21–50 次</text>
+<rect id="rate-1-2" x="1200" y="584" width="73.07692307692307" height="32" fill="#AD4726"/>
+<text x="1285" y="608" font-size="22" font-weight="600" fill="#AD4726" text-anchor="start">2.92</text>
+<path d="M50 454 L1010 454" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<path d="M1055 454 L1630 454" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<path d="M50 698 L1630 698" stroke="#152E42" stroke-width="2" fill="none"/>
+<text x="50" y="748" font-size="28" font-weight="700" fill="#152E42" text-anchor="start">C   从 20 次增至 50 次时的缺陷覆盖</text>
+<rect x="50" y="775" width="1580" height="50" fill="#EDF3F6"/>
+<text x="65" y="809" font-size="22" font-weight="600" fill="#476175" text-anchor="start">生成模型</text>
+<text x="450" y="809" font-size="22" font-weight="600" fill="#476175" text-anchor="end">有新增修改</text>
+<text x="730" y="809" font-size="22" font-weight="600" fill="#476175" text-anchor="end">首次有修改</text>
+<text x="1050" y="809" font-size="22" font-weight="600" fill="#476175" text-anchor="end">有可编译修改</text>
+<text x="1312" y="809" font-size="22" font-weight="600" fill="#476175" text-anchor="end">有全测通过项</text>
+<text x="1609" y="809" font-size="22" font-weight="600" fill="#AD4726" text-anchor="end">有参考匹配项</text>
+<text x="65" y="869" font-size="23" font-weight="600" fill="#152E42" text-anchor="start">Qwen</text>
+<text x="450" y="869" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">36</text>
+<text x="730" y="869" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">7</text>
+<text x="1050" y="869" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">36 → 43</text>
+<text x="1312" y="869" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">16 → 16</text>
+<text x="1609" y="869" font-size="24" font-weight="700" fill="#AD4726" text-anchor="end">7 → 7</text>
+<path d="M50 891 L1630 891" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="65" y="928" font-size="23" font-weight="600" fill="#152E42" text-anchor="start">DeepSeek</text>
+<text x="450" y="928" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">24</text>
+<text x="730" y="928" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">4</text>
+<text x="1050" y="928" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">24 → 28</text>
+<text x="1312" y="928" font-size="24" font-weight="400" fill="#152E42" text-anchor="end">6 → 9</text>
+<text x="1609" y="928" font-size="24" font-weight="700" fill="#AD4726" text-anchor="end">4 → 5</text>
+<path d="M50 950 L1630 950" stroke="#152E42" stroke-width="2" fill="none"/>
+<text x="50" y="998" font-size="22" font-weight="400" fill="#476175" text-anchor="start">A 图每行的两个数字依次为修改种数与可编译候选数。同缺陷、同模型、各区域词元相同的修改计为一种。</text>
+<text x="50" y="1041" font-size="22" font-weight="400" fill="#476175" text-anchor="start">B 图中 Qwen 有 68 个缺陷实际生成，DeepSeek 有 65 个。C 表以 70 个分配缺陷为分母，箭头由 20 次指向 50 次。</text>
+<text x="50" y="1084" font-size="22" font-weight="400" fill="#476175" text-anchor="start">通过和参考匹配按原候选身份统计。各档取自同一批历史生成记录，前两档沿用相应候选在 50 次池中的验证结果。</text>
+</g>
+</svg>
