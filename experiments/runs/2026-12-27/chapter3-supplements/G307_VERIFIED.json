@@ -1,0 +1,843 @@
+{
+  "experiment": "G307",
+  "context": "两个部署版本的原生分词后端。固定构造前缀，普通词元与有序字节对枚举。没有生成概率或缺陷数据。",
+  "provenance": {
+    "analysis_receipt": "e9ccf2711747ada901fb78046439da850c906311ecdd2f739d89ce3bfe40925b",
+    "registration_commit": "df9055e68b8ad67559488db4c76ed56ca5c7f8a6",
+    "pin_scope": "分词器、分词配置、生成配置、模型配置的 SHA-256。未载入权重，未调用生成器。",
+    "source_interfaces": {
+      "formats.py": "ea36b7f6bf9cd2de79d84ed14ce1ffa99f5b35152602c496a8157fb17826c57d",
+      "generate.py": "0336c64f051ba76eb05a93c9f2801f1cfa56217fc55d0acef5a14ff1f7bc5b75",
+      "full_suite.py": "4fca440255c456c1861204a64e78598572fd8783cf178ee6a8636679c5349c08"
+    }
+  },
+  "legend": {
+    "classes": "配置内 ID 依次判为缺失、后端特殊、其他添加、普通。empty_when_skip 是单项解码为空的各类计数。",
+    "ordinary_pieces": "普通项按独立完整、末尾待续、其余非完整字节、未支持、不能映射、解码不符互斥分类。",
+    "pairs": "只取普通项能映射的单字节。ordered 是有序对数，split_changed 是拼接单项和联解不一致数。valid_two 是组成一个合法双字节字符的子集。",
+    "states": "J0 空起点，J1 已有左圆括号，J2 未完 JSON 转义，F0 空 Java 围栏，F1 已有左圆括号和行首两个围栏标记。",
+    "matrix": "各状态 matrix 行为整词元，列为末字符。J0_J1 行为 J0，列为 J1。共同顺序为 columns。两边均未回退时才比较。miss 为整词元有信号、末字符无信号。spurious 为反向。",
+    "witness": "J0 同步、字符先后成立、对象可关闭且去除值首尾的回车和换行后内容一致、离线归约确认、其中可原样编码回同一 ID、严格见证中仅含右括号的值及其编码回同一 ID 的数目。",
+    "scope": "后端 special 分类不同于模型停止条件。结束标记按生成配置给出。实际加载包装器的行为另核。"
+  },
+  "code": "288d80517b39ba8259c60d9d41bc0fddb0360b62cb04f7cb30d70e10263f0652",
+  "columns": [
+    "none",
+    "E",
+    "S",
+    "both",
+    "abstain"
+  ],
+  "elapsed_ns": 17417968289,
+  "finish": "2026-12-30T13:01:40Z",
+  "models": {
+    "deepseek": {
+      "J0_J1": {
+        "changed": 78,
+        "comparable": 31342,
+        "matrix": [
+          [
+            31136,
+            0,
+            23,
+            0,
+            0
+          ],
+          [
+            53,
+            120,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            216
+          ]
+        ]
+      },
+      "bytelevel": true,
+      "classes": {
+        "added": 20,
+        "missing": 234,
+        "ordinary": 32000,
+        "special": 2
+      },
+      "cleanup_config": false,
+      "declared_size": 32256,
+      "decode_type": "ByteLevel",
+      "empty_when_skip": {
+        "added": 0,
+        "missing": 234,
+        "ordinary": 0,
+        "special": 2
+      },
+      "eos": {
+        "defined": 1,
+        "listed": 1,
+        "skipped": 0,
+        "source": "generation",
+        "special": 0,
+        "unique": 1
+      },
+      "ordinary_pieces": {
+        "decoder_diff": 0,
+        "other": 71,
+        "pending": 371,
+        "unmapped": 0,
+        "unsupported": 0,
+        "whole": 31558
+      },
+      "outside": 0,
+      "pairs": {
+        "backend_diff": 0,
+        "ordered": 59049,
+        "single_bytes": 243,
+        "split_changed": 3136,
+        "valid_two": 1920,
+        "valid_two_changed": 1920
+      },
+      "pinned": {
+        "config.json": "a3a2ce1a623b367d3799fb0c1e1ba12d5b8fa51a8e7abba14d10dd3739cd73e4",
+        "generation_config.json": "186a63b420f66a03e95a035c488373361bb04833a9b83f4bdbaba70c5c816002",
+        "tokenizer.json": "ef48ebdc8546c2d8092349d321f1d162de804a1c8900df2b615c7dc8b02ce141",
+        "tokenizer_config.json": "775f116ff1130a5b5bfc3cfdb594f9fcb5a5dc61d5a11ba92b2a7c078d66b7b7"
+      },
+      "states": {
+        "F0": {
+          "changed": 155,
+          "comparable": 31553,
+          "either_abstains": 5,
+          "fallback": {
+            "invalid": 0,
+            "join": 0,
+            "unknown": 5
+          },
+          "full": [
+            31358,
+            195,
+            0,
+            0,
+            5
+          ],
+          "last_abstains": 0,
+          "matrix": [
+            [
+              31338,
+              20,
+              0,
+              0,
+              0
+            ],
+            [
+              135,
+              60,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "miss": 135,
+          "prefix_ids": 0,
+          "roundtrip": true,
+          "spurious": 20
+        },
+        "F1": {
+          "changed": 124,
+          "comparable": 31553,
+          "either_abstains": 5,
+          "fallback": {
+            "invalid": 0,
+            "join": 0,
+            "unknown": 5
+          },
+          "full": [
+            31406,
+            138,
+            9,
+            0,
+            5
+          ],
+          "last_abstains": 0,
+          "matrix": [
+            [
+              31389,
+              10,
+              7,
+              0,
+              0
+            ],
+            [
+              106,
+              32,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              8,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "miss": 107,
+          "prefix_ids": 4,
+          "roundtrip": true,
+          "spurious": 17
+        },
+        "J0": {
+          "changed": 145,
+          "comparable": 31342,
+          "either_abstains": 216,
+          "fallback": {
+            "invalid": 211,
+            "join": 0,
+            "unknown": 5
+          },
+          "full": [
+            31159,
+            173,
+            6,
+            4,
+            216
+          ],
+          "last_abstains": 40,
+          "matrix": [
+            [
+              31145,
+              14,
+              0,
+              0,
+              0
+            ],
+            [
+              121,
+              52,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              162,
+              14,
+              0,
+              0,
+              40
+            ]
+          ],
+          "miss": 131,
+          "prefix_ids": 0,
+          "roundtrip": true,
+          "spurious": 14
+        },
+        "J1": {
+          "changed": 111,
+          "comparable": 31342,
+          "either_abstains": 216,
+          "fallback": {
+            "invalid": 211,
+            "join": 0,
+            "unknown": 5
+          },
+          "full": [
+            31191,
+            120,
+            29,
+            2,
+            216
+          ],
+          "last_abstains": 40,
+          "matrix": [
+            [
+              31181,
+              7,
+              3,
+              0,
+              0
+            ],
+            [
+              95,
+              25,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              1,
+              25,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              156,
+              9,
+              11,
+              0,
+              40
+            ]
+          ],
+          "miss": 98,
+          "prefix_ids": 2,
+          "roundtrip": true,
+          "spurious": 10
+        },
+        "J2": {
+          "changed": 0,
+          "comparable": 965,
+          "either_abstains": 30593,
+          "fallback": {
+            "invalid": 28200,
+            "join": 0,
+            "unknown": 0
+          },
+          "full": [
+            3357,
+            1,
+            0,
+            0,
+            28200
+          ],
+          "last_abstains": 24855,
+          "matrix": [
+            [
+              964,
+              0,
+              0,
+              0,
+              2393
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              5738,
+              0,
+              0,
+              0,
+              22462
+            ]
+          ],
+          "miss": 0,
+          "prefix_ids": 5,
+          "roundtrip": true,
+          "spurious": 0
+        }
+      },
+      "vocab_ids": 32022,
+      "witness": {
+        "canonical": 3,
+        "joint": 4,
+        "narrow": 3,
+        "narrow_canonical": 3,
+        "object": 3,
+        "offline": 3,
+        "ordered": 4
+      }
+    },
+    "qwen": {
+      "J0_J1": {
+        "changed": 453,
+        "comparable": 145824,
+        "matrix": [
+          [
+            144974,
+            0,
+            168,
+            0,
+            0
+          ],
+          [
+            268,
+            324,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            42,
+            0,
+            0
+          ],
+          [
+            15,
+            0,
+            2,
+            31,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            4371
+          ]
+        ]
+      },
+      "bytelevel": true,
+      "classes": {
+        "added": 8,
+        "missing": 399,
+        "ordinary": 151643,
+        "special": 14
+      },
+      "cleanup_config": false,
+      "declared_size": 152064,
+      "decode_type": "ByteLevel",
+      "empty_when_skip": {
+        "added": 0,
+        "missing": 399,
+        "ordinary": 0,
+        "special": 14
+      },
+      "eos": {
+        "defined": 2,
+        "listed": 2,
+        "skipped": 2,
+        "source": "generation",
+        "special": 2,
+        "unique": 2
+      },
+      "ordinary_pieces": {
+        "decoder_diff": 0,
+        "other": 193,
+        "pending": 1255,
+        "unmapped": 0,
+        "unsupported": 0,
+        "whole": 150195
+      },
+      "outside": 0,
+      "pairs": {
+        "backend_diff": 0,
+        "ordered": 65536,
+        "single_bytes": 256,
+        "split_changed": 3136,
+        "valid_two": 1920,
+        "valid_two_changed": 1920
+      },
+      "pinned": {
+        "config.json": "c0242402ad6a13b331ea320feea8c7e3776ffb7a4eff0757b9cd667e116d9a28",
+        "generation_config.json": "1a628a5775bc69cde01c6749a531150ca4d3189652c618a174f7077923acf3b1",
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "tokenizer_config.json": "959e7f1d9a1b7641a6d6ce05ca97b75c7894fcb66cbe5a040406458fb1128ee4"
+      },
+      "states": {
+        "F0": {
+          "changed": 1178,
+          "comparable": 149552,
+          "either_abstains": 643,
+          "fallback": {
+            "invalid": 0,
+            "join": 0,
+            "unknown": 643
+          },
+          "full": [
+            148350,
+            1202,
+            0,
+            0,
+            643
+          ],
+          "last_abstains": 0,
+          "matrix": [
+            [
+              148242,
+              108,
+              0,
+              0,
+              0
+            ],
+            [
+              1070,
+              132,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              641,
+              2,
+              0,
+              0,
+              0
+            ]
+          ],
+          "miss": 1070,
+          "prefix_ids": 0,
+          "roundtrip": true,
+          "spurious": 108
+        },
+        "F1": {
+          "changed": 778,
+          "comparable": 149553,
+          "either_abstains": 642,
+          "fallback": {
+            "invalid": 0,
+            "join": 0,
+            "unknown": 642
+          },
+          "full": [
+            148802,
+            698,
+            53,
+            0,
+            642
+          ],
+          "last_abstains": 0,
+          "matrix": [
+            [
+              148719,
+              50,
+              33,
+              0,
+              0
+            ],
+            [
+              652,
+              45,
+              1,
+              0,
+              0
+            ],
+            [
+              40,
+              2,
+              11,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              642,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "miss": 692,
+          "prefix_ids": 3,
+          "roundtrip": true,
+          "spurious": 83
+        },
+        "J0": {
+          "changed": 617,
+          "comparable": 145751,
+          "either_abstains": 4444,
+          "fallback": {
+            "invalid": 4323,
+            "join": 0,
+            "unknown": 48
+          },
+          "full": [
+            145142,
+            592,
+            42,
+            48,
+            4371
+          ],
+          "last_abstains": 2268,
+          "matrix": [
+            [
+              145008,
+              77,
+              0,
+              0,
+              57
+            ],
+            [
+              466,
+              126,
+              0,
+              0,
+              0
+            ],
+            [
+              41,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              33,
+              0,
+              0,
+              0,
+              15
+            ],
+            [
+              2137,
+              39,
+              0,
+              0,
+              2195
+            ]
+          ],
+          "miss": 540,
+          "prefix_ids": 0,
+          "roundtrip": true,
+          "spurious": 77
+        },
+        "J1": {
+          "changed": 397,
+          "comparable": 145751,
+          "either_abstains": 4444,
+          "fallback": {
+            "invalid": 4323,
+            "join": 0,
+            "unknown": 48
+          },
+          "full": [
+            145257,
+            324,
+            212,
+            31,
+            4371
+          ],
+          "last_abstains": 2268,
+          "matrix": [
+            [
+              145195,
+              36,
+              22,
+              0,
+              4
+            ],
+            [
+              276,
+              47,
+              1,
+              0,
+              0
+            ],
+            [
+              40,
+              2,
+              112,
+              0,
+              58
+            ],
+            [
+              4,
+              0,
+              16,
+              0,
+              11
+            ],
+            [
+              2069,
+              12,
+              95,
+              0,
+              2195
+            ]
+          ],
+          "miss": 320,
+          "prefix_ids": 2,
+          "roundtrip": true,
+          "spurious": 58
+        },
+        "J2": {
+          "changed": 0,
+          "comparable": 2919,
+          "either_abstains": 147276,
+          "fallback": {
+            "invalid": 140289,
+            "join": 0,
+            "unknown": 0
+          },
+          "full": [
+            9905,
+            1,
+            0,
+            0,
+            140289
+          ],
+          "last_abstains": 124270,
+          "matrix": [
+            [
+              2918,
+              0,
+              0,
+              0,
+              6987
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              23006,
+              0,
+              0,
+              0,
+              117283
+            ]
+          ],
+          "miss": 0,
+          "prefix_ids": 4,
+          "roundtrip": true,
+          "spurious": 0
+        }
+      },
+      "vocab_ids": 151665,
+      "witness": {
+        "canonical": 38,
+        "joint": 48,
+        "narrow": 16,
+        "narrow_canonical": 16,
+        "object": 38,
+        "offline": 38,
+        "ordered": 48
+      }
+    }
+  },
+  "new_inference": 0,
+  "new_validation": 0,
+  "previous": "b030174ba72e00b3af92f1dabd730f0f02b16432664cf3543d4c21762979e871",
+  "registration": "2c0dcb1a0d6220973de9985431c91b7d3720b51996bf03b9d40d124401a87694",
+  "start": "2026-12-30T13:01:23Z",
+  "tests": {
+    "byte_cases": 4,
+    "char_cases": 17,
+    "matrices": 1,
+    "object_cases": 4,
+    "states": 5
+  },
+  "tokenizer_version": "0.22.2",
+  "transformers_installed": "4.57.3"
+}
