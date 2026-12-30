@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="965" viewBox="0 0 1420 965" role="img" aria-labelledby="title desc"><title id="title">首个通过测试时停止的修复覆盖与验证开销</title><desc id="desc">上半部分是 Defects4J 公开开发候选最多十项的第一次通过分类，下半部分单列第四章开发池实测时间前缀及首轮重排估算。</desc><rect width="100%" height="100%" fill="#ffffff"/><g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, Arial, sans-serif">
+<text x="48" y="52" fill="#17324a" font-size="33" font-weight="700" text-anchor="start">遇到首个通过测试的补丁就停，能找到多少正确修复</text>
+<text x="1370" y="49" fill="#536b7f" font-size="18" font-weight="400" text-anchor="end">E37    /    每个缺陷最多查看 10 条候选</text>
+<line x1="48" y1="73" x2="1372" y2="73" stroke="#17324a" stroke-width="1.8" />
+<text x="48" y="115" fill="#17324a" font-size="23" font-weight="700" text-anchor="start">A   公开 Defects4J 候选池    ·    488 个缺陷</text>
+<rect x="822" y="99" width="19" height="15" fill="#006e67"/>
+<text x="851" y="114" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">已知正确</text>
+<rect x="1002" y="99" width="19" height="15" fill="#ad571f"/>
+<text x="1031" y="114" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">已知过拟合</text>
+<rect x="1182" y="99" width="19" height="15" fill="#697d8f"/>
+<text x="1211" y="114" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">正确性未决</text>
+<line x1="270" y1="176" x2="270" y2="414" stroke="#d1dde5" stroke-width="1" />
+<text x="270" y="157" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<line x1="396.5" y1="176" x2="396.5" y2="414" stroke="#d1dde5" stroke-width="1" />
+<text x="396.5" y="157" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">50</text>
+<line x1="523" y1="176" x2="523" y2="414" stroke="#d1dde5" stroke-width="1" />
+<text x="523" y="157" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">100</text>
+<line x1="649.5" y1="176" x2="649.5" y2="414" stroke="#d1dde5" stroke-width="1" />
+<text x="649.5" y="157" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">150</text>
+<line x1="776" y1="176" x2="776" y2="414" stroke="#d1dde5" stroke-width="1" />
+<text x="776" y="157" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">200</text>
+<line x1="902.5" y1="176" x2="902.5" y2="414" stroke="#d1dde5" stroke-width="1" />
+<text x="902.5" y="157" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">250</text>
+<text x="48" y="157" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">返回补丁的缺陷数</text>
+<text x="1020" y="157" fill="#536b7f" font-size="17" font-weight="400" text-anchor="end">总返回</text>
+<text x="1192" y="157" fill="#536b7f" font-size="17" font-weight="400" text-anchor="end">前十有正确项</text>
+<text x="1368" y="157" fill="#536b7f" font-size="17" font-weight="400" text-anchor="end">查看候选数</text>
+<text x="48" y="207" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">原始位置交错</text>
+<rect x="270" y="182" width="328.9" height="36" fill="#006e67"/>
+<text x="434.45" y="206" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">130</text>
+<rect x="598.9" y="182" width="154.32999999999998" height="36" fill="#ad571f"/>
+<text x="676.0649999999999" y="206" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">61</text>
+<rect x="753.23" y="182" width="50.60000000000002" height="36" fill="#697d8f"/>
+<text x="778.53" y="206" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">20</text>
+<text x="1020" y="207" fill="#17324a" font-size="20" font-weight="500" text-anchor="end">211</text>
+<text x="1192" y="207" fill="#17324a" font-size="20" font-weight="500" text-anchor="end">149</text>
+<text x="1368" y="207" fill="#17324a" font-size="20" font-weight="500" text-anchor="end">3,335</text>
+<text x="48" y="269" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">词元组计票</text>
+<rect x="270" y="244" width="321.30999999999995" height="36" fill="#006e67"/>
+<text x="430.655" y="268" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">127</text>
+<rect x="591.31" y="244" width="144.20999999999998" height="36" fill="#ad571f"/>
+<text x="663.415" y="268" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">57</text>
+<rect x="735.52" y="244" width="43.00999999999999" height="36" fill="#697d8f"/>
+<text x="757.025" y="268" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">17</text>
+<text x="1020" y="269" fill="#17324a" font-size="20" font-weight="500" text-anchor="end">201</text>
+<text x="1192" y="269" fill="#17324a" font-size="20" font-weight="500" text-anchor="end">148</text>
+<text x="1368" y="269" fill="#17324a" font-size="20" font-weight="500" text-anchor="end">3,361</text>
+<rect x="40" y="297" width="1340" height="54" fill="#eaf4f2"/>
+<text x="48" y="331" fill="#006e67" font-size="19" font-weight="700" text-anchor="start">计票 ＋ 首轮覆盖</text>
+<rect x="270" y="306" width="359.26" height="36" fill="#006e67"/>
+<text x="449.63" y="330" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">142</text>
+<rect x="629.26" y="306" width="166.98000000000002" height="36" fill="#ad571f"/>
+<text x="712.75" y="330" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">66</text>
+<rect x="796.24" y="306" width="45.54000000000002" height="36" fill="#697d8f"/>
+<text x="819.01" y="330" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">18</text>
+<text x="1020" y="331" fill="#006e67" font-size="20" font-weight="700" text-anchor="end">226</text>
+<text x="1192" y="331" fill="#006e67" font-size="20" font-weight="700" text-anchor="end">164</text>
+<text x="1368" y="331" fill="#006e67" font-size="20" font-weight="700" text-anchor="end">3,178</text>
+<text x="48" y="393" fill="#17324a" font-size="19" font-weight="500" text-anchor="start">去注释投票分轮</text>
+<rect x="270" y="368" width="359.26" height="36" fill="#006e67"/>
+<text x="449.63" y="392" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">142</text>
+<rect x="629.26" y="368" width="179.63" height="36" fill="#ad571f"/>
+<text x="719.075" y="392" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">71</text>
+<rect x="808.89" y="368" width="48.06999999999999" height="36" fill="#697d8f"/>
+<text x="832.925" y="392" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">19</text>
+<text x="1020" y="393" fill="#17324a" font-size="20" font-weight="500" text-anchor="end">232</text>
+<text x="1192" y="393" fill="#17324a" font-size="20" font-weight="500" text-anchor="end">166</text>
+<text x="1368" y="393" fill="#17324a" font-size="20" font-weight="500" text-anchor="end">3,192</text>
+<line x1="48" y1="426" x2="1372" y2="426" stroke="#d1dde5" stroke-width="1" />
+<text x="48" y="462" fill="#17324a" font-size="19" font-weight="600" text-anchor="start">固定计票规则，加入首轮覆盖后，有 17 个缺陷新找到了已知正确补丁，2 个不再命中，净增 15 个。</text>
+<text x="48" y="497" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">采用首轮覆盖时，164 个缺陷的前十条候选中有已知正确项。其中 6 个先遇到过拟合项，16 个先遇到未决项，最终返回 142 个已知正确项。</text>
+<line x1="48" y1="533" x2="1372" y2="533" stroke="#17324a" stroke-width="1.6" />
+<text x="48" y="576" fill="#17324a" font-size="23" font-weight="700" text-anchor="start">B   第四章自生成候选    ·    70 个开发缺陷的验证时间</text>
+<text x="1368" y="576" fill="#536b7f" font-size="17" font-weight="400" text-anchor="end">累计秒数，越短越快</text>
+<rect x="48" y="606" width="20" height="15" fill="#697d8f"/>
+<text x="78" y="620" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">轻量排序与标准验证</text>
+<rect x="400" y="606" width="20" height="15" fill="#384e9e"/>
+<text x="430" y="620" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">轻量排序与双预检</text>
+<rect x="750" y="606" width="20" height="15" fill="#006e67"/>
+<text x="780" y="620" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">单来源首轮覆盖与双预检（回放）</text>
+<line x1="242" y1="642" x2="242" y2="852" stroke="#d1dde5" stroke-width="1" />
+<text x="242" y="876" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<line x1="500" y1="642" x2="500" y2="852" stroke="#d1dde5" stroke-width="1" />
+<text x="500" y="876" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">1,000</text>
+<line x1="758" y1="642" x2="758" y2="852" stroke="#d1dde5" stroke-width="1" />
+<text x="758" y="876" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">2,000</text>
+<line x1="1016" y1="642" x2="1016" y2="852" stroke="#d1dde5" stroke-width="1" />
+<text x="1016" y="876" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">3,000</text>
+<line x1="1274" y1="642" x2="1274" y2="852" stroke="#d1dde5" stroke-width="1" />
+<text x="1274" y="876" fill="#536b7f" font-size="16" font-weight="400" text-anchor="middle">4,000</text>
+<text x="48" y="696" fill="#17324a" font-size="20" font-weight="600" text-anchor="start">Qwen</text>
+<text x="48" y="719" fill="#536b7f" font-size="16" font-weight="400" text-anchor="start">已知正确 7 个</text>
+<rect x="242" y="657" width="922.5428220722033" height="20" fill="#697d8f"/>
+<text x="1174.5428220722033" y="673" fill="#17324a" font-size="16" font-weight="500" text-anchor="start">3,575.7</text>
+<rect x="242" y="684" width="628.4405033331053" height="20" fill="#384e9e"/>
+<text x="880.4405033331053" y="700" fill="#17324a" font-size="16" font-weight="500" text-anchor="start">2,435.8</text>
+<rect x="242" y="711" width="612.2215067005912" height="20" fill="#006e67"/>
+<text x="864.2215067005912" y="727" fill="#17324a" font-size="16" font-weight="500" text-anchor="start">2,373.0</text>
+<text x="48" y="802" fill="#17324a" font-size="20" font-weight="600" text-anchor="start">DeepSeek</text>
+<text x="48" y="825" fill="#536b7f" font-size="16" font-weight="400" text-anchor="start">已知正确 5 个</text>
+<rect x="242" y="763" width="763.5264169381486" height="20" fill="#697d8f"/>
+<text x="1015.5264169381486" y="779" fill="#17324a" font-size="16" font-weight="500" text-anchor="start">2,959.4</text>
+<rect x="242" y="790" width="402.89197676419053" height="20" fill="#384e9e"/>
+<text x="654.8919767641905" y="806" fill="#17324a" font-size="16" font-weight="500" text-anchor="start">1,561.6</text>
+<rect x="242" y="817" width="383.1106232114805" height="20" fill="#006e67"/>
+<text x="635.1106232114805" y="833" fill="#17324a" font-size="16" font-weight="500" text-anchor="start">1,484.9</text>
+<line x1="48" y1="895" x2="1372" y2="895" stroke="#d1dde5" stroke-width="1" />
+<text x="48" y="930" fill="#536b7f" font-size="17" font-weight="400" text-anchor="start">B 中三组按相同停止规则计时，含评分和已执行项清理。两种来源的已知正确返回数均未变化。两批数据的候选、分组和费用分别统计。</text>
+</g></svg>
