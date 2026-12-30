@@ -1,0 +1,15 @@
+exclusion,cohort,raw_hunks,mode_headers,file_change,ignored_hunks,handled_hunks,admitted_for_parse,match_fix,lost_fix,only_empty_fix,other_fix,changed_hunks,only_empty_hunks,different_content_hunks,leading_empty_hunks,trailing_empty_hunks,missing_empty_lines,lost_entire_empty_block
+assigned,all,559,9,3,50,509,196,151,45,45,0,63,63,0,21,47,66,2
+assigned,shared,79,0,0,0,79,29,20,9,9,0,13,13,0,3,12,14,1
+assigned,unshared,480,9,3,50,430,167,131,36,36,0,50,50,0,18,35,52,1
+assigned,unshared_previously_used,95,0,0,0,95,76,67,9,9,0,9,9,0,3,6,9,0
+assigned,remaining,385,9,3,50,335,91,64,27,27,0,41,41,0,15,29,43,1
+assigned,same_project,195,9,3,50,145,45,31,14,14,0,17,17,0,2,15,17,0
+assigned,new_project,190,0,0,0,190,46,33,13,13,0,24,24,0,13,14,26,1
+including_metadata,all,559,9,3,50,509,196,151,45,45,0,63,63,0,21,47,66,2
+including_metadata,shared,79,0,0,0,79,29,20,9,9,0,13,13,0,3,12,14,1
+including_metadata,unshared,480,9,3,50,430,167,131,36,36,0,50,50,0,18,35,52,1
+including_metadata,unshared_previously_used,106,0,0,0,106,81,71,10,10,0,10,10,0,4,6,10,0
+including_metadata,remaining,374,9,3,50,324,86,60,26,26,0,40,40,0,14,29,42,1
+including_metadata,same_project,208,9,3,50,158,46,31,15,15,0,20,20,0,5,15,20,0
+including_metadata,new_project,166,0,0,0,166,40,29,11,11,0,20,20,0,9,14,22,1
