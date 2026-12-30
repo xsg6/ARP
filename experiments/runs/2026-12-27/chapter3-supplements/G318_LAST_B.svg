@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1130" viewBox="0 0 1680 1130" role="img" aria-labelledby="title desc">
+<title id="title">未闭合的 JSON 能否仅靠最后一词闭合？</title><desc id="desc">按模型对比保留前 383 步更换末词和保留原文再加一个词元。细分原文被读完时的状态。只讨论词表支持，不使用模型概率。</desc>
+<g font-family="Microsoft YaHei UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif">
+<rect x="0" y="0" width="1680" height="1130" fill="#FFFFFF"/>
+<text x="50" y="66" font-size="37" font-weight="700" fill="#152E42" text-anchor="start">生成已经到达长度上限，只换最后一个词元还来得及吗？</text>
+<text x="1630" y="64" font-size="22" font-weight="600" fill="#476175" text-anchor="end">G318    /    Defects4J    ·    开发组</text>
+<text x="50" y="113" font-size="24" font-weight="400" fill="#476175" text-anchor="start">原解析记录为无效 JSON，长度分析判为未闭合。用尽 384 个新增词元且无结束标记，每个原始生成位置计一次。</text>
+<path d="M50 143 L1630 143" stroke="#152E42" stroke-width="2" fill="none"/>
+<text x="50" y="192" font-size="29" font-weight="700" fill="#152E42" text-anchor="start">A    保持前 383 步，更换第 384 步的词元</text>
+<text x="1627" y="190" font-size="22" font-weight="400" fill="#476175" text-anchor="end">放宽分段条件，按可行末步起点的数量分类</text>
+<rect x="50" y="224" width="27" height="21" fill="#98452B"/>
+<text x="92" y="244" font-size="23" font-weight="400" fill="#152E42" text-anchor="start">无起点可闭合</text>
+<rect x="482" y="224" width="27" height="21" fill="#E3A735"/>
+<text x="524" y="244" font-size="23" font-weight="400" fill="#152E42" text-anchor="start">部分起点可闭合</text>
+<rect x="914" y="224" width="27" height="21" fill="#286A89"/>
+<text x="956" y="244" font-size="23" font-weight="400" fill="#152E42" text-anchor="start">全部起点可闭合</text>
+<rect x="1346" y="224" width="27" height="21" fill="#A9B9C7"/>
+<text x="1388" y="244" font-size="23" font-weight="400" fill="#152E42" text-anchor="start">无法判定</text>
+<text x="50" y="310" font-size="28" font-weight="700" fill="#152E42" text-anchor="start">Qwen</text>
+<text x="50" y="347" font-size="20" font-weight="400" fill="#476175" text-anchor="start">338 次  /  22 个缺陷</text>
+<rect id="m-0-0" x="310" y="282" width="937.2781065088758" height="34" fill="#98452B"/>
+<text x="310" y="353" font-size="20" font-weight="500" fill="#476175" text-anchor="start">无起点可闭合  240</text>
+<rect id="m-0-1" x="1247.2781065088757" y="282" width="109.3491124260355" height="34" fill="#E3A735"/>
+<text x="640" y="353" font-size="20" font-weight="500" fill="#476175" text-anchor="start">部分起点可闭合  28</text>
+<rect id="m-0-2" x="1356.627218934911" y="282" width="273.37278106508876" height="34" fill="#286A89"/>
+<text x="970" y="353" font-size="20" font-weight="500" fill="#476175" text-anchor="start">全部起点可闭合  70</text>
+<rect id="m-0-3" x="1629.9999999999998" y="282" width="0" height="34" fill="#A9B9C7"/>
+<text x="1300" y="353" font-size="20" font-weight="500" fill="#476175" text-anchor="start">无法判定  0</text>
+<text x="50" y="421" font-size="28" font-weight="700" fill="#152E42" text-anchor="start">DeepSeek</text>
+<text x="50" y="458" font-size="20" font-weight="400" fill="#476175" text-anchor="start">581 次  /  28 个缺陷</text>
+<rect id="m-1-0" x="310" y="393" width="711.1187607573149" height="34" fill="#98452B"/>
+<text x="310" y="464" font-size="20" font-weight="500" fill="#476175" text-anchor="start">无起点可闭合  313</text>
+<rect id="m-1-1" x="1021.1187607573149" y="393" width="63.6144578313253" height="34" fill="#E3A735"/>
+<text x="640" y="464" font-size="20" font-weight="500" fill="#476175" text-anchor="start">部分起点可闭合  28</text>
+<rect id="m-1-2" x="1084.7332185886403" y="393" width="545.2667814113597" height="34" fill="#286A89"/>
+<text x="970" y="464" font-size="20" font-weight="500" fill="#476175" text-anchor="start">全部起点可闭合  240</text>
+<rect id="m-1-3" x="1630" y="393" width="0" height="34" fill="#A9B9C7"/>
+<text x="1300" y="464" font-size="20" font-weight="500" fill="#476175" text-anchor="start">无法判定  0</text>
+<path d="M50 512 L1630 512" stroke="#D2DBE3" stroke-width="2" fill="none"/>
+<text x="50" y="562" font-size="28" font-weight="700" fill="#152E42" text-anchor="start">B    读完原始 384 步后，按外层状态区分两种操作</text>
+<text x="1630" y="560" font-size="21" font-weight="400" fill="#476175" text-anchor="end">单位为原始生成次数</text>
+<text x="707" y="611" font-size="25" font-weight="700" fill="#152E42" text-anchor="middle">Qwen</text>
+<text x="1424" y="611" font-size="25" font-weight="700" fill="#152E42" text-anchor="middle">DeepSeek</text>
+<path d="M402 625 L1012 625" stroke="#476175" stroke-width="1" fill="none"/>
+<path d="M1119 625 L1629 625" stroke="#476175" stroke-width="1" fill="none"/>
+<text x="66" y="664" font-size="22" font-weight="600" fill="#476175" text-anchor="start">原输出的外层状态</text>
+<text x="534" y="664" font-size="22" font-weight="600" fill="#476175" text-anchor="end">次数</text>
+<text x="707" y="664" font-size="22" font-weight="600" fill="#98452B" text-anchor="end">换末步无解</text>
+<text x="880" y="664" font-size="22" font-weight="600" fill="#286A89" text-anchor="end">追加有解</text>
+<text x="1251" y="664" font-size="22" font-weight="600" fill="#476175" text-anchor="end">次数</text>
+<text x="1424" y="664" font-size="22" font-weight="600" fill="#98452B" text-anchor="end">换末步无解</text>
+<text x="1597" y="664" font-size="22" font-weight="600" fill="#286A89" text-anchor="end">追加有解</text>
+<path d="M50 682 L1630 682" stroke="#152E42" stroke-width="1" fill="none"/>
+<rect x="50" y="687" width="1580" height="45" fill="#F4F7F9"/>
+<text x="66" y="720" font-size="22" font-weight="400" fill="#152E42" text-anchor="start">外层已判错</text>
+<text x="534" y="720" font-size="23" font-weight="500" fill="#152E42" text-anchor="end">4</text>
+<text x="707" y="720" font-size="23" font-weight="500" fill="#98452B" text-anchor="end">4</text>
+<text x="880" y="720" font-size="23" font-weight="500" fill="#286A89" text-anchor="end">0</text>
+<text x="1251" y="720" font-size="23" font-weight="500" fill="#152E42" text-anchor="end">1</text>
+<text x="1424" y="720" font-size="23" font-weight="500" fill="#98452B" text-anchor="end">1</text>
+<text x="1597" y="720" font-size="23" font-weight="500" fill="#286A89" text-anchor="end">0</text>
+<text x="66" y="768" font-size="22" font-weight="400" fill="#152E42" text-anchor="start">仍有其他区域待写</text>
+<text x="534" y="768" font-size="23" font-weight="500" fill="#152E42" text-anchor="end">237</text>
+<text x="707" y="768" font-size="23" font-weight="500" fill="#98452B" text-anchor="end">236</text>
+<text x="880" y="768" font-size="23" font-weight="500" fill="#286A89" text-anchor="end">1</text>
+<text x="1251" y="768" font-size="23" font-weight="500" fill="#152E42" text-anchor="end">293</text>
+<text x="1424" y="768" font-size="23" font-weight="500" fill="#98452B" text-anchor="end">293</text>
+<text x="1597" y="768" font-size="23" font-weight="500" fill="#286A89" text-anchor="end">0</text>
+<rect x="50" y="783" width="1580" height="45" fill="#F4F7F9"/>
+<text x="66" y="816" font-size="22" font-weight="400" fill="#152E42" text-anchor="start">正在写最后一个值</text>
+<text x="534" y="816" font-size="23" font-weight="500" fill="#152E42" text-anchor="end">97</text>
+<text x="707" y="816" font-size="23" font-weight="500" fill="#98452B" text-anchor="end">0</text>
+<text x="880" y="816" font-size="23" font-weight="500" fill="#286A89" text-anchor="end">86</text>
+<text x="1251" y="816" font-size="23" font-weight="500" fill="#152E42" text-anchor="end">285</text>
+<text x="1424" y="816" font-size="23" font-weight="500" fill="#98452B" text-anchor="end">19</text>
+<text x="1597" y="816" font-size="23" font-weight="500" fill="#286A89" text-anchor="end">268</text>
+<text x="66" y="864" font-size="22" font-weight="400" fill="#152E42" text-anchor="start">值已写完，等待对象结束</text>
+<text x="534" y="864" font-size="23" font-weight="500" fill="#152E42" text-anchor="end">0</text>
+<text x="707" y="864" font-size="23" font-weight="500" fill="#98452B" text-anchor="end">0</text>
+<text x="880" y="864" font-size="23" font-weight="500" fill="#286A89" text-anchor="end">0</text>
+<text x="1251" y="864" font-size="23" font-weight="500" fill="#152E42" text-anchor="end">2</text>
+<text x="1424" y="864" font-size="23" font-weight="500" fill="#98452B" text-anchor="end">0</text>
+<text x="1597" y="864" font-size="23" font-weight="500" fill="#286A89" text-anchor="end">2</text>
+<rect x="50" y="879" width="1580" height="45" fill="#F4F7F9"/>
+<text x="66" y="912" font-size="22" font-weight="400" fill="#152E42" text-anchor="start">其余状态</text>
+<text x="534" y="912" font-size="23" font-weight="500" fill="#152E42" text-anchor="end">0</text>
+<text x="707" y="912" font-size="23" font-weight="500" fill="#98452B" text-anchor="end">0</text>
+<text x="880" y="912" font-size="23" font-weight="500" fill="#286A89" text-anchor="end">0</text>
+<text x="1251" y="912" font-size="23" font-weight="500" fill="#152E42" text-anchor="end">0</text>
+<text x="1424" y="912" font-size="23" font-weight="500" fill="#98452B" text-anchor="end">0</text>
+<text x="1597" y="912" font-size="23" font-weight="500" fill="#286A89" text-anchor="end">0</text>
+<rect x="50" y="927" width="1580" height="45" fill="#E2EDF4"/>
+<text x="66" y="960" font-size="22" font-weight="700" fill="#152E42" text-anchor="start">合计</text>
+<text x="534" y="960" font-size="23" font-weight="700" fill="#152E42" text-anchor="end">338</text>
+<text x="707" y="960" font-size="23" font-weight="700" fill="#98452B" text-anchor="end">240</text>
+<text x="880" y="960" font-size="23" font-weight="700" fill="#286A89" text-anchor="end">87</text>
+<text x="1251" y="960" font-size="23" font-weight="700" fill="#152E42" text-anchor="end">581</text>
+<text x="1424" y="960" font-size="23" font-weight="700" fill="#98452B" text-anchor="end">313</text>
+<text x="1597" y="960" font-size="23" font-weight="700" fill="#286A89" text-anchor="end">270</text>
+<path d="M50 986 L1630 986" stroke="#152E42" stroke-width="1" fill="none"/>
+<text x="50" y="1033" font-size="21" font-weight="400" fill="#476175" text-anchor="start">“换末步无解”表示所有可行切分均无法通过一次替换满足外层格式。“追加有解”表示保留原文并再加一个词元存在可行选项。</text>
+<text x="50" y="1078" font-size="21" font-weight="400" fill="#476175" text-anchor="start">两列操作针对不同前缀，数量可能重叠。只判断词表中是否存在选项，未加载模型，未检验补丁内容、编译或测试。</text>
+</g></svg>
