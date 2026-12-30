@@ -1,0 +1,138 @@
+{
+  "dev_matched_fit_defects": 0,
+  "dev_matched_fit_entries": 0,
+  "fit_pra_intersections": {
+    "defects": {
+      "by_count_alone": [
+        49,
+        54
+      ],
+      "including_source_capacity": [
+        49,
+        54
+      ],
+      "public_same_id": 54
+    },
+    "entries": {
+      "by_count_alone": [
+        192,
+        276
+      ],
+      "including_source_capacity": [
+        192,
+        276
+      ],
+      "public_same_id": 276
+    },
+    "mixed_defects": {
+      "by_count_alone": [
+        3,
+        8
+      ],
+      "including_source_capacity": [
+        3,
+        8
+      ],
+      "public_same_id": 8
+    },
+    "mixed_entries": {
+      "by_count_alone": [
+        6,
+        70
+      ],
+      "including_source_capacity": [
+        10,
+        70
+      ],
+      "public_same_id": 70
+    }
+  },
+  "independent_added": 0,
+  "labels_added": 0,
+  "not_retained": {
+    "defects": 5,
+    "developer": 9,
+    "rows": 30,
+    "tool": 21
+  },
+  "possible_id_sets": 654045930,
+  "public": {
+    "defects": 153,
+    "developer": 187,
+    "rows": 414,
+    "tool": 227
+  },
+  "retained": {
+    "defects": 148,
+    "developer": 178,
+    "rows": 384,
+    "tool": 206
+  },
+  "source_compatible_id_sets": 619086024,
+  "training_identity_links_exported": 0,
+  "registration": "f32ac50d3b933c2d3873ff03337fbf779bcdabb1",
+  "scope": {
+    "task": "G294A",
+    "source": "Full semantic training pool of the prior budget study, public portion only",
+    "key": "project and defect number",
+    "training_individual_observation": false,
+    "method": "Sharp one-metric bounds under known group sizes and individual source capacities only",
+    "exact_eligibility_reconstructed": false,
+    "record_level_training_ids_not_transferred": true,
+    "edit_comparison": false,
+    "scoring": false
+  },
+  "prapatch": {
+    "fit": {
+      "assigned": 158,
+      "defects": [
+        56,
+        54
+      ],
+      "entries": [
+        283,
+        276
+      ],
+      "mixed": [
+        8,
+        8
+      ],
+      "mixed_entries": [
+        70,
+        70
+      ]
+    },
+    "dev": {
+      "assigned": 70,
+      "defects": [
+        20,
+        19
+      ],
+      "entries": [
+        174,
+        163
+      ],
+      "mixed": [
+        4,
+        4
+      ],
+      "mixed_entries": [
+        50,
+        50
+      ]
+    },
+    "columns": [
+      "conservatively retained PraPatch items",
+      "also in raw ComPass by ID"
+    ]
+  },
+  "dev_matched_fit_mixed_defects": 0,
+  "dev_matched_fit_mixed_entries": 0,
+  "eliminated_by_source_capacity": 34959906,
+  "historical_rows_outside_public_count": 22,
+  "qc": {
+    "cases": 103,
+    "direct_and_binomial_histogram_agreement": true,
+    "aggregate_checks": 27
+  }
+}
