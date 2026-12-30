@@ -1,0 +1,6 @@
+scope,assigned,both_sources,both_empty,qwen,deepseek,cross_source_duplicates,deduplicated,token_groups,groups_with_both_sources,fallback_singletons,changed_by_coverage,changed_top10
+all,70,65,2,1509,1264,58,2715,2291,67,425,54,48
+Codec,18,15,2,272,247,13,506,429,15,92,13,13
+Csv,15,15,0,342,245,17,570,495,16,99,12,10
+Gson,15,14,0,336,283,10,609,503,14,70,12,11
+JacksonCore,22,21,0,559,489,18,1030,864,22,164,17,14
