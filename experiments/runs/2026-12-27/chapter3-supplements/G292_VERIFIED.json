@@ -1,0 +1,195 @@
+{
+  "entrypoint": {
+    "cache_env": "XDG_CACHE_HOME",
+    "cli_cache": "act-cache",
+    "runtime_lookups_verified": false,
+    "setup_sequence": [
+      "image",
+      "tar1",
+      "tar2",
+      "zip"
+    ]
+  },
+  "provenance": {
+    "directory_sha256": "e67c71b4d8c0a7e4d88370a9e0060c306481a53f0015cf691538b173cfea101e",
+    "footer_sha256": "8ae826c41d1092bec04fc8eeb1e44bc5bcf34c8afc7a00272fce1746a4dec204",
+    "index_http_status": 403,
+    "ledger_first_utc": "2026-12-30T06:58:32+00:00",
+    "ledger_last_utc": "2026-12-30T07:04:42+00:00",
+    "ledger_response_body_bytes": 2506095,
+    "metadata_unpacked_sizes": 0,
+    "partial_responses": 2,
+    "payloads_checked": 0,
+    "range_bytes": 2504600,
+    "tar_published_index_links": 0,
+    "zip_published_index_links": 1,
+    "earlier_catalog_response_total": null,
+    "ledger_definition": "Saved response body bytes for file 2 and file 3 metadata plus two ZIP ranges. Excludes earlier catalog reads, permission checks, HTTP errors, headers and transport overhead.",
+    "earlier_record_timeouts": [
+      "10578602",
+      "10592626"
+    ],
+    "earlier_file_list_timeouts": [
+      "10578602"
+    ],
+    "access_right_archive3": "open",
+    "license_archive3": "cc-by-4.0",
+    "zip_method_count_includes_directories": true,
+    "readers": [
+      "manual_struct",
+      "python_zipfile",
+      "independent_node_byte_traversal"
+    ],
+    "optional_dotnet_check": "unavailable_by_host_policy",
+    "initial_fixture": "Windows normalized a synthetic backslash in a test filename. Corrected before the first real audit.",
+    "single_file_metadata_verified": 3,
+    "methods": {
+      "0": "stored",
+      "8": "deflated"
+    },
+    "member_metadata_cap_bytes": 67108864,
+    "checked_file_names_and_catalog_checksums": 3
+  },
+  "storage": {
+    "actual_peak": null,
+    "admitted_count": 0,
+    "archives": [
+      36810360121,
+      49103792892,
+      665449232
+    ],
+    "central_directory_bytes": 2504578,
+    "download_cap_bytes": 171798691840,
+    "download_listed_balance": 67167862196,
+    "footer_bytes": 22,
+    "image_unpacked": null,
+    "independent_added": 0,
+    "known_listed": 104630829644,
+    "layer_bytes": 18051218171,
+    "manifest_config_bytes": 9228,
+    "per_volume_minimum_free": 107374182400,
+    "remaining_for_other_components": 342208200907,
+    "storage_cap_bytes": 343597383680,
+    "tar1_unpacked": null,
+    "tar2_unpacked": null,
+    "zip_clean_logical_coexist": 1389182773,
+    "zip_directory_start": 662944632,
+    "zip_definition": "Logical co-presence in an empty destination, assuming successful ordinary file extraction into distinct paths. Excludes allocation granularity, all other files, images and scratch space.",
+    "other_components_by_phase_bytes": {
+      "tar1": 306787023559,
+      "tar2": 294493590788,
+      "zip": 342208200907
+    },
+    "download_definition": "One listed copy of three archives, 18 compressed layers, image manifest and configuration only. Excludes retries, Python dependencies and metadata inspection.",
+    "active_space_measured": false,
+    "archive_less_declared_compressed_bytes": 4785966,
+    "before_central_directory_less_declared_compressed_bytes": 2281366,
+    "measurement_note": "Differences from advertised compressed lengths are arithmetic residuals. Local headers and payload bytes were not inspected."
+  },
+  "zip": {
+    "act_cache_act_files": {
+      "entries": 10346,
+      "logical": 723733541,
+      "packed": 660663266
+    },
+    "act_cache_files": {
+      "entries": 10346,
+      "logical": 723733541,
+      "packed": 660663266
+    },
+    "all_packed": 660663266,
+    "directories": {
+      "entries": 8255,
+      "logical": 0,
+      "packed": 0
+    },
+    "empty_files": 3,
+    "encrypted": 0,
+    "explicit_act_dir": 1,
+    "explicit_cache_dir": 1,
+    "files": {
+      "entries": 10346,
+      "logical": 723733541,
+      "packed": 660663266
+    },
+    "items": 18601,
+    "links": 0,
+    "method_count": {
+      "0": 16545,
+      "8": 2056
+    },
+    "multiple_same_name": 0,
+    "noncanonical": 0,
+    "normalized_duplicates": 0,
+    "other_type_or_mismatch": 0,
+    "outside_act_cache_files": {
+      "entries": 0,
+      "logical": 0,
+      "packed": 0
+    },
+    "path_file_directory_conflicts": 0,
+    "root_names": 1,
+    "typed_dirs": 8255,
+    "typed_regular": 10346,
+    "unique_headers": 18601,
+    "untyped": 0
+  },
+  "scope": {
+    "chapter": "C3-09",
+    "stage": "G292",
+    "benchmark_revision": "fe986fb7919be62c2a6f611ee16659e849646798",
+    "preregistration": "8106765d6a7c0878bc3a12383f05053affb9102d",
+    "records": [
+      "10578602",
+      "10578617",
+      "10592626"
+    ],
+    "complete_register": 199,
+    "shared": 29,
+    "other_pending": 170,
+    "confirmed_reproductions_added": 0,
+    "candidates_added": 0,
+    "labels_added": 0,
+    "scripts_or_image_payloads_executed": 0,
+    "zenodo_member_bodies_read": 0,
+    "installation_performed_in_stage": false
+  },
+  "recount": {
+    "items": 18601,
+    "directories": 8255,
+    "files": 10346,
+    "packed": 660663266,
+    "logical": 723733541,
+    "cache_files": 10346,
+    "cache_logical": 723733541,
+    "act_files": 10346,
+    "act_logical": 723733541,
+    "zero": 3,
+    "zip_plus_listed_file_lengths": 1389182773,
+    "balance_conceptual": 342208200907,
+    "archive_total": 86579602245,
+    "archive_less_declared_compressed_bytes": 4785966
+  },
+  "agreement": {
+    "python_row_equality": true,
+    "bytewise_field_equalities": 14
+  },
+  "staging": {
+    "local_root_candidates": 5,
+    "local_existing_root_count": 2,
+    "local_named_archives": 0,
+    "local_named_unpacked_directories": 0,
+    "probe_attempts": 4,
+    "probe_deferred": 4,
+    "probe_reasons": [
+      "load",
+      "load",
+      "load",
+      "load"
+    ],
+    "volume_checks": null,
+    "staged_files_in_selected_locations": null,
+    "selected_dirs": null,
+    "existing_runtime_installation": null
+  }
+}
