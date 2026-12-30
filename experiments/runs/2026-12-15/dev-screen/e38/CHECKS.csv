@@ -1,0 +1,5 @@
+generator,cap,full_records,full_items,paid_items,full_timeouts,prefix_timeouts,seen_timeouts,order,identities,E27_full_check,E37_prefix_check
+qwen,10,612,13581,4983,1,0,0,pass,pass,pass,pass
+qwen,all,612,13581,11259,1,1,0,pass,pass,pass,pass
+deepseek,10,585,11376,4785,4,4,4,pass,pass,pass,pass
+deepseek,all,585,11376,10131,4,4,4,pass,pass,pass,pass
