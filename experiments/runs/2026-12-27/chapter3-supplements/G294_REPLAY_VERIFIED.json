@@ -1,0 +1,152 @@
+{
+  "stage": "G294B",
+  "registration_sha256": "6433e44e9b577a1f9ec2d44548422f655283e395e8ed4eb46550b633b479ecaf",
+  "replay_script_sha256": "b1b979f3e5ac3ac37ca2bda18a308374e7f0cbc0a8bac4a22d3db930cd4f988f",
+  "seed_values": [11, 23, 37, 53, 71],
+  "modes": [
+    "single",
+    "mean",
+    "multi"
+  ],
+  "description": "Conditional training sampler replay through the saved epoch, not observed mini-batches. No evaluation outcomes. No new independent samples.",
+  "scope_fields": [
+    "unique_records",
+    "defect_ids",
+    "public_defect_ids",
+    "existing_records",
+    "public_tool_records",
+    "public_developer_records"
+  ],
+  "saved_fields": [
+    "epoch",
+    "draws",
+    "unique_records",
+    "defect_ids",
+    "public_defect_ids",
+    "existing_records",
+    "public_tool_records",
+    "public_developer_records",
+    "existing_draws",
+    "public_tool_draws",
+    "public_developer_draws"
+  ],
+  "pooled_fields": [
+    "union across all five seeds: scope_fields",
+    "intersection of record sets across the same five seeds: scope_fields"
+  ],
+  "common_defects_fields": [
+    "defect set intersection across all five seeds",
+    "public-only defect set intersection across all five seeds"
+  ],
+  "checks": {
+    "summed_draws_with_repeated_prefixes": 123296,
+    "agreement_positions_same_seed_max_per_scope": 77696,
+    "aggregate_assertions": 312
+  },
+  "checked_prefix_positions": 77696,
+  "common_defects": {
+    "all_mean": [153, 148],
+    "all_multi": [152, 147],
+    "all_single": [152, 147],
+    "existing_mean": [13, 0],
+    "existing_multi": [13, 0],
+    "existing_single": [6, 0],
+    "no_developer_mean": [68, 61],
+    "no_developer_multi": [61, 54],
+    "no_developer_single": [46, 38]
+  },
+  "complete": true,
+  "engine": "PCG64",
+  "numpy": "2.2.6",
+  "pooled": {
+    "all_mean": [
+      [406, 153, 148, 22, 206, 178],
+      [406, 153, 148, 22, 206, 178]
+    ],
+    "all_multi": [
+      [406, 153, 148, 22, 206, 178],
+      [401, 152, 147, 21, 205, 175]
+    ],
+    "all_single": [
+      [406, 153, 148, 22, 206, 178],
+      [404, 152, 147, 21, 206, 177]
+    ],
+    "existing_mean": [
+      [22, 13, 0, 22, 0, 0],
+      [22, 13, 0, 22, 0, 0]
+    ],
+    "existing_multi": [
+      [22, 13, 0, 22, 0, 0],
+      [22, 13, 0, 22, 0, 0]
+    ],
+    "existing_single": [
+      [22, 13, 0, 22, 0, 0],
+      [3, 3, 0, 3, 0, 0]
+    ],
+    "no_developer_mean": [
+      [228, 70, 63, 22, 206, 0],
+      [204, 68, 61, 21, 183, 0]
+    ],
+    "no_developer_multi": [
+      [228, 70, 63, 22, 206, 0],
+      [155, 60, 53, 20, 135, 0]
+    ],
+    "no_developer_single": [
+      [228, 70, 63, 22, 206, 0],
+      [55, 35, 26, 20, 35, 0]
+    ]
+  },
+  "saved": {
+    "all_mean_11": [29, 12064, 406, 153, 148, 22, 206, 178, 596, 6431, 5037],
+    "all_mean_23": [25, 10400, 406, 153, 148, 22, 206, 178, 571, 5494, 4335],
+    "all_mean_37": [27, 11232, 406, 153, 148, 22, 206, 178, 609, 5942, 4681],
+    "all_mean_53": [30, 12480, 406, 153, 148, 22, 206, 178, 695, 6573, 5212],
+    "all_mean_71": [29, 12064, 406, 153, 148, 22, 206, 178, 627, 6396, 5041],
+    "all_multi_11": [5, 2080, 406, 153, 148, 22, 206, 178, 93, 1099, 888],
+    "all_multi_23": [5, 2080, 403, 153, 148, 22, 205, 176, 109, 1099, 872],
+    "all_multi_37": [14, 5824, 406, 153, 148, 22, 206, 178, 304, 3080, 2440],
+    "all_multi_53": [8, 3328, 406, 153, 148, 22, 206, 178, 212, 1734, 1382],
+    "all_multi_71": [5, 2080, 404, 152, 147, 21, 206, 177, 103, 1113, 864],
+    "all_single_11": [6, 2496, 406, 153, 148, 22, 206, 178, 115, 1316, 1065],
+    "all_single_23": [10, 4160, 406, 153, 148, 22, 206, 178, 219, 2189, 1752],
+    "all_single_37": [8, 3328, 406, 153, 148, 22, 206, 178, 186, 1751, 1391],
+    "all_single_53": [17, 7072, 406, 153, 148, 22, 206, 178, 405, 3706, 2961],
+    "all_single_71": [5, 2080, 404, 152, 147, 21, 206, 177, 103, 1113, 864],
+    "existing_mean_11": [9, 288, 22, 13, 0, 22, 0, 0, 288, 0, 0],
+    "existing_mean_23": [30, 960, 22, 13, 0, 22, 0, 0, 960, 0, 0],
+    "existing_mean_37": [24, 768, 22, 13, 0, 22, 0, 0, 768, 0, 0],
+    "existing_mean_53": [30, 960, 22, 13, 0, 22, 0, 0, 960, 0, 0],
+    "existing_mean_71": [30, 960, 22, 13, 0, 22, 0, 0, 960, 0, 0],
+    "existing_multi_11": [22, 704, 22, 13, 0, 22, 0, 0, 704, 0, 0],
+    "existing_multi_23": [16, 512, 22, 13, 0, 22, 0, 0, 512, 0, 0],
+    "existing_multi_37": [11, 352, 22, 13, 0, 22, 0, 0, 352, 0, 0],
+    "existing_multi_53": [17, 544, 22, 13, 0, 22, 0, 0, 544, 0, 0],
+    "existing_multi_71": [15, 480, 22, 13, 0, 22, 0, 0, 480, 0, 0],
+    "existing_single_11": [2, 64, 19, 13, 0, 19, 0, 0, 64, 0, 0],
+    "existing_single_23": [1, 32, 13, 9, 0, 13, 0, 0, 32, 0, 0],
+    "existing_single_37": [1, 32, 12, 9, 0, 12, 0, 0, 32, 0, 0],
+    "existing_single_53": [1, 32, 14, 11, 0, 14, 0, 0, 32, 0, 0],
+    "existing_single_71": [1, 32, 15, 10, 0, 15, 0, 0, 32, 0, 0],
+    "no_developer_mean_11": [3, 768, 205, 68, 61, 21, 184, 0, 230, 538, 0],
+    "no_developer_mean_23": [16, 4096, 228, 70, 63, 22, 206, 0, 1189, 2907, 0],
+    "no_developer_mean_37": [9, 2304, 228, 70, 63, 22, 206, 0, 694, 1610, 0],
+    "no_developer_mean_53": [23, 5888, 228, 70, 63, 22, 206, 0, 1743, 4145, 0],
+    "no_developer_mean_71": [8, 2048, 227, 70, 63, 22, 205, 0, 608, 1440, 0],
+    "no_developer_multi_11": [3, 768, 205, 68, 61, 21, 184, 0, 230, 538, 0],
+    "no_developer_multi_23": [4, 1024, 214, 67, 60, 22, 192, 0, 286, 738, 0],
+    "no_developer_multi_37": [3, 768, 201, 65, 58, 22, 179, 0, 228, 540, 0],
+    "no_developer_multi_53": [4, 1024, 214, 68, 61, 21, 193, 0, 277, 747, 0],
+    "no_developer_multi_71": [5, 1280, 222, 69, 62, 22, 200, 0, 373, 907, 0],
+    "no_developer_single_11": [1, 256, 127, 59, 51, 20, 107, 0, 76, 180, 0],
+    "no_developer_single_23": [2, 512, 175, 61, 54, 21, 154, 0, 140, 372, 0],
+    "no_developer_single_37": [1, 256, 125, 54, 47, 22, 103, 0, 77, 179, 0],
+    "no_developer_single_53": [4, 1024, 214, 68, 61, 21, 193, 0, 277, 747, 0],
+    "no_developer_single_71": [7, 1792, 225, 70, 63, 22, 203, 0, 532, 1260, 0]
+  },
+  "scope": {
+    "all": [406, 153, 148, 22, 206, 178],
+    "existing": [22, 13, 0, 22, 0, 0],
+    "no_developer": [228, 70, 63, 22, 206, 0]
+  },
+  "utc": "2026-12-30T09:32:24Z"
+}
