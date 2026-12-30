@@ -1,0 +1,5145 @@
+{
+ "scope": "static_only",
+ "units": [
+  "fixes",
+  "repositories",
+  "components"
+ ],
+ "verified": true,
+ "views": {
+  "assigned": {
+   "all": {
+    "metrics": {
+     "added": [
+      88,
+      35,
+      83
+     ],
+     "bridge_OK": [
+      15,
+      6,
+      15
+     ],
+     "connected_to_exclusion": [
+      13,
+      2,
+      3
+     ],
+     "delete": [
+      17,
+      9,
+      17
+     ],
+     "dropped_line": [
+      45,
+      20,
+      41
+     ],
+     "eligible_static": [
+      68,
+      38,
+      68
+     ],
+     "empty_string_nonempty_span": [
+      5,
+      5,
+      5
+     ],
+     "fence": [
+      69,
+      27,
+      68
+     ],
+     "initial": [
+      199,
+      55,
+      180
+     ],
+     "insert": [
+      89,
+      31,
+      83
+     ],
+     "json": [
+      127,
+      42,
+      115
+     ],
+     "lost": [
+      9,
+      6,
+      9
+     ],
+     "multifile_OK": [
+      15,
+      11,
+      15
+     ],
+     "multihunk_OK": [
+      58,
+      26,
+      53
+     ],
+     "not_linked": [
+      7,
+      7,
+      7
+     ],
+     "other_present": [
+      38,
+      12,
+      36
+     ],
+     "overlay_mutual": [
+      0,
+      0,
+      0
+     ],
+     "overlay_source": [
+      0,
+      0,
+      0
+     ],
+     "overlay_unknown": [
+      3,
+      1,
+      1
+     ],
+     "parse": [
+      196,
+      55,
+      180
+     ],
+     "paths_clear": [
+      196,
+      55,
+      180
+     ],
+     "reject": [
+      0,
+      0,
+      0
+     ],
+     "roundtrip": [
+      151,
+      44,
+      144
+     ],
+     "same_java": [
+      166,
+      50,
+      154
+     ],
+     "single_OK": [
+      63,
+      23,
+      63
+     ],
+     "single_block": [
+      91,
+      30,
+      90
+     ],
+     "single_run": [
+      72,
+      27,
+      72
+     ],
+     "static_bridge": [
+      4,
+      3,
+      4
+     ],
+     "static_fence": [
+      10,
+      9,
+      10
+     ],
+     "static_json": [
+      58,
+      33,
+      58
+     ],
+     "static_multifile": [
+      15,
+      11,
+      15
+     ],
+     "static_multihunk": [
+      43,
+      26,
+      43
+     ],
+     "static_single": [
+      6,
+      6,
+      6
+     ],
+     "test_present": [
+      192,
+      54,
+      173
+     ],
+     "unsupported": [
+      3,
+      1,
+      1
+     ],
+     "usable": [
+      151,
+      44,
+      144
+     ]
+    },
+    "raw_hunks": 559,
+    "region_total": 509,
+    "regions": {
+     "one": 91,
+     "six_or_more": 20,
+     "three_to_five": 41,
+     "two": 44
+    },
+    "shapes": {
+     "many_files": {
+      "dropped_line": [
+       15,
+       10,
+       15
+      ],
+      "eligible_static": [
+       15,
+       11,
+       15
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       33,
+       18,
+       30
+      ],
+      "json": [
+       30,
+       18,
+       30
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       15,
+       11,
+       15
+      ],
+      "unsupported": [
+       3,
+       1,
+       1
+      ]
+     },
+     "many_hunks": {
+      "dropped_line": [
+       17,
+       7,
+       15
+      ],
+      "eligible_static": [
+       43,
+       26,
+       43
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       75,
+       29,
+       66
+      ],
+      "json": [
+       75,
+       29,
+       66
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       58,
+       26,
+       53
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "many_runs": {
+      "dropped_line": [
+       4,
+       4,
+       4
+      ],
+      "eligible_static": [
+       4,
+       3,
+       4
+      ],
+      "fence": [
+       19,
+       7,
+       19
+      ],
+      "initial": [
+       19,
+       7,
+       19
+      ],
+      "json": [
+       0,
+       0,
+       0
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       15,
+       6,
+       15
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "single_run": {
+      "dropped_line": [
+       9,
+       6,
+       9
+      ],
+      "eligible_static": [
+       6,
+       6,
+       6
+      ],
+      "fence": [
+       50,
+       23,
+       50
+      ],
+      "initial": [
+       72,
+       27,
+       72
+      ],
+      "json": [
+       22,
+       7,
+       22
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       63,
+       23,
+       63
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "states": {
+     "file_change": 3,
+     "parsed": 196
+    },
+    "unsupported_hunks": 50
+   },
+   "new_project": {
+    "metrics": {
+     "added": [
+      28,
+      21,
+      28
+     ],
+     "bridge_OK": [
+      1,
+      1,
+      1
+     ],
+     "connected_to_exclusion": [
+      0,
+      0,
+      0
+     ],
+     "delete": [
+      7,
+      5,
+      7
+     ],
+     "dropped_line": [
+      13,
+      11,
+      13
+     ],
+     "eligible_static": [
+      33,
+      25,
+      33
+     ],
+     "empty_string_nonempty_span": [
+      5,
+      5,
+      5
+     ],
+     "fence": [
+      7,
+      7,
+      7
+     ],
+     "initial": [
+      46,
+      32,
+      45
+     ],
+     "insert": [
+      24,
+      19,
+      24
+     ],
+     "json": [
+      39,
+      27,
+      38
+     ],
+     "lost": [
+      1,
+      1,
+      1
+     ],
+     "multifile_OK": [
+      5,
+      5,
+      5
+     ],
+     "multihunk_OK": [
+      22,
+      17,
+      22
+     ],
+     "not_linked": [
+      6,
+      6,
+      6
+     ],
+     "other_present": [
+      9,
+      8,
+      8
+     ],
+     "overlay_mutual": [
+      0,
+      0,
+      0
+     ],
+     "overlay_source": [
+      0,
+      0,
+      0
+     ],
+     "overlay_unknown": [
+      0,
+      0,
+      0
+     ],
+     "parse": [
+      46,
+      32,
+      45
+     ],
+     "paths_clear": [
+      46,
+      32,
+      45
+     ],
+     "reject": [
+      0,
+      0,
+      0
+     ],
+     "roundtrip": [
+      33,
+      25,
+      33
+     ],
+     "same_java": [
+      33,
+      27,
+      33
+     ],
+     "single_OK": [
+      5,
+      5,
+      5
+     ],
+     "single_block": [
+      7,
+      7,
+      7
+     ],
+     "single_run": [
+      6,
+      6,
+      6
+     ],
+     "static_bridge": [
+      1,
+      1,
+      1
+     ],
+     "static_fence": [
+      6,
+      6,
+      6
+     ],
+     "static_json": [
+      27,
+      21,
+      27
+     ],
+     "static_multifile": [
+      5,
+      5,
+      5
+     ],
+     "static_multihunk": [
+      22,
+      17,
+      22
+     ],
+     "static_single": [
+      5,
+      5,
+      5
+     ],
+     "test_present": [
+      46,
+      32,
+      45
+     ],
+     "unsupported": [
+      0,
+      0,
+      0
+     ],
+     "usable": [
+      33,
+      25,
+      33
+     ]
+    },
+    "raw_hunks": 190,
+    "region_total": 190,
+    "regions": {
+     "one": 7,
+     "six_or_more": 11,
+     "three_to_five": 10,
+     "two": 18
+    },
+    "shapes": {
+     "many_files": {
+      "dropped_line": [
+       8,
+       7,
+       8
+      ],
+      "eligible_static": [
+       5,
+       5,
+       5
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       13,
+       12,
+       13
+      ],
+      "json": [
+       13,
+       12,
+       13
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       5,
+       5,
+       5
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "many_hunks": {
+      "dropped_line": [
+       4,
+       4,
+       4
+      ],
+      "eligible_static": [
+       22,
+       17,
+       22
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       26,
+       20,
+       26
+      ],
+      "json": [
+       26,
+       20,
+       26
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       22,
+       17,
+       22
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "many_runs": {
+      "dropped_line": [
+       0,
+       0,
+       0
+      ],
+      "eligible_static": [
+       1,
+       1,
+       1
+      ],
+      "fence": [
+       1,
+       1,
+       1
+      ],
+      "initial": [
+       1,
+       1,
+       1
+      ],
+      "json": [
+       0,
+       0,
+       0
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       1,
+       1,
+       1
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "single_run": {
+      "dropped_line": [
+       1,
+       1,
+       1
+      ],
+      "eligible_static": [
+       5,
+       5,
+       5
+      ],
+      "fence": [
+       6,
+       6,
+       6
+      ],
+      "initial": [
+       6,
+       6,
+       6
+      ],
+      "json": [
+       0,
+       0,
+       0
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       5,
+       5,
+       5
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "states": {
+     "parsed": 46
+    },
+    "unsupported_hunks": 0
+   },
+   "remaining": {
+    "metrics": {
+     "added": [
+      59,
+      33,
+      56
+     ],
+     "bridge_OK": [
+      4,
+      3,
+      4
+     ],
+     "connected_to_exclusion": [
+      12,
+      1,
+      2
+     ],
+     "delete": [
+      13,
+      8,
+      13
+     ],
+     "dropped_line": [
+      27,
+      15,
+      24
+     ],
+     "eligible_static": [
+      59,
+      37,
+      59
+     ],
+     "empty_string_nonempty_span": [
+      5,
+      5,
+      5
+     ],
+     "fence": [
+      11,
+      9,
+      11
+     ],
+     "initial": [
+      94,
+      44,
+      81
+     ],
+     "insert": [
+      48,
+      26,
+      43
+     ],
+     "json": [
+      80,
+      38,
+      70
+     ],
+     "lost": [
+      1,
+      1,
+      1
+     ],
+     "multifile_OK": [
+      13,
+      10,
+      13
+     ],
+     "multihunk_OK": [
+      42,
+      25,
+      39
+     ],
+     "not_linked": [
+      6,
+      6,
+      6
+     ],
+     "other_present": [
+      11,
+      10,
+      10
+     ],
+     "overlay_mutual": [
+      0,
+      0,
+      0
+     ],
+     "overlay_source": [
+      0,
+      0,
+      0
+     ],
+     "overlay_unknown": [
+      3,
+      1,
+      1
+     ],
+     "parse": [
+      91,
+      44,
+      81
+     ],
+     "paths_clear": [
+      91,
+      44,
+      81
+     ],
+     "reject": [
+      0,
+      0,
+      0
+     ],
+     "roundtrip": [
+      64,
+      37,
+      61
+     ],
+     "same_java": [
+      68,
+      36,
+      61
+     ],
+     "single_OK": [
+      5,
+      5,
+      5
+     ],
+     "single_block": [
+      11,
+      9,
+      11
+     ],
+     "single_run": [
+      6,
+      6,
+      6
+     ],
+     "static_bridge": [
+      4,
+      3,
+      4
+     ],
+     "static_fence": [
+      9,
+      8,
+      9
+     ],
+     "static_json": [
+      50,
+      32,
+      50
+     ],
+     "static_multifile": [
+      13,
+      10,
+      13
+     ],
+     "static_multihunk": [
+      37,
+      25,
+      37
+     ],
+     "static_single": [
+      5,
+      5,
+      5
+     ],
+     "test_present": [
+      94,
+      44,
+      81
+     ],
+     "unsupported": [
+      3,
+      1,
+      1
+     ],
+     "usable": [
+      64,
+      37,
+      61
+     ]
+    },
+    "raw_hunks": 385,
+    "region_total": 335,
+    "regions": {
+     "one": 11,
+     "six_or_more": 16,
+     "three_to_five": 28,
+     "two": 36
+    },
+    "shapes": {
+     "many_files": {
+      "dropped_line": [
+       10,
+       9,
+       10
+      ],
+      "eligible_static": [
+       13,
+       10,
+       13
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       26,
+       17,
+       23
+      ],
+      "json": [
+       23,
+       17,
+       23
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       13,
+       10,
+       13
+      ],
+      "unsupported": [
+       3,
+       1,
+       1
+      ]
+     },
+     "many_hunks": {
+      "dropped_line": [
+       15,
+       6,
+       13
+      ],
+      "eligible_static": [
+       37,
+       25,
+       37
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       57,
+       28,
+       50
+      ],
+      "json": [
+       57,
+       28,
+       50
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       42,
+       25,
+       39
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "many_runs": {
+      "dropped_line": [
+       1,
+       1,
+       1
+      ],
+      "eligible_static": [
+       4,
+       3,
+       4
+      ],
+      "fence": [
+       5,
+       3,
+       5
+      ],
+      "initial": [
+       5,
+       3,
+       5
+      ],
+      "json": [
+       0,
+       0,
+       0
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       4,
+       3,
+       4
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "single_run": {
+      "dropped_line": [
+       1,
+       1,
+       1
+      ],
+      "eligible_static": [
+       5,
+       5,
+       5
+      ],
+      "fence": [
+       6,
+       6,
+       6
+      ],
+      "initial": [
+       6,
+       6,
+       6
+      ],
+      "json": [
+       0,
+       0,
+       0
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       5,
+       5,
+       5
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "states": {
+     "file_change": 3,
+     "parsed": 91
+    },
+    "unsupported_hunks": 50
+   },
+   "same_project": {
+    "metrics": {
+     "added": [
+      31,
+      12,
+      28
+     ],
+     "bridge_OK": [
+      3,
+      2,
+      3
+     ],
+     "connected_to_exclusion": [
+      12,
+      1,
+      2
+     ],
+     "delete": [
+      6,
+      3,
+      6
+     ],
+     "dropped_line": [
+      14,
+      4,
+      11
+     ],
+     "eligible_static": [
+      26,
+      12,
+      26
+     ],
+     "empty_string_nonempty_span": [
+      0,
+      0,
+      0
+     ],
+     "fence": [
+      4,
+      2,
+      4
+     ],
+     "initial": [
+      48,
+      12,
+      36
+     ],
+     "insert": [
+      24,
+      7,
+      19
+     ],
+     "json": [
+      41,
+      11,
+      32
+     ],
+     "lost": [
+      0,
+      0,
+      0
+     ],
+     "multifile_OK": [
+      8,
+      5,
+      8
+     ],
+     "multihunk_OK": [
+      20,
+      8,
+      17
+     ],
+     "not_linked": [
+      0,
+      0,
+      0
+     ],
+     "other_present": [
+      2,
+      2,
+      2
+     ],
+     "overlay_mutual": [
+      0,
+      0,
+      0
+     ],
+     "overlay_source": [
+      0,
+      0,
+      0
+     ],
+     "overlay_unknown": [
+      3,
+      1,
+      1
+     ],
+     "parse": [
+      45,
+      12,
+      36
+     ],
+     "paths_clear": [
+      45,
+      12,
+      36
+     ],
+     "reject": [
+      0,
+      0,
+      0
+     ],
+     "roundtrip": [
+      31,
+      12,
+      28
+     ],
+     "same_java": [
+      35,
+      9,
+      28
+     ],
+     "single_OK": [
+      0,
+      0,
+      0
+     ],
+     "single_block": [
+      4,
+      2,
+      4
+     ],
+     "single_run": [
+      0,
+      0,
+      0
+     ],
+     "static_bridge": [
+      3,
+      2,
+      3
+     ],
+     "static_fence": [
+      3,
+      2,
+      3
+     ],
+     "static_json": [
+      23,
+      11,
+      23
+     ],
+     "static_multifile": [
+      8,
+      5,
+      8
+     ],
+     "static_multihunk": [
+      15,
+      8,
+      15
+     ],
+     "static_single": [
+      0,
+      0,
+      0
+     ],
+     "test_present": [
+      48,
+      12,
+      36
+     ],
+     "unsupported": [
+      3,
+      1,
+      1
+     ],
+     "usable": [
+      31,
+      12,
+      28
+     ]
+    },
+    "raw_hunks": 195,
+    "region_total": 145,
+    "regions": {
+     "one": 4,
+     "six_or_more": 5,
+     "three_to_five": 18,
+     "two": 18
+    },
+    "shapes": {
+     "many_files": {
+      "dropped_line": [
+       2,
+       2,
+       2
+      ],
+      "eligible_static": [
+       8,
+       5,
+       8
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       13,
+       5,
+       10
+      ],
+      "json": [
+       10,
+       5,
+       10
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       8,
+       5,
+       8
+      ],
+      "unsupported": [
+       3,
+       1,
+       1
+      ]
+     },
+     "many_hunks": {
+      "dropped_line": [
+       11,
+       2,
+       9
+      ],
+      "eligible_static": [
+       15,
+       8,
+       15
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       31,
+       8,
+       24
+      ],
+      "json": [
+       31,
+       8,
+       24
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       20,
+       8,
+       17
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "many_runs": {
+      "dropped_line": [
+       1,
+       1,
+       1
+      ],
+      "eligible_static": [
+       3,
+       2,
+       3
+      ],
+      "fence": [
+       4,
+       2,
+       4
+      ],
+      "initial": [
+       4,
+       2,
+       4
+      ],
+      "json": [
+       0,
+       0,
+       0
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       3,
+       2,
+       3
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "single_run": {
+      "dropped_line": [
+       0,
+       0,
+       0
+      ],
+      "eligible_static": [
+       0,
+       0,
+       0
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       0,
+       0,
+       0
+      ],
+      "json": [
+       0,
+       0,
+       0
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       0,
+       0,
+       0
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "states": {
+     "file_change": 3,
+     "parsed": 45
+    },
+    "unsupported_hunks": 50
+   },
+   "shared": {
+    "metrics": {
+     "added": [
+      12,
+      1,
+      12
+     ],
+     "bridge_OK": [
+      4,
+      1,
+      4
+     ],
+     "connected_to_exclusion": [
+      1,
+      1,
+      1
+     ],
+     "delete": [
+      4,
+      1,
+      4
+     ],
+     "dropped_line": [
+      9,
+      1,
+      9
+     ],
+     "eligible_static": [
+      9,
+      1,
+      9
+     ],
+     "empty_string_nonempty_span": [
+      0,
+      0,
+      0
+     ],
+     "fence": [
+      12,
+      1,
+      12
+     ],
+     "initial": [
+      29,
+      1,
+      28
+     ],
+     "insert": [
+      15,
+      1,
+      15
+     ],
+     "json": [
+      17,
+      1,
+      17
+     ],
+     "lost": [
+      2,
+      1,
+      2
+     ],
+     "multifile_OK": [
+      2,
+      1,
+      2
+     ],
+     "multihunk_OK": [
+      6,
+      1,
+      6
+     ],
+     "not_linked": [
+      1,
+      1,
+      1
+     ],
+     "other_present": [
+      24,
+      1,
+      23
+     ],
+     "overlay_mutual": [
+      0,
+      0,
+      0
+     ],
+     "overlay_source": [
+      0,
+      0,
+      0
+     ],
+     "overlay_unknown": [
+      0,
+      0,
+      0
+     ],
+     "parse": [
+      29,
+      1,
+      28
+     ],
+     "paths_clear": [
+      29,
+      1,
+      28
+     ],
+     "reject": [
+      0,
+      0,
+      0
+     ],
+     "roundtrip": [
+      20,
+      1,
+      20
+     ],
+     "same_java": [
+      22,
+      1,
+      22
+     ],
+     "single_OK": [
+      8,
+      1,
+      8
+     ],
+     "single_block": [
+      15,
+      1,
+      15
+     ],
+     "single_run": [
+      10,
+      1,
+      10
+     ],
+     "static_bridge": [
+      0,
+      0,
+      0
+     ],
+     "static_fence": [
+      1,
+      1,
+      1
+     ],
+     "static_json": [
+      8,
+      1,
+      8
+     ],
+     "static_multifile": [
+      2,
+      1,
+      2
+     ],
+     "static_multihunk": [
+      6,
+      1,
+      6
+     ],
+     "static_single": [
+      1,
+      1,
+      1
+     ],
+     "test_present": [
+      29,
+      1,
+      28
+     ],
+     "unsupported": [
+      0,
+      0,
+      0
+     ],
+     "usable": [
+      20,
+      1,
+      20
+     ]
+    },
+    "raw_hunks": 79,
+    "region_total": 79,
+    "regions": {
+     "one": 15,
+     "six_or_more": 4,
+     "three_to_five": 7,
+     "two": 3
+    },
+    "shapes": {
+     "many_files": {
+      "dropped_line": [
+       5,
+       1,
+       5
+      ],
+      "eligible_static": [
+       2,
+       1,
+       2
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       7,
+       1,
+       7
+      ],
+      "json": [
+       7,
+       1,
+       7
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       2,
+       1,
+       2
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "many_hunks": {
+      "dropped_line": [
+       1,
+       1,
+       1
+      ],
+      "eligible_static": [
+       6,
+       1,
+       6
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       7,
+       1,
+       7
+      ],
+      "json": [
+       7,
+       1,
+       7
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       6,
+       1,
+       6
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "many_runs": {
+      "dropped_line": [
+       1,
+       1,
+       1
+      ],
+      "eligible_static": [
+       0,
+       0,
+       0
+      ],
+      "fence": [
+       5,
+       1,
+       5
+      ],
+      "initial": [
+       5,
+       1,
+       5
+      ],
+      "json": [
+       0,
+       0,
+       0
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       4,
+       1,
+       4
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "single_run": {
+      "dropped_line": [
+       2,
+       1,
+       2
+      ],
+      "eligible_static": [
+       1,
+       1,
+       1
+      ],
+      "fence": [
+       7,
+       1,
+       7
+      ],
+      "initial": [
+       10,
+       1,
+       10
+      ],
+      "json": [
+       3,
+       1,
+       3
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       8,
+       1,
+       8
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "states": {
+     "parsed": 29
+    },
+    "unsupported_hunks": 0
+   },
+   "unshared": {
+    "metrics": {
+     "added": [
+      76,
+      34,
+      71
+     ],
+     "bridge_OK": [
+      11,
+      5,
+      11
+     ],
+     "connected_to_exclusion": [
+      12,
+      1,
+      2
+     ],
+     "delete": [
+      13,
+      8,
+      13
+     ],
+     "dropped_line": [
+      36,
+      19,
+      32
+     ],
+     "eligible_static": [
+      59,
+      37,
+      59
+     ],
+     "empty_string_nonempty_span": [
+      5,
+      5,
+      5
+     ],
+     "fence": [
+      57,
+      26,
+      56
+     ],
+     "initial": [
+      170,
+      54,
+      152
+     ],
+     "insert": [
+      74,
+      30,
+      68
+     ],
+     "json": [
+      110,
+      41,
+      98
+     ],
+     "lost": [
+      7,
+      5,
+      7
+     ],
+     "multifile_OK": [
+      13,
+      10,
+      13
+     ],
+     "multihunk_OK": [
+      52,
+      25,
+      47
+     ],
+     "not_linked": [
+      6,
+      6,
+      6
+     ],
+     "other_present": [
+      14,
+      11,
+      13
+     ],
+     "overlay_mutual": [
+      0,
+      0,
+      0
+     ],
+     "overlay_source": [
+      0,
+      0,
+      0
+     ],
+     "overlay_unknown": [
+      3,
+      1,
+      1
+     ],
+     "parse": [
+      167,
+      54,
+      152
+     ],
+     "paths_clear": [
+      167,
+      54,
+      152
+     ],
+     "reject": [
+      0,
+      0,
+      0
+     ],
+     "roundtrip": [
+      131,
+      43,
+      124
+     ],
+     "same_java": [
+      144,
+      49,
+      132
+     ],
+     "single_OK": [
+      55,
+      22,
+      55
+     ],
+     "single_block": [
+      76,
+      29,
+      75
+     ],
+     "single_run": [
+      62,
+      26,
+      62
+     ],
+     "static_bridge": [
+      4,
+      3,
+      4
+     ],
+     "static_fence": [
+      9,
+      8,
+      9
+     ],
+     "static_json": [
+      50,
+      32,
+      50
+     ],
+     "static_multifile": [
+      13,
+      10,
+      13
+     ],
+     "static_multihunk": [
+      37,
+      25,
+      37
+     ],
+     "static_single": [
+      5,
+      5,
+      5
+     ],
+     "test_present": [
+      163,
+      53,
+      145
+     ],
+     "unsupported": [
+      3,
+      1,
+      1
+     ],
+     "usable": [
+      131,
+      43,
+      124
+     ]
+    },
+    "raw_hunks": 480,
+    "region_total": 430,
+    "regions": {
+     "one": 76,
+     "six_or_more": 16,
+     "three_to_five": 34,
+     "two": 41
+    },
+    "shapes": {
+     "many_files": {
+      "dropped_line": [
+       10,
+       9,
+       10
+      ],
+      "eligible_static": [
+       13,
+       10,
+       13
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       26,
+       17,
+       23
+      ],
+      "json": [
+       23,
+       17,
+       23
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       13,
+       10,
+       13
+      ],
+      "unsupported": [
+       3,
+       1,
+       1
+      ]
+     },
+     "many_hunks": {
+      "dropped_line": [
+       16,
+       6,
+       14
+      ],
+      "eligible_static": [
+       37,
+       25,
+       37
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       68,
+       28,
+       59
+      ],
+      "json": [
+       68,
+       28,
+       59
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       52,
+       25,
+       47
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "many_runs": {
+      "dropped_line": [
+       3,
+       3,
+       3
+      ],
+      "eligible_static": [
+       4,
+       3,
+       4
+      ],
+      "fence": [
+       14,
+       6,
+       14
+      ],
+      "initial": [
+       14,
+       6,
+       14
+      ],
+      "json": [
+       0,
+       0,
+       0
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       11,
+       5,
+       11
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "single_run": {
+      "dropped_line": [
+       7,
+       5,
+       7
+      ],
+      "eligible_static": [
+       5,
+       5,
+       5
+      ],
+      "fence": [
+       43,
+       22,
+       43
+      ],
+      "initial": [
+       62,
+       26,
+       62
+      ],
+      "json": [
+       19,
+       6,
+       19
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       55,
+       22,
+       55
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "states": {
+     "file_change": 3,
+     "parsed": 167
+    },
+    "unsupported_hunks": 50
+   },
+   "unshared_previously_used": {
+    "metrics": {
+     "added": [
+      17,
+      3,
+      16
+     ],
+     "bridge_OK": [
+      7,
+      3,
+      7
+     ],
+     "connected_to_exclusion": [
+      0,
+      0,
+      0
+     ],
+     "delete": [
+      0,
+      0,
+      0
+     ],
+     "dropped_line": [
+      9,
+      5,
+      9
+     ],
+     "eligible_static": [
+      0,
+      0,
+      0
+     ],
+     "empty_string_nonempty_span": [
+      0,
+      0,
+      0
+     ],
+     "fence": [
+      46,
+      18,
+      45
+     ],
+     "initial": [
+      76,
+      22,
+      73
+     ],
+     "insert": [
+      26,
+      6,
+      26
+     ],
+     "json": [
+      30,
+      6,
+      29
+     ],
+     "lost": [
+      6,
+      4,
+      6
+     ],
+     "multifile_OK": [
+      0,
+      0,
+      0
+     ],
+     "multihunk_OK": [
+      10,
+      1,
+      9
+     ],
+     "not_linked": [
+      0,
+      0,
+      0
+     ],
+     "other_present": [
+      3,
+      2,
+      3
+     ],
+     "overlay_mutual": [
+      0,
+      0,
+      0
+     ],
+     "overlay_source": [
+      0,
+      0,
+      0
+     ],
+     "overlay_unknown": [
+      0,
+      0,
+      0
+     ],
+     "parse": [
+      76,
+      22,
+      73
+     ],
+     "paths_clear": [
+      76,
+      22,
+      73
+     ],
+     "reject": [
+      0,
+      0,
+      0
+     ],
+     "roundtrip": [
+      67,
+      18,
+      65
+     ],
+     "same_java": [
+      76,
+      22,
+      73
+     ],
+     "single_OK": [
+      50,
+      17,
+      50
+     ],
+     "single_block": [
+      65,
+      22,
+      64
+     ],
+     "single_run": [
+      56,
+      20,
+      56
+     ],
+     "static_bridge": [
+      0,
+      0,
+      0
+     ],
+     "static_fence": [
+      0,
+      0,
+      0
+     ],
+     "static_json": [
+      0,
+      0,
+      0
+     ],
+     "static_multifile": [
+      0,
+      0,
+      0
+     ],
+     "static_multihunk": [
+      0,
+      0,
+      0
+     ],
+     "static_single": [
+      0,
+      0,
+      0
+     ],
+     "test_present": [
+      69,
+      20,
+      66
+     ],
+     "unsupported": [
+      0,
+      0,
+      0
+     ],
+     "usable": [
+      67,
+      18,
+      65
+     ]
+    },
+    "raw_hunks": 95,
+    "region_total": 95,
+    "regions": {
+     "one": 65,
+     "three_to_five": 6,
+     "two": 5
+    },
+    "shapes": {
+     "many_files": {
+      "dropped_line": [
+       0,
+       0,
+       0
+      ],
+      "eligible_static": [
+       0,
+       0,
+       0
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       0,
+       0,
+       0
+      ],
+      "json": [
+       0,
+       0,
+       0
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       0,
+       0,
+       0
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "many_hunks": {
+      "dropped_line": [
+       1,
+       1,
+       1
+      ],
+      "eligible_static": [
+       0,
+       0,
+       0
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       11,
+       1,
+       10
+      ],
+      "json": [
+       11,
+       1,
+       10
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       10,
+       1,
+       9
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "many_runs": {
+      "dropped_line": [
+       2,
+       2,
+       2
+      ],
+      "eligible_static": [
+       0,
+       0,
+       0
+      ],
+      "fence": [
+       9,
+       4,
+       9
+      ],
+      "initial": [
+       9,
+       4,
+       9
+      ],
+      "json": [
+       0,
+       0,
+       0
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       7,
+       3,
+       7
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "single_run": {
+      "dropped_line": [
+       6,
+       4,
+       6
+      ],
+      "eligible_static": [
+       0,
+       0,
+       0
+      ],
+      "fence": [
+       37,
+       16,
+       37
+      ],
+      "initial": [
+       56,
+       20,
+       56
+      ],
+      "json": [
+       19,
+       6,
+       19
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       50,
+       17,
+       50
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "states": {
+     "parsed": 76
+    },
+    "unsupported_hunks": 0
+   }
+  },
+  "including_metadata": {
+   "all": {
+    "metrics": {
+     "added": [
+      88,
+      35,
+      83
+     ],
+     "bridge_OK": [
+      15,
+      6,
+      15
+     ],
+     "connected_to_exclusion": [
+      13,
+      2,
+      3
+     ],
+     "delete": [
+      17,
+      9,
+      17
+     ],
+     "dropped_line": [
+      45,
+      20,
+      41
+     ],
+     "eligible_static": [
+      64,
+      36,
+      64
+     ],
+     "empty_string_nonempty_span": [
+      5,
+      5,
+      5
+     ],
+     "fence": [
+      69,
+      27,
+      68
+     ],
+     "initial": [
+      199,
+      55,
+      180
+     ],
+     "insert": [
+      89,
+      31,
+      83
+     ],
+     "json": [
+      127,
+      42,
+      115
+     ],
+     "lost": [
+      9,
+      6,
+      9
+     ],
+     "multifile_OK": [
+      15,
+      11,
+      15
+     ],
+     "multihunk_OK": [
+      58,
+      26,
+      53
+     ],
+     "not_linked": [
+      5,
+      5,
+      5
+     ],
+     "other_present": [
+      38,
+      12,
+      36
+     ],
+     "overlay_mutual": [
+      0,
+      0,
+      0
+     ],
+     "overlay_source": [
+      0,
+      0,
+      0
+     ],
+     "overlay_unknown": [
+      3,
+      1,
+      1
+     ],
+     "parse": [
+      196,
+      55,
+      180
+     ],
+     "paths_clear": [
+      196,
+      55,
+      180
+     ],
+     "reject": [
+      0,
+      0,
+      0
+     ],
+     "roundtrip": [
+      151,
+      44,
+      144
+     ],
+     "same_java": [
+      166,
+      50,
+      154
+     ],
+     "single_OK": [
+      63,
+      23,
+      63
+     ],
+     "single_block": [
+      91,
+      30,
+      90
+     ],
+     "single_run": [
+      72,
+      27,
+      72
+     ],
+     "static_bridge": [
+      4,
+      3,
+      4
+     ],
+     "static_fence": [
+      8,
+      7,
+      8
+     ],
+     "static_json": [
+      56,
+      32,
+      56
+     ],
+     "static_multifile": [
+      15,
+      11,
+      15
+     ],
+     "static_multihunk": [
+      41,
+      25,
+      41
+     ],
+     "static_single": [
+      4,
+      4,
+      4
+     ],
+     "test_present": [
+      192,
+      54,
+      173
+     ],
+     "unsupported": [
+      3,
+      1,
+      1
+     ],
+     "usable": [
+      151,
+      44,
+      144
+     ]
+    },
+    "raw_hunks": 559,
+    "region_total": 509,
+    "regions": {
+     "one": 91,
+     "six_or_more": 20,
+     "three_to_five": 41,
+     "two": 44
+    },
+    "shapes": {
+     "many_files": {
+      "dropped_line": [
+       15,
+       10,
+       15
+      ],
+      "eligible_static": [
+       15,
+       11,
+       15
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       33,
+       18,
+       30
+      ],
+      "json": [
+       30,
+       18,
+       30
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       15,
+       11,
+       15
+      ],
+      "unsupported": [
+       3,
+       1,
+       1
+      ]
+     },
+     "many_hunks": {
+      "dropped_line": [
+       17,
+       7,
+       15
+      ],
+      "eligible_static": [
+       41,
+       25,
+       41
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       75,
+       29,
+       66
+      ],
+      "json": [
+       75,
+       29,
+       66
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       58,
+       26,
+       53
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "many_runs": {
+      "dropped_line": [
+       4,
+       4,
+       4
+      ],
+      "eligible_static": [
+       4,
+       3,
+       4
+      ],
+      "fence": [
+       19,
+       7,
+       19
+      ],
+      "initial": [
+       19,
+       7,
+       19
+      ],
+      "json": [
+       0,
+       0,
+       0
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       15,
+       6,
+       15
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "single_run": {
+      "dropped_line": [
+       9,
+       6,
+       9
+      ],
+      "eligible_static": [
+       4,
+       4,
+       4
+      ],
+      "fence": [
+       50,
+       23,
+       50
+      ],
+      "initial": [
+       72,
+       27,
+       72
+      ],
+      "json": [
+       22,
+       7,
+       22
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       63,
+       23,
+       63
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "states": {
+     "file_change": 3,
+     "parsed": 196
+    },
+    "unsupported_hunks": 50
+   },
+   "new_project": {
+    "metrics": {
+     "added": [
+      26,
+      19,
+      26
+     ],
+     "bridge_OK": [
+      1,
+      1,
+      1
+     ],
+     "connected_to_exclusion": [
+      0,
+      0,
+      0
+     ],
+     "delete": [
+      6,
+      4,
+      6
+     ],
+     "dropped_line": [
+      11,
+      10,
+      11
+     ],
+     "eligible_static": [
+      29,
+      22,
+      29
+     ],
+     "empty_string_nonempty_span": [
+      5,
+      5,
+      5
+     ],
+     "fence": [
+      5,
+      5,
+      5
+     ],
+     "initial": [
+      40,
+      29,
+      39
+     ],
+     "insert": [
+      21,
+      17,
+      21
+     ],
+     "json": [
+      35,
+      25,
+      34
+     ],
+     "lost": [
+      1,
+      1,
+      1
+     ],
+     "multifile_OK": [
+      4,
+      4,
+      4
+     ],
+     "multihunk_OK": [
+      21,
+      16,
+      21
+     ],
+     "not_linked": [
+      4,
+      4,
+      4
+     ],
+     "other_present": [
+      7,
+      6,
+      6
+     ],
+     "overlay_mutual": [
+      0,
+      0,
+      0
+     ],
+     "overlay_source": [
+      0,
+      0,
+      0
+     ],
+     "overlay_unknown": [
+      0,
+      0,
+      0
+     ],
+     "parse": [
+      40,
+      29,
+      39
+     ],
+     "paths_clear": [
+      40,
+      29,
+      39
+     ],
+     "reject": [
+      0,
+      0,
+      0
+     ],
+     "roundtrip": [
+      29,
+      22,
+      29
+     ],
+     "same_java": [
+      29,
+      24,
+      29
+     ],
+     "single_OK": [
+      3,
+      3,
+      3
+     ],
+     "single_block": [
+      5,
+      5,
+      5
+     ],
+     "single_run": [
+      4,
+      4,
+      4
+     ],
+     "static_bridge": [
+      1,
+      1,
+      1
+     ],
+     "static_fence": [
+      4,
+      4,
+      4
+     ],
+     "static_json": [
+      25,
+      19,
+      25
+     ],
+     "static_multifile": [
+      4,
+      4,
+      4
+     ],
+     "static_multihunk": [
+      21,
+      16,
+      21
+     ],
+     "static_single": [
+      3,
+      3,
+      3
+     ],
+     "test_present": [
+      40,
+      29,
+      39
+     ],
+     "unsupported": [
+      0,
+      0,
+      0
+     ],
+     "usable": [
+      29,
+      22,
+      29
+     ]
+    },
+    "raw_hunks": 166,
+    "region_total": 166,
+    "regions": {
+     "one": 5,
+     "six_or_more": 9,
+     "three_to_five": 9,
+     "two": 17
+    },
+    "shapes": {
+     "many_files": {
+      "dropped_line": [
+       7,
+       6,
+       7
+      ],
+      "eligible_static": [
+       4,
+       4,
+       4
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       11,
+       10,
+       11
+      ],
+      "json": [
+       11,
+       10,
+       11
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       4,
+       4,
+       4
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "many_hunks": {
+      "dropped_line": [
+       3,
+       3,
+       3
+      ],
+      "eligible_static": [
+       21,
+       16,
+       21
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       24,
+       19,
+       24
+      ],
+      "json": [
+       24,
+       19,
+       24
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       21,
+       16,
+       21
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "many_runs": {
+      "dropped_line": [
+       0,
+       0,
+       0
+      ],
+      "eligible_static": [
+       1,
+       1,
+       1
+      ],
+      "fence": [
+       1,
+       1,
+       1
+      ],
+      "initial": [
+       1,
+       1,
+       1
+      ],
+      "json": [
+       0,
+       0,
+       0
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       1,
+       1,
+       1
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "single_run": {
+      "dropped_line": [
+       1,
+       1,
+       1
+      ],
+      "eligible_static": [
+       3,
+       3,
+       3
+      ],
+      "fence": [
+       4,
+       4,
+       4
+      ],
+      "initial": [
+       4,
+       4,
+       4
+      ],
+      "json": [
+       0,
+       0,
+       0
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       3,
+       3,
+       3
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "states": {
+     "parsed": 40
+    },
+    "unsupported_hunks": 0
+   },
+   "remaining": {
+    "metrics": {
+     "added": [
+      57,
+      32,
+      54
+     ],
+     "bridge_OK": [
+      4,
+      3,
+      4
+     ],
+     "connected_to_exclusion": [
+      12,
+      1,
+      2
+     ],
+     "delete": [
+      11,
+      6,
+      11
+     ],
+     "dropped_line": [
+      26,
+      15,
+      23
+     ],
+     "eligible_static": [
+      55,
+      35,
+      55
+     ],
+     "empty_string_nonempty_span": [
+      5,
+      5,
+      5
+     ],
+     "fence": [
+      9,
+      7,
+      9
+     ],
+     "initial": [
+      89,
+      43,
+      76
+     ],
+     "insert": [
+      47,
+      26,
+      42
+     ],
+     "json": [
+      77,
+      38,
+      67
+     ],
+     "lost": [
+      1,
+      1,
+      1
+     ],
+     "multifile_OK": [
+      13,
+      10,
+      13
+     ],
+     "multihunk_OK": [
+      40,
+      24,
+      37
+     ],
+     "not_linked": [
+      4,
+      4,
+      4
+     ],
+     "other_present": [
+      9,
+      8,
+      8
+     ],
+     "overlay_mutual": [
+      0,
+      0,
+      0
+     ],
+     "overlay_source": [
+      0,
+      0,
+      0
+     ],
+     "overlay_unknown": [
+      3,
+      1,
+      1
+     ],
+     "parse": [
+      86,
+      43,
+      76
+     ],
+     "paths_clear": [
+      86,
+      43,
+      76
+     ],
+     "reject": [
+      0,
+      0,
+      0
+     ],
+     "roundtrip": [
+      60,
+      35,
+      57
+     ],
+     "same_java": [
+      63,
+      33,
+      56
+     ],
+     "single_OK": [
+      3,
+      3,
+      3
+     ],
+     "single_block": [
+      9,
+      7,
+      9
+     ],
+     "single_run": [
+      4,
+      4,
+      4
+     ],
+     "static_bridge": [
+      4,
+      3,
+      4
+     ],
+     "static_fence": [
+      7,
+      6,
+      7
+     ],
+     "static_json": [
+      48,
+      31,
+      48
+     ],
+     "static_multifile": [
+      13,
+      10,
+      13
+     ],
+     "static_multihunk": [
+      35,
+      24,
+      35
+     ],
+     "static_single": [
+      3,
+      3,
+      3
+     ],
+     "test_present": [
+      89,
+      43,
+      76
+     ],
+     "unsupported": [
+      3,
+      1,
+      1
+     ],
+     "usable": [
+      60,
+      35,
+      57
+     ]
+    },
+    "raw_hunks": 374,
+    "region_total": 324,
+    "regions": {
+     "one": 9,
+     "six_or_more": 16,
+     "three_to_five": 27,
+     "two": 34
+    },
+    "shapes": {
+     "many_files": {
+      "dropped_line": [
+       10,
+       9,
+       10
+      ],
+      "eligible_static": [
+       13,
+       10,
+       13
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       26,
+       17,
+       23
+      ],
+      "json": [
+       23,
+       17,
+       23
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       13,
+       10,
+       13
+      ],
+      "unsupported": [
+       3,
+       1,
+       1
+      ]
+     },
+     "many_hunks": {
+      "dropped_line": [
+       14,
+       5,
+       12
+      ],
+      "eligible_static": [
+       35,
+       24,
+       35
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       54,
+       27,
+       47
+      ],
+      "json": [
+       54,
+       27,
+       47
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       40,
+       24,
+       37
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "many_runs": {
+      "dropped_line": [
+       1,
+       1,
+       1
+      ],
+      "eligible_static": [
+       4,
+       3,
+       4
+      ],
+      "fence": [
+       5,
+       3,
+       5
+      ],
+      "initial": [
+       5,
+       3,
+       5
+      ],
+      "json": [
+       0,
+       0,
+       0
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       4,
+       3,
+       4
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "single_run": {
+      "dropped_line": [
+       1,
+       1,
+       1
+      ],
+      "eligible_static": [
+       3,
+       3,
+       3
+      ],
+      "fence": [
+       4,
+       4,
+       4
+      ],
+      "initial": [
+       4,
+       4,
+       4
+      ],
+      "json": [
+       0,
+       0,
+       0
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       3,
+       3,
+       3
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "states": {
+     "file_change": 3,
+     "parsed": 86
+    },
+    "unsupported_hunks": 50
+   },
+   "same_project": {
+    "metrics": {
+     "added": [
+      31,
+      13,
+      28
+     ],
+     "bridge_OK": [
+      3,
+      2,
+      3
+     ],
+     "connected_to_exclusion": [
+      12,
+      1,
+      2
+     ],
+     "delete": [
+      5,
+      2,
+      5
+     ],
+     "dropped_line": [
+      15,
+      5,
+      12
+     ],
+     "eligible_static": [
+      26,
+      13,
+      26
+     ],
+     "empty_string_nonempty_span": [
+      0,
+      0,
+      0
+     ],
+     "fence": [
+      4,
+      2,
+      4
+     ],
+     "initial": [
+      49,
+      14,
+      37
+     ],
+     "insert": [
+      26,
+      9,
+      21
+     ],
+     "json": [
+      42,
+      13,
+      33
+     ],
+     "lost": [
+      0,
+      0,
+      0
+     ],
+     "multifile_OK": [
+      9,
+      6,
+      9
+     ],
+     "multihunk_OK": [
+      19,
+      8,
+      16
+     ],
+     "not_linked": [
+      0,
+      0,
+      0
+     ],
+     "other_present": [
+      2,
+      2,
+      2
+     ],
+     "overlay_mutual": [
+      0,
+      0,
+      0
+     ],
+     "overlay_source": [
+      0,
+      0,
+      0
+     ],
+     "overlay_unknown": [
+      3,
+      1,
+      1
+     ],
+     "parse": [
+      46,
+      14,
+      37
+     ],
+     "paths_clear": [
+      46,
+      14,
+      37
+     ],
+     "reject": [
+      0,
+      0,
+      0
+     ],
+     "roundtrip": [
+      31,
+      13,
+      28
+     ],
+     "same_java": [
+      34,
+      9,
+      27
+     ],
+     "single_OK": [
+      0,
+      0,
+      0
+     ],
+     "single_block": [
+      4,
+      2,
+      4
+     ],
+     "single_run": [
+      0,
+      0,
+      0
+     ],
+     "static_bridge": [
+      3,
+      2,
+      3
+     ],
+     "static_fence": [
+      3,
+      2,
+      3
+     ],
+     "static_json": [
+      23,
+      12,
+      23
+     ],
+     "static_multifile": [
+      9,
+      6,
+      9
+     ],
+     "static_multihunk": [
+      14,
+      8,
+      14
+     ],
+     "static_single": [
+      0,
+      0,
+      0
+     ],
+     "test_present": [
+      49,
+      14,
+      37
+     ],
+     "unsupported": [
+      3,
+      1,
+      1
+     ],
+     "usable": [
+      31,
+      13,
+      28
+     ]
+    },
+    "raw_hunks": 208,
+    "region_total": 158,
+    "regions": {
+     "one": 4,
+     "six_or_more": 7,
+     "three_to_five": 18,
+     "two": 17
+    },
+    "shapes": {
+     "many_files": {
+      "dropped_line": [
+       3,
+       3,
+       3
+      ],
+      "eligible_static": [
+       9,
+       6,
+       9
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       15,
+       7,
+       12
+      ],
+      "json": [
+       12,
+       7,
+       12
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       9,
+       6,
+       9
+      ],
+      "unsupported": [
+       3,
+       1,
+       1
+      ]
+     },
+     "many_hunks": {
+      "dropped_line": [
+       11,
+       2,
+       9
+      ],
+      "eligible_static": [
+       14,
+       8,
+       14
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       30,
+       8,
+       23
+      ],
+      "json": [
+       30,
+       8,
+       23
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       19,
+       8,
+       16
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "many_runs": {
+      "dropped_line": [
+       1,
+       1,
+       1
+      ],
+      "eligible_static": [
+       3,
+       2,
+       3
+      ],
+      "fence": [
+       4,
+       2,
+       4
+      ],
+      "initial": [
+       4,
+       2,
+       4
+      ],
+      "json": [
+       0,
+       0,
+       0
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       3,
+       2,
+       3
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "single_run": {
+      "dropped_line": [
+       0,
+       0,
+       0
+      ],
+      "eligible_static": [
+       0,
+       0,
+       0
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       0,
+       0,
+       0
+      ],
+      "json": [
+       0,
+       0,
+       0
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       0,
+       0,
+       0
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "states": {
+     "file_change": 3,
+     "parsed": 46
+    },
+    "unsupported_hunks": 50
+   },
+   "shared": {
+    "metrics": {
+     "added": [
+      12,
+      1,
+      12
+     ],
+     "bridge_OK": [
+      4,
+      1,
+      4
+     ],
+     "connected_to_exclusion": [
+      1,
+      1,
+      1
+     ],
+     "delete": [
+      4,
+      1,
+      4
+     ],
+     "dropped_line": [
+      9,
+      1,
+      9
+     ],
+     "eligible_static": [
+      9,
+      1,
+      9
+     ],
+     "empty_string_nonempty_span": [
+      0,
+      0,
+      0
+     ],
+     "fence": [
+      12,
+      1,
+      12
+     ],
+     "initial": [
+      29,
+      1,
+      28
+     ],
+     "insert": [
+      15,
+      1,
+      15
+     ],
+     "json": [
+      17,
+      1,
+      17
+     ],
+     "lost": [
+      2,
+      1,
+      2
+     ],
+     "multifile_OK": [
+      2,
+      1,
+      2
+     ],
+     "multihunk_OK": [
+      6,
+      1,
+      6
+     ],
+     "not_linked": [
+      1,
+      1,
+      1
+     ],
+     "other_present": [
+      24,
+      1,
+      23
+     ],
+     "overlay_mutual": [
+      0,
+      0,
+      0
+     ],
+     "overlay_source": [
+      0,
+      0,
+      0
+     ],
+     "overlay_unknown": [
+      0,
+      0,
+      0
+     ],
+     "parse": [
+      29,
+      1,
+      28
+     ],
+     "paths_clear": [
+      29,
+      1,
+      28
+     ],
+     "reject": [
+      0,
+      0,
+      0
+     ],
+     "roundtrip": [
+      20,
+      1,
+      20
+     ],
+     "same_java": [
+      22,
+      1,
+      22
+     ],
+     "single_OK": [
+      8,
+      1,
+      8
+     ],
+     "single_block": [
+      15,
+      1,
+      15
+     ],
+     "single_run": [
+      10,
+      1,
+      10
+     ],
+     "static_bridge": [
+      0,
+      0,
+      0
+     ],
+     "static_fence": [
+      1,
+      1,
+      1
+     ],
+     "static_json": [
+      8,
+      1,
+      8
+     ],
+     "static_multifile": [
+      2,
+      1,
+      2
+     ],
+     "static_multihunk": [
+      6,
+      1,
+      6
+     ],
+     "static_single": [
+      1,
+      1,
+      1
+     ],
+     "test_present": [
+      29,
+      1,
+      28
+     ],
+     "unsupported": [
+      0,
+      0,
+      0
+     ],
+     "usable": [
+      20,
+      1,
+      20
+     ]
+    },
+    "raw_hunks": 79,
+    "region_total": 79,
+    "regions": {
+     "one": 15,
+     "six_or_more": 4,
+     "three_to_five": 7,
+     "two": 3
+    },
+    "shapes": {
+     "many_files": {
+      "dropped_line": [
+       5,
+       1,
+       5
+      ],
+      "eligible_static": [
+       2,
+       1,
+       2
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       7,
+       1,
+       7
+      ],
+      "json": [
+       7,
+       1,
+       7
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       2,
+       1,
+       2
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "many_hunks": {
+      "dropped_line": [
+       1,
+       1,
+       1
+      ],
+      "eligible_static": [
+       6,
+       1,
+       6
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       7,
+       1,
+       7
+      ],
+      "json": [
+       7,
+       1,
+       7
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       6,
+       1,
+       6
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "many_runs": {
+      "dropped_line": [
+       1,
+       1,
+       1
+      ],
+      "eligible_static": [
+       0,
+       0,
+       0
+      ],
+      "fence": [
+       5,
+       1,
+       5
+      ],
+      "initial": [
+       5,
+       1,
+       5
+      ],
+      "json": [
+       0,
+       0,
+       0
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       4,
+       1,
+       4
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "single_run": {
+      "dropped_line": [
+       2,
+       1,
+       2
+      ],
+      "eligible_static": [
+       1,
+       1,
+       1
+      ],
+      "fence": [
+       7,
+       1,
+       7
+      ],
+      "initial": [
+       10,
+       1,
+       10
+      ],
+      "json": [
+       3,
+       1,
+       3
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       8,
+       1,
+       8
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "states": {
+     "parsed": 29
+    },
+    "unsupported_hunks": 0
+   },
+   "unshared": {
+    "metrics": {
+     "added": [
+      76,
+      34,
+      71
+     ],
+     "bridge_OK": [
+      11,
+      5,
+      11
+     ],
+     "connected_to_exclusion": [
+      12,
+      1,
+      2
+     ],
+     "delete": [
+      13,
+      8,
+      13
+     ],
+     "dropped_line": [
+      36,
+      19,
+      32
+     ],
+     "eligible_static": [
+      55,
+      35,
+      55
+     ],
+     "empty_string_nonempty_span": [
+      5,
+      5,
+      5
+     ],
+     "fence": [
+      57,
+      26,
+      56
+     ],
+     "initial": [
+      170,
+      54,
+      152
+     ],
+     "insert": [
+      74,
+      30,
+      68
+     ],
+     "json": [
+      110,
+      41,
+      98
+     ],
+     "lost": [
+      7,
+      5,
+      7
+     ],
+     "multifile_OK": [
+      13,
+      10,
+      13
+     ],
+     "multihunk_OK": [
+      52,
+      25,
+      47
+     ],
+     "not_linked": [
+      4,
+      4,
+      4
+     ],
+     "other_present": [
+      14,
+      11,
+      13
+     ],
+     "overlay_mutual": [
+      0,
+      0,
+      0
+     ],
+     "overlay_source": [
+      0,
+      0,
+      0
+     ],
+     "overlay_unknown": [
+      3,
+      1,
+      1
+     ],
+     "parse": [
+      167,
+      54,
+      152
+     ],
+     "paths_clear": [
+      167,
+      54,
+      152
+     ],
+     "reject": [
+      0,
+      0,
+      0
+     ],
+     "roundtrip": [
+      131,
+      43,
+      124
+     ],
+     "same_java": [
+      144,
+      49,
+      132
+     ],
+     "single_OK": [
+      55,
+      22,
+      55
+     ],
+     "single_block": [
+      76,
+      29,
+      75
+     ],
+     "single_run": [
+      62,
+      26,
+      62
+     ],
+     "static_bridge": [
+      4,
+      3,
+      4
+     ],
+     "static_fence": [
+      7,
+      6,
+      7
+     ],
+     "static_json": [
+      48,
+      31,
+      48
+     ],
+     "static_multifile": [
+      13,
+      10,
+      13
+     ],
+     "static_multihunk": [
+      35,
+      24,
+      35
+     ],
+     "static_single": [
+      3,
+      3,
+      3
+     ],
+     "test_present": [
+      163,
+      53,
+      145
+     ],
+     "unsupported": [
+      3,
+      1,
+      1
+     ],
+     "usable": [
+      131,
+      43,
+      124
+     ]
+    },
+    "raw_hunks": 480,
+    "region_total": 430,
+    "regions": {
+     "one": 76,
+     "six_or_more": 16,
+     "three_to_five": 34,
+     "two": 41
+    },
+    "shapes": {
+     "many_files": {
+      "dropped_line": [
+       10,
+       9,
+       10
+      ],
+      "eligible_static": [
+       13,
+       10,
+       13
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       26,
+       17,
+       23
+      ],
+      "json": [
+       23,
+       17,
+       23
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       13,
+       10,
+       13
+      ],
+      "unsupported": [
+       3,
+       1,
+       1
+      ]
+     },
+     "many_hunks": {
+      "dropped_line": [
+       16,
+       6,
+       14
+      ],
+      "eligible_static": [
+       35,
+       24,
+       35
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       68,
+       28,
+       59
+      ],
+      "json": [
+       68,
+       28,
+       59
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       52,
+       25,
+       47
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "many_runs": {
+      "dropped_line": [
+       3,
+       3,
+       3
+      ],
+      "eligible_static": [
+       4,
+       3,
+       4
+      ],
+      "fence": [
+       14,
+       6,
+       14
+      ],
+      "initial": [
+       14,
+       6,
+       14
+      ],
+      "json": [
+       0,
+       0,
+       0
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       11,
+       5,
+       11
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "single_run": {
+      "dropped_line": [
+       7,
+       5,
+       7
+      ],
+      "eligible_static": [
+       3,
+       3,
+       3
+      ],
+      "fence": [
+       43,
+       22,
+       43
+      ],
+      "initial": [
+       62,
+       26,
+       62
+      ],
+      "json": [
+       19,
+       6,
+       19
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       55,
+       22,
+       55
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "states": {
+     "file_change": 3,
+     "parsed": 167
+    },
+    "unsupported_hunks": 50
+   },
+   "unshared_previously_used": {
+    "metrics": {
+     "added": [
+      19,
+      5,
+      18
+     ],
+     "bridge_OK": [
+      7,
+      3,
+      7
+     ],
+     "connected_to_exclusion": [
+      0,
+      0,
+      0
+     ],
+     "delete": [
+      2,
+      2,
+      2
+     ],
+     "dropped_line": [
+      10,
+      6,
+      10
+     ],
+     "eligible_static": [
+      0,
+      0,
+      0
+     ],
+     "empty_string_nonempty_span": [
+      0,
+      0,
+      0
+     ],
+     "fence": [
+      48,
+      20,
+      47
+     ],
+     "initial": [
+      81,
+      25,
+      78
+     ],
+     "insert": [
+      27,
+      7,
+      27
+     ],
+     "json": [
+      33,
+      8,
+      32
+     ],
+     "lost": [
+      6,
+      4,
+      6
+     ],
+     "multifile_OK": [
+      0,
+      0,
+      0
+     ],
+     "multihunk_OK": [
+      12,
+      3,
+      11
+     ],
+     "not_linked": [
+      0,
+      0,
+      0
+     ],
+     "other_present": [
+      5,
+      4,
+      5
+     ],
+     "overlay_mutual": [
+      0,
+      0,
+      0
+     ],
+     "overlay_source": [
+      0,
+      0,
+      0
+     ],
+     "overlay_unknown": [
+      0,
+      0,
+      0
+     ],
+     "parse": [
+      81,
+      25,
+      78
+     ],
+     "paths_clear": [
+      81,
+      25,
+      78
+     ],
+     "reject": [
+      0,
+      0,
+      0
+     ],
+     "roundtrip": [
+      71,
+      21,
+      69
+     ],
+     "same_java": [
+      81,
+      25,
+      78
+     ],
+     "single_OK": [
+      52,
+      19,
+      52
+     ],
+     "single_block": [
+      67,
+      24,
+      66
+     ],
+     "single_run": [
+      58,
+      22,
+      58
+     ],
+     "static_bridge": [
+      0,
+      0,
+      0
+     ],
+     "static_fence": [
+      0,
+      0,
+      0
+     ],
+     "static_json": [
+      0,
+      0,
+      0
+     ],
+     "static_multifile": [
+      0,
+      0,
+      0
+     ],
+     "static_multihunk": [
+      0,
+      0,
+      0
+     ],
+     "static_single": [
+      0,
+      0,
+      0
+     ],
+     "test_present": [
+      74,
+      23,
+      71
+     ],
+     "unsupported": [
+      0,
+      0,
+      0
+     ],
+     "usable": [
+      71,
+      21,
+      69
+     ]
+    },
+    "raw_hunks": 106,
+    "region_total": 106,
+    "regions": {
+     "one": 67,
+     "three_to_five": 7,
+     "two": 7
+    },
+    "shapes": {
+     "many_files": {
+      "dropped_line": [
+       0,
+       0,
+       0
+      ],
+      "eligible_static": [
+       0,
+       0,
+       0
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       0,
+       0,
+       0
+      ],
+      "json": [
+       0,
+       0,
+       0
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       0,
+       0,
+       0
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "many_hunks": {
+      "dropped_line": [
+       2,
+       2,
+       2
+      ],
+      "eligible_static": [
+       0,
+       0,
+       0
+      ],
+      "fence": [
+       0,
+       0,
+       0
+      ],
+      "initial": [
+       14,
+       3,
+       13
+      ],
+      "json": [
+       14,
+       3,
+       13
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       12,
+       3,
+       11
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "many_runs": {
+      "dropped_line": [
+       2,
+       2,
+       2
+      ],
+      "eligible_static": [
+       0,
+       0,
+       0
+      ],
+      "fence": [
+       9,
+       4,
+       9
+      ],
+      "initial": [
+       9,
+       4,
+       9
+      ],
+      "json": [
+       0,
+       0,
+       0
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       7,
+       3,
+       7
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     },
+     "single_run": {
+      "dropped_line": [
+       6,
+       4,
+       6
+      ],
+      "eligible_static": [
+       0,
+       0,
+       0
+      ],
+      "fence": [
+       39,
+       18,
+       39
+      ],
+      "initial": [
+       58,
+       22,
+       58
+      ],
+      "json": [
+       19,
+       6,
+       19
+      ],
+      "reject": [
+       0,
+       0,
+       0
+      ],
+      "roundtrip": [
+       52,
+       19,
+       52
+      ],
+      "unsupported": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "states": {
+     "parsed": 81
+    },
+    "unsupported_hunks": 0
+   }
+  }
+ }
+}
