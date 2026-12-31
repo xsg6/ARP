@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1130" viewBox="0 0 1680 1130" role="img" aria-labelledby="title desc">
+<title id="title">同时计入历史生成时间和验证时间后，预算覆盖怎样变化？</title><desc id="desc">四个开发项目，每种模型分配70个缺陷。50次抽取、180秒内，双预检比标准流程多返回103及112个候选的处理结果，两条流程的已知正确覆盖均为Qwen七个和DeepSeek五个缺陷。下表同时保留10、20、50次抽取和600秒条件。</desc>
+<g font-family="Microsoft YaHei UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif">
+<rect x="0" y="0" width="1680" height="1130" fill="#FFFFFF"/>
+<text x="64" y="64" font-size="40" font-weight="700" fill="#152E42" text-anchor="start">把生成调用计入预算后，验证流程还能覆盖多少缺陷？</text>
+<text x="1616" y="62" font-size="23" font-weight="600" fill="#476175" text-anchor="end">G322   /   开发组</text>
+<text x="64" y="110" font-size="24" font-weight="400" fill="#476175" text-anchor="start">每种模型分配 70 个缺陷。按同一缺陷先生成整池、再顺序验证，将两个阶段的历史时长相加。</text>
+<path d="M64 140 L1616 140" stroke="#152E42" stroke-width="2" fill="none"/>
+<text x="64" y="189" font-size="29" font-weight="700" fill="#152E42" text-anchor="start">A    50 次抽取，180 秒预算</text>
+<rect x="763" y="169" width="26" height="19" fill="#E0E7EC"/>
+<text x="800" y="187" font-size="22" font-weight="500" fill="#476175" text-anchor="start">只计评分与验证</text>
+<rect x="1035" y="169" width="26" height="19" fill="#196583"/>
+<text x="1072" y="187" font-size="22" font-weight="500" fill="#196583" text-anchor="start">另计成功生成调用</text>
+<text x="1616" y="187" font-size="21" font-weight="400" fill="#476175" text-anchor="end">两列数字均按此顺序</text>
+<text x="64" y="245" font-size="23" font-weight="600" fill="#152E42" text-anchor="start">模型</text>
+<text x="275" y="245" font-size="23" font-weight="600" fill="#152E42" text-anchor="start">流程</text>
+<text x="720" y="245" font-size="23" font-weight="600" fill="#152E42" text-anchor="middle">返回处理结果的候选数</text>
+<text x="1207" y="245" font-size="23" font-weight="600" fill="#152E42" text-anchor="middle">全测通过缺陷</text>
+<text x="1488" y="245" font-size="23" font-weight="600" fill="#152E42" text-anchor="middle">已知正确缺陷</text>
+<path d="M64 266 L1616 266" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="64" y="319" font-size="25" font-weight="700" fill="#152E42" text-anchor="start">Qwen</text>
+<text x="64" y="362" font-size="21" font-weight="400" fill="#476175" text-anchor="start">候选 1509</text>
+<text x="275" y="317" font-size="23" font-weight="600" fill="#152E42" text-anchor="start">B0</text>
+<rect id="old-0-0" x="368" y="294" width="438.786" height="30" fill="#E0E7EC"/>
+<rect id="new-0-0" x="368" y="294" width="227.43" height="30" fill="#196583"/>
+<text x="1040" y="317" font-size="22" font-weight="600" fill="#196583" text-anchor="end">1283 → 665</text>
+<text x="1207" y="317" font-size="25" font-weight="600" fill="#9B461E" text-anchor="middle">16 → 15</text>
+<text x="1488" y="317" font-size="25" font-weight="600" fill="#152E42" text-anchor="middle">7 → 7</text>
+<text x="275" y="378" font-size="23" font-weight="600" fill="#152E42" text-anchor="start">B3</text>
+<rect id="old-0-1" x="368" y="355" width="483.588" height="30" fill="#E0E7EC"/>
+<rect id="new-0-1" x="368" y="355" width="262.656" height="30" fill="#196583"/>
+<text x="1040" y="378" font-size="22" font-weight="600" fill="#196583" text-anchor="end">1414 → 768</text>
+<text x="1207" y="378" font-size="25" font-weight="600" fill="#9B461E" text-anchor="middle">16 → 15</text>
+<text x="1488" y="378" font-size="25" font-weight="600" fill="#152E42" text-anchor="middle">7 → 7</text>
+<path d="M64 409 L1616 409" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="64" y="463" font-size="25" font-weight="700" fill="#152E42" text-anchor="start">DeepSeek</text>
+<text x="64" y="506" font-size="21" font-weight="400" fill="#476175" text-anchor="start">候选 1264</text>
+<text x="275" y="461" font-size="23" font-weight="600" fill="#152E42" text-anchor="start">B0</text>
+<rect id="old-1-0" x="368" y="438" width="396.378" height="30" fill="#E0E7EC"/>
+<rect id="new-1-0" x="368" y="438" width="168.948" height="30" fill="#196583"/>
+<text x="1040" y="461" font-size="22" font-weight="600" fill="#196583" text-anchor="end">1159 → 494</text>
+<text x="1207" y="461" font-size="25" font-weight="600" fill="#9B461E" text-anchor="middle">9 → 8</text>
+<text x="1488" y="461" font-size="25" font-weight="600" fill="#152E42" text-anchor="middle">5 → 5</text>
+<text x="275" y="522" font-size="23" font-weight="600" fill="#152E42" text-anchor="start">B3</text>
+<rect id="old-1-1" x="368" y="499" width="413.478" height="30" fill="#E0E7EC"/>
+<rect id="new-1-1" x="368" y="499" width="207.252" height="30" fill="#196583"/>
+<text x="1040" y="522" font-size="22" font-weight="600" fill="#196583" text-anchor="end">1209 → 606</text>
+<text x="1207" y="522" font-size="25" font-weight="600" fill="#9B461E" text-anchor="middle">9 → 8</text>
+<text x="1488" y="522" font-size="25" font-weight="600" fill="#152E42" text-anchor="middle">5 → 5</text>
+<path d="M64 553 L1616 553" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="64" y="598" font-size="24" font-weight="600" fill="#196583" text-anchor="start">计入生成后，B3 比 B0 多返回 103 个和 112 个候选的处理结果。两条流程覆盖的已知正确缺陷完全相同。</text>
+<text x="64" y="654" font-size="29" font-weight="700" fill="#152E42" text-anchor="start">B    计入成功生成调用后，各档覆盖的缺陷数</text>
+<text x="1616" y="654" font-size="22" font-weight="500" fill="#476175" text-anchor="end">B0 与 B3 逐缺陷一致</text>
+<rect x="64" y="682" width="1552" height="55" fill="#EFF4F7"/>
+<text x="390" y="719" font-size="23" font-weight="600" fill="#152E42" text-anchor="middle">预算</text>
+<text x="625" y="719" font-size="23" font-weight="600" fill="#152E42" text-anchor="middle">10 次</text>
+<text x="990" y="719" font-size="23" font-weight="600" fill="#152E42" text-anchor="middle">20 次</text>
+<text x="1395" y="719" font-size="23" font-weight="600" fill="#152E42" text-anchor="middle">50 次</text>
+<text x="87" y="719" font-size="23" font-weight="600" fill="#152E42" text-anchor="start">模型</text>
+<text x="87" y="798" font-size="24" font-weight="600" fill="#152E42" text-anchor="start">Qwen</text>
+<text x="390" y="775" font-size="23" font-weight="500" fill="#476175" text-anchor="middle">180 秒</text>
+<text x="625" y="775" font-size="25" font-weight="600" fill="#152E42" text-anchor="middle">15  /  7</text>
+<text x="990" y="775" font-size="25" font-weight="600" fill="#152E42" text-anchor="middle">16  /  7</text>
+<text x="1395" y="775" font-size="25" font-weight="600" fill="#152E42" text-anchor="middle">15  /  7</text>
+<text x="390" y="826" font-size="23" font-weight="500" fill="#476175" text-anchor="middle">600 秒</text>
+<text x="625" y="826" font-size="25" font-weight="600" fill="#152E42" text-anchor="middle">15  /  7</text>
+<text x="990" y="826" font-size="25" font-weight="600" fill="#152E42" text-anchor="middle">16  /  7</text>
+<text x="1395" y="826" font-size="25" font-weight="600" fill="#152E42" text-anchor="middle">16  /  7</text>
+<path d="M64 852 L1616 852" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="87" y="909" font-size="24" font-weight="600" fill="#152E42" text-anchor="start">DeepSeek</text>
+<text x="390" y="886" font-size="23" font-weight="500" fill="#476175" text-anchor="middle">180 秒</text>
+<text x="625" y="886" font-size="25" font-weight="600" fill="#152E42" text-anchor="middle">5  /  4</text>
+<text x="990" y="886" font-size="25" font-weight="600" fill="#152E42" text-anchor="middle">6  /  4</text>
+<text x="1395" y="886" font-size="25" font-weight="600" fill="#152E42" text-anchor="middle">8  /  5</text>
+<text x="390" y="937" font-size="23" font-weight="500" fill="#476175" text-anchor="middle">600 秒</text>
+<text x="625" y="937" font-size="25" font-weight="600" fill="#152E42" text-anchor="middle">5  /  4</text>
+<text x="990" y="937" font-size="25" font-weight="600" fill="#152E42" text-anchor="middle">6  /  4</text>
+<text x="1395" y="937" font-size="25" font-weight="600" fill="#152E42" text-anchor="middle">9  /  5</text>
+<path d="M64 963 L1616 963" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="64" y="1011" font-size="22" font-weight="400" fill="#476175" text-anchor="start">B 中每格为全测通过缺陷数 / 已知正确缺陷数。B0 使用标准验证，B3 加入整批语法筛查和首个触发测试。</text>
+<text x="64" y="1053" font-size="22" font-weight="400" fill="#476175" text-anchor="start">返回数含筛除、失败与超时。各档共享生成前缀，50 次另用历史验证会话。生成费用只计成功调用。</text>
+<text x="64" y="1095" font-size="22" font-weight="400" fill="#476175" text-anchor="start">数据来自 G321、E28 和 E27。图中按返回时刻截取预算前缀，未进行连续限时重测。</text>
+</g></svg>
