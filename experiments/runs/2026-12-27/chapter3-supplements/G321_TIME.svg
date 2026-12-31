@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1130" viewBox="0 0 1680 1130" role="img" aria-labelledby="title desc">
+<title id="title">完成原采样后，留给验证的时间还有多少</title><desc id="desc">按生成次数给出成功调用时间分布及达到180秒的缺陷数。50次后Qwen为13/68，DeepSeek为25/65。两个模型均无达到600秒者。各项目分列。</desc>
+<g font-family="Microsoft YaHei UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif">
+<rect x="0" y="0" width="1680" height="1130" fill="#FFFFFF"/>
+<text x="50" y="63" font-size="38" font-weight="700" fill="#152E42" text-anchor="start">完成整池生成后，留给验证的时间还有多少？</text>
+<text x="1628" y="62" font-size="22" font-weight="600" fill="#476175" text-anchor="end">G321   /   Defects4J    ·    开发组</text>
+<text x="50" y="110" font-size="23" font-weight="400" fill="#476175" text-anchor="start">每个模型分配同一批 70 个缺陷。按实际生成的缺陷统计，只累计成功推理调用的时间，按调用去重。</text>
+<path d="M50 140 L1630 140" stroke="#152E42" stroke-width="2" fill="none"/>
+<text x="50" y="187" font-size="28" font-weight="700" fill="#152E42" text-anchor="start">A    每个缺陷的累计调用时间</text>
+<text x="1628" y="186" font-size="21" font-weight="400" fill="#476175" text-anchor="end">细线为最小至最大值，色带为中间 50%，白线为中位数。单位为秒。</text>
+<text x="55" y="233" font-size="21" font-weight="600" fill="#476175" text-anchor="start">模型</text>
+<text x="258" y="233" font-size="21" font-weight="600" fill="#476175" text-anchor="end">抽取</text>
+<text x="1265" y="233" font-size="21" font-weight="600" fill="#476175" text-anchor="end">中位数</text>
+<text x="1442" y="233" font-size="21" font-weight="600" fill="#476175" text-anchor="end">达到 180 秒</text>
+<text x="1625" y="233" font-size="21" font-weight="600" fill="#476175" text-anchor="end">达到 600 秒</text>
+<text x="315" y="233" font-size="21" font-weight="400" fill="#476175" text-anchor="middle">0</text>
+<path d="M315 250 L315 568" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="456" y="233" font-size="21" font-weight="400" fill="#476175" text-anchor="middle">60</text>
+<path d="M456 250 L456 568" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="597" y="233" font-size="21" font-weight="400" fill="#476175" text-anchor="middle">120</text>
+<path d="M597 250 L597 568" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="738" y="233" font-size="21" font-weight="700" fill="#B24A27" text-anchor="middle">180</text>
+<text x="879" y="233" font-size="21" font-weight="400" fill="#476175" text-anchor="middle">240</text>
+<path d="M879 250 L879 568" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="1020" y="233" font-size="21" font-weight="400" fill="#476175" text-anchor="middle">300</text>
+<path d="M1020 250 L1020 568" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<text x="1161" y="233" font-size="21" font-weight="400" fill="#476175" text-anchor="middle">360</text>
+<path d="M1161 250 L1161 568" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<path d="M50 248 L1630 248" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<path d="M50 408 L1630 408" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<path d="M738 249 V568" stroke="#B24A27" stroke-width="2.5" stroke-dasharray="5 5"/>
+<text x="55" y="284" font-size="23" font-weight="700" fill="#15597A" text-anchor="start">Qwen</text>
+<text x="55" y="336" font-size="21" font-weight="400" fill="#476175" text-anchor="start">n = 68</text>
+<text x="258" y="284" font-size="22" font-weight="400" fill="#152E42" text-anchor="end">10 次</text>
+<path d="M318.8017911216 276 L438.02568468239997 276" stroke="#15597A" stroke-width="2.5" fill="none"/>
+<path d="M318.8017911216 269 L318.8017911216 283" stroke="#15597A" stroke-width="2.7" fill="none"/>
+<path d="M438.02568468239997 269 L438.02568468239997 283" stroke="#15597A" stroke-width="2.7" fill="none"/>
+<rect id="box-0-10" x="326.0190889658" y="266" width="54.794651803800036" height="20" fill="#15597A"/>
+<rect id="median-0-10" x="334.638783312" y="266" width="3.5" height="20" fill="#FFFFFF"/>
+<text x="1265" y="284" font-size="23" font-weight="600" fill="#152E42" text-anchor="end">9.1</text>
+<text x="1442" y="284" font-size="23" font-weight="400" fill="#152E42" text-anchor="end">0 / 68</text>
+<text x="1625" y="284" font-size="23" font-weight="400" fill="#152E42" text-anchor="end">0 / 68</text>
+<text x="258" y="336" font-size="22" font-weight="400" fill="#152E42" text-anchor="end">20 次</text>
+<path d="M322.5533384442 328 L545.591665973 328" stroke="#15597A" stroke-width="2.5" fill="none"/>
+<path d="M322.5533384442 321 L322.5533384442 335" stroke="#15597A" stroke-width="2.7" fill="none"/>
+<path d="M545.591665973 321 L545.591665973 335" stroke="#15597A" stroke-width="2.7" fill="none"/>
+<rect id="box-0-20" x="337.86042949665" y="318" width="129.08766086965" height="20" fill="#15597A"/>
+<rect id="median-0-20" x="357.2179019485" y="318" width="3.5" height="20" fill="#FFFFFF"/>
+<text x="1265" y="336" font-size="23" font-weight="600" fill="#152E42" text-anchor="end">18.7</text>
+<text x="1442" y="336" font-size="23" font-weight="400" fill="#152E42" text-anchor="end">0 / 68</text>
+<text x="1625" y="336" font-size="23" font-weight="400" fill="#152E42" text-anchor="end">0 / 68</text>
+<text x="258" y="388" font-size="22" font-weight="700" fill="#152E42" text-anchor="end">50 次</text>
+<path d="M334.5422233984 380 L878.9480381959 380" stroke="#15597A" stroke-width="2.5" fill="none"/>
+<path d="M334.5422233984 373 L334.5422233984 387" stroke="#15597A" stroke-width="2.7" fill="none"/>
+<path d="M878.9480381959 373 L878.9480381959 387" stroke="#15597A" stroke-width="2.7" fill="none"/>
+<rect id="box-0-50" x="370.17667935405" y="370" width="330.99607287555006" height="20" fill="#15597A"/>
+<rect id="median-0-50" x="409.2537268796" y="370" width="3.5" height="20" fill="#FFFFFF"/>
+<text x="1265" y="388" font-size="23" font-weight="600" fill="#152E42" text-anchor="end">40.9</text>
+<text x="1442" y="388" font-size="23" font-weight="700" fill="#B24A27" text-anchor="end">13 / 68</text>
+<text x="1625" y="388" font-size="23" font-weight="400" fill="#152E42" text-anchor="end">0 / 68</text>
+<text x="55" y="443" font-size="23" font-weight="700" fill="#7B4662" text-anchor="start">DeepSeek</text>
+<text x="55" y="495" font-size="21" font-weight="400" fill="#476175" text-anchor="start">n = 65</text>
+<text x="258" y="443" font-size="22" font-weight="400" fill="#152E42" text-anchor="end">10 次</text>
+<path d="M321.98945827305 435 L525.41146010255 435" stroke="#7B4662" stroke-width="2.5" fill="none"/>
+<path d="M321.98945827305 428 L321.98945827305 442" stroke="#7B4662" stroke-width="2.7" fill="none"/>
+<path d="M525.41146010255 428 L525.41146010255 442" stroke="#7B4662" stroke-width="2.7" fill="none"/>
+<rect id="box-1-10" x="339.3499466511" y="425" width="88.07216757494996" height="20" fill="#7B4662"/>
+<rect id="median-1-10" x="371.48417235155" y="425" width="3.5" height="20" fill="#FFFFFF"/>
+<text x="1265" y="443" font-size="23" font-weight="600" fill="#152E42" text-anchor="end">24.8</text>
+<text x="1442" y="443" font-size="23" font-weight="400" fill="#152E42" text-anchor="end">0 / 65</text>
+<text x="1625" y="443" font-size="23" font-weight="400" fill="#152E42" text-anchor="end">0 / 65</text>
+<text x="258" y="495" font-size="22" font-weight="400" fill="#152E42" text-anchor="end">20 次</text>
+<path d="M329.7425930287 487 L679.1884880003499 487" stroke="#7B4662" stroke-width="2.5" fill="none"/>
+<path d="M329.7425930287 480 L329.7425930287 494" stroke="#7B4662" stroke-width="2.7" fill="none"/>
+<path d="M679.1884880003499 480 L679.1884880003499 494" stroke="#7B4662" stroke-width="2.7" fill="none"/>
+<rect id="box-1-20" x="357.21356723265" y="477" width="192.95002383669998" height="20" fill="#7B4662"/>
+<rect id="median-1-20" x="417.827274283" y="477" width="3.5" height="20" fill="#FFFFFF"/>
+<text x="1265" y="495" font-size="23" font-weight="600" fill="#152E42" text-anchor="end">44.5</text>
+<text x="1442" y="495" font-size="23" font-weight="400" fill="#152E42" text-anchor="end">0 / 65</text>
+<text x="1625" y="495" font-size="23" font-weight="400" fill="#152E42" text-anchor="end">0 / 65</text>
+<text x="258" y="547" font-size="22" font-weight="700" fill="#152E42" text-anchor="end">50 次</text>
+<path d="M352.06903401815 539 L1053.8022874255998 539" stroke="#7B4662" stroke-width="2.5" fill="none"/>
+<path d="M352.06903401815 532 L352.06903401815 546" stroke="#7B4662" stroke-width="2.7" fill="none"/>
+<path d="M1053.8022874255998 532 L1053.8022874255998 546" stroke="#7B4662" stroke-width="2.7" fill="none"/>
+<rect id="box-1-50" x="417.4688209036" y="529" width="412.8012726540501" height="20" fill="#7B4662"/>
+<rect id="median-1-50" x="573.04813801895" y="529" width="3.5" height="20" fill="#FFFFFF"/>
+<text x="1265" y="547" font-size="23" font-weight="600" fill="#152E42" text-anchor="end">110.6</text>
+<text x="1442" y="547" font-size="23" font-weight="700" fill="#B24A27" text-anchor="end">25 / 65</text>
+<text x="1625" y="547" font-size="23" font-weight="400" fill="#152E42" text-anchor="end">0 / 65</text>
+<path d="M50 568 L1630 568" stroke="#152E42" stroke-width="1.5" fill="none"/>
+<text x="50" y="616" font-size="28" font-weight="700" fill="#152E42" text-anchor="start">B    抽取 50 次时，各项目有多少缺陷已用完 180 秒？</text>
+<text x="1628" y="615" font-size="21" font-weight="400" fill="#476175" text-anchor="end">分母为该项目实际生成的缺陷数</text>
+<text x="57" y="727" font-size="23" font-weight="400" fill="#152E42" text-anchor="start">Codec</text>
+<text x="57" y="783" font-size="23" font-weight="400" fill="#152E42" text-anchor="start">Csv</text>
+<text x="57" y="839" font-size="23" font-weight="400" fill="#152E42" text-anchor="start">Gson</text>
+<text x="57" y="895" font-size="23" font-weight="400" fill="#152E42" text-anchor="start">JacksonCore</text>
+<rect x="50" y="908" width="1580" height="56" fill="#EEF3F7"/>
+<path d="M50 908 L1630 908" stroke="#94A6B6" stroke-width="1" fill="none"/>
+<text x="57" y="951" font-size="23" font-weight="700" fill="#152E42" text-anchor="start">全部项目</text>
+<text x="284" y="667" font-size="23" font-weight="700" fill="#15597A" text-anchor="start">Qwen</text>
+<text x="926" y="667" font-size="20" font-weight="500" fill="#476175" text-anchor="end">达到 180 秒的缺陷占比</text>
+<rect x="284" y="711" width="366" height="16" fill="#DDE6ED"/>
+<rect id="ratio-0-0" x="284" y="711" width="0" height="16" fill="#15597A"/>
+<text x="790" y="727" font-size="22" font-weight="400" fill="#152E42" text-anchor="end">0 / 16</text>
+<text x="926" y="727" font-size="23" font-weight="700" fill="#15597A" text-anchor="end">0.0%</text>
+<rect x="284" y="767" width="366" height="16" fill="#DDE6ED"/>
+<rect id="ratio-0-1" x="284" y="767" width="24.4" height="16" fill="#15597A"/>
+<text x="790" y="783" font-size="22" font-weight="400" fill="#152E42" text-anchor="end">1 / 15</text>
+<text x="926" y="783" font-size="23" font-weight="700" fill="#15597A" text-anchor="end">6.7%</text>
+<rect x="284" y="823" width="366" height="16" fill="#DDE6ED"/>
+<rect id="ratio-0-2" x="284" y="823" width="122" height="16" fill="#15597A"/>
+<text x="790" y="839" font-size="22" font-weight="400" fill="#152E42" text-anchor="end">5 / 15</text>
+<text x="926" y="839" font-size="23" font-weight="700" fill="#15597A" text-anchor="end">33.3%</text>
+<rect x="284" y="879" width="366" height="16" fill="#DDE6ED"/>
+<rect id="ratio-0-3" x="284" y="879" width="116.45454545454545" height="16" fill="#15597A"/>
+<text x="790" y="895" font-size="22" font-weight="400" fill="#152E42" text-anchor="end">7 / 22</text>
+<text x="926" y="895" font-size="23" font-weight="700" fill="#15597A" text-anchor="end">31.8%</text>
+<rect x="284" y="935" width="366" height="16" fill="#DDE6ED"/>
+<rect id="ratio-0-4" x="284" y="935" width="69.97058823529412" height="16" fill="#15597A"/>
+<text x="790" y="951" font-size="22" font-weight="700" fill="#152E42" text-anchor="end">13 / 68</text>
+<text x="926" y="951" font-size="23" font-weight="700" fill="#15597A" text-anchor="end">19.1%</text>
+<text x="980" y="667" font-size="23" font-weight="700" fill="#7B4662" text-anchor="start">DeepSeek</text>
+<text x="1622" y="667" font-size="20" font-weight="500" fill="#476175" text-anchor="end">达到 180 秒的缺陷占比</text>
+<rect x="980" y="711" width="366" height="16" fill="#DDE6ED"/>
+<rect id="ratio-1-0" x="980" y="711" width="97.6" height="16" fill="#7B4662"/>
+<text x="1486" y="727" font-size="22" font-weight="400" fill="#152E42" text-anchor="end">4 / 15</text>
+<text x="1622" y="727" font-size="23" font-weight="700" fill="#7B4662" text-anchor="end">26.7%</text>
+<rect x="980" y="767" width="366" height="16" fill="#DDE6ED"/>
+<rect id="ratio-1-1" x="980" y="767" width="97.6" height="16" fill="#7B4662"/>
+<text x="1486" y="783" font-size="22" font-weight="400" fill="#152E42" text-anchor="end">4 / 15</text>
+<text x="1622" y="783" font-size="23" font-weight="700" fill="#7B4662" text-anchor="end">26.7%</text>
+<rect x="980" y="823" width="366" height="16" fill="#DDE6ED"/>
+<rect id="ratio-1-2" x="980" y="823" width="156.85714285714286" height="16" fill="#7B4662"/>
+<text x="1486" y="839" font-size="22" font-weight="400" fill="#152E42" text-anchor="end">6 / 14</text>
+<text x="1622" y="839" font-size="23" font-weight="700" fill="#7B4662" text-anchor="end">42.9%</text>
+<rect x="980" y="879" width="366" height="16" fill="#DDE6ED"/>
+<rect id="ratio-1-3" x="980" y="879" width="191.71428571428572" height="16" fill="#7B4662"/>
+<text x="1486" y="895" font-size="22" font-weight="400" fill="#152E42" text-anchor="end">11 / 21</text>
+<text x="1622" y="895" font-size="23" font-weight="700" fill="#7B4662" text-anchor="end">52.4%</text>
+<rect x="980" y="935" width="366" height="16" fill="#DDE6ED"/>
+<rect id="ratio-1-4" x="980" y="935" width="140.76923076923077" height="16" fill="#7B4662"/>
+<text x="1486" y="951" font-size="22" font-weight="700" fill="#152E42" text-anchor="end">25 / 65</text>
+<text x="1622" y="951" font-size="23" font-weight="700" fill="#7B4662" text-anchor="end">38.5%</text>
+<path d="M50 682 L1630 682" stroke="#D2DBE3" stroke-width="1" fill="none"/>
+<path d="M50 984 L1630 984" stroke="#152E42" stroke-width="1.5" fill="none"/>
+<text x="50" y="1031" font-size="22" font-weight="500" fill="#152E42" text-anchor="start">预算从生成开始计。若成功调用已用完预算，先生成整池再验证的流程就没有剩余时间完成验证。</text>
+<text x="50" y="1076" font-size="21" font-weight="400" fill="#476175" text-anchor="start">其余步骤还包括输入准备、解码、解析、去重和验证。冷启动还需装载模型，发生重试时另计恢复开销。</text>
+</g></svg>
