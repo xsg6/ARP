@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="946" viewBox="0 0 1250 946" role="img" aria-labelledby="a b">
+<title id="a">跨项目主组的整批时间、预算覆盖和节时区间</title>
+<desc id="b">323 个缺陷按生成器和四种条件分列。预算覆盖按缺陷计数。下图呈现按项目分层的配对节时及百分位区间。</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#112E3E">
+<text x="34" y="43" font-size="27" font-weight="700">完整候选池上的验证成本与命中缺陷数</text>
+<text x="1214" y="41" font-size="18" fill="#314E5F" text-anchor="end">E32　主组  ·  7 个项目  ·  323 个缺陷</text>
+<path d="M34 64L1215 64" stroke="#314E5F" stroke-width="1.6"/>
+<text x="34" y="101" font-size="22" font-weight="700">（a）整批计费时间与预算覆盖</text>
+<text x="1214" y="99" font-size="17" fill="#314E5F" text-anchor="end">计费时间包含验证路径实测与一次常驻评分费</text>
+<text x="39" y="137" font-size="17" fill="#314E5F">生成器</text>
+<text x="163" y="137" font-size="17" fill="#314E5F">条件</text>
+<text x="246" y="137" font-size="17" fill="#314E5F">计费时间 / h</text>
+<text x="896" y="137" font-size="17" fill="#314E5F" font-weight="700" text-anchor="middle">180 s</text>
+<text x="1109" y="137" font-size="17" fill="#314E5F" font-weight="700" text-anchor="middle">600 s</text>
+<text x="844" y="163" font-size="16" fill="#314E5F" text-anchor="middle">通过</text>
+<text x="947" y="163" font-size="16" fill="#314E5F" text-anchor="middle">参考匹配</text>
+<text x="1055" y="163" font-size="16" fill="#314E5F" text-anchor="middle">通过</text>
+<text x="1161" y="163" font-size="16" fill="#314E5F" text-anchor="middle">参考匹配</text>
+<rect x="450" y="124" width="25" height="13" fill="#143F5B"/>
+<text x="486" y="137" font-size="16" fill="#314E5F">标准验证</text>
+<rect x="609" y="124" width="25" height="13" fill="#007462"/>
+<text x="645" y="137" font-size="16" fill="#314E5F">多阶段验证</text>
+<path d="M791 123L791 483" stroke="#D1DCE1" stroke-width="1"/>
+<path d="M1001 123L1001 483" stroke="#D1DCE1" stroke-width="1"/>
+<path d="M35 174L1215 174" stroke="#D1DCE1" stroke-width="1"/>
+<path d="M35 329L1215 329" stroke="#D1DCE1" stroke-width="1"/>
+<path d="M247 174L247 483" stroke="#314E5F" stroke-width="1.8"/>
+<text x="247" y="505" font-size="16" fill="#314E5F" text-anchor="middle">0</text>
+<path d="M320.8 174L320.8 483" stroke="#D1DCE1" stroke-width="1"/>
+<text x="320.8" y="505" font-size="16" fill="#314E5F" text-anchor="middle">6</text>
+<path d="M394.7 174L394.7 483" stroke="#D1DCE1" stroke-width="1"/>
+<text x="394.7" y="505" font-size="16" fill="#314E5F" text-anchor="middle">12</text>
+<path d="M468.5 174L468.5 483" stroke="#D1DCE1" stroke-width="1"/>
+<text x="468.5" y="505" font-size="16" fill="#314E5F" text-anchor="middle">18</text>
+<path d="M542.3 174L542.3 483" stroke="#D1DCE1" stroke-width="1"/>
+<text x="542.3" y="505" font-size="16" fill="#314E5F" text-anchor="middle">24</text>
+<path d="M616.2 174L616.2 483" stroke="#D1DCE1" stroke-width="1"/>
+<text x="616.2" y="505" font-size="16" fill="#314E5F" text-anchor="middle">30</text>
+<path d="M690 174L690 483" stroke="#D1DCE1" stroke-width="1"/>
+<text x="690" y="505" font-size="16" fill="#314E5F" text-anchor="middle">36</text>
+<path d="M247 483L690 483" stroke="#D1DCE1" stroke-width="1"/>
+<text x="39" y="253" font-size="19" font-weight="700">Qwen</text>
+<text x="182" y="198" font-size="18" fill="#143F5B" font-weight="700" text-anchor="middle">B0</text>
+<rect x="247" y="183" width="422.8" height="18" fill="#143F5B"/>
+<text x="762" y="198" font-size="17" text-anchor="end">34.36</text>
+<text x="844" y="198" font-size="18" text-anchor="middle">47</text>
+<text x="947" y="198" font-size="18" text-anchor="middle">12</text>
+<text x="1055" y="198" font-size="18" text-anchor="middle">55</text>
+<text x="1161" y="198" font-size="18" text-anchor="middle">15</text>
+<text x="182" y="236" font-size="18" fill="#007462" font-weight="700" text-anchor="middle">B3</text>
+<rect x="247" y="221" width="225.1" height="18" fill="#007462"/>
+<text x="762" y="236" font-size="17" text-anchor="end">18.29</text>
+<text x="844" y="236" font-size="18" text-anchor="middle">49</text>
+<text x="947" y="236" font-size="18" text-anchor="middle">12</text>
+<text x="1055" y="236" font-size="18" text-anchor="middle">56</text>
+<text x="1161" y="236" font-size="18" text-anchor="middle">15</text>
+<text x="182" y="274" font-size="18" fill="#143F5B" font-weight="700" text-anchor="middle">M0</text>
+<rect x="247" y="259" width="424.4" height="18" fill="#143F5B"/>
+<text x="762" y="274" font-size="17" text-anchor="end">34.49</text>
+<text x="844" y="274" font-size="18" text-anchor="middle">48</text>
+<text x="947" y="274" font-size="18" text-anchor="middle">14</text>
+<text x="1055" y="274" font-size="18" text-anchor="middle">54</text>
+<text x="1161" y="274" font-size="18" text-anchor="middle">15</text>
+<text x="182" y="312" font-size="18" fill="#007462" font-weight="700" text-anchor="middle">M3</text>
+<rect x="247" y="297" width="236.6" height="18" fill="#007462"/>
+<text x="762" y="312" font-size="17" text-anchor="end">19.23</text>
+<text x="844" y="312" font-size="18" text-anchor="middle">49</text>
+<text x="947" y="312" font-size="18" text-anchor="middle">13</text>
+<text x="1055" y="312" font-size="18" text-anchor="middle">53</text>
+<text x="1161" y="312" font-size="18" text-anchor="middle">14</text>
+<text x="39" y="408" font-size="19" font-weight="700">DeepSeek</text>
+<text x="182" y="353" font-size="18" fill="#143F5B" font-weight="700" text-anchor="middle">B0</text>
+<rect x="247" y="338" width="250.1" height="18" fill="#143F5B"/>
+<text x="762" y="353" font-size="17" text-anchor="end">20.32</text>
+<text x="844" y="353" font-size="18" text-anchor="middle">25</text>
+<text x="947" y="353" font-size="18" text-anchor="middle">6</text>
+<text x="1055" y="353" font-size="18" text-anchor="middle">30</text>
+<text x="1161" y="353" font-size="18" text-anchor="middle">7</text>
+<text x="182" y="391" font-size="18" fill="#007462" font-weight="700" text-anchor="middle">B3</text>
+<rect x="247" y="376" width="115.4" height="18" fill="#007462"/>
+<text x="762" y="391" font-size="17" text-anchor="end">9.38</text>
+<text x="844" y="391" font-size="18" text-anchor="middle">26</text>
+<text x="947" y="391" font-size="18" text-anchor="middle">6</text>
+<text x="1055" y="391" font-size="18" text-anchor="middle">30</text>
+<text x="1161" y="391" font-size="18" text-anchor="middle">7</text>
+<text x="182" y="429" font-size="18" fill="#143F5B" font-weight="700" text-anchor="middle">M0</text>
+<rect x="247" y="414" width="251.2" height="18" fill="#143F5B"/>
+<text x="762" y="429" font-size="17" text-anchor="end">20.42</text>
+<text x="844" y="429" font-size="18" text-anchor="middle">25</text>
+<text x="947" y="429" font-size="18" text-anchor="middle">5</text>
+<text x="1055" y="429" font-size="18" text-anchor="middle">28</text>
+<text x="1161" y="429" font-size="18" text-anchor="middle">6</text>
+<text x="182" y="467" font-size="18" fill="#007462" font-weight="700" text-anchor="middle">M3</text>
+<rect x="247" y="452" width="123.5" height="18" fill="#007462"/>
+<text x="762" y="467" font-size="17" text-anchor="end">10.04</text>
+<text x="844" y="467" font-size="18" text-anchor="middle">27</text>
+<text x="947" y="467" font-size="18" text-anchor="middle">6</text>
+<text x="1055" y="467" font-size="18" text-anchor="middle">30</text>
+<text x="1161" y="467" font-size="18" text-anchor="middle">7</text>
+<path d="M34 525L1215 525" stroke="#314E5F" stroke-width="1.6"/>
+<text x="34" y="564" font-size="22" font-weight="700">（b）多阶段验证节约的时间与 95% 配对区间</text>
+<text x="1214" y="562" font-size="17" fill="#314E5F" text-anchor="end">正值代表节时，横轴以小时为单位</text>
+<text x="39" y="598" font-size="17" fill="#314E5F">生成器</text>
+<text x="176" y="598" font-size="17" fill="#314E5F">参照 → 比较</text>
+<text x="880" y="598" font-size="17" fill="#314E5F">节时 / h ［95% 区间］</text>
+<text x="1210" y="598" font-size="17" fill="#314E5F" text-anchor="end">节时率</text>
+<path d="M329 613L329 796" stroke="#314E5F" stroke-width="1.8"/>
+<text x="329" y="818" font-size="16" fill="#314E5F" text-anchor="middle">0</text>
+<path d="M425.4 613L425.4 796" stroke="#D1DCE1" stroke-width="1"/>
+<text x="425.4" y="818" font-size="16" fill="#314E5F" text-anchor="middle">4</text>
+<path d="M521.8 613L521.8 796" stroke="#D1DCE1" stroke-width="1"/>
+<text x="521.8" y="818" font-size="16" fill="#314E5F" text-anchor="middle">8</text>
+<path d="M618.2 613L618.2 796" stroke="#D1DCE1" stroke-width="1"/>
+<text x="618.2" y="818" font-size="16" fill="#314E5F" text-anchor="middle">12</text>
+<path d="M714.6 613L714.6 796" stroke="#D1DCE1" stroke-width="1"/>
+<text x="714.6" y="818" font-size="16" fill="#314E5F" text-anchor="middle">16</text>
+<path d="M811 613L811 796" stroke="#D1DCE1" stroke-width="1"/>
+<text x="811" y="818" font-size="16" fill="#314E5F" text-anchor="middle">20</text>
+<path d="M329 796L811 796" stroke="#D1DCE1" stroke-width="1"/>
+<path d="M34 613L1215 613" stroke="#D1DCE1" stroke-width="1"/>
+<path d="M34 704L1215 704" stroke="#D1DCE1" stroke-width="1"/>
+<text x="39" y="664" font-size="19" font-weight="700">Qwen</text>
+<text x="177" y="641" font-size="18" fill="#143F5B" font-weight="700">B0 → B3</text>
+<path d="M634.5 635L810.5 635" stroke="#143F5B" stroke-width="3"/>
+<path d="M634.5 628L634.5 642" stroke="#143F5B" stroke-width="2"/>
+<path d="M810.5 628L810.5 642" stroke="#143F5B" stroke-width="2"/>
+<circle cx="716.3" cy="635" r="6.5" fill="#143F5B"/>
+<text x="852" y="641" font-size="17">16.07  [12.68, 19.98]</text>
+<text x="1210" y="641" font-size="17" text-anchor="end">46.77%</text>
+<text x="177" y="687" font-size="18" fill="#007462" font-weight="700">M0 → M3</text>
+<path d="M611.9 681L793.6 681" stroke="#007462" stroke-width="3"/>
+<path d="M611.9 674L611.9 688" stroke="#007462" stroke-width="2"/>
+<path d="M793.6 674L793.6 688" stroke="#007462" stroke-width="2"/>
+<rect x="690.8" y="675" width="12" height="12" fill="#007462"/>
+<text x="852" y="687" font-size="17">15.26  [11.74, 19.28]</text>
+<text x="1210" y="687" font-size="17" text-anchor="end">44.25%</text>
+<text x="39" y="756" font-size="19" font-weight="700">DeepSeek</text>
+<text x="177" y="733" font-size="18" fill="#143F5B" font-weight="700">B0 → B3</text>
+<path d="M519.7 727L681.2 727" stroke="#143F5B" stroke-width="3"/>
+<path d="M519.7 720L519.7 734" stroke="#143F5B" stroke-width="2"/>
+<path d="M681.2 720L681.2 734" stroke="#143F5B" stroke-width="2"/>
+<circle cx="592.9" cy="727" r="6.5" fill="#143F5B"/>
+<text x="852" y="733" font-size="17">10.95  [7.91, 14.61]</text>
+<text x="1210" y="733" font-size="17" text-anchor="end">53.87%</text>
+<text x="177" y="779" font-size="18" fill="#007462" font-weight="700">M0 → M3</text>
+<path d="M521.8 773L649.7 773" stroke="#007462" stroke-width="3"/>
+<path d="M521.8 766L521.8 780" stroke="#007462" stroke-width="2"/>
+<path d="M649.7 766L649.7 780" stroke="#007462" stroke-width="2"/>
+<rect x="573.1" y="767" width="12" height="12" fill="#007462"/>
+<text x="852" y="779" font-size="17">10.38  [8.00, 13.31]</text>
+<text x="1210" y="779" font-size="17" text-anchor="end">50.84%</text>
+<path d="M34 837L1215 837" stroke="#314E5F" stroke-width="1.5"/>
+<text x="38" y="867" font-size="17" fill="#314E5F">B 为轻量顺序，M 为原多位置顺序。相同顺序下，0 表示标准验证，3 表示多阶段验证。每个池均验证到末尾。</text>
+<text x="38" y="896" font-size="17" fill="#314E5F">预算覆盖按候选返回时刻计算。参考匹配要求通过完整测试且规范化修改与参考一致。空池保留在分母中。</text>
+<text x="38" y="924" font-size="17" fill="#314E5F">区间来自项目内按缺陷配对重采样 5,000 次。Closure 单列，未进入图中统计。</text>
+</g></svg>
